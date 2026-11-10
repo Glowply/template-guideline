@@ -1,0 +1,19 @@
+{
+  "_about": "Test fixture, not a template. Colours that broke the 0.1 rules in review (2026-11-01): mid-tone fills, saturated buttons whose hover lost its label, mid-tone brands that capped text on cards inside brand bands, dark buttons over dark photos. Must pass with no failures.",
+  "format": "glowply-template-colors/0.1",
+  "template": "stress-test",
+  "tone": "light",
+  "fixture": true,
+  "palettes": [
+    { "id": "grey",      "name": { "ar": "رمادي",     "en": "Mid grey" },        "inputs": { "brand": "#808080", "button": "#808080", "accent": "#808080", "bg": "#FFFFFF" } },
+    { "id": "red",       "name": { "ar": "أحمر",      "en": "Material red" },    "inputs": { "brand": "#E53935", "button": "#E53935", "accent": "#FFCDD2", "bg": "#FFFFFF" } },
+    { "id": "green",     "name": { "ar": "أخضر",      "en": "Mid green" },       "inputs": { "brand": "#2E7D32", "button": "#2E7D32", "accent": "#C8E6C9", "bg": "#FFFFFF" } },
+    { "id": "pure-red",  "name": { "ar": "أحمر صافي", "en": "Pure red button" }, "inputs": { "brand": "#1A1A1A", "button": "#FF0000", "accent": "#FFE0E0", "bg": "#FFFFFF" } },
+    { "id": "magenta",   "name": { "ar": "ماجنتا",    "en": "Magenta button" },  "inputs": { "brand": "#2B2B2B", "button": "#CC00EE", "accent": "#F3D9FA", "bg": "#FFFFFF" } },
+    { "id": "dusty",     "name": { "ar": "وردي مطفي", "en": "Dusty rose brand" },"inputs": { "brand": "#BA5E5E", "button": "#BA5E5E", "accent": "#F6E1E1", "bg": "#FFFFFF" } },
+    { "id": "blue",      "name": { "ar": "أزرق",      "en": "Mid blue brand" },  "inputs": { "brand": "#1976D2", "button": "#1976D2", "accent": "#FFD54F", "bg": "#FFFFFF" } },
+    { "id": "pastel",    "name": { "ar": "باستيل",    "en": "Pastel brand" },    "inputs": { "brand": "#F4B6C2", "button": "#F7F7F7", "accent": "#F4B6C2", "bg": "#FFFFFF" } },
+    { "id": "black",     "name": { "ar": "أسود",      "en": "All black" },       "inputs": { "brand": "#000000", "button": "#000000", "accent": "#000000", "bg": "#FFFFFF" } },
+    { "id": "white",     "name": { "ar": "أبيض",      "en": "All white" },       "inputs": { "brand": "#FFFFFF", "button": "#FFFFFF", "accent": "#FFFFFF", "bg": "#FFFFFF" } }
+  ]
+}

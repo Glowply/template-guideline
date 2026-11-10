@@ -1,0 +1,8 @@
+{
+  "format": "glowply-template-type/0.1",
+  "template": "naseej",
+  "fonts": { "heading": "gfont-alexandria", "body": "gfont-ibmplexsansarabic" },
+  "weights": { "heading": 500, "bodyStrong": 500 },
+  "leading": { "body": 1.8, "ui": 1.45, "heading": 1.6 },
+  "scale": { "base": 16, "ratio": { "desktop": 1.33, "tablet": 1.25, "phone": 1.2 } }
+}

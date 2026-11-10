@@ -1,0 +1,48 @@
+{
+  "_about": "Per-template colours, DRAFT. Lives on the template's own site in the glowply_template_colors option (written by the seeding tool), which serves it to stores during the import; Store Setup then shows these palettes on the Colours step. Values only: every name comes from glowply-colors.json. `template` is a lowercase slug, unique across templates.",
+  "format": "glowply-template-colors/0.1",
+  "template": "naseej",
+  "tone": "light",
+
+  "_extrasAbout": "This template's own colours (max 4). Each needs cssName (store-x-*), scope (scheme or global), label, job, use and a rule. Rules may only use inputs, core tokens, earlier extras and fixed colours, so they follow the merchant's custom colours. A fill needs `on`: the core token its label uses.",
+  "extras": {
+    "thread": {
+      "cssName": "store-x-thread", "scope": "scheme",
+      "label": { "ar": "خط التطريز", "en": "Stitch line" },
+      "job": "Thin decorative stitch lines under section headings.",
+      "use": "decorative",
+      "rule": { "rule": "mix", "a": "token:bg", "b": "input:accent", "amount": 0.85 }
+    },
+    "chip": {
+      "cssName": "store-x-chip", "scope": "scheme",
+      "label": { "ar": "خلفية التصنيفات", "en": "Category chip" },
+      "job": "Background of the category chips above the product grid; label uses store-text.",
+      "use": "fill",
+      "on": "text",
+      "rule": { "rule": "mix", "a": "token:bg", "b": "input:brand", "amount": 0.08 }
+    }
+  },
+
+  "_palettesAbout": "The first palette is the template's original design. 3-4 palettes per template. `inputs` are required; `pins` optionally fix a derived default-scheme token to an exact value (the checker still checks it).",
+  "palettes": [
+    {
+      "id": "original",
+      "name": { "ar": "نيلي", "en": "Indigo" },
+      "note": { "ar": "نيلي غامق مع دهبي هادي", "en": "Deep indigo with soft gold" },
+      "inputs": { "brand": "#1F2A44", "button": "#2E4A7D", "accent": "#E9D3A6", "bg": "#FBF8F2" }
+    },
+    {
+      "id": "sand",
+      "name": { "ar": "رملي", "en": "Sand" },
+      "note": { "ar": "بني دافي ولون الطوب", "en": "Warm brown and brick" },
+      "inputs": { "brand": "#5B4636", "button": "#9C4A26", "accent": "#EED9BE", "bg": "#FAF6F0" }
+    },
+    {
+      "id": "charcoal",
+      "name": { "ar": "فحمي", "en": "Charcoal" },
+      "note": { "ar": "أسود وأبيض مع لمسة بيج", "en": "Black and white with a touch of beige" },
+      "inputs": { "brand": "#222222", "button": "#222222", "accent": "#D8C3A0", "bg": "#FFFFFF" },
+      "pins": { "surface": "#F5F3EF" }
+    }
+  ]
+}

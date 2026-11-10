@@ -1,0 +1,268 @@
+THEMES ROADMAP: the new AI-built template library
+Written 2026-11-10, rewritten the same day. Decisions so far:
+- The new library's contents come from EasyOrders' catalogue alone.
+- The old library has no value to carry over: all of it gets deactivated.
+How one design is built: ship-now/BUILD-PROMPT.md. Platform blockers: TO-GO-OVER.txt.
+
+============================================================
+1. THE SOURCE: EASYORDERS' CATALOGUE
+============================================================
+Their public API api.easy-orders.net/api/v1/theme-demos, pulled 2026-11-10:
+144 demo stores, 18 layouts, 21 categories (157 category tags; 12 demos carry two).
+
+How they build it: one layout, re-filled per industry, about 8 demos per layout. Only 1
+of the 18 layouts is tied to an industry (their food layout); the other 17 serve 3-12
+categories each. Inside a layout only the content, palette and settings change.
+
+What we take:
+- their categories, and each category's weight (how many demos it gets);
+- the model: a few general-purpose designs, each re-filled for many categories.
+
+What we don't take:
+- names, layouts or look;
+- English demos and Latin fonts (all 144 demos are English);
+- fake timers, fake reviews and visitor counts;
+- copy carried from one category to another;
+- payment logos on cash-on-delivery stores.
+
+============================================================
+2. HOW MANY TEMPLATES PER CATEGORY
+============================================================
+PHASE 1: every EasyOrders category gets one pack, and fashion two. 22 packs.
+PHASE 2: every category grows to a quarter of EasyOrders' depth (demos / 4, at least
+         one). 41 packs.
+PHASE 3: deeper only where the picker shows demand (which templates stores pick).
+
+  EasyOrders category       demos  share | Phase 1 | Phase 2
+  Fashion & Clothing          19   12.1% |    2    |    5
+  Shoes & Bags                12    7.6% |    1    |    3
+  Electronics                 12    7.6% |    1    |    3
+  Baby & Kids                 11    7.0% |    1    |    3
+  Furniture & Decor            9    5.7% |    1    |    2
+  Health & Fitness             9    5.7% |    1    |    2
+  Toys & Hobbies               8    5.1% |    1    |    2
+  Accessories & Jewelry        8    5.1% |    1    |    2
+  Cosmetics                    7    4.5% |    1    |    2
+  Watches & Eyewear            7    4.5% |    1    |    2
+  Gifts & Handmade             7    4.5% |    1    |    2
+  Garden & Outdoor             7    4.5% |    1    |    2
+  Perfumes                     6    3.8% |    1    |    2
+  Food & Beverages             6    3.8% |    1    |    2
+  Pet Supplies                 5    3.2% |    1    |    1
+  Books                        5    3.2% |    1    |    1
+  Gaming (their "Digital")     4    2.5% |    1    |    1
+  Home & Kitchen               4    2.5% |    1    |    1
+  Automotive & Accessories     4    2.5% |    1    |    1
+  General Store                4    2.5% |    1    |    1
+  Tools & Equipment            3    1.9% |    1    |    1
+  TOTAL                      144         |   22    |   41
+
+Their "Digital Products" demos are all gaming stores, so we build a gaming-gear store.
+Glowply doesn't deliver digital codes.
+
+Inside a category, packs use different designs, so a merchant gets a real choice of
+looks, not the same layout twice. Fashion's sub-niches follow EasyOrders' own demos:
+modest, casual and menswear, women's, sportswear, and catalogue.
+
+============================================================
+3. HOW BULK WORKS: DESIGNS x PACKS
+============================================================
+DESIGN = built once from scratch, like «نسمة».
+- It has its own layout, its own class prefix, a font pair and its own set of sections.
+- It's general-purpose, like EasyOrders' layouts: one design serves several categories.
+- You review it in full.
+
+PACK = one design re-filled for one category, on its own library subsite.
+- It changes the photos, copy, 3 categories, 6 demo products, and the palettes
+  (the original plus 2 alternatives).
+- It keeps the design's layout, classes and fonts.
+- You review the photos and the copy only.
+
+The only new machinery: turn a design's build scripts into one script that reads a
+pack file (JSON: texts, photo ids, categories, products, palettes). Build it after the
+second design, so it's shaped by two real designs.
+
+Naming:
+- Subsite slug: <design>-<category>, for example lamaa-perfume.
+- Picker name: «‹design› · ‹category›», for example «لمعة · عطور».
+
+Packs don't depend on each other, so they can run in parallel sessions.
+
+============================================================
+4. THE DESIGNS (8)
+============================================================
+Every design needs a real structural difference: hero, category display, card shape,
+one signature section. Otherwise it's just a re-skin, and palettes already cover that.
+There are only 6 approved font pairs for 8 designs, so pairs repeat; the layout is
+what tells designs apart. Like EasyOrders, only one design (food) is tied to an industry.
+
+D1 «نسمة» Nesma. Soft, airy, calm. DONE (blog 97)
+   Fonts:     Readex Pro + Tajawal.
+   Signature: split hero (photo + text), photo category tiles, 3:4 cards,
+              brand-story band, trust row.
+D2 «لمعة» Lamʿa. Luxe and editorial, in deep tones (not gold on black)
+   Fonts:     Markazi Text + IBM Plex Sans Arabic.
+   Signature: full-bleed photo hero with a dark overlay; centred-logo header;
+              "collection" rows (one large photo beside 2-3 products); borderless 4:5
+              cards.
+D3 «شارع» Shāreʿ. Bold, high contrast, big type
+   Fonts:     Alexandria + IBM Plex Sans Arabic.
+   Signature: an oversized headline on a solid Accent block with one product photo;
+              category chips; 1:1 cards with a bold price; a "new in" row.
+D4 «سوق» Souq. Catalogue first, many products
+   Fonts:     IBM Plex Sans Arabic for both.
+   Signature: a category menu and a wide search in the header; one main banner plus 2
+              side banners; 8 category tiles; dense grids (5/3/2); a sale row; a
+              benefits bar.
+D5 «بيت» Beit. Roomy, lifestyle
+   Fonts:     Noto Kufi Arabic + Tajawal.
+   Signature: a wide lifestyle hero; "shop by room / by use" tiles; 4:3 cards;
+              a materials-and-care block.
+D6 «طاقة» Taqa. Energetic, sporty
+   Fonts:     Cairo + Almarai.
+   Signature: a product hero with 3 benefit lines; "by goal" tiles; a bundles row;
+              an FAQ accordion.
+   Careful:   no health claims and no before/after photos.
+D7 «شطّور» Shattour. Playful and rounded
+   Fonts:     Cairo + Almarai.
+   Signature: rounded cards and buttons; playful accent shapes in CSS only;
+              "by age" or "by type" tiles; 1:1 cards.
+   Careful:   no safety or material claims unless the merchant writes them.
+D8 «فرن» Forn. Food
+   Fonts:     Noto Kufi Arabic + Tajawal.
+   Signature: a large food photo hero; categories laid out as menu sections; cards with
+              a one-line description; an "order for an occasion" block; an editable
+              note band for opening hours and delivery areas (the merchant fills it in).
+
+============================================================
+5. THE PACKS
+============================================================
+PHASE 1 (22): what has to exist before the old library is switched off
+  Fashion & Clothing      «نسمة · أزياء محتشمة» (done) · «شارع · كاجوال ورجالي»
+  Shoes & Bags            «شارع · أحذية وشنط»
+  Electronics             «سوق · إلكترونيات»
+  Baby & Kids             «شطّور · مستلزمات أطفال»
+  Furniture & Decor       «بيت · أثاث وديكور»
+  Health & Fitness        «طاقة · مكملات غذائية»
+  Toys & Hobbies          «شطّور · ألعاب»
+  Accessories & Jewelry   «لمعة · مجوهرات وإكسسوارات»
+  Cosmetics               «نسمة · عناية بالبشرة ومكياج»
+  Watches & Eyewear       «لمعة · ساعات ونظارات»
+  Gifts & Handmade        «نسمة · هاند ميد وهدايا»
+  Garden & Outdoor        «بيت · نباتات وحدائق»
+  Perfumes                «لمعة · عطور» (built 2026-11-10, blog 98, in the feed deactivated)
+  Food & Beverages        «فرن · حلويات ومخبوزات»
+  Pet Supplies            «شطّور · مستلزمات الحيوانات الأليفة»
+  Books                   «سوق · كتب»
+  Gaming                  «طاقة · جيمنج»
+  Home & Kitchen          «سوق · أدوات منزلية ومطبخ»
+  Automotive              «شارع · إكسسوارات سيارات»
+  General Store           «سوق · متجر عام»
+  Tools & Equipment       «سوق · عدد وأدوات»
+  Per design: نسمة 3 · لمعة 3 · شارع 3 · سوق 5 · بيت 2 · طاقة 2 · شطّور 3 · فرن 1.
+
+PHASE 2 (+19, 41 in total)
+  Fashion & Clothing      «لمعة · أزياء نسائية» · «طاقة · ملابس رياضية» · «سوق · ملابس»
+  Shoes & Bags            «لمعة · شنط ومحافظ جلد» · «طاقة · أحذية رياضية»
+  Electronics             «شارع · موبايل وسماعات» · «بيت · أجهزة منزلية»
+  Baby & Kids             «نسمة · ملابس أطفال» · «سوق · مستلزمات بيبي»
+  Furniture & Decor       «لمعة · ديكور وتحف»
+  Health & Fitness        «سوق · أدوات رياضية»
+  Toys & Hobbies          «شارع · ألعاب وهوايات»
+  Accessories & Jewelry   «نسمة · إكسسوارات»
+  Cosmetics               «لمعة · ميكاب»
+  Watches & Eyewear       «شارع · نظارات شمس»
+  Gifts & Handmade        «بيت · شموع وديكور يدوي»
+  Garden & Outdoor        «نسمة · ورد»
+  Perfumes                «شارع · عطور رجالي»
+  Food & Beverages        «فرن · قهوة»
+
+Order of work:
+1. «لمعة · عطور», the second full design.
+2. The pack-file script.
+3. The other Phase 1 designs, each with its first pack.
+4. The remaining Phase 1 packs.
+5. The switch-over (section 6).
+6. Phase 2.
+
+Effort, judged from «نسمة» (check again after «لمعة»):
+- A design is one long session plus your review.
+- A pack is mostly photo hunting and copy, once the pack-file script exists.
+
+============================================================
+6. RETIRING THE OLD LIBRARY
+============================================================
+Nothing in the new library is based on the old one, and nothing is carried over.
+1. As each new pack passes its checks, it goes into the feed deactivated
+   (glowply/add-website with active false).
+2. Switch-over, once Phase 1's 22 are in:
+   - deactivate every old entry in Glowply Websites: the 28 old store templates, plus
+     supa, samba and elements;
+   - activate the 22 new ones.
+   glowply/set-websites-active does each half in one call. Stores read the feed live,
+   so new stores see only the new library from then on. Reversing the two calls undoes
+   the switch.
+3. Deactivate, never delete, the old subsites. A store import leaves every image URL
+   pointing at the library (Breakdance's rewriteProviderUrlsInJson skips /wp-content/
+   on purpose and nothing copies the files). Live stores built from old templates still
+   load their photos from glowplylibrary.com/<old-slug>/wp-content/uploads/.
+4. Existing stores keep their design. Leave the old-template code in glowply-dashboard
+   (Store Setup's fallback colours, the --bdp-* mirror layer) for them.
+5. Decide separately whether the sections library and glowply-academy stay in the picker.
+
+============================================================
+7. WHAT EASYORDERS HAS THAT WE LEAVE OUT FOR NOW
+============================================================
+- Dark variants (3 demos: "Hype Dark", "Volta Electronics Dark", "Volta Supplements
+  Dark"). Our colour contract assumes dark text on a light page, so a dark design
+  needs a contract change first.
+- Food ordering features: delivery areas, time slots, minimum order. Those are platform
+  work; the «فرن» packs ship without them.
+- Digital delivery for gaming codes. The gaming pack sells physical gear.
+- Their dropshipping extras: order-form-first product pages, fake visitors and timers,
+  one-click submit to dropship suppliers.
+
+============================================================
+8. BEFORE THE SWITCH-OVER
+============================================================
+MUST
+[ ] Pack-file script, built after «لمعة» from the two designs' build scripts.
+[x] Feed abilities in glowply-websites-manager (list / add / set-websites-active):
+    v1.10.0, deployed and checked live 2026-11-10.
+[ ] Update glowply-elements on the library (Social Icons; logo placeholder size).
+[ ] Store Setup: clear the saved font choice when a different template is imported.
+[ ] Decide what happens when a live store imports a new template. Today the
+    pre-import cleanup permanently deletes its home, cart, checkout, my-account and
+    shop pages.
+[ ] Picker categories: the 21 above, in Arabic, as feed categories, so a merchant can
+    filter by category.
+[ ] Thumbnails: one screenshot recipe (desktop home page, same size) for every entry.
+[ ] Review rule: you review every design in full; for packs, photos and copy only.
+SHOULD
+[ ] Copy template images into the store's media library on import, so the library
+    stops being every store's image host.
+[ ] Decide sample products. Two options:
+    - Ship each pack's 6 products to stores as a CSV. The store importer looks for
+      a CSV named after the template's first URL segment.
+    - Start stores empty, with the Arabic empty states.
+
+============================================================
+9. PER-PACK CHECKLIST (on top of BUILD-PROMPT's self-check)
+============================================================
+- Photos fit the category and the Egyptian market. No brand logos; for electronics,
+  gaming and supplements that usually means plain product shots on neutral backgrounds.
+- Copy is written for this category. No lines carried over from another pack.
+- The 3 categories and 6 products are believable for the category, with plausible
+  EGP prices.
+- The 2 alternative palettes suit the category.
+- Import test into a store: home, shop, product, cart, checkout and my-account.
+
+============================================================
+10. OPEN QUESTIONS FOR YOU
+============================================================
+1. Switch when all 22 Phase 1 packs are in, or as soon as there are enough to cover
+   your current signups?
+2. A live store importing a new template loses its pages: warn, block, or allow?
+3. Sample products: ship them to stores, or start stores empty?
+4. Copy images into stores on import (section 8): now, or after the switch?
+5. The sections library and glowply-academy: keep them in the store picker?

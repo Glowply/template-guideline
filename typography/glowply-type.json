@@ -1,0 +1,1065 @@
+{
+  "_about": "Glowply type system, DRAFT. The single source of truth for font ROLES, the font catalog, the type tokens, the rules a template's type file must meet, the lint for template CSS, and how the tokens plug into Breakdance. Values for one template live in its type file (see template-type.example.json). type-engine.js is the only code that applies these rules. TYPOGRAPHY.md explains every block.",
+  "format": "glowply-type/0.1",
+  "version": "0.1.0-draft",
+  "collection": "Glowply",
+
+  "_rolesAbout": "Two roles. Every piece of text uses one of the two font tokens. Labels are what Store Setup shows today (store-setup.php strings headingFont / bodyFont).",
+  "roles": {
+    "heading": { "variable": "store-font-heading", "label": { "ar": "خط العنوان", "en": "Heading font" } },
+    "body": { "variable": "store-font-body", "label": { "ar": "خط النص", "en": "Text font" } }
+  },
+
+  "_referenceAbout": "sizeFactor is absolute: the number a size is multiplied by so the font looks as big as Tajawal at that size (Tajawal = 1). Measured in Chrome by tools/measure-fonts.mjs: mean of three ratios to Tajawal (letter-body height of س ه م, alef height, width of a fixed Arabic sentence), sizeFactor = 1 / that mean. leading.body = max(1.6, the ink height of plain and vowelled store text + 0.15, rounded up to 0.05); leading.tight = max(1.3, the taller of the 400 and 700 ink heights in plain (unvowelled) text + 0.1, rounded up to 0.05). So the body minimum keeps vowelled lines apart and the tight minimum only plain ones. Both were checked by eye on tools/type-sheet.html, the tight one on unvowelled headings only. A proxy until native readers confirm it (open decision).",
+  "reference": { "font": "gfont-tajawal", "measuredWith": "Chrome 156, Windows, 2026-11-01", "measurements": "tools/measured.json" },
+
+  "_fontsAbout": "The catalog. Keyed by Breakdance's own slug (gfont- + family, lowercased, non-alphanumerics removed), so Variables, the builder's font picker and Breakdance's loader keep resolving. roles: body fonts may fill either role; heading fonts only the heading. weights: the weights a template may use and Store Setup may write. kb: WOFF2 size per weight, Arabic and Latin files, of the static file Google serves when asked for that weight alone (2026-11-01); it compares fonts. googleKb: what Breakdance's own Google link delivers per weight, Arabic and Latin (2026-11-01). googleVariable: Google sends one variable file holding every weight, so a page pays for it once whatever weights it uses. harakat 'detached': shadda with a haraka draws as a separate mark (Chrome 156), so vowelled words stay out. digits.tabularWestern: whether Western digits are equal width by default, with font-variant-numeric: tabular-nums, or never. missingArabicPunct: Arabic number punctuation the font lacks (only matters for Arabic-Indic number formatting). latinExt: accented Latin beyond Latin-1 (Turkish, Polish, Czech...). reservedName: OFL Reserved Font Name, which matters only if Glowply modifies the files. All 12 are OFL.",
+  "fonts": {
+    "gfont-tajawal": {
+      "family": "Tajawal",
+      "generic": "sans-serif",
+      "roles": [
+        "body",
+        "heading"
+      ],
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "sizeFactor": 1,
+      "leading": {
+        "body": 1.6,
+        "tight": 1.35
+      },
+      "note": {
+        "ar": "بسيط وودود",
+        "en": "Simple and friendly"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "none"
+      },
+      "missingArabicPunct": [
+        "٫",
+        "٬"
+      ],
+      "latinExt": "none",
+      "reservedName": null,
+      "kb": {
+        "400": {
+          "arabic": 8.7,
+          "latin": 10
+        },
+        "500": {
+          "arabic": 8.7,
+          "latin": 9.7
+        },
+        "700": {
+          "arabic": 8.8,
+          "latin": 9.8
+        }
+      },
+      "googleVariable": false,
+      "googleKb": {
+        "400": {
+          "arabic": 8.7,
+          "latin": 10
+        },
+        "500": {
+          "arabic": 8.7,
+          "latin": 9.7
+        },
+        "700": {
+          "arabic": 8.8,
+          "latin": 9.8
+        }
+      }
+    },
+    "gfont-cairo": {
+      "family": "Cairo",
+      "generic": "sans-serif",
+      "roles": [
+        "body",
+        "heading"
+      ],
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "sizeFactor": 0.929,
+      "leading": {
+        "body": 1.65,
+        "tight": 1.45
+      },
+      "note": {
+        "ar": "واضح وعملي",
+        "en": "Clear and practical"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "default"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "full",
+      "reservedName": null,
+      "kb": {
+        "400": {
+          "arabic": 13,
+          "latin": 14.7
+        },
+        "500": {
+          "arabic": 13.6,
+          "latin": 14.9
+        },
+        "700": {
+          "arabic": 13.6,
+          "latin": 14.9
+        }
+      },
+      "googleVariable": true,
+      "googleKb": {
+        "400": {
+          "arabic": 59.2,
+          "latin": 60.5
+        },
+        "500": {
+          "arabic": 59.2,
+          "latin": 60.5
+        },
+        "700": {
+          "arabic": 59.2,
+          "latin": 60.5
+        }
+      }
+    },
+    "gfont-almarai": {
+      "family": "Almarai",
+      "generic": "sans-serif",
+      "roles": [
+        "body",
+        "heading"
+      ],
+      "weights": [
+        400,
+        700
+      ],
+      "sizeFactor": 0.938,
+      "leading": {
+        "body": 1.8,
+        "tight": 1.4
+      },
+      "note": {
+        "ar": "مضغوط ومقروء",
+        "en": "Compact and readable"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "none"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "none",
+      "reservedName": null,
+      "kb": {
+        "400": {
+          "arabic": 30.9,
+          "latin": 17.1
+        },
+        "700": {
+          "arabic": 32.1,
+          "latin": 17
+        }
+      },
+      "googleVariable": false,
+      "googleKb": {
+        "400": {
+          "arabic": 30.9,
+          "latin": 17.1
+        },
+        "700": {
+          "arabic": 32.1,
+          "latin": 17
+        }
+      }
+    },
+    "gfont-alexandria": {
+      "family": "Alexandria",
+      "generic": "sans-serif",
+      "roles": [
+        "body",
+        "heading"
+      ],
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "sizeFactor": 0.852,
+      "leading": {
+        "body": 1.95,
+        "tight": 1.6
+      },
+      "note": {
+        "ar": "عريض وواثق",
+        "en": "Wide and confident"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "tnum"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "full",
+      "reservedName": null,
+      "kb": {
+        "400": {
+          "arabic": 12.2,
+          "latin": 12.5
+        },
+        "500": {
+          "arabic": 12.7,
+          "latin": 12.9
+        },
+        "700": {
+          "arabic": 12.9,
+          "latin": 12.9
+        }
+      },
+      "googleVariable": true,
+      "googleKb": {
+        "400": {
+          "arabic": 30.6,
+          "latin": 29.4
+        },
+        "500": {
+          "arabic": 30.6,
+          "latin": 29.4
+        },
+        "700": {
+          "arabic": 30.6,
+          "latin": 29.4
+        }
+      }
+    },
+    "gfont-ibmplexsansarabic": {
+      "family": "IBM Plex Sans Arabic",
+      "generic": "sans-serif",
+      "roles": [
+        "body",
+        "heading"
+      ],
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "sizeFactor": 1.033,
+      "leading": {
+        "body": 1.75,
+        "tight": 1.45
+      },
+      "note": {
+        "ar": "عصري ومتوازن",
+        "en": "Modern and balanced"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "default"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "partial",
+      "reservedName": "Plex",
+      "kb": {
+        "400": {
+          "arabic": 41.8,
+          "latin": 18.7
+        },
+        "500": {
+          "arabic": 44.2,
+          "latin": 19.6
+        },
+        "700": {
+          "arabic": 43.2,
+          "latin": 19
+        }
+      },
+      "googleVariable": false,
+      "googleKb": {
+        "400": {
+          "arabic": 41.8,
+          "latin": 18.7
+        },
+        "500": {
+          "arabic": 44.2,
+          "latin": 19.6
+        },
+        "700": {
+          "arabic": 43.2,
+          "latin": 19
+        }
+      }
+    },
+    "gfont-readexpro": {
+      "family": "Readex Pro",
+      "generic": "sans-serif",
+      "roles": [
+        "body",
+        "heading"
+      ],
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "sizeFactor": 0.923,
+      "leading": {
+        "body": 1.75,
+        "tight": 1.5
+      },
+      "note": {
+        "ar": "هادئ وواسع",
+        "en": "Calm and wide"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "none"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "full",
+      "reservedName": "RevReading Lexend",
+      "kb": {
+        "400": {
+          "arabic": 9.5,
+          "latin": 14.1
+        },
+        "500": {
+          "arabic": 10.2,
+          "latin": 14.6
+        },
+        "700": {
+          "arabic": 10.1,
+          "latin": 14.6
+        }
+      },
+      "googleVariable": true,
+      "googleKb": {
+        "400": {
+          "arabic": 37.5,
+          "latin": 47.4
+        },
+        "500": {
+          "arabic": 37.5,
+          "latin": 47.4
+        },
+        "700": {
+          "arabic": 37.5,
+          "latin": 47.4
+        }
+      }
+    },
+    "gfont-fustat": {
+      "family": "Fustat",
+      "generic": "sans-serif",
+      "roles": [
+        "body",
+        "heading"
+      ],
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "sizeFactor": 0.993,
+      "leading": {
+        "body": 1.6,
+        "tight": 1.45
+      },
+      "note": {
+        "ar": "مصري وعصري",
+        "en": "Egyptian and modern"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "tnum"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "full",
+      "reservedName": null,
+      "kb": {
+        "400": {
+          "arabic": 15.1,
+          "latin": 11.2
+        },
+        "500": {
+          "arabic": 15.7,
+          "latin": 11.5
+        },
+        "700": {
+          "arabic": 15.7,
+          "latin": 11.5
+        }
+      },
+      "googleVariable": true,
+      "googleKb": {
+        "400": {
+          "arabic": 31.7,
+          "latin": 24
+        },
+        "500": {
+          "arabic": 31.7,
+          "latin": 24
+        },
+        "700": {
+          "arabic": 31.7,
+          "latin": 24
+        }
+      }
+    },
+    "gfont-notokufiarabic": {
+      "family": "Noto Kufi Arabic",
+      "generic": "sans-serif",
+      "roles": [
+        "heading"
+      ],
+      "weights": [
+        700
+      ],
+      "sizeFactor": 0.872,
+      "leading": {
+        "body": 1.9,
+        "tight": 1.55
+      },
+      "note": {
+        "ar": "كوفي وجريء",
+        "en": "Kufi and bold"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "default"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "full",
+      "reservedName": null,
+      "kb": {
+        "700": {
+          "arabic": 42.8,
+          "latin": 10.1
+        }
+      },
+      "googleVariable": true,
+      "googleKb": {
+        "700": {
+          "arabic": 120.8,
+          "latin": 30
+        }
+      }
+    },
+    "gfont-changa": {
+      "family": "Changa",
+      "generic": "sans-serif",
+      "roles": [
+        "heading"
+      ],
+      "weights": [
+        700
+      ],
+      "sizeFactor": 0.977,
+      "leading": {
+        "body": 1.85,
+        "tight": 1.55
+      },
+      "note": {
+        "ar": "مربّع وقوي",
+        "en": "Square and strong"
+      },
+      "harakat": "detached",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "none"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "full",
+      "reservedName": null,
+      "kb": {
+        "700": {
+          "arabic": 11.1,
+          "latin": 10.1
+        }
+      },
+      "googleVariable": true,
+      "googleKb": {
+        "700": {
+          "arabic": 22.5,
+          "latin": 22.5
+        }
+      }
+    },
+    "gfont-elmessiri": {
+      "family": "El Messiri",
+      "generic": "sans-serif",
+      "roles": [
+        "heading"
+      ],
+      "weights": [
+        700
+      ],
+      "sizeFactor": 0.966,
+      "leading": {
+        "body": 1.65,
+        "tight": 1.35
+      },
+      "note": {
+        "ar": "أنيق ومنحني",
+        "en": "Elegant and curved"
+      },
+      "harakat": "detached",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "none"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "partial",
+      "reservedName": null,
+      "kb": {
+        "700": {
+          "arabic": 11.9,
+          "latin": 13.6
+        }
+      },
+      "googleVariable": true,
+      "googleKb": {
+        "700": {
+          "arabic": 21.8,
+          "latin": 23.1
+        }
+      }
+    },
+    "gfont-markazitext": {
+      "family": "Markazi Text",
+      "generic": "serif",
+      "roles": [
+        "heading"
+      ],
+      "weights": [
+        700
+      ],
+      "sizeFactor": 1.288,
+      "leading": {
+        "body": 1.6,
+        "tight": 1.3
+      },
+      "note": {
+        "ar": "نسخ كلاسيكي",
+        "en": "Classic Naskh"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "none"
+      },
+      "missingArabicPunct": [
+        "٪"
+      ],
+      "latinExt": "full",
+      "reservedName": null,
+      "kb": {
+        "700": {
+          "arabic": 22.5,
+          "latin": 15.3
+        }
+      },
+      "googleVariable": true,
+      "googleKb": {
+        "700": {
+          "arabic": 40.4,
+          "latin": 24.9
+        }
+      }
+    },
+    "gfont-baloobhaijaan2": {
+      "family": "Baloo Bhaijaan 2",
+      "generic": "sans-serif",
+      "roles": [
+        "heading"
+      ],
+      "weights": [
+        700
+      ],
+      "sizeFactor": 1.054,
+      "leading": {
+        "body": 1.8,
+        "tight": 1.45
+      },
+      "note": {
+        "ar": "مدوّر ومرح",
+        "en": "Rounded and playful"
+      },
+      "harakat": "ok",
+      "digits": {
+        "arabicIndic": true,
+        "tabularWestern": "tnum"
+      },
+      "missingArabicPunct": [],
+      "latinExt": "full",
+      "reservedName": null,
+      "kb": {
+        "700": {
+          "arabic": 21.8,
+          "latin": 20.1
+        }
+      },
+      "googleVariable": true,
+      "googleKb": {
+        "700": {
+          "arabic": 37.5,
+          "latin": 34.1
+        }
+      }
+    }
+  },
+
+  "_measuredNotOfferedAbout": "Measured with the same tools (tools/measured.json) and kept out of the launch catalog. Alan Sans had its files checked but was never measured. Reasons in TYPOGRAPHY.md 'The font catalog'.",
+  "measuredNotOffered": ["Noto Sans Arabic", "Rubik", "Mada", "Zain", "Beiruti", "Vazirmatn", "Amiri", "Noto Naskh Arabic", "Lalezar", "Reem Kufi", "Lemonada"],
+  "consideredNotMeasured": ["Alan Sans"],
+
+  "_pairsAbout": "Glowply's shared pairs, shown after the template's own pair on the Text & fonts step. Today's five, with Classic moved from Amiri to Markazi Text, plus Playful. Names are today's Store Setup strings (store-setup.php:1491-1495) except Playful.",
+  "pairs": [
+    { "id": "essential", "name": { "ar": "الأساسي", "en": "Essential" }, "heading": "gfont-ibmplexsansarabic", "body": "gfont-ibmplexsansarabic" },
+    { "id": "bold", "name": { "ar": "الجريء", "en": "Bold" }, "heading": "gfont-notokufiarabic", "body": "gfont-tajawal" },
+    { "id": "commercial", "name": { "ar": "التجاري", "en": "Commercial" }, "heading": "gfont-cairo", "body": "gfont-almarai" },
+    { "id": "classic", "name": { "ar": "الكلاسيكي", "en": "Classic" }, "heading": "gfont-markazitext", "body": "gfont-ibmplexsansarabic" },
+    { "id": "calm", "name": { "ar": "الهادئ", "en": "Calm" }, "heading": "gfont-readexpro", "body": "gfont-tajawal" },
+    { "id": "playful", "name": { "ar": "المرح", "en": "Playful" }, "heading": "gfont-baloobhaijaan2", "body": "gfont-tajawal" }
+  ],
+
+  "_tokensAbout": "Types follow what Breakdance's pickers accept: a picker lists only Variables of its control's type, and line-height is a unit control, so line-heights are unit Variables holding a unitless value. Every type token is one Breakdance Variable with id = css name = label, in the Glowply collection, created by the setup tool (never the builder or the MCP, which mint UUIDs). owner 'store-setup': Store Setup rewrites it when fonts change (type-engine values()). owner 'fixed': seeded once with the same expression on every template; it follows the factor Variables by itself. A size token's role says which font and factor it belongs to: text-* sizes are for body-font text, title-* sizes for heading-font text.",
+  "tokens": {
+    "store-font-heading": { "kind": "font", "type": "font_family", "owner": "store-setup", "role": "heading", "job": "The heading font: titles, section headings, the hero, the logo text" },
+    "store-font-body": { "kind": "font", "type": "font_family", "owner": "store-setup", "role": "body", "job": "The text font: running text and all UI (menus, buttons, prices, chips, fields, badges)" },
+    "store-font-heading-scale": { "kind": "factor", "type": "number", "owner": "store-setup", "role": "heading", "job": "The heading font's sizeFactor. Inside the title-* tokens only; never multiply by it again" },
+    "store-font-body-scale": { "kind": "factor", "type": "number", "owner": "store-setup", "role": "body", "job": "The text font's sizeFactor. Inside the text-* tokens only" },
+    "store-font-heading-weight": { "kind": "weight", "type": "number", "owner": "store-setup", "job": "Weight of heading-font text" },
+    "store-font-body-strong": { "kind": "weight", "type": "number", "owner": "store-setup", "job": "Bold text-font weight: buttons, prices, labels, badges. Regular text is 400" },
+    "store-leading-body": { "kind": "leading", "key": "body", "type": "unit", "owner": "store-setup", "job": "Running text: paragraphs, descriptions, notices, policies, reviews, textarea; also any clamped or clipped text" },
+    "store-leading-ui": { "kind": "leading", "key": "ui", "type": "unit", "owner": "store-setup", "job": "Text-font UI on one line, or two lines without harakat or tanween: menus, buttons, chips, prices, labels, fields, badges. Vowelled UI that wraps uses leading-body" },
+    "store-leading-heading": { "kind": "leading", "key": "heading", "type": "unit", "owner": "store-setup", "job": "Heading-font text. Never in a box that clips (see rule on clipping)" },
+    "store-text-sm": { "kind": "size", "type": "unit", "owner": "fixed", "role": "body", "times": 0.875, "job": "Small text: badges, meta, breadcrumbs, announcement bar, labels, captions. Looks 14px" },
+    "store-text-base": { "kind": "size", "type": "unit", "owner": "fixed", "role": "body", "times": 1, "job": "Body text and most UI. Looks like the base size (16px)" },
+    "store-text-lg": { "kind": "size", "type": "unit", "owner": "fixed", "role": "body", "times": 1.125, "job": "Lead paragraphs, the one big buy button, place order. Looks 18px" },
+    "store-text-xl": { "kind": "size", "type": "unit", "owner": "fixed", "role": "body", "times": 1.375, "job": "The product page price and order totals: the one number a page makes big. Looks 22px: usually bigger than title-sm, and close to title-md on phones" },
+    "store-text-field": { "kind": "size", "type": "unit", "owner": "fixed", "floorPx": 16, "of": "store-text-base", "job": "Form fields: text-base, but never under 16 CSS px, or phones zoom in when a field is tapped" },
+    "store-title-sm": { "kind": "size", "type": "unit", "owner": "fixed", "role": "heading", "ratioPower": 1, "job": "Small headings: cart drawer title, checkout sections, h3-h6" },
+    "store-title-md": { "kind": "size", "type": "unit", "owner": "fixed", "role": "heading", "ratioPower": 2, "job": "Product page title, h2, logo text" },
+    "store-title-lg": { "kind": "size", "type": "unit", "owner": "fixed", "role": "heading", "ratioPower": 3, "job": "Section titles, page titles, h1" },
+    "store-title-xl": { "kind": "size", "type": "unit", "owner": "fixed", "role": "heading", "ratioPower": 5, "job": "The hero title only, once per page" }
+  },
+
+  "_templateRulesAbout": "What a template's type file must meet. Format problems (validate) stop the checker and the seed; check() adds the minimums. Sizes are judged in 'looks' px: what the size looks like in Tajawal, which every font is scaled to. ratio is Breakdance's per-breakpoint ratio (desktop = above 1023px, tablet = 768-1023px, phone = 767px and below).",
+  "templateRules": {
+    "format": "glowply-template-type/0.1",
+    "templateIdPattern": "^[a-z0-9][a-z0-9-]{1,63}$",
+    "base": { "min": 16, "max": 18 },
+    "ratio": {
+      "desktop": { "min": 1.2, "max": 1.414 },
+      "tablet": { "min": 1.15, "max": 1.333 },
+      "phone": { "min": 1.15, "max": 1.25 }
+    },
+    "leadingMax": 2.4,
+    "minimums": { "bodyLooksPx": 16, "smallestLooksPx": 14, "fieldCssPx": 16 }
+  },
+
+  "_switchAbout": "How Store Setup's values follow a font change (type-engine values()). Always computed from the template file, never from the previous choice.",
+  "switch": {
+    "sizeFactor": "the new font's catalog sizeFactor",
+    "leading": "the new font's minimum + (template value - the template font's minimum), per token, capped at templateRules.leadingMax: body and ui use the text font's leading.body / leading.tight, heading uses the heading font's leading.tight",
+    "weight": "the nearest weight the new font ships; a tie goes heavier; body-strong never falls to 400"
+  },
+
+  "_lintAbout": "The template rules type-engine lint() checks on the HTML/CSS sent to html-to-page. allowed: the only values a property may take (lowercase, spaces collapsed). forbidden: properties Glowply sets once for every store.",
+  "lint": {
+    "allowed": {
+      "font-family": ["var(--store-font-heading)", "var(--store-font-body)", "inherit"],
+      "font-size": ["var(--store-text-sm)", "var(--store-text-base)", "var(--store-text-lg)", "var(--store-text-xl)", "var(--store-text-field)", "var(--store-title-sm)", "var(--store-title-md)", "var(--store-title-lg)", "var(--store-title-xl)", "inherit", "1em", "100%"],
+      "line-height": ["var(--store-leading-body)", "var(--store-leading-ui)", "var(--store-leading-heading)", "inherit"],
+      "font-weight": ["var(--store-font-heading-weight)", "var(--store-font-body-strong)", "400", "normal", "inherit"],
+      "letter-spacing": ["0", "normal", "inherit"],
+      "word-spacing": ["0", "normal", "inherit"],
+      "text-transform": ["none", "inherit"],
+      "font-style": ["normal", "inherit"]
+    },
+    "forbidden": ["font-synthesis", "font-synthesis-weight", "font-synthesis-style", "font-size-adjust", "font-feature-settings", "font-variation-settings", "font-stretch", "font-variant-caps", "font-optical-sizing", "text-justify"],
+    "messages": {
+      "shorthand": "Write font-family, font-size, font-weight and line-height separately. html-to-page copies the font shorthand into custom CSS, where it can't link to the tokens.",
+      "font-family": "Use var(--store-font-heading) or var(--store-font-body). Never name a font.",
+      "font-size": "Use a size token (--store-text-*, --store-title-*). A fixed size doesn't follow a font change.",
+      "line-height": "Use --store-leading-body, --store-leading-ui or --store-leading-heading. Each font has its own minimum, and Store Setup moves the tokens with the font.",
+      "font-weight": "Use --store-font-heading-weight or --store-font-body-strong, or 400 for regular. Fonts ship different weights.",
+      "spacing": "No letter-spacing or word-spacing: it breaks Arabic joining.",
+      "transform": "No text-transform: Arabic has no capitals, and the same CSS serves the English pages.",
+      "italic": "No italics: no catalog font has them, and the browser's slanted fake of Arabic looks broken.",
+      "justify": "No justified text: Arabic gets uneven gaps without kashida.",
+      "physical-align": "Use text-align: start or end, which follow the page direction. A [dir] rule can't be relied on: WordPress adds dir only when its Arabic language file is installed.",
+      "owned": "Glowply owns the type tokens. Set them in the template's type file; the setup tool writes them.",
+      "owned-store": "Glowply owns every --store-* token (chapter 1 for colours, chapter 3 for type). Templates never set them.",
+      "owned-prop": "Glowply sets this once for every store. Templates leave it alone.",
+      "font-files": "No @font-face or @import. Fonts come from the catalog through the font tokens.",
+      "media-size": "Size tokens already change per breakpoint. Don't restate font sizes in @media.",
+      "lang": "Key language-specific type on :lang(), written on the class (.title:lang(en)), not on [dir]. WordPress adds dir only when its Arabic language file is installed, and html-to-page keeps .class:lang() attached to the class.",
+      "opacity": "No opacity on text. Use --store-text-muted for quieter text.",
+      "role-mismatch": "Heading-font text takes --store-title-* sizes and text-font text --store-text-* sizes. Each size carries its own font's size factor.",
+      "clip": "Clamped or clipped text uses --store-leading-body. At the UI and heading line-heights, some fonts' marks hang outside the line box and get cut off.",
+      "clip-inherit": "Clamped text must set line-height: var(--store-leading-body). Without it, h1-h6 inherit the heading line-height and other text the body setting's.",
+      "inline-style": "html-to-page drops inline style attributes. Put type in the <style> block.",
+      "duplicate": "html-to-page keeps one rule per selector per breakpoint: a second rule for the same selector replaces the first. Put all of a class's properties in one rule.",
+      "comma-list": "html-to-page turns a comma list into separate custom selectors, not your classes. Give each class its own rule.",
+      "root-font": "html-to-page turns a :root value that names a font into a font Variable, which loads that font on every page. Use the two font tokens.",
+      "important": "!important takes a type property out of the builder's controls into unlinked custom CSS."
+    }
+  },
+
+  "breakdance": {
+    "_about": "How the type tokens plug into Breakdance 3.0.1. From a code reading of stock 3.0.1, a read-only PHP probe of its Variables, global-settings and font code, a standalone run of the html-to-page converter, and a headless-Chrome harness of the size mechanism (an earlier, max()-floored form of the expressions) (all 2026-11-01). Nothing has run in a live builder or store yet.",
+    "breakpoints": {
+      "builtIn": [
+        1119,
+        1023,
+        767,
+        479
+      ],
+      "tablet": 1023,
+      "phone": 767,
+      "_about": "Breakdance's built-in max-width breakpoints are 1119, 1023, 767 and 479px (config/builtin-breakpoints.php). The tablet ratio sits at 1023 (tablet portrait), the phone ratio at 767 (phone landscape); 1024-1119 keeps the desktop ratio and 479 inherits the phone ratio."
+    },
+    "variables": {
+      "_about": "Each token is one Variable in the Glowply collection, id = cssVariableName = label (store-text-base), created by the setup tool through \\Breakdance\\Variables\\saveVariables(). Chapter 1's rename guard covers them. Breakdance prints every Variable as `--name: value;` on :root in uploads/breakdance/css/variables.css, which loads after global-settings.css; the builder canvas renders the same CSS in JS. The value shapes come from type-engine variables().",
+      "shapes": {
+        "font_family": "the catalog slug as a string (\"gfont-tajawal\"). It prints as \"Family\",generic and loads the font on every page. A family name prints as written and loads nothing.",
+        "number": "a JSON number: the size factors and the weights",
+        "unit": "{ \"number\": v, \"unit\": \"custom\", \"style\": v } with v a string: a size token's expression, or a line-height's unitless value. Breakdance prints style as written; a unit value without style corrupts variables.css."
+      },
+      "example": [
+        {
+          "id": "store-font-body",
+          "cssVariableName": "store-font-body",
+          "label": "store-font-body",
+          "collection": "Glowply",
+          "type": "font_family",
+          "value": "gfont-ibmplexsansarabic"
+        },
+        {
+          "id": "store-leading-body",
+          "cssVariableName": "store-leading-body",
+          "label": "store-leading-body",
+          "collection": "Glowply",
+          "type": "unit",
+          "value": {
+            "number": "1.8",
+            "unit": "custom",
+            "style": "1.8"
+          }
+        },
+        {
+          "id": "store-text-base",
+          "cssVariableName": "store-text-base",
+          "label": "store-text-base",
+          "collection": "Glowply",
+          "type": "unit",
+          "value": {
+            "number": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))",
+            "unit": "custom",
+            "style": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))"
+          }
+        }
+      ],
+      "_singleValued": "Every type Variable holds one value, never breakpoint keys: the sizes follow Breakdance's per-breakpoint ratio by themselves. Store Setup can then rewrite a value without keeping a keyed shape.",
+      "_twoFontsOnly": "Only the two role Variables are font_family. Every font_family Variable loads its font on every page, so the catalog is never stored as Variables."
+    },
+    "globalSettings": {
+      "_about": "The setup tool writes these once per template, so Breakdance's own elements, rich text, buttons and WooCommerce follow the tokens. Paths are into the global-settings JSON; values are the stored link shapes. A unit control's link is what the builder's own picker stores. A link to a missing id prints nothing, and h1-h6 then fall back to the body font silently, so the setup tool and the import check every id exists.",
+      "baseSize": "typography.base_size",
+      "ratio": {
+        "path": "typography.ratio",
+        "breakpoints": {
+          "desktop": "breakpoint_base",
+          "tablet": "breakpoint_tablet_portrait",
+          "phone": "breakpoint_phone_landscape"
+        }
+      },
+      "links": {
+        "typography.heading_font": "{var-store-font-heading}",
+        "typography.body_font": "{var-store-font-body}",
+        "typography.advanced.body.typography.custom.customTypography.fontSize": {
+          "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+          }
+        },
+        "typography.advanced.body.typography.custom.customTypography.lineHeight": {
+          "breakpoint_base": {
+            "number": "{var-store-leading-body}",
+            "unit": "custom",
+            "style": "{var-store-leading-body}"
+          }
+        },
+        "typography.advanced.headings.all_headings.typography.custom.customTypography.fontWeight": {
+          "breakpoint_base": "{var-store-font-heading-weight}"
+        },
+        "typography.advanced.headings.all_headings.typography.custom.customTypography.lineHeight": {
+          "breakpoint_base": {
+            "number": "{var-store-leading-heading}",
+            "unit": "custom",
+            "style": "{var-store-leading-heading}"
+          }
+        },
+        "typography.advanced.headings.h1.typography.custom.customTypography.fontSize": {
+          "breakpoint_base": {
+            "number": "{var-store-title-lg}",
+            "unit": "custom",
+            "style": "{var-store-title-lg}"
+          }
+        },
+        "typography.advanced.headings.h2.typography.custom.customTypography.fontSize": {
+          "breakpoint_base": {
+            "number": "{var-store-title-md}",
+            "unit": "custom",
+            "style": "{var-store-title-md}"
+          }
+        },
+        "typography.advanced.headings.h3.typography.custom.customTypography.fontSize": {
+          "breakpoint_base": {
+            "number": "{var-store-title-sm}",
+            "unit": "custom",
+            "style": "{var-store-title-sm}"
+          }
+        },
+        "typography.advanced.headings.h4.typography.custom.customTypography.fontSize": {
+          "breakpoint_base": {
+            "number": "{var-store-title-sm}",
+            "unit": "custom",
+            "style": "{var-store-title-sm}"
+          }
+        },
+        "typography.advanced.headings.h5.typography.custom.customTypography.fontSize": {
+          "breakpoint_base": {
+            "number": "{var-store-title-sm}",
+            "unit": "custom",
+            "style": "{var-store-title-sm}"
+          }
+        },
+        "typography.advanced.headings.h6.typography.custom.customTypography.fontSize": {
+          "breakpoint_base": {
+            "number": "{var-store-title-sm}",
+            "unit": "custom",
+            "style": "{var-store-title-sm}"
+          }
+        },
+        "buttons.primary.typography.typography.custom.customTypography.fontWeight": {
+          "breakpoint_base": "{var-store-font-body-strong}"
+        },
+        "buttons.primary.typography.typography.custom.customTypography.lineHeight": {
+          "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+          }
+        },
+        "buttons.secondary.typography.typography.custom.customTypography.fontWeight": {
+          "breakpoint_base": "{var-store-font-body-strong}"
+        },
+        "buttons.secondary.typography.typography.custom.customTypography.lineHeight": {
+          "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+          }
+        },
+        "woocommerce.typography.sizes.small.font": "{var-store-font-body}",
+        "woocommerce.typography.sizes.small.size": {
+          "breakpoint_base": {
+            "number": "{var-store-text-sm}",
+            "unit": "custom",
+            "style": "{var-store-text-sm}"
+          }
+        },
+        "woocommerce.typography.sizes.standard.font": "{var-store-font-body}",
+        "woocommerce.typography.sizes.standard.size": {
+          "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+          }
+        },
+        "woocommerce.typography.sizes.medium.font": "{var-store-font-body}",
+        "woocommerce.typography.sizes.medium.size": {
+          "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+          }
+        },
+        "woocommerce.typography.sizes.large.font": "{var-store-font-body}",
+        "woocommerce.typography.sizes.large.size": {
+          "breakpoint_base": {
+            "number": "{var-store-text-lg}",
+            "unit": "custom",
+            "style": "{var-store-text-lg}"
+          }
+        },
+        "woocommerce.typography.sizes.extra_large.font": "{var-store-font-heading}",
+        "woocommerce.typography.sizes.extra_large.size": {
+          "breakpoint_base": {
+            "number": "{var-store-title-md}",
+            "unit": "custom",
+            "style": "{var-store-title-md}"
+          }
+        },
+        "woocommerce.typography.weights.normal": "400",
+        "woocommerce.typography.weights.medium": "{var-store-font-body-strong}",
+        "woocommerce.typography.weights.heavy": "{var-store-font-body-strong}",
+        "woocommerce.other.sale_badge.font_size": {
+          "breakpoint_base": {
+            "number": "{var-store-text-sm}",
+            "unit": "custom",
+            "style": "{var-store-text-sm}"
+          }
+        },
+        "woocommerce.other.sale_badge.font_weight": "{var-store-font-body-strong}"
+      },
+      "_unconfirmed": "Paths read from global-styles/typography/base.php, typography-preset-section.twig, atom-v1-button-css.twig, global-styles/woocommerce/base.php and WooGlobalStyler (element.php, css.twig). Line-height uses customTypography.lineHeight; advanced.lineHeight is deprecated in 3.0.1 (the builder then shows a 'Line Height (deprecated)' control). A PHP run rendered the two font links, a body line-height, and the all-headings weight and line-height; the h1-h6 and body size links, the buttons and WooCommerce are read from code only. Weight controls are dropdowns in the builder (one is linkable by clicking only when its own font is a variable font), so these links are written as data and their display in the builder is unverified. The WooCommerce weight and sale-badge weight settings are plain dropdowns (not per breakpoint); the WooCommerce sizes and the sale-badge size are per breakpoint.",
+      "leaveAlone": "No typography presets (an element pointing at a missing preset id gets nothing). No per-breakpoint heading sizes (they print as tag rules and freeze --bde-hN). advanced.links.font_weight stays unset."
+    },
+    "storefrontStylesheet": {
+      "_about": "Type rules no setting reaches, for chapter 1's Glowply storefront stylesheet (glowply-builder-patch storefront-style, assets/storefront.css; built locally 2026-11-02, not shipped). It loads after Breakdance's WooCommerce CSS, and its selectors are at least as specific as Breakdance's ((0,2,x) on WooCommerce); variables go on :root:root so they beat global-settings.css. Breakdance reuses each WooCommerce variable for text-font UI and for headings, so the global-settings links set the text-font case and these rules put the headings back. Every type token in it falls back to Breakdance's own value. storefront.css cites these rules by index, so entries keep their places: a rule carried elsewhere stays in the list and is listed under movedTo.",
+      "rules": [
+        "html:lang(ar) { font-synthesis: none }",
+        "--bde-woo-base-paragraph-line-height: var(--store-leading-body) (hard-coded 1.4)",
+        "--bde-woo-base-heading-line-height: var(--store-leading-ui) (hard-coded 1.2). Most of its users are text-font UI: every price, the sale badge, mini-cart prices and quantities, select2 options",
+        "--bde-button-line-height: var(--store-leading-ui) (hard-coded 1). --bde-woo-buttons-and-links-line-height is declared but read nowhere in 3.0.1",
+        "WooCommerce's big headings (related and upsells h2, .cart_totals h2, .product_title; breakdance-woocommerce.css:316-330): heading weight, heading line-height; related and upsells h2 at title-lg (extra-large is title-md)",
+        "WooCommerce's small headings (breakdance-woocommerce.css:335-365: the mini-cart drawer title, checkout and billing h3, order and customer details titles, cross-sells and login h2, address titles), except the loop product and category titles: heading font, title-sm, heading weight, heading line-height (the large slot gives them text-lg in the text font at weight 400). The mini-cart drawer title (.bde-mini-cart-offcanvas-title) is left out of the stylesheet's rule (2026-11-02): it also carries .bde-h6 (MiniCart/ssr.php), which the type seed's global settings put on the heading font, title-sm, heading weight and heading line-height, so .bde-h6 plus the type seed carry it; without type tokens it keeps Breakdance's h6",
+        "Loop product titles (h2.woocommerce-loop-product__title): text-base, body line-height (clamped)",
+        "Loop-card prices: text-base; the single-product price: text-xl (every .product .price is set large)",
+        "Struck prices (del): text-sm",
+        "Order totals (the order-total row; in order tables the last tfoot row holding an amount, because WooCommerce's email_improvements puts the payment method after the total and order-details.php prints the customer note after that): text-xl, body-strong (Breakdance gives its last row medium at weight normal)",
+        "WooCommerce field labels, shipping and payment method labels, the mini-cart counter: line-height var(--store-leading-ui) (line-height 1 today)",
+        "Variation values in the cart, mini-cart and orders (ul.wc-item-meta li, dl.variation and their p): word-break normal, overflow-wrap anywhere, line-height var(--store-leading-ui), with !important where Breakdance's is (breakdance-woocommerce.css:1764). Breakdance's word-break: break-all splits Arabic words and breaks their joining",
+        "Fields: Breakdance form fields read --bde-form-font-size (:root:root → var(--store-text-field)); WooCommerce fields read --bde-woo-typography__size-standard on Breakdance's field selectors (breakdance-woocommerce.css:6-17) → var(--store-text-field) scoped to them; other fields (normalize gives them the surrounding size) → input, select, textarea { font-size: var(--store-text-field) }. Line-height ui; textarea body. All of these come to text-base, which is under 16 CSS px whenever the text font's factor is below 1",
+        "WooCommerce's physical text-align: left (breakdance-woocommerce.css:92, 315, 330, 363, 920, 1114, 1208, 1216, 1850, 3192, 3393, 4472): text-align start. Breakdance's WooCommerce CSS has no RTL version",
+        "The sale badge, review-order table heads, mobile cart td::before labels: letter-spacing 0, text-transform none (Breakdance sets 1px and uppercase)",
+        "WooCommerce notices: font-weight 400",
+        "Glowply SiteLogo text fallback: heading font, title-md, heading weight and line-height (hard-coded 22px/700). Moved out of the stylesheet: see movedTo",
+        "TranslatePress language switcher: text font, text-sm (hard-coded 14px system font). Moved out of the stylesheet: see movedTo",
+        "WordPress block buttons (.wp-block-button__link): text-base, body-strong, line-height var(--store-leading-ui), like Breakdance's buttons, beside chapter 1's button colours (decided 2026-11-02). WordPress gives them inherit (theme.json styles.elements.button.typography), so these var()s carry no fallback; a size set on the block itself wins. Block buttons arrive only in imported or pasted content (glowply-dashboard forces the classic editor); Breakdance's block-CSS bloat option isn't used",
+        "WooCommerce field labels (.form-row > label, variation attribute labels): text-sm (the standard slot gives them text-base). Checkbox labels and the shipping and payment choices are option text and keep text-base"
+      ],
+      "movedTo": {
+        "_about": "Rules that stay in the list above (storefront.css cites entries by index) but are carried by the plugin that owns the piece, not by the stylesheet. Decided 2026-11-02: the stylesheet overrides only Breakdance and WooCommerce; Glowply's own pieces set their own type. Neither is built yet.",
+        "16": "glowply-elements: SiteLogo's default.css (elements/SiteLogo/default.css). SiteLogo runs on every store, so today's 22px/700 stay as the fallback where the type tokens don't exist.",
+        "17": "glowply-dashboard: the floating switcher's --font-size through trp_floating_language_switcher_style_vars (beside chapter 1's colours), and a small rule beside that filter for the rest (font, ui line-height), the shortcode switcher included."
+      }
+    },
+    "converter": {
+      "_about": "What html-to-page and insert-stylesheet do with type (a standalone run of the real converter, 2026-11-01). The lint enforces the safe subset.",
+      "links": "A declaration whose whole value is var(--known) with no fallback becomes a Variable link on the native control. Anything else is kept as a raw custom value with no link.",
+      "customCss": "The font shorthand, font-synthesis, font-size-adjust, font-feature-settings, font-variant-*, word-spacing, font-kerning and anything !important go into the selector's custom CSS as written.",
+      "stacks": "A font-family stack is cut to its first family.",
+      "rootVariables": "A :root custom property becomes a Variable typed by its value (a font name becomes a font_family Variable that loads site-wide). An existing Variable is never changed: a template's :root value for a store-* name is dropped, silently at base.",
+      "oneRule": "A second rule for the same selector at the same breakpoint replaces the first. A comma list becomes separate custom selectors.",
+      "keywords": "text-transform, font-style and text-align are stored as written with no check; the builder's alignment buttons have no start or end.",
+      "media": "@media imports only on an exact match of a built-in max-width (1119, 1023, 767, 479). @font-face is skipped with a warning; @import is dropped silently.",
+      "lang": ".class:lang(x) stays attached to the class as a nested selector with linkable properties."
+    },
+    "mcpGuide": {
+      "_about": "The stock MCP guides teach the opposite of these rules: their examples use the font shorthand 461 times, letter-spacing 48 and uppercase 42, name Latin display fonts, and never mention Arabic. A glowply-builder-patch module appends a Glowply typography section through stock filters (no hook point). get-instructions says skills win on design, so the section must say it overrides the skills on type. It reaches only sites with GLOWPLY_ALLOW_AGENTS, which are the template-authoring sites. Built locally 2026-11-02, not shipped: builder-patch module mcp-guide (guide.md carries chapters 1-3).",
+      "filters": [
+        "breakdance_mcp_instructions (banner before get-instructions, guide after)",
+        "breakdance_mcp_server_description",
+        "breakdance_mcp_ecommerce_instructions (skips the stock ecommerce design pass, which sets global fonts, colours, buttons and WooCommerce styles)",
+        "wp_register_ability_args (the html-to-page description, and one-line notes on 13 other tools)"
+      ],
+      "content": "TYPOGRAPHY.md 'Building a template with the MCP' and 'Rules for templates', condensed"
+    },
+    "fontHooks": {
+      "_about": "Not used: fonts load through Breakdance's own Google link. Kept for a later change to font loading.",
+      "register": "breakdance_register_font (fonts/fonts.php:155): runs for every registered font; returning a changed array keeps the gfont-* slug and swaps its dependency to ['styles' => [Glowply stylesheet]]. Fonts keep appearing in the builder's pickers, and the canvas links the same stylesheet (traced in code).",
+      "googleUrl": "breakdance_google_fonts_url: one string; returning '' drops the Google link on the front end only. The builder canvas builds its own Google URLs."
+    }
+  },
+
+  "_loadingAbout": "How font files reach shoppers. Decided 2026-11-01: Breakdance's own Google link, unchanged (TYPOGRAPHY.md 'Font files and loading').",
+  "loading": {
+    "decided": "google",
+    "how": "Breakdance's own Google Fonts link, unchanged: it asks for every weight and axis of each font in use, with display=swap. Store Setup's preview keeps its own Google link.",
+    "pageKb": "Per page: the Arabic and Latin files of the faces it can use (text 400, text bold, heading) from googleKb, a googleVariable font counted once. check-type.mjs prints it.",
+    "fallback": "Sizes carry the web font's factor, so until a file arrives the fallback shows at a size tuned for another font: up to about 30% off for Markazi Text or Alexandria, with a visible jump at the swap. It matters on slow mobile connections. Size-adjusted fallback faces would need a change to how Breakdance prints the font stack (the breakdance_register_font filter can set fallbackString), so they are left out at launch.",
+    "measuredAlternatives": {
+      "_about": "Measured 2026-11-01 and not taken. KB per page for Naseej / essential / bold / commercial / classic / calm / playful.",
+      "asIs": [
+        184,
+        124,
+        188,
+        217,
+        190,
+        122,
+        109
+      ],
+      "exactWeights": {
+        "kb": [
+          150,
+          124,
+          90,
+          126,
+          162,
+          62,
+          79
+        ],
+        "how": "breakdance_google_fonts_url rewrites the storefront link to ask only for the weights the store uses; a single weight then comes as a static file. Storefront only; still two Google connections."
+      },
+      "selfHost": {
+        "kb": [
+          150,
+          124,
+          90,
+          126,
+          162,
+          62,
+          79
+        ],
+        "how": "Google's static files, unchanged, in glowply-dashboard (about 834 KB for the catalog), re-pointed with breakdance_register_font. Removes the Google connections and allows preloading."
+      }
+    }
+  },
+
+  "_setupToolAbout": "Built locally 2026-11-02, not shipped: glowply/seed-template-type in builder-patch module template-seed (MCP tool glowply-seed-template-type, registered only with GLOWPLY_ALLOW_AGENTS and Breakdance's MCP loaded; the read-only glowply/template-seed-status reports what is missing). The Glowply setup tool's type half, beside glowply/seed-template-colors (COLORS.md). A glowply/* MCP ability in glowply-builder-patch: it takes check-type.mjs --seed, creates the 18 type Variables with fixed ids, writes base size and ratios, and writes the global-settings typography links. saveVariables() replaces the whole list, so it reads the current Variables and collections fresh, adds or replaces only its own ids, keeps everything else, and only then saves (no literal {} in values). Run it before any page is built: a template's :root value for a store-* name made before seeding becomes a UUID Variable that clashes with the fixed id.",
+  "setupTool": { "ability": "glowply/seed-template-type", "seedFormat": "glowply-template-type-seed/0.1" },
+
+  "storeSetup": {
+    "_about": "How the Text & fonts step uses this on a new-format store (TYPOGRAPHY.md 'How Store Setup uses this'). Strings are approved as written (2026-11-02); Store Setup keeps both languages in glowply_store_setup_strings.",
+    "endpoint": "POST glowply/v1/store-setup/type",
+    "options": {
+      "glowply_template_type": "{template, values, captured_at}: the template's own values of the 9 Store Setup-owned type Variables as plain values (the engine.values() shape: slugs and numbers), converted from Breakdance's stored shapes when the import's store action captures them right after the Variables import. Store Setup turns them back into what engine.values() takes with engine.fromValues().",
+      "glowply_store_setup_type": "{template, pair, heading, body, at}: the merchant's choice, ignored when its template id doesn't match"
+    },
+    "templatePairCard": {
+      "label": {
+        "ar": "خطوط القالب",
+        "en": "Template fonts"
+      },
+      "hint": {
+        "ar": "الخطوط اللي القالب اتعمل بيها",
+        "en": "The fonts this template was designed with"
+      }
+    },
+    "save": "The browser sends engine.values(engine.fromValues(captured), choice). PHP mirrors engine.validateValues(): every value present, catalog fonts in their roles, factors equal to the catalog's, weights the fonts load (strong above 400), line-heights from the font's minimum to 2.4. Under the shared Variables lock: clear the cached copies, read the raw variables_json_string and collections fresh, replace only the 9 ids (in engine.variables() shapes), keep everything else, call saveVariables(). No literal {} in values (saveVariables turns it into null).",
+    "newFormat": "Type is new-format only when the colour file is new-format AND all 18 type Variables arrived by id. Otherwise the store stays on the legacy font path: nothing goes into glowply_template_type, the Text & fonts step uses today's code, and the !important printer stays on. The import logs the mismatch."
+  }
+}

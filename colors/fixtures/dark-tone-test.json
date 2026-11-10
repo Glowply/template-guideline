@@ -1,0 +1,12 @@
+{
+  "_about": "Test fixture, not a template. Checks that the rules flip for a dark template (light text, light on-colours where needed).",
+  "format": "glowply-template-colors/0.1",
+  "template": "dark-test",
+  "tone": "dark",
+  "fixture": true,
+  "palettes": [
+    { "id": "night",  "name": { "ar": "ليلي",  "en": "Night" },  "inputs": { "brand": "#C9A45C", "button": "#C9A45C", "accent": "#3A2F4F", "bg": "#121212" } },
+    { "id": "forest", "name": { "ar": "غابة",  "en": "Forest" }, "inputs": { "brand": "#1F3A2E", "button": "#7FC8A9", "accent": "#E8FF8B", "bg": "#0E1512" } },
+    { "id": "wine",   "name": { "ar": "نبيتي", "en": "Wine" },   "inputs": { "brand": "#6B1E2E", "button": "#E8B4BC", "accent": "#F2D16B", "bg": "#160B0E" } }
+  ]
+}

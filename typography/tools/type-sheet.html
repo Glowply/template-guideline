@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>Type verification sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mada:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zain:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Beiruti:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lemonada:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;700&display=block">
+<style>
+  :root { --ink: #111; --muted: #5f6573; --band: #eaf0ff; --line: #d9deea; --bg: #fff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px; background: var(--bg); color: var(--ink); font-synthesis: none; }
+  header { direction: ltr; font: 13px/1.5 Tahoma, sans-serif; margin: 0 0 12px; color: var(--muted); max-width: 1560px; }
+  header b { color: var(--ink); }
+  .grid { display: grid; grid-template-columns: repeat(4, 380px); gap: 12px; align-items: start; }
+  .card { width: 380px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; }
+  .lbl { direction: ltr; text-align: left; font: 11px/1.4 Tahoma, sans-serif; color: var(--muted); margin-bottom: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lbl b { color: var(--ink); font-size: 12px; }
+  .cmp { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; padding: 2px 0 8px; border-bottom: 1px dashed var(--line); margin-bottom: 10px; white-space: nowrap; }
+  .cmp i { direction: ltr; font: 10px Tahoma, sans-serif; color: var(--muted); font-style: normal; }
+  .blk { width: 360px; margin: 0 0 12px; font-weight: 400;
+         background: repeating-linear-gradient(to bottom, var(--band) 0 var(--lh), transparent var(--lh) calc(2 * var(--lh))); }
+  .clip { overflow: hidden; }
+  .pair { white-space: nowrap; }
+  .btns { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
+  .btns i { direction: ltr; font: 10px Tahoma, sans-serif; color: var(--muted); font-style: normal; }
+  .btn { position: relative; display: inline-flex; align-items: center; height: 40px; padding: 0 14px; line-height: 1.3; background: #1d6b45; color: #fff; border-radius: 8px; white-space: nowrap; }
+  .btn::after { content: ""; position: absolute; inset-inline: 0; top: 50%; border-top: 1px solid rgba(255,255,255,.55); }
+  .chk { direction: ltr; text-align: left; font: 10px Tahoma, sans-serif; color: var(--muted); }
+</style></head>
+<body>
+<header><b>Type verification sheet</b> (Chrome 156, Windows). Each card is a 360px text column. Heading: weight 700, 32px &times; size factor, heading minimum. Paragraph: 400, 16px &times; size factor, body minimum, clipped like a line-clamped excerpt. Last block forces a line of deep marks over a line of tall marks at the body minimum. Tinted bands are line boxes. Buttons are 40px high and flex-centred; the white hairline marks the box centre.
+Body min = max(1.6, ceil0.05(Ed + 0.15)). Heading min = max(1.3, ceil0.05(max(E@400, E@700) + 0.1)). Size factor = 1 / mean(letter body, alef, sentence width ratios to Tajawal).</header>
+<div class="grid">
+<section class="card" data-f="Tajawal">
+  <div class="lbl"><b>Tajawal</b> &middot; &times;1 &middot; body 16px/1.6 &middot; head 32px/1.35</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 16</i><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Tajawal';font-weight:700;font-size:32px;line-height:1.35;--lh:43.20px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Tajawal';font-size:16px;line-height:1.6;--lh:25.60px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Tajawal';font-size:16px;line-height:1.6;--lh:25.60px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.1 &middot; Ed 1.43 &middot; Eh 1.23 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Cairo">
+  <div class="lbl"><b>Cairo</b> &middot; &times;0.929 &middot; body 14.9px/1.65 &middot; head 29.7px/1.45</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 14.9</i><span style="font:400 14.9px/1 'Cairo'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Cairo';font-weight:700;font-size:29.7px;line-height:1.45;--lh:43.06px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Cairo';font-size:14.9px;line-height:1.65;--lh:24.59px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Cairo';font-size:14.9px;line-height:1.65;--lh:24.59px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Cairo';font-size:14.9px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.26 &middot; Ed 1.487 &middot; Eh 1.32 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Almarai">
+  <div class="lbl"><b>Almarai</b> &middot; &times;0.938 &middot; body 15px/1.8 &middot; head 30px/1.4</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 15</i><span style="font:400 15px/1 'Almarai'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Almarai';font-weight:700;font-size:30px;line-height:1.4;--lh:42.00px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Almarai';font-size:15px;line-height:1.8;--lh:27.00px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Almarai';font-size:15px;line-height:1.8;--lh:27.00px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Almarai';font-size:15px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.25 &middot; Ed 1.619 &middot; Eh 1.29 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Alexandria">
+  <div class="lbl"><b>Alexandria</b> &middot; &times;0.852 &middot; body 13.6px/1.95 &middot; head 27.3px/1.6</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 13.6</i><span style="font:400 13.6px/1 'Alexandria'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Alexandria';font-weight:700;font-size:27.3px;line-height:1.6;--lh:43.68px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Alexandria';font-size:13.6px;line-height:1.95;--lh:26.52px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Alexandria';font-size:13.6px;line-height:1.95;--lh:26.52px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Alexandria';font-size:13.6px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.42 &middot; Ed 1.798 &middot; Eh 1.49 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="IBM Plex Sans Arabic">
+  <div class="lbl"><b>IBM Plex Sans Arabic</b> &middot; &times;1.033 &middot; body 16.5px/1.75 &middot; head 33.1px/1.45</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 16.5</i><span style="font:400 16.5px/1 'IBM Plex Sans Arabic'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'IBM Plex Sans Arabic';font-weight:700;font-size:33.1px;line-height:1.45;--lh:47.99px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'IBM Plex Sans Arabic';font-size:16.5px;line-height:1.75;--lh:28.88px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'IBM Plex Sans Arabic';font-size:16.5px;line-height:1.75;--lh:28.88px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'IBM Plex Sans Arabic';font-size:16.5px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.3 &middot; Ed 1.595 &middot; Eh 1.33 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Readex Pro">
+  <div class="lbl"><b>Readex Pro</b> &middot; &times;0.923 &middot; body 14.8px/1.75 &middot; head 29.5px/1.5</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 14.8</i><span style="font:400 14.8px/1 'Readex Pro'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Readex Pro';font-weight:700;font-size:29.5px;line-height:1.5;--lh:44.25px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Readex Pro';font-size:14.8px;line-height:1.75;--lh:25.90px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Readex Pro';font-size:14.8px;line-height:1.75;--lh:25.90px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Readex Pro';font-size:14.8px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.36 &middot; Ed 1.585 &middot; Eh 1.4 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Noto Sans Arabic">
+  <div class="lbl"><b>Noto Sans Arabic</b> &middot; &times;0.975 &middot; body 15.6px/1.9 &middot; head 31.2px/1.5</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 15.6</i><span style="font:400 15.6px/1 'Noto Sans Arabic'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Noto Sans Arabic';font-weight:700;font-size:31.2px;line-height:1.5;--lh:46.80px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Noto Sans Arabic';font-size:15.6px;line-height:1.9;--lh:29.64px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Noto Sans Arabic';font-size:15.6px;line-height:1.9;--lh:29.64px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Noto Sans Arabic';font-size:15.6px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.276 &middot; Ed 1.744 &middot; Eh 1.373 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Noto Kufi Arabic">
+  <div class="lbl"><b>Noto Kufi Arabic</b> &middot; &times;0.872 &middot; body 13.9px/1.9 &middot; head 27.9px/1.55</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 13.9</i><span style="font:400 13.9px/1 'Noto Kufi Arabic'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Noto Kufi Arabic';font-weight:700;font-size:27.9px;line-height:1.55;--lh:43.24px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Noto Kufi Arabic';font-size:13.9px;line-height:1.9;--lh:26.41px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Noto Kufi Arabic';font-size:13.9px;line-height:1.9;--lh:26.41px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Noto Kufi Arabic';font-size:13.9px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.375 &middot; Ed 1.728 &middot; Eh 1.413 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Rubik">
+  <div class="lbl"><b>Rubik</b> &middot; &times;0.999 &middot; body 16px/1.65 &middot; head 32px/1.4</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 16</i><span style="font:400 16px/1 'Rubik'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Rubik';font-weight:700;font-size:32px;line-height:1.4;--lh:44.80px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Rubik';font-size:16px;line-height:1.65;--lh:26.40px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Rubik';font-size:16px;line-height:1.65;--lh:26.40px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Rubik';font-size:16px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.16 &middot; Ed 1.474 &middot; Eh 1.26 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Fustat">
+  <div class="lbl"><b>Fustat</b> &middot; &times;0.993 &middot; body 15.9px/1.6 &middot; head 31.8px/1.45</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 15.9</i><span style="font:400 15.9px/1 'Fustat'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Fustat';font-weight:700;font-size:31.8px;line-height:1.45;--lh:46.11px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Fustat';font-size:15.9px;line-height:1.6;--lh:25.44px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Fustat';font-size:15.9px;line-height:1.6;--lh:25.44px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Fustat';font-size:15.9px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.239 &middot; Ed 1.425 &middot; Eh 1.325 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Mada">
+  <div class="lbl"><b>Mada</b> &middot; &times;1.096 &middot; body 17.5px/1.75 &middot; head 35px/1.35</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 17.5</i><span style="font:400 17.5px/1 'Mada'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Mada';font-weight:700;font-size:35px;line-height:1.35;--lh:47.25px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Mada';font-size:17.5px;line-height:1.75;--lh:30.63px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Mada';font-size:17.5px;line-height:1.75;--lh:30.63px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Mada';font-size:17.5px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.074 &middot; Ed 1.578 &middot; Eh 1.224 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Zain">
+  <div class="lbl"><b>Zain</b> &middot; &times;0.895 &middot; body 14.3px/1.85 &middot; head 28.6px/1.45</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 14.3</i><span style="font:400 14.3px/1 'Zain'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Zain';font-weight:700;font-size:28.6px;line-height:1.45;--lh:41.47px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Zain';font-size:14.3px;line-height:1.85;--lh:26.46px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Zain';font-size:14.3px;line-height:1.85;--lh:26.46px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Zain';font-size:14.3px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.31 &middot; Ed 1.692 &middot; Eh 1.34 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Beiruti">
+  <div class="lbl"><b>Beiruti</b> &middot; &times;1.134 &middot; body 18.1px/1.6 &middot; head 36.3px/1.3</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 18.1</i><span style="font:400 18.1px/1 'Beiruti'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Beiruti';font-weight:700;font-size:36.3px;line-height:1.3;--lh:47.19px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Beiruti';font-size:18.1px;line-height:1.6;--lh:28.96px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Beiruti';font-size:18.1px;line-height:1.6;--lh:28.96px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Beiruti';font-size:18.1px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.1 &middot; Ed 1.316 &middot; Eh 1.1 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Vazirmatn">
+  <div class="lbl"><b>Vazirmatn</b> &middot; &times;1.039 &middot; body 16.6px/1.7 &middot; head 33.3px/1.5</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 16.6</i><span style="font:400 16.6px/1 'Vazirmatn'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Vazirmatn';font-weight:700;font-size:33.3px;line-height:1.5;--lh:49.95px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Vazirmatn';font-size:16.6px;line-height:1.7;--lh:28.22px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Vazirmatn';font-size:16.6px;line-height:1.7;--lh:28.22px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Vazirmatn';font-size:16.6px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.34 &middot; Ed 1.514 &middot; Eh 1.38 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Changa">
+  <div class="lbl"><b>Changa</b> &middot; &times;0.977 &middot; body 15.6px/1.85 &middot; head 31.3px/1.55</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 15.6</i><span style="font:400 15.6px/1 'Changa'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Changa';font-weight:700;font-size:31.3px;line-height:1.55;--lh:48.52px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Changa';font-size:15.6px;line-height:1.85;--lh:28.86px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Changa';font-size:15.6px;line-height:1.85;--lh:28.86px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Changa';font-size:15.6px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.37 &middot; Ed 1.66 &middot; Eh 1.43 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="El Messiri">
+  <div class="lbl"><b>El Messiri</b> &middot; &times;0.966 &middot; body 15.4px/1.65 &middot; head 30.9px/1.35</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 15.4</i><span style="font:400 15.4px/1 'El Messiri'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'El Messiri';font-weight:700;font-size:30.9px;line-height:1.35;--lh:41.72px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'El Messiri';font-size:15.4px;line-height:1.65;--lh:25.41px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'El Messiri';font-size:15.4px;line-height:1.65;--lh:25.41px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'El Messiri';font-size:15.4px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.22 &middot; Ed 1.475 &middot; Eh 1.25 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Amiri">
+  <div class="lbl"><b>Amiri</b> &middot; &times;1.09 &middot; body 17.4px/2.15 &middot; head 34.9px/1.7</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 17.4</i><span style="font:400 17.4px/1 'Amiri'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Amiri';font-weight:700;font-size:34.9px;line-height:1.7;--lh:59.33px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Amiri';font-size:17.4px;line-height:2.15;--lh:37.41px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Amiri';font-size:17.4px;line-height:2.15;--lh:37.41px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Amiri';font-size:17.4px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.59 &middot; Ed 1.999 &middot; Eh 1.6 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Markazi Text">
+  <div class="lbl"><b>Markazi Text</b> &middot; &times;1.288 &middot; body 20.6px/1.6 &middot; head 41.2px/1.3</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 20.6</i><span style="font:400 20.6px/1 'Markazi Text'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Markazi Text';font-weight:700;font-size:41.2px;line-height:1.3;--lh:53.56px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Markazi Text';font-size:20.6px;line-height:1.6;--lh:32.96px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Markazi Text';font-size:20.6px;line-height:1.6;--lh:32.96px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Markazi Text';font-size:20.6px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.03 &middot; Ed 1.206 &middot; Eh 1.12 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Noto Naskh Arabic">
+  <div class="lbl"><b>Noto Naskh Arabic</b> &middot; &times;1.083 &middot; body 17.3px/1.6 &middot; head 34.7px/1.4</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 17.3</i><span style="font:400 17.3px/1 'Noto Naskh Arabic'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Noto Naskh Arabic';font-weight:700;font-size:34.7px;line-height:1.4;--lh:48.58px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Noto Naskh Arabic';font-size:17.3px;line-height:1.6;--lh:27.68px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Noto Naskh Arabic';font-size:17.3px;line-height:1.6;--lh:27.68px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Noto Naskh Arabic';font-size:17.3px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.25 &middot; Ed 1.433 &middot; Eh 1.299 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Lalezar">
+  <div class="lbl"><b>Lalezar</b> &middot; &times;1.182 &middot; body 18.9px/1.6 &middot; head 37.8px/1.3 (400)</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 18.9</i><span style="font:400 18.9px/1 'Lalezar'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Lalezar';font-weight:400;font-size:37.8px;line-height:1.3;--lh:49.14px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Lalezar';font-size:18.9px;line-height:1.6;--lh:30.24px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Lalezar';font-size:18.9px;line-height:1.6;--lh:30.24px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Lalezar';font-size:18.9px;font-weight:400">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.19 &middot; Ed 1.33 &middot; Eh 1.19 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Reem Kufi">
+  <div class="lbl"><b>Reem Kufi</b> &middot; &times;0.997 &middot; body 16px/1.9 &middot; head 31.9px/1.5</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 16</i><span style="font:400 16px/1 'Reem Kufi'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Reem Kufi';font-weight:700;font-size:31.9px;line-height:1.5;--lh:47.85px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Reem Kufi';font-size:16px;line-height:1.9;--lh:30.40px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Reem Kufi';font-size:16px;line-height:1.9;--lh:30.40px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Reem Kufi';font-size:16px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.38 &middot; Ed 1.72 &middot; Eh 1.38 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Lemonada">
+  <div class="lbl"><b>Lemonada</b> &middot; &times;0.784 &middot; body 12.5px/1.9 &middot; head 25.1px/1.7</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 12.5</i><span style="font:400 12.5px/1 'Lemonada'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Lemonada';font-weight:700;font-size:25.1px;line-height:1.7;--lh:42.67px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Lemonada';font-size:12.5px;line-height:1.9;--lh:23.75px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Lemonada';font-size:12.5px;line-height:1.9;--lh:23.75px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Lemonada';font-size:12.5px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.45 &middot; Ed 1.741 &middot; Eh 1.59 &middot; lines: <span class="n"></span></div>
+</section>
+<section class="card" data-f="Baloo Bhaijaan 2">
+  <div class="lbl"><b>Baloo Bhaijaan 2</b> &middot; &times;1.054 &middot; body 16.9px/1.8 &middot; head 33.7px/1.45</div>
+  <div class="cmp"><span style="font:400 16px/1 'Tajawal'">قطن مصري 360 ج.م</span><i>Tajawal 16 &harr; 16.9</i><span style="font:400 16.9px/1 'Baloo Bhaijaan 2'">قطن مصري 360 ج.م</span></div>
+  <h2 class="blk head" style="font-family:'Baloo Bhaijaan 2';font-weight:700;font-size:33.7px;line-height:1.45;--lh:48.87px">أطقم الشتاء الجديدة وصلت إليك</h2>
+  <p class="blk clip" style="font-family:'Baloo Bhaijaan 2';font-size:16.9px;line-height:1.8;--lh:30.42px">قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.</p>
+  <p class="blk clip pair" style="font-family:'Baloo Bhaijaan 2';font-size:16.9px;line-height:1.8;--lh:30.42px">شحنٌ مجانيٌّ لكلِّ مكانٍ في جيبك<br>توصيل مجاناً جداً، إِنَّ آلَة لأَنَّ</p>
+  <div class="btns"><span class="btn" style="font-family:'Baloo Bhaijaan 2';font-size:16.9px;font-weight:700">اطلب الآن</span><span class="btn ref" style="font-family:'Tajawal';font-size:16px;font-weight:700">اطلب الآن</span><i>button: 40px high, flex-centred, line-height 1.3; this font | Tajawal</i></div>
+  <div class="chk">E 1.17 &middot; Ed 1.601 &middot; Eh 1.31 &middot; lines: <span class="n"></span></div>
+</section>
+</div>
+<pre id="out" hidden></pre>
+<script>
+(async () => {
+  await Promise.all([...document.querySelectorAll('.card')].flatMap((c) => [400, 700].map((w) => document.fonts.load(w + ' 32px "' + c.dataset.f + '"', "قطن مصري ناعم بألوان هادية وتصميم بسيط، وملمسه مريح جداً طول السنة. إِنَّ آلَة الخياطة دقيقة، والتشطيب نضيف من كل ناحية.أطقم الشتاء الجديدة وصلت إليكشحنٌ مجانيٌّ لكلِّ مكانٍ في جيبكتوصيل مجاناً جداً، إِنَّ آلَة لأَنَّقطن مصري 360 ج.م"))));
+  await document.fonts.ready;
+  const res = [];
+  for (const c of document.querySelectorAll('.card')) {
+    const [h, p] = c.querySelectorAll('.blk');
+    const n = (el) => Math.round(el.getBoundingClientRect().height / parseFloat(getComputedStyle(el).lineHeight));
+    c.querySelector('.n').textContent = 'heading ' + n(h) + ', paragraph ' + n(p);
+    res.push([c.dataset.f, n(h), n(p), document.fonts.check('400 16px "' + c.dataset.f + '"', 'س')]);
+  }
+  document.getElementById('out').textContent = JSON.stringify(res);
+  document.body.dataset.ready = '1';
+})();
+</script>
+</body></html>

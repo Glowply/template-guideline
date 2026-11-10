@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Font measurements</title>
+<!--
+  Glowply typography: per-font measurements at 100px (Chrome canvas measureText).
+  One <link> per family so a bad weight list cannot break the other families.
+  display=block so nothing is measured in a fallback face.
+  Run: node measure-fonts.mjs  (drives headless Chrome with --dump-dom, writes measured-new.json)
+
+  Definitions (all at font-size 100px, weight 400 unless noted, so values are 1/100 em):
+    x, H          ink ascent of Latin "x" and "H"
+    seen/heh/meem ink ascent of isolated س ه م (Arabic letter-body proxy)
+    alef, lam     ink ascent of isolated ا ل
+    yehD, noonD   ink descent of isolated ي ن
+    arW           advance width of AR_WIDTH (the plain store sentences joined by spaces)
+    enW           advance width of EN_WIDTH (Latin pangram)
+    fontAsc/Desc  fontBoundingBoxAscent/Descent (the face's ascent/descent as Chrome uses it here)
+    normalLH      height of a line box with line-height:normal, in em (platform dependent)
+    ink.*         max actualBoundingBoxAscent / Descent over the PLAIN and DIAC sets
+    E  = (maxAsc + maxDesc)/100 over PLAIN          (plain store text, hamza/madda included)
+    Ed = (maxAsc + maxDesc)/100 over PLAIN + DIAC   (with harakat, shadda, tanween)
+    Ex = same over PLAIN + DIAC + STRESS            (fully vocalised stacks; reported, not used)
+    E700/Ed700 = E/Ed at weight 700 (heading weight check)
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mada:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zain:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Beiruti:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lemonada:wght@400;700&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;700&display=block">
+<style>
+  body { margin: 16px; background: #fff; color: #111; font: 14px/1.5 monospace; }
+  .lh { position: absolute; visibility: hidden; white-space: nowrap; font-size: 100px; line-height: normal; }
+</style>
+</head>
+<body>
+<pre id="out">pending</pre>
+<script>
+(async () => {
+  // weights: Lalezar ships 400 only (Google Fonts metadata, fonts/metadata.json).
+  const FONTS = [
+    ['Tajawal', [400, 700]], ['Cairo', [400, 700]], ['Almarai', [400, 700]], ['Alexandria', [400, 700]],
+    ['IBM Plex Sans Arabic', [400, 700]], ['Readex Pro', [400, 700]], ['Noto Sans Arabic', [400, 700]],
+    ['Noto Kufi Arabic', [400, 700]], ['Rubik', [400, 700]], ['Fustat', [400, 700]], ['Mada', [400, 700]],
+    ['Zain', [400, 700]], ['Beiruti', [400, 700]], ['Vazirmatn', [400, 700]], ['Changa', [400, 700]],
+    ['El Messiri', [400, 700]], ['Amiri', [400, 700]], ['Markazi Text', [400, 700]],
+    ['Noto Naskh Arabic', [400, 700]], ['Lalezar', [400]], ['Reem Kufi', [400, 700]],
+    ['Lemonada', [400, 700]], ['Baloo Bhaijaan 2', [400, 700]]
+  ];
+  // (a) plain Egyptian store text, no harakat (hamza and madda forms are part of normal spelling)
+  const PLAIN = [
+    'قطن مصري متخيط بإيد صنايعية من دمياط',
+    'لأن الطلب إلى كل المحافظات',
+    'ظرف ثلاجة جاكيت طقم بيجامة',
+    'اطلب الآن'
+  ];
+  // (b) a few diacritics as store copy actually uses them: shadda, harakat, tanween (incl. the very
+  //     common fathatan in مجاناً / جداً), hamza forms
+  const DIAC = [
+    'إِنَّ آلَة مُؤَكَّد',
+    'شحنٌ مجانيٌّ لكلِّ مكانٍ',
+    'توصيل مجاناً وأسعار حلوة جداً'
+  ];
+  // (c) stress only, not used for the minimums: fully vocalised stacks (hamza + damma on lam-alef)
+  const STRESS = [
+    'هدية لأُمِّك',
+    'لِأَنَّ الإِيدَ'
+  ];
+  const AR_WIDTH = PLAIN.join(' ');
+  const EN_WIDTH = 'The quick brown fox jumps over the lazy dog';
+  const PROBE = PLAIN.join(' ') + DIAC.join(' ') + STRESS.join(' ') + ' xH 0123456789 ج.م';
+
+  const SIZE = 100;
+  const c = document.createElement('canvas').getContext('2d');
+  const r1 = (v) => Math.round(v * 10) / 10;
+  const meas = (f, w, t, dir) => {
+    c.font = w + ' ' + SIZE + 'px "' + f + '"';
+    c.direction = dir || 'rtl';
+    const m = c.measureText(t);
+    return { a: r1(m.actualBoundingBoxAscent), d: r1(m.actualBoundingBoxDescent), w: r1(m.width), fa: r1(m.fontBoundingBoxAscent), fd: r1(m.fontBoundingBoxDescent) };
+  };
+  const fallbackW = (t) => { c.font = '400 ' + SIZE + 'px serif'; c.direction = 'rtl'; return r1(c.measureText(t).width); };
+
+  const t0 = performance.now();
+  const loadErr = {};
+  await Promise.all(FONTS.flatMap(([f, ws]) => ws.map((w) =>
+    document.fonts.load(w + ' ' + SIZE + 'px "' + f + '"', PROBE).catch((e) => { loadErr[f + ' ' + w] = String(e); }))));
+
+  const inkMax = (f, w, list) => {
+    let a = 0, d = 0, aBy = '', dBy = '';
+    for (const t of list) { const m = meas(f, w, t); if (m.a > a) { a = m.a; aBy = t; } if (m.d > d) { d = m.d; dBy = t; } }
+    return { maxAsc: a, maxDesc: d, ascBy: aBy, descBy: dBy, em: Math.round((a + d) / SIZE * 1000) / 1000 };
+  };
+
+  const fbAr = fallbackW(AR_WIDTH);
+  const rows = [];
+  for (const [f, ws] of FONTS) {
+    const g = (t, dir) => meas(f, 400, t, dir);
+    const ar = g(AR_WIDTH);
+    const lh = document.createElement('span');
+    lh.className = 'lh'; lh.style.fontFamily = '"' + f + '"'; lh.textContent = 'قطن Hx';
+    document.body.appendChild(lh);
+    const normalLH = Math.round(lh.getBoundingClientRect().height / SIZE * 1000) / 1000;
+    lh.remove();
+    const row = {
+      f,
+      weights: ws,
+      loaded: ws.map((w) => document.fonts.check(w + ' ' + SIZE + 'px "' + f + '"', PROBE)),
+      notFallback: ar.w !== fbAr,
+      x: g('x', 'ltr').a, H: g('H', 'ltr').a,
+      seen: g('س').a, heh: g('ه').a, meem: g('م').a,
+      alef: g('ا').a, lam: g('ل').a,
+      yehD: g('ي').d, noonD: g('ن').d,
+      arW: ar.w, enW: g(EN_WIDTH, 'ltr').w,
+      fontAsc: ar.fa, fontDesc: ar.fd,
+      normalLH,
+      ink: {}
+    };
+    for (const w of ws) {
+      const p = inkMax(f, w, PLAIN);
+      const pd = inkMax(f, w, PLAIN.concat(DIAC));
+      const px = inkMax(f, w, PLAIN.concat(DIAC, STRESS));
+      row.ink['w' + w] = { plain: p, diac: pd, stress: px };
+    }
+    // per-string ink at 400, [ascent, descent] in 1/100 em
+    row.perString = Object.fromEntries(PLAIN.concat(DIAC, STRESS).map((t) => { const m = g(t); return [t, [m.a, m.d]]; }));
+    row.E = row.ink.w400.plain.em;
+    row.Ed = row.ink.w400.diac.em;
+    row.Ex = row.ink.w400.stress.em;
+    row.E700 = row.ink.w700 ? row.ink.w700.plain.em : null;
+    row.Ed700 = row.ink.w700 ? row.ink.w700.diac.em : null;
+    rows.push(row);
+  }
+  const result = {
+    meta: {
+      ua: navigator.userAgent,
+      size: SIZE,
+      measuredAt: new Date().toISOString(),
+      ms: Math.round(performance.now() - t0),
+      plain: PLAIN, diac: DIAC, stress: STRESS, arWidthText: AR_WIDTH, enWidthText: EN_WIDTH,
+      fallbackArW: fbAr, loadErrors: loadErr
+    },
+    fonts: rows
+  };
+  document.getElementById('out').textContent = JSON.stringify(result);
+})().catch((e) => { document.getElementById('out').textContent = 'ERROR ' + (e && e.stack || e); });
+</script>
+</body>
+</html>

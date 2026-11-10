@@ -1,0 +1,141 @@
+THINGS TO GO OVER LATER (template guideline)
+Written 2026-11-08. Nothing here blocks SHIP-NOW.md. Tick or strike items as we settle them.
+
+------------------------------------------------------------
+1. DO NOW, OUTSIDE THE GUIDELINE
+------------------------------------------------------------
+[ ] "test template 3" (Naseej, from breakdancemcp.myglowply.com) is live in the
+    production picker feed. Any store can import it. Remove it from the feed.
+[ ] nxndbdndndtest runs Universal Abilities + Agent Connector (shell, PHP, file
+    writes, admin login links for any connected agent). Fine for a sandbox; never
+    clone a store from it, and don't use it as a long-term template source.
+[ ] Platform bug fixes found by the reviews, ship to every store whatever we cut:
+    gallery shows the featured photo last; Purchase pixel fires on unpaid Kashier
+    orders; variation threshold; retire glowply-checkout-form; front-end bar offset;
+    Arabic-Indic digits in phone fields; WhatsApp button over the mini cart and the
+    place-order button; .gwa-left under the language floater.
+[ ] glowplylibrary.com runs glowply-elements 0.3.0 (network-active); stores run
+    0.7.0. On the library there is no Social Icons element (so «نسمة» ships
+    without social links) and the logo placeholder draws at 150px. Update the
+    library's copy, then add Social Icons to the «نسمة» footer.
+[ ] A font choice saved in Store Setup outlives a template import. The
+    glowply_store_setup_fonts option makes store-setup.php print
+    #glowply-store-fonts with !important, and nothing clears it on import. The
+    brand colours, by contrast, are tied to the template URL. Seen on
+    sdfghjtest 2026-11-10: «نسمة» headings drew in Noto Kufi Arabic, not Readex
+    Pro. Clear the option when the import records a different template.
+[ ] The store's /wp-content/glowply-onboarding.log is readable by anyone (page
+    ids, template URLs). Block it from the web or move it out of wp-content.
+[ ] Stores imported from the current library templates have no My account page.
+    The pre-import cleanup deletes the store's my-account page, and those
+    templates ship none (checked blogs 15, 44, 66, 87: home, cart, checkout
+    only). The save step recreates only Shop. Either ship a builder my-account
+    page in each template or have the save step recreate it like Shop.
+[ ] The first global-settings.json filled the outline secondary buttons dark with
+    dark text (fixed 2026-11-08). nxndbdndndtest and tesadasdtest still carry the
+    old values: re-send the two secondary blocks with "background" and
+    "color_hover" set to null if those sites stay in use.
+
+------------------------------------------------------------
+2. CUTS TO APPROVE (scope review, 2026-11-08)
+------------------------------------------------------------
+Launch size
+[ ] 4 designs x 6 packs = 24 packs. Let the pilot set the number (3-4 x 2-3?).
+Base kit: cut or defer
+[ ] phone bottom nav (cut; only 1 of 4 EasyOrders demos uses it)
+[ ] free-delivery bar (later; needs a threshold in shipping settings first)
+[ ] "Order now" mode (later, if a merchant asks)
+[ ] hidden testimonial / screenshot-review / before-after sections (later, with
+    content-editor "add item")
+[ ] category rows + picker, best-sellers row (launch with newest / sale / featured)
+[ ] HeroImage element (use the Image + object-position workaround)
+[ ] custom mobile menu drawer (try Breakdance's MenuBuilder first)
+[ ] rotating announcements -> one static message
+[ ] payment brand logos -> one text line
+[ ] six new settings cards -> one "Storefront" card
+[ ] policy generator -> 3-4 questions filling fixed Egyptian-Arabic text
+Store Setup polish
+[ ] fonts: whole pairs only, values computed at build time (not any font per role)
+[ ] background: template backgrounds + white, no brand-tint swatches
+[ ] keep the button safety rule, drop the "we used another colour" note
+[ ] defer store-colour versions of WhatsApp, social icons, badge, dark logo
+[ ] defer my rendered-page colour audit and tap-to-see-colour
+Machinery
+[ ] delivery: ship colour/type files inside glowply-dashboard instead of the
+    cross-site fetch (REVERSES the 2026-11-01 decision - your call)
+[ ] template linter + Breakdance upgrade wiring check -> done-checklist for now
+[ ] drop the "highlight" section look (its job moved to the announcement bar)
+[ ] rename guard: the one filter only
+[ ] typography: catalog down to the 8-9 fonts the pairs use; settle the tanween
+    line-height question now (tanween-safe minimums)
+Docs
+[ ] guide.md (MCP guide) as the single build rulebook; chapters link to it
+[ ] one checklist backlog (pilot / launch / later) instead of three prose backlogs
+[ ] research notes -> appendices; drop "Effects on other chapters" sections
+
+------------------------------------------------------------
+3. MISSING PIECES TO WRITE (all short)
+------------------------------------------------------------
+[ ] README for the folder: reading order, status of each file
+[ ] homepage section menu: which sections, order, min/max, slots, copy lengths
+[ ] layout numbers: container width, gutter, products per row per breakpoint,
+    header and footer shape
+[ ] image specs: hero desktop + phone sizes, tile ratios, format, file-size cap,
+    art direction, licence record per photo
+[ ] copy voice: who we address (masculine/feminine/neutral), button wording,
+    text lengths. Conflict today: COLORS.md says «تسوقي دلوقتي», guide.md says
+    «تسوّق دلوقتي».
+[ ] icons, motion, SEO, accessibility basics (a few lines each)
+[ ] content pack format + how one demo site shows several packs' products
+    (BLOCKS the pack part of the pilot)
+[ ] update policy: what a template fix reaches on stores that already imported it
+
+------------------------------------------------------------
+4. TEXT TO FIX
+------------------------------------------------------------
+[ ] best-sellers rows allowed in BASE-KIT rule 9, forbidden in guide.md
+[ ] slim checkout header required by rule 7, but no working recipe exists
+[ ] TEMPLATE-LIBRARY-REPORT section 4 is an older copy of the workflow
+[ ] where the folder lives: glowply-dashboard or a private repo (undecided)
+[ ] glowply-certificates repo listed as a template blocker; it isn't one
+[ ] decisions marked "approved as written" on 2026-11-02 were Claude's calls
+    after "settle everything"; mark them as not reviewed by the owner
+[ ] glowplylibrary.com still in the colour file's allowed hosts
+[ ] "When building starts, this folder moves" (building has started)
+
+------------------------------------------------------------
+5. FROM THE EASYORDERS REVIEW
+------------------------------------------------------------
+[ ] turn their failure list into our done-checklist (started in SHIP-NOW.md)
+[ ] keep: delivery/returns/COD tabs, second photo on hover, sticky buy bar
+    (launch), phone hero crop (workaround now)
+[ ] skip: wishlist, compare, quick view, flash-sale timers, fake visitors,
+    before/after, shop-the-look, newsletter
+[ ] their buyers are mostly dropshippers; ours are brands. Don't copy their
+    conversion tricks.
+
+------------------------------------------------------------
+6. FOR LATER, WHEN THE FULL SYSTEM IS BUILT
+------------------------------------------------------------
+[x] PER-TEMPLATE PALETTES IN THE SHIP-NOW PATH (agreed 2026-11-01). SHIPPED
+    2026-11-08: glowply-dashboard v1.113.0, commit 7591363 on main. Not yet
+    seen on a live store. The local 3.0.1 dashboard branch gets it when it
+    merges with main. What it does, in store-setup/brand-palettes.php:
+    - The template stores its alternatives as extra palette entries in its
+      global settings, named bde-palette-<role>-2, -3, -4 (role = text,
+      button, footer, accent, surface), with the palette's name in the label.
+      Nothing links to them, so they never colour anything by themselves.
+    - Store Setup reads each numbered set as one of the template's palettes,
+      and shows the template's palettes instead of the 8 shared ones when a
+      template has any. Old templates have none, so nothing changes for them.
+    - This uses the numbered-names idea as storage only. Cost: the extra
+      entries show in the builder's palette list, and a link to one of them
+      would stop that colour following palette changes (the checklist catches
+      it).
+[ ] SHIP-NOW templates use Breakdance's old palette; the full system uses
+    --store-* tokens. Plan the move: a converter, or rebuild per template.
+[ ] Store Setup counts only palette colours used in global settings or element
+    trees, not in global classes (glowply_store_setup_usage). SHIP-NOW works
+    around it; a 15-line fix would remove the workaround.
+[ ] The import should set the storefront to Arabic for Arabic templates (by
+    hand for the pilot today).

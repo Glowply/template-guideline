@@ -1,0 +1,3876 @@
+{
+ "meta": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+  "size": 100,
+  "measuredAt": "2026-11-01T15:14:44.547Z",
+  "ms": 5473,
+  "plain": [
+   "قطن مصري متخيط بإيد صنايعية من دمياط",
+   "لأن الطلب إلى كل المحافظات",
+   "ظرف ثلاجة جاكيت طقم بيجامة",
+   "اطلب الآن"
+  ],
+  "diac": [
+   "إِنَّ آلَة مُؤَكَّد",
+   "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+   "توصيل مجاناً وأسعار حلوة جداً"
+  ],
+  "stress": [
+   "هدية لأُمِّك",
+   "لِأَنَّ الإِيدَ"
+  ],
+  "arWidthText": "قطن مصري متخيط بإيد صنايعية من دمياط لأن الطلب إلى كل المحافظات ظرف ثلاجة جاكيت طقم بيجامة اطلب الآن",
+  "enWidthText": "The quick brown fox jumps over the lazy dog",
+  "fallbackArW": 3672.7,
+  "loadErrors": {}
+ },
+ "fonts": [
+  {
+   "f": "Tajawal",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 46,
+   "H": 64,
+   "seen": 43,
+   "heh": 44,
+   "meem": 44,
+   "alef": 65,
+   "lam": 65,
+   "yehD": 36,
+   "noonD": 19,
+   "arW": 4684.5,
+   "enW": 1855.5,
+   "fontAsc": 102,
+   "fontDesc": 38,
+   "normalLH": 1.4,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 74,
+      "maxDesc": 36,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.1
+     },
+     "diac": {
+      "maxAsc": 100.4,
+      "maxDesc": 42.6,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.43
+     },
+     "stress": {
+      "maxAsc": 100.6,
+      "maxDesc": 42.6,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.432
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 82,
+      "maxDesc": 41,
+      "ascBy": "ظرف ثلاجة جاكيت طقم بيجامة",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.23
+     },
+     "diac": {
+      "maxAsc": 104,
+      "maxDesc": 62.3,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.663
+     },
+     "stress": {
+      "maxAsc": 111.6,
+      "maxDesc": 62.3,
+      "ascBy": "لِأَنَّ الإِيدَ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.739
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     65,
+     36
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     74,
+     24
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     74,
+     32
+    ],
+    "اطلب الآن": [
+     65,
+     19
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     100.4,
+     39
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     82.5,
+     42.6
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     87.3,
+     19
+    ],
+    "هدية لأُمِّك": [
+     100.6,
+     19
+    ],
+    "لِأَنَّ الإِيدَ": [
+     98.6,
+     37
+    ]
+   },
+   "E": 1.1,
+   "Ed": 1.43,
+   "Ex": 1.432,
+   "E700": 1.23,
+   "Ed700": 1.663,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 643,
+     "desc": -357,
+     "gap": 200
+    },
+    "typo": {
+     "asc": 643,
+     "desc": -357,
+     "gap": 200
+    },
+    "win": {
+     "asc": 1016,
+     "desc": 375
+    },
+    "useTypoMetrics": false,
+    "hheaLH": 1.2,
+    "typoLH": 1.2,
+    "winLH": 1.391,
+    "appleAscEm": 0.643,
+    "appleDescEm": 0.357,
+    "androidAscEm": 0.643,
+    "androidDescEm": 0.357,
+    "src": "https://fonts.gstatic.com/s/tajawal/v12/Iura6YBj_oCad4k1rzY.ttf"
+   },
+   "derived": {
+    "bodyAvg": 43.7,
+    "parts": {
+     "body": 1,
+     "alef": 1,
+     "width": 1
+    },
+    "scale": 1,
+    "sizeFactor": 1,
+    "px16": 16,
+    "E": 1.1,
+    "Ed": 1.43,
+    "Ex": 1.432,
+    "Eh": 1.23,
+    "bodyMin": 1.6,
+    "headingMin": 1.35,
+    "inkOverNormal": 0.03,
+    "inkOverHhea": 0.23,
+    "clipSafeBody": 1.722,
+    "clipSafeHeading": 1.46,
+    "opticalOffset": {
+     "win": 0.175,
+     "apple": -0.002
+    }
+   }
+  },
+  {
+   "f": "Cairo",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 50,
+   "H": 69,
+   "seen": 50,
+   "heh": 50,
+   "meem": 50,
+   "alef": 72,
+   "lam": 72,
+   "yehD": 43,
+   "noonD": 25,
+   "arW": 4573.5,
+   "enW": 1856.8,
+   "fontAsc": 130,
+   "fontDesc": 57,
+   "normalLH": 1.87,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 83,
+      "maxDesc": 43,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.26
+     },
+     "diac": {
+      "maxAsc": 102.7,
+      "maxDesc": 46,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.487
+     },
+     "stress": {
+      "maxAsc": 102.7,
+      "maxDesc": 46,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.487
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 86,
+      "maxDesc": 46,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.32
+     },
+     "diac": {
+      "maxAsc": 106.7,
+      "maxDesc": 49.4,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.561
+     },
+     "stress": {
+      "maxAsc": 107.5,
+      "maxDesc": 49.4,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.569
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     72,
+     43
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     83,
+     27
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     81,
+     34
+    ],
+    "اطلب الآن": [
+     73,
+     25
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     100.8,
+     36.3
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     102.7,
+     46
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     97,
+     25
+    ],
+    "هدية لأُمِّك": [
+     101.3,
+     18
+    ],
+    "لِأَنَّ الإِيدَ": [
+     91.3,
+     36.3
+    ]
+   },
+   "E": 1.26,
+   "Ed": 1.487,
+   "Ex": 1.487,
+   "E700": 1.32,
+   "Ed700": 1.561,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1303,
+     "desc": -571,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1303,
+     "desc": -571,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1312,
+     "desc": 571
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.874,
+    "typoLH": 1.874,
+    "winLH": 1.883,
+    "appleAscEm": 1.303,
+    "appleDescEm": 0.571,
+    "androidAscEm": 1.303,
+    "androidDescEm": 0.571,
+    "src": "https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-W1Q.ttf"
+   },
+   "derived": {
+    "bodyAvg": 50,
+    "parts": {
+     "body": 1.145,
+     "alef": 1.108,
+     "width": 0.976
+    },
+    "scale": 1.076,
+    "sizeFactor": 0.929,
+    "px16": 14.9,
+    "E": 1.26,
+    "Ed": 1.487,
+    "Ex": 1.487,
+    "Eh": 1.32,
+    "bodyMin": 1.65,
+    "headingMin": 1.45,
+    "inkOverNormal": -0.383,
+    "inkOverHhea": -0.387,
+    "clipSafeBody": 1.652,
+    "clipSafeHeading": 1.652,
+    "opticalOffset": {
+     "win": 0.22,
+     "apple": 0.221
+    }
+   }
+  },
+  {
+   "f": "Almarai",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 52,
+   "H": 72,
+   "seen": 46,
+   "heh": 50,
+   "meem": 47,
+   "alef": 72,
+   "lam": 72,
+   "yehD": 40,
+   "noonD": 24,
+   "arW": 4677,
+   "enW": 1874.2,
+   "fontAsc": 91,
+   "fontDesc": 21,
+   "normalLH": 1.12,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 85,
+      "maxDesc": 40,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.25
+     },
+     "diac": {
+      "maxAsc": 109.9,
+      "maxDesc": 52,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "إِنَّ آلَة مُؤَكَّد",
+      "em": 1.619
+     },
+     "stress": {
+      "maxAsc": 109.9,
+      "maxDesc": 52,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "إِنَّ آلَة مُؤَكَّد",
+      "em": 1.619
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 86,
+      "maxDesc": 43,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.29
+     },
+     "diac": {
+      "maxAsc": 110.9,
+      "maxDesc": 52.7,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "إِنَّ آلَة مُؤَكَّد",
+      "em": 1.636
+     },
+     "stress": {
+      "maxAsc": 110.9,
+      "maxDesc": 52.7,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "إِنَّ آلَة مُؤَكَّد",
+      "em": 1.636
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     72,
+     40
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     85,
+     30
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     77,
+     38
+    ],
+    "اطلب الآن": [
+     74,
+     24
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     109.9,
+     52
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     87.9,
+     52
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     102,
+     24
+    ],
+    "هدية لأُمِّك": [
+     101.6,
+     20
+    ],
+    "لِأَنَّ الإِيدَ": [
+     109.9,
+     51.1
+    ]
+   },
+   "E": 1.25,
+   "Ed": 1.619,
+   "Ex": 1.619,
+   "E700": 1.29,
+   "Ed700": 1.636,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 905,
+     "desc": -211,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 905,
+     "desc": -211,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1108,
+     "desc": 453
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.116,
+    "typoLH": 1.116,
+    "winLH": 1.561,
+    "appleAscEm": 0.905,
+    "appleDescEm": 0.211,
+    "androidAscEm": 0.905,
+    "androidDescEm": 0.211,
+    "src": "https://fonts.gstatic.com/s/almarai/v19/tsstApxBaigK_hnnc1o.ttf"
+   },
+   "derived": {
+    "bodyAvg": 47.7,
+    "parts": {
+     "body": 1.092,
+     "alef": 1.108,
+     "width": 0.998
+    },
+    "scale": 1.066,
+    "sizeFactor": 0.938,
+    "px16": 15,
+    "E": 1.25,
+    "Ed": 1.619,
+    "Ex": 1.619,
+    "Eh": 1.29,
+    "bodyMin": 1.8,
+    "headingMin": 1.4,
+    "inkOverNormal": 0.499,
+    "inkOverHhea": 0.503,
+    "clipSafeBody": 1.74,
+    "clipSafeHeading": 1.56,
+    "opticalOffset": {
+     "win": 0.19,
+     "apple": 0.187
+    }
+   }
+  },
+  {
+   "f": "Alexandria",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 53,
+   "H": 70,
+   "seen": 49,
+   "heh": 55,
+   "meem": 48,
+   "alef": 82,
+   "lam": 82,
+   "yehD": 53,
+   "noonD": 27,
+   "arW": 5156.2,
+   "enW": 2221.9,
+   "fontAsc": 97,
+   "fontDesc": 25,
+   "normalLH": 1.22,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 89,
+      "maxDesc": 53,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.42
+     },
+     "diac": {
+      "maxAsc": 122.8,
+      "maxDesc": 57,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.798
+     },
+     "stress": {
+      "maxAsc": 123.4,
+      "maxDesc": 57,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.804
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 95,
+      "maxDesc": 54,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.49
+     },
+     "diac": {
+      "maxAsc": 135.6,
+      "maxDesc": 59.2,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.948
+     },
+     "stress": {
+      "maxAsc": 135.6,
+      "maxDesc": 59.2,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.948
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     82,
+     53
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     89,
+     33
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     86,
+     35
+    ],
+    "اطلب الآن": [
+     82,
+     27
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     122.3,
+     46.2
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     122.8,
+     57
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     110.1,
+     27
+    ],
+    "هدية لأُمِّك": [
+     123.4,
+     25
+    ],
+    "لِأَنَّ الإِيدَ": [
+     107,
+     46.2
+    ]
+   },
+   "E": 1.42,
+   "Ed": 1.798,
+   "Ex": 1.804,
+   "E700": 1.49,
+   "Ed700": 1.948,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 968,
+     "desc": -251,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 968,
+     "desc": -251,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1166,
+     "desc": 566
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.219,
+    "typoLH": 1.219,
+    "winLH": 1.732,
+    "appleAscEm": 0.968,
+    "appleDescEm": 0.251,
+    "androidAscEm": 0.968,
+    "androidDescEm": 0.251,
+    "src": "https://fonts.gstatic.com/s/alexandria/v6/UMBCrPdDqW66y0Y2usFeQCH18mulUxBvI9r7TqbH.ttf"
+   },
+   "derived": {
+    "bodyAvg": 50.7,
+    "parts": {
+     "body": 1.16,
+     "alef": 1.262,
+     "width": 1.101
+    },
+    "scale": 1.174,
+    "sizeFactor": 0.852,
+    "px16": 13.6,
+    "E": 1.42,
+    "Ed": 1.798,
+    "Ex": 1.804,
+    "Eh": 1.49,
+    "bodyMin": 1.95,
+    "headingMin": 1.6,
+    "inkOverNormal": 0.578,
+    "inkOverHhea": 0.579,
+    "clipSafeBody": 1.86,
+    "clipSafeHeading": 1.8,
+    "opticalOffset": {
+     "win": 0.215,
+     "apple": 0.214
+    }
+   }
+  },
+  {
+   "f": "IBM Plex Sans Arabic",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 52,
+   "H": 70,
+   "seen": 30,
+   "heh": 41,
+   "meem": 41,
+   "alef": 74,
+   "lam": 74,
+   "yehD": 44,
+   "noonD": 16,
+   "arW": 4263.6,
+   "enW": 1982.8,
+   "fontAsc": 109,
+   "fontDesc": 42,
+   "normalLH": 1.51,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 86,
+      "maxDesc": 44,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.3
+     },
+     "diac": {
+      "maxAsc": 108.1,
+      "maxDesc": 51.4,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.595
+     },
+     "stress": {
+      "maxAsc": 116.1,
+      "maxDesc": 51.4,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.675
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 88,
+      "maxDesc": 45,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.33
+     },
+     "diac": {
+      "maxAsc": 116.5,
+      "maxDesc": 55.6,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.721
+     },
+     "stress": {
+      "maxAsc": 123.1,
+      "maxDesc": 55.6,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.787
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     77,
+     44
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     86,
+     25
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     77,
+     31
+    ],
+    "اطلب الآن": [
+     76,
+     20
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     106.9,
+     45.4
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     91.7,
+     51.4
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     108.1,
+     25
+    ],
+    "هدية لأُمِّك": [
+     116.1,
+     20
+    ],
+    "لِأَنَّ الإِيدَ": [
+     103.1,
+     45.4
+    ]
+   },
+   "E": 1.3,
+   "Ed": 1.595,
+   "Ex": 1.675,
+   "E700": 1.33,
+   "Ed700": 1.721,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1085,
+     "desc": -415,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1085,
+     "desc": -415,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1128,
+     "desc": 601
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.5,
+    "typoLH": 1.5,
+    "winLH": 1.729,
+    "appleAscEm": 1.085,
+    "appleDescEm": 0.415,
+    "androidAscEm": 1.085,
+    "androidDescEm": 0.415,
+    "src": "https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6bs6.ttf"
+   },
+   "derived": {
+    "bodyAvg": 37.3,
+    "parts": {
+     "body": 0.855,
+     "alef": 1.138,
+     "width": 0.91
+    },
+    "scale": 0.968,
+    "sizeFactor": 1.033,
+    "px16": 16.5,
+    "E": 1.3,
+    "Ed": 1.595,
+    "Ex": 1.675,
+    "Eh": 1.33,
+    "bodyMin": 1.75,
+    "headingMin": 1.45,
+    "inkOverNormal": 0.085,
+    "inkOverHhea": 0.095,
+    "clipSafeBody": 1.698,
+    "clipSafeHeading": 1.57,
+    "opticalOffset": {
+     "win": 0.185,
+     "apple": 0.185
+    }
+   }
+  },
+  {
+   "f": "Readex Pro",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 53,
+   "H": 70,
+   "seen": 44,
+   "heh": 54,
+   "meem": 39,
+   "alef": 74,
+   "lam": 74,
+   "yehD": 48,
+   "noonD": 23,
+   "arW": 4991,
+   "enW": 2149.5,
+   "fontAsc": 100,
+   "fontDesc": 25,
+   "normalLH": 1.25,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 88,
+      "maxDesc": 48,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.36
+     },
+     "diac": {
+      "maxAsc": 103.5,
+      "maxDesc": 55,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.585
+     },
+     "stress": {
+      "maxAsc": 118.6,
+      "maxDesc": 55,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.736
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 90,
+      "maxDesc": 50,
+      "ascBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.4
+     },
+     "diac": {
+      "maxAsc": 105.5,
+      "maxDesc": 59.6,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.651
+     },
+     "stress": {
+      "maxAsc": 119.6,
+      "maxDesc": 59.6,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.792
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     82,
+     48
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     88,
+     25
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     85,
+     46
+    ],
+    "اطلب الآن": [
+     82,
+     25
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     95,
+     41
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     88.9,
+     55
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     103.5,
+     25
+    ],
+    "هدية لأُمِّك": [
+     118.6,
+     25
+    ],
+    "لِأَنَّ الإِيدَ": [
+     116.8,
+     44
+    ]
+   },
+   "E": 1.36,
+   "Ed": 1.585,
+   "Ex": 1.736,
+   "E700": 1.4,
+   "Ed700": 1.651,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1000,
+     "desc": -250,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1000,
+     "desc": -250,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1200,
+     "desc": 555
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.25,
+    "typoLH": 1.25,
+    "winLH": 1.755,
+    "appleAscEm": 1,
+    "appleDescEm": 0.25,
+    "androidAscEm": 1,
+    "androidDescEm": 0.25,
+    "src": "https://fonts.gstatic.com/s/readexpro/v27/SLXnc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2KY8TL0kGZN6blTC4USmgg.ttf"
+   },
+   "derived": {
+    "bodyAvg": 45.7,
+    "parts": {
+     "body": 1.046,
+     "alef": 1.138,
+     "width": 1.065
+    },
+    "scale": 1.083,
+    "sizeFactor": 0.923,
+    "px16": 14.8,
+    "E": 1.36,
+    "Ed": 1.585,
+    "Ex": 1.736,
+    "Eh": 1.4,
+    "bodyMin": 1.75,
+    "headingMin": 1.5,
+    "inkOverNormal": 0.335,
+    "inkOverHhea": 0.335,
+    "clipSafeBody": 1.85,
+    "clipSafeHeading": 1.75,
+    "opticalOffset": {
+     "win": 0.245,
+     "apple": 0.245
+    }
+   }
+  },
+  {
+   "f": "Noto Sans Arabic",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 54,
+   "H": 72,
+   "seen": 41,
+   "heh": 50,
+   "meem": 39,
+   "alef": 72,
+   "lam": 72,
+   "yehD": 42.2,
+   "noonD": 23,
+   "arW": 4582.1,
+   "enW": 2093,
+   "fontAsc": 137,
+   "fontDesc": 74,
+   "normalLH": 2.11,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 85.4,
+      "maxDesc": 42.2,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.276
+     },
+     "diac": {
+      "maxAsc": 123.2,
+      "maxDesc": 51.2,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.744
+     },
+     "stress": {
+      "maxAsc": 123.2,
+      "maxDesc": 51.2,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.744
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 90.2,
+      "maxDesc": 47.1,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.373
+     },
+     "diac": {
+      "maxAsc": 126.4,
+      "maxDesc": 52.1,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.785
+     },
+     "stress": {
+      "maxAsc": 126.4,
+      "maxDesc": 52.1,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.785
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     73.5,
+     42.2
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     85.4,
+     31
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     73.5,
+     40
+    ],
+    "اطلب الآن": [
+     74.4,
+     23
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     108.8,
+     43.9
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     123.2,
+     51.2
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     109.7,
+     24
+    ],
+    "هدية لأُمِّك": [
+     114,
+     19.5
+    ],
+    "لِأَنَّ الإِيدَ": [
+     104,
+     43.9
+    ]
+   },
+   "E": 1.276,
+   "Ed": 1.744,
+   "Ex": 1.744,
+   "E700": 1.373,
+   "Ed700": 1.785,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1374,
+     "desc": -738,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1374,
+     "desc": -738,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1431,
+     "desc": 738
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 2.112,
+    "typoLH": 2.112,
+    "winLH": 2.169,
+    "appleAscEm": 1.374,
+    "appleDescEm": 0.738,
+    "androidAscEm": 1.374,
+    "androidDescEm": 0.738,
+    "src": "https://fonts.gstatic.com/s/notosansarabic/v33/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyvuw.ttf"
+   },
+   "derived": {
+    "bodyAvg": 43.3,
+    "parts": {
+     "body": 0.992,
+     "alef": 1.108,
+     "width": 0.978
+    },
+    "scale": 1.026,
+    "sizeFactor": 0.975,
+    "px16": 15.6,
+    "E": 1.276,
+    "Ed": 1.744,
+    "Ex": 1.744,
+    "Eh": 1.373,
+    "bodyMin": 1.9,
+    "headingMin": 1.5,
+    "inkOverNormal": -0.366,
+    "inkOverHhea": -0.368,
+    "clipSafeBody": 1.834,
+    "clipSafeHeading": 1.578,
+    "opticalOffset": {
+     "win": 0.166,
+     "apple": 0.169
+    }
+   }
+  },
+  {
+   "f": "Noto Kufi Arabic",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 54,
+   "H": 72,
+   "seen": 49,
+   "heh": 62,
+   "meem": 48,
+   "alef": 76,
+   "lam": 76,
+   "yehD": 44.8,
+   "noonD": 24,
+   "arW": 4959,
+   "enW": 2157,
+   "fontAsc": 128,
+   "fontDesc": 62,
+   "normalLH": 1.9,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 92.7,
+      "maxDesc": 44.8,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.375
+     },
+     "diac": {
+      "maxAsc": 113.8,
+      "maxDesc": 59,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.728
+     },
+     "stress": {
+      "maxAsc": 121.8,
+      "maxDesc": 59,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.808
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 94.5,
+      "maxDesc": 46.8,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.413
+     },
+     "diac": {
+      "maxAsc": 122.3,
+      "maxDesc": 60,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.823
+     },
+     "stress": {
+      "maxAsc": 124.3,
+      "maxDesc": 60,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.843
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     78.1,
+     44.8
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     92.7,
+     26.7
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     82.2,
+     32
+    ],
+    "اطلب الآن": [
+     83.9,
+     24
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     113.8,
+     44.8
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     94.3,
+     59
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     106.9,
+     24
+    ],
+    "هدية لأُمِّك": [
+     121.8,
+     23.6
+    ],
+    "لِأَنَّ الإِيدَ": [
+     110.5,
+     47.4
+    ]
+   },
+   "E": 1.375,
+   "Ed": 1.728,
+   "Ex": 1.808,
+   "E700": 1.413,
+   "Ed700": 1.823,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1282,
+     "desc": -615,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1282,
+     "desc": -615,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1507,
+     "desc": 650
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.897,
+    "typoLH": 1.897,
+    "winLH": 2.157,
+    "appleAscEm": 1.282,
+    "appleDescEm": 0.615,
+    "androidAscEm": 1.282,
+    "androidDescEm": 0.615,
+    "src": "https://fonts.gstatic.com/s/notokufiarabic/v27/CSRp4ydQnPyaDxEXLFF6LZVLKrodhu8t57o1kDc5Wh5v34bP.ttf"
+   },
+   "derived": {
+    "bodyAvg": 53,
+    "parts": {
+     "body": 1.214,
+     "alef": 1.169,
+     "width": 1.059
+    },
+    "scale": 1.147,
+    "sizeFactor": 0.872,
+    "px16": 13.9,
+    "E": 1.375,
+    "Ed": 1.728,
+    "Ex": 1.808,
+    "Eh": 1.413,
+    "bodyMin": 1.9,
+    "headingMin": 1.55,
+    "inkOverNormal": -0.172,
+    "inkOverHhea": -0.169,
+    "clipSafeBody": 1.847,
+    "clipSafeHeading": 1.603,
+    "opticalOffset": {
+     "win": 0.174,
+     "apple": 0.178
+    }
+   }
+  },
+  {
+   "f": "Rubik",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 52,
+   "H": 70,
+   "seen": 36,
+   "heh": 41,
+   "meem": 36,
+   "alef": 75,
+   "lam": 75,
+   "yehD": 34,
+   "noonD": 14,
+   "arW": 4619.7,
+   "enW": 2066.5,
+   "fontAsc": 94,
+   "fontDesc": 25,
+   "normalLH": 1.19,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 82,
+      "maxDesc": 34,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.16
+     },
+     "diac": {
+      "maxAsc": 102.7,
+      "maxDesc": 44.7,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.474
+     },
+     "stress": {
+      "maxAsc": 102.7,
+      "maxDesc": 44.7,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.474
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 87,
+      "maxDesc": 39,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.26
+     },
+     "diac": {
+      "maxAsc": 103.7,
+      "maxDesc": 44.6,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.483
+     },
+     "stress": {
+      "maxAsc": 103.7,
+      "maxDesc": 44.6,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.483
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     76,
+     34
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     82,
+     25
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     77,
+     30
+    ],
+    "اطلب الآن": [
+     75,
+     19
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     92.7,
+     38.5
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     101,
+     44.7
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     102.7,
+     25
+    ],
+    "هدية لأُمِّك": [
+     87.3,
+     20
+    ],
+    "لِأَنَّ الإِيدَ": [
+     88,
+     25
+    ]
+   },
+   "E": 1.16,
+   "Ed": 1.474,
+   "Ex": 1.474,
+   "E700": 1.26,
+   "Ed700": 1.483,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 935,
+     "desc": -250,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 935,
+     "desc": -250,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1066,
+     "desc": 466
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.185,
+    "typoLH": 1.185,
+    "winLH": 1.532,
+    "appleAscEm": 0.935,
+    "appleDescEm": 0.25,
+    "androidAscEm": 0.935,
+    "androidDescEm": 0.25,
+    "src": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-B4i1UA.ttf"
+   },
+   "derived": {
+    "bodyAvg": 37.7,
+    "parts": {
+     "body": 0.863,
+     "alef": 1.154,
+     "width": 0.986
+    },
+    "scale": 1.001,
+    "sizeFactor": 0.999,
+    "px16": 16,
+    "E": 1.16,
+    "Ed": 1.474,
+    "Ex": 1.474,
+    "Eh": 1.26,
+    "bodyMin": 1.65,
+    "headingMin": 1.4,
+    "inkOverNormal": 0.284,
+    "inkOverHhea": 0.289,
+    "clipSafeBody": 1.584,
+    "clipSafeHeading": 1.47,
+    "opticalOffset": {
+     "win": 0.14,
+     "apple": 0.138
+    }
+   }
+  },
+  {
+   "f": "Fustat",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 50,
+   "H": 70,
+   "seen": 37,
+   "heh": 46,
+   "meem": 37,
+   "alef": 76,
+   "lam": 76,
+   "yehD": 39.6,
+   "noonD": 23,
+   "arW": 4388.6,
+   "enW": 1966.8,
+   "fontAsc": 100,
+   "fontDesc": 42,
+   "normalLH": 1.42,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 84.3,
+      "maxDesc": 39.6,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.239
+     },
+     "diac": {
+      "maxAsc": 94.6,
+      "maxDesc": 47.9,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.425
+     },
+     "stress": {
+      "maxAsc": 118,
+      "maxDesc": 47.9,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.659
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 91.9,
+      "maxDesc": 40.6,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.325
+     },
+     "diac": {
+      "maxAsc": 95.6,
+      "maxDesc": 50.2,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.458
+     },
+     "stress": {
+      "maxAsc": 127,
+      "maxDesc": 50.2,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.772
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     76,
+     39.6
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     84.3,
+     23
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     76,
+     20
+    ],
+    "اطلب الآن": [
+     76,
+     23
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     91.4,
+     32.9
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     94.6,
+     47.9
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     88.8,
+     23
+    ],
+    "هدية لأُمِّك": [
+     118,
+     19.6
+    ],
+    "لِأَنَّ الإِيدَ": [
+     99,
+     33.7
+    ]
+   },
+   "E": 1.239,
+   "Ed": 1.425,
+   "Ex": 1.659,
+   "E700": 1.325,
+   "Ed700": 1.458,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1000,
+     "desc": -420,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1000,
+     "desc": -420,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1100,
+     "desc": 520
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.42,
+    "typoLH": 1.42,
+    "winLH": 1.62,
+    "appleAscEm": 1,
+    "appleDescEm": 0.42,
+    "androidAscEm": 1,
+    "androidDescEm": 0.42,
+    "src": "https://fonts.gstatic.com/s/fustat/v4/NaPEcZ_aHO9Iy5thRNqze7YGY9HGCEQQRrw.ttf"
+   },
+   "derived": {
+    "bodyAvg": 40,
+    "parts": {
+     "body": 0.916,
+     "alef": 1.169,
+     "width": 0.937
+    },
+    "scale": 1.007,
+    "sizeFactor": 0.993,
+    "px16": 15.9,
+    "E": 1.239,
+    "Ed": 1.425,
+    "Ex": 1.659,
+    "Eh": 1.325,
+    "bodyMin": 1.6,
+    "headingMin": 1.45,
+    "inkOverNormal": 0.005,
+    "inkOverHhea": 0.005,
+    "clipSafeBody": 1.538,
+    "clipSafeHeading": 1.392,
+    "opticalOffset": {
+     "win": 0.108,
+     "apple": 0.108
+    }
+   }
+  },
+  {
+   "f": "Mada",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 49,
+   "H": 66,
+   "seen": 37,
+   "heh": 48,
+   "meem": 37,
+   "alef": 63,
+   "lam": 63,
+   "yehD": 24,
+   "noonD": 19,
+   "arW": 3924.7,
+   "enW": 1848,
+   "fontAsc": 95,
+   "fontDesc": 35,
+   "normalLH": 1.3,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 83.4,
+      "maxDesc": 24,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.074
+     },
+     "diac": {
+      "maxAsc": 100.5,
+      "maxDesc": 57.3,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.578
+     },
+     "stress": {
+      "maxAsc": 108.4,
+      "maxDesc": 57.3,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.657
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 87.8,
+      "maxDesc": 34.6,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.224
+     },
+     "diac": {
+      "maxAsc": 114.3,
+      "maxDesc": 60.9,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.752
+     },
+     "stress": {
+      "maxAsc": 117.7,
+      "maxDesc": 60.9,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.786
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     65.9,
+     24
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     83.4,
+     22
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     66.1,
+     20
+    ],
+    "اطلب الآن": [
+     77.4,
+     19.9
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     100.5,
+     40.8
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     68.3,
+     57.3
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     90.1,
+     20
+    ],
+    "هدية لأُمِّك": [
+     108.4,
+     27.6
+    ],
+    "لِأَنَّ الإِيدَ": [
+     101.4,
+     47.8
+    ]
+   },
+   "E": 1.074,
+   "Ed": 1.578,
+   "Ex": 1.657,
+   "E700": 1.224,
+   "Ed700": 1.752,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 950,
+     "desc": -350,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 950,
+     "desc": -350,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1185,
+     "desc": 420
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.3,
+    "typoLH": 1.3,
+    "winLH": 1.605,
+    "appleAscEm": 0.95,
+    "appleDescEm": 0.35,
+    "androidAscEm": 0.95,
+    "androidDescEm": 0.35,
+    "src": "https://fonts.gstatic.com/s/mada/v21/7Aulp_0qnzeSVz7u3PJLcUMYOFnOkHkw.ttf"
+   },
+   "derived": {
+    "bodyAvg": 40.7,
+    "parts": {
+     "body": 0.931,
+     "alef": 0.969,
+     "width": 0.838
+    },
+    "scale": 0.913,
+    "sizeFactor": 1.096,
+    "px16": 17.5,
+    "E": 1.074,
+    "Ed": 1.578,
+    "Ex": 1.657,
+    "Eh": 1.224,
+    "bodyMin": 1.75,
+    "headingMin": 1.35,
+    "inkOverNormal": 0.278,
+    "inkOverHhea": 0.278,
+    "clipSafeBody": 1.746,
+    "clipSafeHeading": 1.292,
+    "opticalOffset": {
+     "win": 0.105,
+     "apple": 0.105
+    }
+   }
+  },
+  {
+   "f": "Zain",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 46,
+   "H": 69,
+   "seen": 45,
+   "heh": 58,
+   "meem": 47,
+   "alef": 70,
+   "lam": 70,
+   "yehD": 45,
+   "noonD": 27,
+   "arW": 5287.9,
+   "enW": 1907.4,
+   "fontAsc": 109,
+   "fontDesc": 57,
+   "normalLH": 1.66,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 86,
+      "maxDesc": 45,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.31
+     },
+     "diac": {
+      "maxAsc": 113.1,
+      "maxDesc": 56.1,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.692
+     },
+     "stress": {
+      "maxAsc": 119,
+      "maxDesc": 56.1,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.751
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 87,
+      "maxDesc": 47,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.34
+     },
+     "diac": {
+      "maxAsc": 112.8,
+      "maxDesc": 55.8,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.686
+     },
+     "stress": {
+      "maxAsc": 117.3,
+      "maxDesc": 55.8,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.731
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     71,
+     45
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     86,
+     30
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     77,
+     36
+    ],
+    "اطلب الآن": [
+     75,
+     27
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     113.1,
+     46.9
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     88.3,
+     56.1
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     99,
+     27
+    ],
+    "هدية لأُمِّك": [
+     119,
+     20
+    ],
+    "لِأَنَّ الإِيدَ": [
+     103,
+     46.9
+    ]
+   },
+   "E": 1.31,
+   "Ed": 1.692,
+   "Ex": 1.751,
+   "E700": 1.34,
+   "Ed700": 1.686,
+   "vm": {
+    "upm": 800,
+    "hhea": {
+     "asc": 869,
+     "desc": -459,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 869,
+     "desc": -459,
+     "gap": 0
+    },
+    "win": {
+     "asc": 869,
+     "desc": 459
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.66,
+    "typoLH": 1.66,
+    "winLH": 1.66,
+    "appleAscEm": 1.086,
+    "appleDescEm": 0.574,
+    "androidAscEm": 1.086,
+    "androidDescEm": 0.574,
+    "src": "https://fonts.gstatic.com/s/zain/v4/syk8-y9lm7soANI.ttf"
+   },
+   "derived": {
+    "bodyAvg": 50,
+    "parts": {
+     "body": 1.145,
+     "alef": 1.077,
+     "width": 1.129
+    },
+    "scale": 1.117,
+    "sizeFactor": 0.895,
+    "px16": 14.3,
+    "E": 1.31,
+    "Ed": 1.692,
+    "Ex": 1.751,
+    "Eh": 1.34,
+    "bodyMin": 1.85,
+    "headingMin": 1.45,
+    "inkOverNormal": 0.032,
+    "inkOverHhea": 0.032,
+    "clipSafeBody": 1.75,
+    "clipSafeHeading": 1.46,
+    "opticalOffset": {
+     "win": 0.135,
+     "apple": 0.131
+    }
+   }
+  },
+  {
+   "f": "Beiruti",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 39,
+   "H": 61,
+   "seen": 39,
+   "heh": 39,
+   "meem": 39,
+   "alef": 63,
+   "lam": 63,
+   "yehD": 34,
+   "noonD": 18,
+   "arW": 3669.8,
+   "enW": 1483.7,
+   "fontAsc": 90,
+   "fontDesc": 30,
+   "normalLH": 1.2,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 76,
+      "maxDesc": 34,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.1
+     },
+     "diac": {
+      "maxAsc": 93.7,
+      "maxDesc": 37.9,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.316
+     },
+     "stress": {
+      "maxAsc": 98.3,
+      "maxDesc": 37.9,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.362
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 76,
+      "maxDesc": 34,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.1
+     },
+     "diac": {
+      "maxAsc": 96.7,
+      "maxDesc": 37.9,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.346
+     },
+     "stress": {
+      "maxAsc": 101.3,
+      "maxDesc": 37.9,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.392
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     63,
+     34
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     76,
+     23
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     66,
+     29
+    ],
+    "اطلب الآن": [
+     67,
+     18
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     93.7,
+     33.5
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     76.6,
+     37.9
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     85,
+     18
+    ],
+    "هدية لأُمِّك": [
+     98.3,
+     16
+    ],
+    "لِأَنَّ الإِيدَ": [
+     86.8,
+     33.5
+    ]
+   },
+   "E": 1.1,
+   "Ed": 1.316,
+   "Ex": 1.362,
+   "E700": 1.1,
+   "Ed700": 1.346,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 900,
+     "desc": -300,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 900,
+     "desc": -300,
+     "gap": 0
+    },
+    "win": {
+     "asc": 936,
+     "desc": 450
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.2,
+    "typoLH": 1.2,
+    "winLH": 1.386,
+    "appleAscEm": 0.9,
+    "appleDescEm": 0.3,
+    "androidAscEm": 0.9,
+    "androidDescEm": 0.3,
+    "src": "https://fonts.gstatic.com/s/beiruti/v5/JTUIjIU69Cmr9FGcYgRFEb7cdQn2-9a95wuj.ttf"
+   },
+   "derived": {
+    "bodyAvg": 39,
+    "parts": {
+     "body": 0.893,
+     "alef": 0.969,
+     "width": 0.783
+    },
+    "scale": 0.882,
+    "sizeFactor": 1.134,
+    "px16": 18.1,
+    "E": 1.1,
+    "Ed": 1.316,
+    "Ex": 1.362,
+    "Eh": 1.1,
+    "bodyMin": 1.6,
+    "headingMin": 1.3,
+    "inkOverNormal": 0.116,
+    "inkOverHhea": 0.116,
+    "clipSafeBody": 1.358,
+    "clipSafeHeading": 1.28,
+    "opticalOffset": {
+     "win": 0.155,
+     "apple": 0.155
+    }
+   }
+  },
+  {
+   "f": "Vazirmatn",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 53,
+   "H": 71,
+   "seen": 35,
+   "heh": 45,
+   "meem": 35,
+   "alef": 68,
+   "lam": 68,
+   "yehD": 45,
+   "noonD": 22,
+   "arW": 4506.5,
+   "enW": 1990.3,
+   "fontAsc": 103,
+   "fontDesc": 54,
+   "normalLH": 1.57,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 89,
+      "maxDesc": 45,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.34
+     },
+     "diac": {
+      "maxAsc": 97.3,
+      "maxDesc": 54.1,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.514
+     },
+     "stress": {
+      "maxAsc": 115.8,
+      "maxDesc": 54.1,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.699
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 91,
+      "maxDesc": 47,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.38
+     },
+     "diac": {
+      "maxAsc": 98,
+      "maxDesc": 53.8,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.518
+     },
+     "stress": {
+      "maxAsc": 117.9,
+      "maxDesc": 53.8,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.717
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     73,
+     45
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     89,
+     29
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     74,
+     32
+    ],
+    "اطلب الآن": [
+     80,
+     22
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     96.4,
+     41.3
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     83.4,
+     54.1
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     97.3,
+     27
+    ],
+    "هدية لأُمِّك": [
+     115.8,
+     22
+    ],
+    "لِأَنَّ الإِيدَ": [
+     104.5,
+     40.9
+    ]
+   },
+   "E": 1.34,
+   "Ed": 1.514,
+   "Ex": 1.699,
+   "E700": 1.38,
+   "Ed700": 1.518,
+   "vm": {
+    "upm": 2048,
+    "hhea": {
+     "asc": 2100,
+     "desc": -1100,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 2100,
+     "desc": -1100,
+     "gap": 0
+    },
+    "win": {
+     "asc": 2200,
+     "desc": 1300
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.563,
+    "typoLH": 1.563,
+    "winLH": 1.709,
+    "appleAscEm": 1.025,
+    "appleDescEm": 0.537,
+    "androidAscEm": 1.025,
+    "androidDescEm": 0.537,
+    "src": "https://fonts.gstatic.com/s/vazirmatn/v16/Dxx78j6PP2D_kU2muijPEe1n2vVbfJRklWgzORc.ttf"
+   },
+   "derived": {
+    "bodyAvg": 38.3,
+    "parts": {
+     "body": 0.878,
+     "alef": 1.046,
+     "width": 0.962
+    },
+    "scale": 0.962,
+    "sizeFactor": 1.039,
+    "px16": 16.6,
+    "E": 1.34,
+    "Ed": 1.514,
+    "Ex": 1.699,
+    "Eh": 1.38,
+    "bodyMin": 1.7,
+    "headingMin": 1.5,
+    "inkOverNormal": -0.056,
+    "inkOverHhea": -0.049,
+    "clipSafeBody": 1.572,
+    "clipSafeHeading": 1.43,
+    "opticalOffset": {
+     "win": 0.13,
+     "apple": 0.129
+    }
+   }
+  },
+  {
+   "f": "Changa",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 50,
+   "H": 63,
+   "seen": 47,
+   "heh": 47,
+   "meem": 48,
+   "alef": 63,
+   "lam": 63,
+   "yehD": 44,
+   "noonD": 24,
+   "arW": 4769.7,
+   "enW": 1956.8,
+   "fontAsc": 123,
+   "fontDesc": 61,
+   "normalLH": 1.84,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 93,
+      "maxDesc": 44,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.37
+     },
+     "diac": {
+      "maxAsc": 113,
+      "maxDesc": 53,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.66
+     },
+     "stress": {
+      "maxAsc": 120.2,
+      "maxDesc": 53,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.732
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 94,
+      "maxDesc": 49,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.43
+     },
+     "diac": {
+      "maxAsc": 113,
+      "maxDesc": 57,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.7
+     },
+     "stress": {
+      "maxAsc": 120.2,
+      "maxDesc": 57,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.772
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     70,
+     44
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     93,
+     36
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     85,
+     34
+    ],
+    "اطلب الآن": [
+     79,
+     24
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     99,
+     45
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     113,
+     53
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     97,
+     27
+    ],
+    "هدية لأُمِّك": [
+     120.2,
+     17
+    ],
+    "لِأَنَّ الإِيدَ": [
+     102.2,
+     46
+    ]
+   },
+   "E": 1.37,
+   "Ed": 1.66,
+   "Ex": 1.732,
+   "E700": 1.43,
+   "Ed700": 1.7,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1227,
+     "desc": -613,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1227,
+     "desc": -613,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1368,
+     "desc": 680
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.84,
+    "typoLH": 1.84,
+    "winLH": 2.048,
+    "appleAscEm": 1.227,
+    "appleDescEm": 0.613,
+    "androidAscEm": 1.227,
+    "androidDescEm": 0.613,
+    "src": "https://fonts.gstatic.com/s/changa/v29/2-c79JNi2YuVOUcOarRPgnNGooxCZ62xQjA.ttf"
+   },
+   "derived": {
+    "bodyAvg": 47.3,
+    "parts": {
+     "body": 1.084,
+     "alef": 0.969,
+     "width": 1.018
+    },
+    "scale": 1.024,
+    "sizeFactor": 0.977,
+    "px16": 15.6,
+    "E": 1.37,
+    "Ed": 1.66,
+    "Ex": 1.732,
+    "Eh": 1.43,
+    "bodyMin": 1.85,
+    "headingMin": 1.55,
+    "inkOverNormal": -0.18,
+    "inkOverHhea": -0.18,
+    "clipSafeBody": 1.68,
+    "clipSafeHeading": 1.6,
+    "opticalOffset": {
+     "win": 0.215,
+     "apple": 0.212
+    }
+   }
+  },
+  {
+   "f": "El Messiri",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 47,
+   "H": 66,
+   "seen": 48,
+   "heh": 48,
+   "meem": 48,
+   "alef": 66,
+   "lam": 66,
+   "yehD": 42,
+   "noonD": 24,
+   "arW": 4648.3,
+   "enW": 1899.3,
+   "fontAsc": 102,
+   "fontDesc": 54,
+   "normalLH": 1.56,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 80,
+      "maxDesc": 42,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.22
+     },
+     "diac": {
+      "maxAsc": 96,
+      "maxDesc": 51.5,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.475
+     },
+     "stress": {
+      "maxAsc": 104.2,
+      "maxDesc": 51.5,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.557
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 82,
+      "maxDesc": 43,
+      "ascBy": "ظرف ثلاجة جاكيت طقم بيجامة",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.25
+     },
+     "diac": {
+      "maxAsc": 99.7,
+      "maxDesc": 55.8,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.555
+     },
+     "stress": {
+      "maxAsc": 109.7,
+      "maxDesc": 55.8,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.655
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     67,
+     42
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     80,
+     28
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     79,
+     28
+    ],
+    "اطلب الآن": [
+     67,
+     24
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     92.7,
+     43.4
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     96,
+     51.5
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     91.7,
+     24
+    ],
+    "هدية لأُمِّك": [
+     104.2,
+     20
+    ],
+    "لِأَنَّ الإِيدَ": [
+     94.9,
+     43.9
+    ]
+   },
+   "E": 1.22,
+   "Ed": 1.475,
+   "Ex": 1.557,
+   "E700": 1.25,
+   "Ed700": 1.555,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1019,
+     "desc": -544,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1019,
+     "desc": -544,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1019,
+     "desc": 544
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.563,
+    "typoLH": 1.563,
+    "winLH": 1.563,
+    "appleAscEm": 1.019,
+    "appleDescEm": 0.544,
+    "androidAscEm": 1.019,
+    "androidDescEm": 0.544,
+    "src": "https://fonts.gstatic.com/s/elmessiri/v25/K2FhfZBRmr9vQ1pHEey6GIGo8_pv3myYjuXwe65g.ttf"
+   },
+   "derived": {
+    "bodyAvg": 48,
+    "parts": {
+     "body": 1.099,
+     "alef": 1.015,
+     "width": 0.992
+    },
+    "scale": 1.036,
+    "sizeFactor": 0.966,
+    "px16": 15.4,
+    "E": 1.22,
+    "Ed": 1.475,
+    "Ex": 1.557,
+    "Eh": 1.25,
+    "bodyMin": 1.65,
+    "headingMin": 1.35,
+    "inkOverNormal": -0.085,
+    "inkOverHhea": -0.088,
+    "clipSafeBody": 1.51,
+    "clipSafeHeading": 1.34,
+    "opticalOffset": {
+     "win": 0.12,
+     "apple": 0.117
+    }
+   }
+  },
+  {
+   "f": "Amiri",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 42,
+   "H": 65,
+   "seen": 38,
+   "heh": 34,
+   "meem": 34,
+   "alef": 72,
+   "lam": 75,
+   "yehD": 45,
+   "noonD": 8,
+   "arW": 3913.5,
+   "enW": 1823.5,
+   "fontAsc": 112,
+   "fontDesc": 63,
+   "normalLH": 1.75,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 100,
+      "maxDesc": 59,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "ظرف ثلاجة جاكيت طقم بيجامة",
+      "em": 1.59
+     },
+     "diac": {
+      "maxAsc": 135.9,
+      "maxDesc": 64,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.999
+     },
+     "stress": {
+      "maxAsc": 135.9,
+      "maxDesc": 64,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.999
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 101,
+      "maxDesc": 59,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "ظرف ثلاجة جاكيت طقم بيجامة",
+      "em": 1.6
+     },
+     "diac": {
+      "maxAsc": 136.9,
+      "maxDesc": 64,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 2.009
+     },
+     "stress": {
+      "maxAsc": 136.9,
+      "maxDesc": 64,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 2.009
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     77,
+     45
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     100,
+     36
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     76,
+     59
+    ],
+    "اطلب الآن": [
+     91,
+     30
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     116.1,
+     48.1
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     135.9,
+     64
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     113,
+     36
+    ],
+    "هدية لأُمِّك": [
+     132.7,
+     51
+    ],
+    "لِأَنَّ الإِيدَ": [
+     116.1,
+     57.8
+    ]
+   },
+   "E": 1.59,
+   "Ed": 1.999,
+   "Ex": 1.999,
+   "E700": 1.6,
+   "Ed700": 2.009,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1124,
+     "desc": -634,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1124,
+     "desc": -634,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1850,
+     "desc": 910
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.758,
+    "typoLH": 1.758,
+    "winLH": 2.76,
+    "appleAscEm": 1.124,
+    "appleDescEm": 0.634,
+    "androidAscEm": 1.124,
+    "androidDescEm": 0.634,
+    "src": "https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHqUp.ttf"
+   },
+   "derived": {
+    "bodyAvg": 35.3,
+    "parts": {
+     "body": 0.809,
+     "alef": 1.108,
+     "width": 0.835
+    },
+    "scale": 0.917,
+    "sizeFactor": 1.09,
+    "px16": 17.4,
+    "E": 1.59,
+    "Ed": 1.999,
+    "Ex": 1.999,
+    "Eh": 1.6,
+    "bodyMin": 2.15,
+    "headingMin": 1.7,
+    "inkOverNormal": 0.249,
+    "inkOverHhea": 0.241,
+    "clipSafeBody": 2.228,
+    "clipSafeHeading": 1.67,
+    "opticalOffset": {
+     "win": 0.11,
+     "apple": 0.11
+    }
+   }
+  },
+  {
+   "f": "Markazi Text",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 37,
+   "H": 49,
+   "seen": 29,
+   "heh": 39,
+   "meem": 31,
+   "alef": 52,
+   "lam": 52,
+   "yehD": 36,
+   "noonD": 19,
+   "arW": 3623.6,
+   "enW": 1482.8,
+   "fontAsc": 84,
+   "fontDesc": 36,
+   "normalLH": 1.2,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 67,
+      "maxDesc": 36,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.03
+     },
+     "diac": {
+      "maxAsc": 74.1,
+      "maxDesc": 46.5,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.206
+     },
+     "stress": {
+      "maxAsc": 91.4,
+      "maxDesc": 46.5,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.379
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 74,
+      "maxDesc": 38,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.12
+     },
+     "diac": {
+      "maxAsc": 80.8,
+      "maxDesc": 52.5,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.333
+     },
+     "stress": {
+      "maxAsc": 100.9,
+      "maxDesc": 52.5,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.534
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     56,
+     36
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     67,
+     24
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     58,
+     35
+    ],
+    "اطلب الآن": [
+     59,
+     19
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     66.5,
+     35.8
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     66.9,
+     46.5
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     74.1,
+     24
+    ],
+    "هدية لأُمِّك": [
+     91.4,
+     18
+    ],
+    "لِأَنَّ الإِيدَ": [
+     79.4,
+     34.2
+    ]
+   },
+   "E": 1.03,
+   "Ed": 1.206,
+   "Ex": 1.379,
+   "E700": 1.12,
+   "Ed700": 1.333,
+   "vm": {
+    "upm": 2048,
+    "hhea": {
+     "asc": 1718,
+     "desc": -740,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1718,
+     "desc": -740,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1695,
+     "desc": 963
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.2,
+    "typoLH": 1.2,
+    "winLH": 1.298,
+    "appleAscEm": 0.839,
+    "appleDescEm": 0.361,
+    "androidAscEm": 0.839,
+    "androidDescEm": 0.361,
+    "src": "https://fonts.gstatic.com/s/markazitext/v28/sykh-ydym6AtQaiEtX7yhqb_rV1k_81ZVYYZtfSQT4M.ttf"
+   },
+   "derived": {
+    "bodyAvg": 33,
+    "parts": {
+     "body": 0.756,
+     "alef": 0.8,
+     "width": 0.774
+    },
+    "scale": 0.776,
+    "sizeFactor": 1.288,
+    "px16": 20.6,
+    "E": 1.03,
+    "Ed": 1.206,
+    "Ex": 1.379,
+    "Eh": 1.12,
+    "bodyMin": 1.6,
+    "headingMin": 1.3,
+    "inkOverNormal": 0.006,
+    "inkOverHhea": 0.006,
+    "clipSafeBody": 1.41,
+    "clipSafeHeading": 1.24,
+    "opticalOffset": {
+     "win": 0.16,
+     "apple": 0.159
+    }
+   }
+  },
+  {
+   "f": "Noto Naskh Arabic",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 54,
+   "H": 72,
+   "seen": 34,
+   "heh": 44,
+   "meem": 35,
+   "alef": 67,
+   "lam": 67,
+   "yehD": 44.4,
+   "noonD": 27,
+   "arW": 4104,
+   "enW": 2119.7,
+   "fontAsc": 107,
+   "fontDesc": 63,
+   "normalLH": 1.7,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 80.6,
+      "maxDesc": 44.4,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.25
+     },
+     "diac": {
+      "maxAsc": 93.2,
+      "maxDesc": 50.1,
+      "ascBy": "توصيل مجاناً وأسعار حلوة جداً",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.433
+     },
+     "stress": {
+      "maxAsc": 102,
+      "maxDesc": 50.1,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.521
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 86.4,
+      "maxDesc": 43.5,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.299
+     },
+     "diac": {
+      "maxAsc": 97.5,
+      "maxDesc": 48.8,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.463
+     },
+     "stress": {
+      "maxAsc": 107.7,
+      "maxDesc": 48.8,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.565
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     67,
+     44.4
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     80.6,
+     28.8
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     68,
+     31
+    ],
+    "اطلب الآن": [
+     70,
+     27
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     89.7,
+     38.8
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     85.5,
+     50.1
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     93.2,
+     27
+    ],
+    "هدية لأُمِّك": [
+     102,
+     20.7
+    ],
+    "لِأَنَّ الإِيدَ": [
+     94,
+     34
+    ]
+   },
+   "E": 1.25,
+   "Ed": 1.433,
+   "Ex": 1.521,
+   "E700": 1.299,
+   "Ed700": 1.463,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1069,
+     "desc": -634,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1069,
+     "desc": -634,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1405,
+     "desc": 634
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.703,
+    "typoLH": 1.703,
+    "winLH": 2.039,
+    "appleAscEm": 1.069,
+    "appleDescEm": 0.634,
+    "androidAscEm": 1.069,
+    "androidDescEm": 0.634,
+    "src": "https://fonts.gstatic.com/s/notonaskharabic/v44/RrQ5bpV-9Dd1b1OAGA6M9PkyDuVBePeKNaxcsss0Y7bwvc5krA.ttf"
+   },
+   "derived": {
+    "bodyAvg": 37.7,
+    "parts": {
+     "body": 0.863,
+     "alef": 1.031,
+     "width": 0.876
+    },
+    "scale": 0.923,
+    "sizeFactor": 1.083,
+    "px16": 17.3,
+    "E": 1.25,
+    "Ed": 1.433,
+    "Ex": 1.521,
+    "Eh": 1.299,
+    "bodyMin": 1.6,
+    "headingMin": 1.4,
+    "inkOverNormal": -0.267,
+    "inkOverHhea": -0.27,
+    "clipSafeBody": 1.442,
+    "clipSafeHeading": 1.31,
+    "opticalOffset": {
+     "win": 0.107,
+     "apple": 0.104
+    }
+   }
+  },
+  {
+   "f": "Lalezar",
+   "weights": [
+    400
+   ],
+   "loaded": [
+    true
+   ],
+   "notFallback": true,
+   "x": 46,
+   "H": 57,
+   "seen": 34,
+   "heh": 43,
+   "meem": 38,
+   "alef": 55,
+   "lam": 56,
+   "yehD": 44,
+   "noonD": 19,
+   "arW": 3811.3,
+   "enW": 1832.6,
+   "fontAsc": 98,
+   "fontDesc": 59,
+   "normalLH": 1.57,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 75,
+      "maxDesc": 44,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.19
+     },
+     "diac": {
+      "maxAsc": 86,
+      "maxDesc": 47,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.33
+     },
+     "stress": {
+      "maxAsc": 98.6,
+      "maxDesc": 47,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.456
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     68,
+     44
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     75,
+     26
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     69,
+     29
+    ],
+    "اطلب الآن": [
+     68,
+     24
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     86,
+     36.5
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     76.4,
+     47
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     84.3,
+     26
+    ],
+    "هدية لأُمِّك": [
+     98.6,
+     23
+    ],
+    "لِأَنَّ الإِيدَ": [
+     88.1,
+     36.6
+    ]
+   },
+   "E": 1.19,
+   "Ed": 1.33,
+   "Ex": 1.456,
+   "E700": null,
+   "Ed700": null,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 979,
+     "desc": -588,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 979,
+     "desc": -588,
+     "gap": 0
+    },
+    "win": {
+     "asc": 979,
+     "desc": 588
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.567,
+    "typoLH": 1.567,
+    "winLH": 1.567,
+    "appleAscEm": 0.979,
+    "appleDescEm": 0.588,
+    "androidAscEm": 0.979,
+    "androidDescEm": 0.588,
+    "src": "https://fonts.gstatic.com/s/lalezar/v16/zrfl0HLVx-HwTP82UaA.ttf"
+   },
+   "derived": {
+    "bodyAvg": 38.3,
+    "parts": {
+     "body": 0.878,
+     "alef": 0.846,
+     "width": 0.814
+    },
+    "scale": 0.846,
+    "sizeFactor": 1.182,
+    "px16": 18.9,
+    "E": 1.19,
+    "Ed": 1.33,
+    "Ex": 1.456,
+    "Eh": 1.19,
+    "bodyMin": 1.6,
+    "headingMin": 1.3,
+    "inkOverNormal": -0.24,
+    "inkOverHhea": -0.237,
+    "clipSafeBody": 1.331,
+    "clipSafeHeading": 1.271,
+    "opticalOffset": {
+     "win": 0.14,
+     "apple": 0.141
+    }
+   }
+  },
+  {
+   "f": "Reem Kufi",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 42,
+   "H": 73,
+   "seen": 30,
+   "heh": 50,
+   "meem": 35,
+   "alef": 80,
+   "lam": 80,
+   "yehD": 36,
+   "noonD": 21,
+   "arW": 4212.4,
+   "enW": 1880.6,
+   "fontAsc": 110,
+   "fontDesc": 40,
+   "normalLH": 1.5,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 102,
+      "maxDesc": 36,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.38
+     },
+     "diac": {
+      "maxAsc": 123,
+      "maxDesc": 49,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.72
+     },
+     "stress": {
+      "maxAsc": 142,
+      "maxDesc": 60,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "لِأَنَّ الإِيدَ",
+      "em": 2.02
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 102,
+      "maxDesc": 36,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.38
+     },
+     "diac": {
+      "maxAsc": 123,
+      "maxDesc": 49,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.72
+     },
+     "stress": {
+      "maxAsc": 142,
+      "maxDesc": 60,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "لِأَنَّ الإِيدَ",
+      "em": 2.02
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     80,
+     36
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     102,
+     22
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     80,
+     21
+    ],
+    "اطلب الآن": [
+     96,
+     21
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     106,
+     42
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     123,
+     49
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     112,
+     21
+    ],
+    "هدية لأُمِّك": [
+     142,
+     31
+    ],
+    "لِأَنَّ الإِيدَ": [
+     133,
+     60
+    ]
+   },
+   "E": 1.38,
+   "Ed": 1.72,
+   "Ex": 2.02,
+   "E700": 1.38,
+   "Ed700": 1.72,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1100,
+     "desc": -400,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1100,
+     "desc": -400,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1400,
+     "desc": 400
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.5,
+    "typoLH": 1.5,
+    "winLH": 1.8,
+    "appleAscEm": 1.1,
+    "appleDescEm": 0.4,
+    "androidAscEm": 1.1,
+    "androidDescEm": 0.4,
+    "src": "https://fonts.gstatic.com/s/reemkufi/v28/2sDPZGJLip7W2J7v7wQZZE1I0yCmYzzQtuZnEGE.ttf"
+   },
+   "derived": {
+    "bodyAvg": 38.3,
+    "parts": {
+     "body": 0.878,
+     "alef": 1.231,
+     "width": 0.899
+    },
+    "scale": 1.003,
+    "sizeFactor": 0.997,
+    "px16": 16,
+    "E": 1.38,
+    "Ed": 1.72,
+    "Ex": 2.02,
+    "Eh": 1.38,
+    "bodyMin": 1.9,
+    "headingMin": 1.5,
+    "inkOverNormal": 0.22,
+    "inkOverHhea": 0.22,
+    "clipSafeBody": 1.76,
+    "clipSafeHeading": 1.42,
+    "opticalOffset": {
+     "win": 0.13,
+     "apple": 0.13
+    }
+   }
+  },
+  {
+   "f": "Lemonada",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 60,
+   "H": 73,
+   "seen": 53,
+   "heh": 61,
+   "meem": 61,
+   "alef": 78,
+   "lam": 78,
+   "yehD": 53,
+   "noonD": 28,
+   "arW": 6053.4,
+   "enW": 2560.9,
+   "fontAsc": 135,
+   "fontDesc": 65,
+   "normalLH": 2,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 92,
+      "maxDesc": 53,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.45
+     },
+     "diac": {
+      "maxAsc": 113.6,
+      "maxDesc": 60.5,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.741
+     },
+     "stress": {
+      "maxAsc": 128.6,
+      "maxDesc": 60.5,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.891
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 100,
+      "maxDesc": 59,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.59
+     },
+     "diac": {
+      "maxAsc": 125.7,
+      "maxDesc": 64.7,
+      "ascBy": "إِنَّ آلَة مُؤَكَّد",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.904
+     },
+     "stress": {
+      "maxAsc": 141,
+      "maxDesc": 64.7,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 2.057
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     83,
+     53
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     92,
+     36
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     89,
+     37
+    ],
+    "اطلب الآن": [
+     78,
+     28
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     113.6,
+     52.2
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     113,
+     60.5
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     105,
+     37
+    ],
+    "هدية لأُمِّك": [
+     128.6,
+     24
+    ],
+    "لِأَنَّ الإِيدَ": [
+     107.3,
+     56.7
+    ]
+   },
+   "E": 1.45,
+   "Ed": 1.741,
+   "Ex": 1.891,
+   "E700": 1.59,
+   "Ed700": 1.904,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1345,
+     "desc": -653,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1345,
+     "desc": -653,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1346,
+     "desc": 651
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.998,
+    "typoLH": 1.998,
+    "winLH": 1.997,
+    "appleAscEm": 1.345,
+    "appleDescEm": 0.653,
+    "androidAscEm": 1.345,
+    "androidDescEm": 0.653,
+    "src": "https://fonts.gstatic.com/s/lemonada/v31/0QI-MXFD9oygTWy_R-FFlwV-bgfR7QJGeut2mQ.ttf"
+   },
+   "derived": {
+    "bodyAvg": 58.3,
+    "parts": {
+     "body": 1.336,
+     "alef": 1.2,
+     "width": 1.292
+    },
+    "scale": 1.276,
+    "sizeFactor": 0.784,
+    "px16": 12.5,
+    "E": 1.45,
+    "Ed": 1.741,
+    "Ex": 1.891,
+    "Eh": 1.59,
+    "bodyMin": 1.9,
+    "headingMin": 1.7,
+    "inkOverNormal": -0.259,
+    "inkOverHhea": -0.257,
+    "clipSafeBody": 1.91,
+    "clipSafeHeading": 1.88,
+    "opticalOffset": {
+     "win": 0.225,
+     "apple": 0.221
+    }
+   }
+  },
+  {
+   "f": "Baloo Bhaijaan 2",
+   "weights": [
+    400,
+    700
+   ],
+   "loaded": [
+    true,
+    true
+   ],
+   "notFallback": true,
+   "x": 47,
+   "H": 62,
+   "seen": 39,
+   "heh": 43,
+   "meem": 36,
+   "alef": 68,
+   "lam": 68,
+   "yehD": 40,
+   "noonD": 22,
+   "arW": 4209.9,
+   "enW": 1898.2,
+   "fontAsc": 108,
+   "fontDesc": 63,
+   "normalLH": 1.71,
+   "ink": {
+    "w400": {
+     "plain": {
+      "maxAsc": 77,
+      "maxDesc": 40,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.17
+     },
+     "diac": {
+      "maxAsc": 108.2,
+      "maxDesc": 51.9,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.601
+     },
+     "stress": {
+      "maxAsc": 108.2,
+      "maxDesc": 51.9,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.601
+     }
+    },
+    "w700": {
+     "plain": {
+      "maxAsc": 87,
+      "maxDesc": 44,
+      "ascBy": "لأن الطلب إلى كل المحافظات",
+      "descBy": "قطن مصري متخيط بإيد صنايعية من دمياط",
+      "em": 1.31
+     },
+     "diac": {
+      "maxAsc": 112.3,
+      "maxDesc": 56.9,
+      "ascBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.692
+     },
+     "stress": {
+      "maxAsc": 115,
+      "maxDesc": 56.9,
+      "ascBy": "هدية لأُمِّك",
+      "descBy": "شحنٌ مجانيٌّ لكلِّ مكانٍ",
+      "em": 1.719
+     }
+    }
+   },
+   "perString": {
+    "قطن مصري متخيط بإيد صنايعية من دمياط": [
+     71,
+     40
+    ],
+    "لأن الطلب إلى كل المحافظات": [
+     77,
+     27
+    ],
+    "ظرف ثلاجة جاكيت طقم بيجامة": [
+     70,
+     34
+    ],
+    "اطلب الآن": [
+     69,
+     22
+    ],
+    "إِنَّ آلَة مُؤَكَّد": [
+     99.8,
+     43.2
+    ],
+    "شحنٌ مجانيٌّ لكلِّ مكانٍ": [
+     108.2,
+     51.9
+    ],
+    "توصيل مجاناً وأسعار حلوة جداً": [
+     94.2,
+     23
+    ],
+    "هدية لأُمِّك": [
+     103,
+     18
+    ],
+    "لِأَنَّ الإِيدَ": [
+     93,
+     43.2
+    ]
+   },
+   "E": 1.17,
+   "Ed": 1.601,
+   "Ex": 1.601,
+   "E700": 1.31,
+   "Ed700": 1.692,
+   "vm": {
+    "upm": 1000,
+    "hhea": {
+     "asc": 1080,
+     "desc": -632,
+     "gap": 0
+    },
+    "typo": {
+     "asc": 1080,
+     "desc": -632,
+     "gap": 0
+    },
+    "win": {
+     "asc": 1080,
+     "desc": 632
+    },
+    "useTypoMetrics": true,
+    "hheaLH": 1.712,
+    "typoLH": 1.712,
+    "winLH": 1.712,
+    "appleAscEm": 1.08,
+    "appleDescEm": 0.632,
+    "androidAscEm": 1.08,
+    "androidDescEm": 0.632,
+    "src": "https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYXwKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyRSqP4.ttf"
+   },
+   "derived": {
+    "bodyAvg": 39.3,
+    "parts": {
+     "body": 0.901,
+     "alef": 1.046,
+     "width": 0.899
+    },
+    "scale": 0.949,
+    "sizeFactor": 1.054,
+    "px16": 16.9,
+    "E": 1.17,
+    "Ed": 1.601,
+    "Ex": 1.601,
+    "Eh": 1.31,
+    "bodyMin": 1.8,
+    "headingMin": 1.45,
+    "inkOverNormal": -0.109,
+    "inkOverHhea": -0.111,
+    "clipSafeBody": 1.716,
+    "clipSafeHeading": 1.33,
+    "opticalOffset": {
+     "win": 0.085,
+     "apple": 0.084
+    }
+   }
+  }
+ ],
+ "formula": {
+  "reference": "Tajawal",
+  "designBodyPx": 16,
+  "bodyFloor": 1.6,
+  "bodyGap": 0.15,
+  "headingFloor": 1.3,
+  "headingGap": 0.1
+ }
+}

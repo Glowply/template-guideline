@@ -1,0 +1,631 @@
+{
+  "_about": "Glowply colour system, DRAFT. The single source of truth for colour NAMES and RULES. Values live in each template's palettes (see template-colors.example.json). Store setup, the setup tool, the template build, the checker (check-colors.mjs) and the guideline (COLORS.md) all read this file. Nothing reads it in production yet.",
+  "format": "glowply-colors/0.1",
+  "version": "0.2.0-draft",
+  "collection": "Glowply",
+
+  "_inputsAbout": "What a palette must supply and what the merchant can change on the Colours step. Everything else is derived by the rules below.",
+  "inputs": {
+    "brand": {
+      "label": { "ar": "اللون الأساسي", "en": "Brand colour" },
+      "note": { "ar": "لون البراند: الأقسام اللي بلون البراند في القالب", "en": "Your brand: the template's brand-coloured sections" },
+      "merchantEditable": true
+    },
+    "button": {
+      "label": { "ar": "لون الأزرار", "en": "Buttons" },
+      "note": { "ar": "أزرار الشراء والإجراءات واللينكات", "en": "Buy buttons, actions and links" },
+      "_swappedNoteAbout": "Shown under the Buttons row only when the button rule had to use another colour (the derive note's swap.to), so the merchant knows why buttons aren't the colour they picked. Not a contrast warning: it appears only when the store really isn't using their pick.",
+      "swappedNote": {
+        "input:brand": { "ar": "لون الأزرار قريب جدًا من لون الخلفية، فاستخدمنا لونك الأساسي", "en": "Your button colour is almost the same as the background, so buttons use your brand colour" },
+        "token:text": { "ar": "لون الأزرار قريب جدًا من لون الخلفية، فاستخدمنا لون النص", "en": "Your button colour is almost the same as the background, so buttons use your text colour" }
+      },
+      "merchantEditable": true
+    },
+    "accent": {
+      "label": { "ar": "لون التمييز", "en": "Accent" },
+      "note": { "ar": "شريط الإعلان وشارات المنتجات", "en": "Announcement bar and product badges" },
+      "merchantEditable": true
+    },
+    "bg": {
+      "label": { "ar": "لون الخلفية", "en": "Background" },
+      "note": { "ar": "خلفية الصفحات", "en": "Page background" },
+      "merchantEditable": "swatches",
+      "_merchantEditableAbout": "Chosen from a row of swatches (see background), never a colour picker; the template's tone never changes. Decided 2026-11-01."
+    }
+  },
+
+  "_backgroundAbout": "The background swatches Store Setup offers (engine.backgroundSwatches). In order: the template's original background (its first palette's), plain white (or near-black for a dark template), tints of the merchant's brand colour mixed into that plain colour, then the template's other palettes' backgrounds; near-duplicates (colour difference under 1) dropped, keeping the earlier one; at most maxCount. A swatch is saved as its choice, not its colour (engine.resolveBackground), so a brand tint follows later brand changes. On light templates a brand tint is offered only while white product photos would not show as boxes on it (colour difference from white at most maxPhotoEdge); the template's own backgrounds are the designer's, checked by a warning instead.",
+  "background": {
+    "maxCount": 6,
+    "templateLabel": { "ar": "خلفية القالب", "en": "Template background" },
+    "fromPaletteLabel": { "ar": "من باليتة «%s»", "en": "From the %s palette" },
+    "light": {
+      "plain": "#FFFFFF",
+      "plainLabel": { "ar": "أبيض", "en": "White" },
+      "maxPhotoEdge": 6,
+      "brandTints": [
+        { "amount": 0.04, "label": { "ar": "لمسة خفيفة من لونك", "en": "A hint of your colour" } },
+        { "amount": 0.08, "label": { "ar": "لمسة أوضح من لونك", "en": "More of your colour" } }
+      ]
+    },
+    "dark": {
+      "plain": "#111111",
+      "plainLabel": { "ar": "أسود", "en": "Black" },
+      "brandTints": [
+        { "amount": 0.06, "label": { "ar": "لمسة خفيفة من لونك", "en": "A hint of your colour" } },
+        { "amount": 0.12, "label": { "ar": "لمسة أوضح من لونك", "en": "More of your colour" } }
+      ]
+    }
+  },
+
+  "_fixedAbout": "Colours Glowply owns. Status colours are not merchant-editable so a red brand never hides an error; they are still adjusted per scheme for contrast.",
+  "fixed": {
+    "success": "#18704A",
+    "warning": "#865600",
+    "error": "#C62828",
+    "rating": "#B7791F",
+    "scrim": "#111111",
+    "light": "#FFFFFF",
+    "dark": "#111111"
+  },
+
+  "_refsAbout": "Rule references: input:<name> = a palette input; token:<name> = a token already derived in the same scheme; default:<name> = the default scheme's value; fixed:<name>; base = the scheme's base colour; a rule object (evaluated in place); or, in this file only, a literal #RRGGBB. Template extras may not use literals except for use=decorative.",
+  "_rulesAbout": {
+    "base": "the scheme's base colour",
+    "input": "copy `from`",
+    "ink": "start at `tint` of `from` mixed into the pole (black or white, whichever contrasts more with on[0]), then move toward the pole until contrast >= min against every `on`",
+    "mix": "mix `amount` of `b` into `a` (sRGB, per channel). With `guard` {fg, min}: if fg would read below min on the result, mix the same amount away from fg instead (toward the opposite pole), so a mid-tone section never caps its own text. Then apply `ensure` if given",
+    "ensure": "move `from` toward the pole of on[0] until contrast >= min against every `on`",
+    "onColor": "the label colour for a filled `of`: the template's light or dark ink, whichever contrasts more; if that is under 4.5:1, pure black or white (which always reaches at least 4.58:1). No fill is ever nudged for its label",
+    "firstVisible": "the first candidate that stands out against every `on` by at least min: a contrast ratio, or an OKLab colour difference with metric deltaE (which sees hue: a pastel pink button on white is plainly visible at 1.5:1); otherwise the last candidate. A swap is noted with swap {from, to}, which Store Setup uses to explain it",
+    "hover": "darker on hover: `of` moved 14% to 35% toward black while its `label` stays at 4.5:1 and the hover differs from the button by at least 1.15:1; otherwise lighter by the same steps (near-black buttons, saturated mid tones); otherwise 14% darker (lighter for near-black), with a note"
+  },
+
+  "_tokensAbout": "In derivation order. cssName is what templates write: var(--store-bg). scope global = same value in every scheme; scheme = re-derived inside each section scheme. allowedOn lists the CSS jobs a token may do; the template linter (later) will fail a template that uses a token outside them. alpha = the token is printed with that opacity.",
+  "tokens": {
+    "bg": {
+      "cssName": "store-bg", "scope": "scheme",
+      "label": { "ar": "الخلفية", "en": "Background" },
+      "job": "Page and section background.",
+      "allowedOn": ["background"],
+      "rule": { "rule": "base" }
+    },
+    "text": {
+      "cssName": "store-text", "scope": "scheme",
+      "label": { "ar": "النص", "en": "Text" },
+      "job": "Headings, body text and icons. A near-black (or near-white) ink with a hint of the brand colour.",
+      "allowedOn": ["text", "icon"],
+      "rule": { "rule": "ink", "from": "input:brand", "tint": 0.25, "on": ["token:bg"], "min": 10 }
+    },
+    "surface": {
+      "cssName": "store-surface", "scope": "scheme",
+      "label": { "ar": "خلفية الكروت", "en": "Surface" },
+      "job": "Cards, form fields, panels, image placeholders: anything sitting on the background.",
+      "allowedOn": ["background"],
+      "rule": { "rule": "mix", "a": "token:bg", "b": "token:text", "amount": 0.05, "guard": { "fg": "token:text", "min": 4.5 } }
+    },
+    "text-muted": {
+      "cssName": "store-text-muted", "scope": "scheme",
+      "label": { "ar": "نص ثانوي", "en": "Muted text" },
+      "job": "Captions, product details, old (struck-through) prices, placeholders.",
+      "allowedOn": ["text", "icon"],
+      "rule": { "rule": "mix", "a": "token:text", "b": "token:bg", "amount": 0.35, "ensure": { "on": ["token:bg", "token:surface"], "min": 4.5 } }
+    },
+    "border": {
+      "cssName": "store-border", "scope": "scheme",
+      "label": { "ar": "الخطوط الفاصلة", "en": "Divider" },
+      "job": "Hairlines, dividers and card outlines. Decorative only: nothing may depend on seeing it.",
+      "allowedOn": ["border"],
+      "rule": { "rule": "mix", "a": "token:bg", "b": "token:text", "amount": 0.12 }
+    },
+    "border-strong": {
+      "cssName": "store-border-strong", "scope": "scheme",
+      "label": { "ar": "حدود الحقول", "en": "Field border" },
+      "job": "Outlines people need to see: inputs, checkboxes, quantity boxes, outline buttons.",
+      "allowedOn": ["border"],
+      "rule": { "rule": "mix", "a": "token:bg", "b": "token:text", "amount": 0.5, "ensure": { "on": ["token:bg", "token:surface"], "min": 3 } }
+    },
+    "brand": {
+      "cssName": "store-brand", "scope": "global",
+      "label": { "ar": "اللون الأساسي", "en": "Brand" },
+      "job": "Brand-filled shapes and bands. Not for text or icons (use brand-text); whole brand-coloured sections use the inverse scheme (a brand section); no brand fills inside brand sections.",
+      "allowedOn": ["background"],
+      "rule": { "rule": "input", "from": "input:brand" }
+    },
+    "on-brand": {
+      "cssName": "store-on-brand", "scope": "global",
+      "label": { "ar": "النص على اللون الأساسي", "en": "Text on brand" },
+      "job": "Text and icons on a brand-filled shape.",
+      "allowedOn": ["text", "icon"],
+      "rule": { "rule": "onColor", "of": "token:brand" }
+    },
+    "brand-text": {
+      "cssName": "store-brand-text", "scope": "scheme",
+      "label": { "ar": "نص بلون البراند", "en": "Brand text" },
+      "job": "The brand colour used as text or icon (store name, prices, eyebrow labels), adjusted until it is readable on this background.",
+      "allowedOn": ["text", "icon"],
+      "rule": { "rule": "ensure", "from": "input:brand", "on": ["token:bg", "token:surface"], "min": 4.5 }
+    },
+    "button": {
+      "cssName": "store-button", "scope": "scheme",
+      "label": { "ar": "الأزرار", "en": "Button" },
+      "job": "Primary buttons: add to cart, checkout, main calls to action. A fill, never text (its text-safe version is link).",
+      "allowedOn": ["background", "border"],
+      "rule": { "rule": "firstVisible", "candidates": ["input:button", "input:brand", "token:text"], "on": ["token:bg"], "metric": "deltaE", "min": 5 }
+    },
+    "on-button": {
+      "cssName": "store-on-button", "scope": "scheme",
+      "label": { "ar": "نص الأزرار", "en": "Button label" },
+      "job": "Label and icon on a primary button.",
+      "allowedOn": ["text", "icon"],
+      "rule": { "rule": "onColor", "of": "token:button" }
+    },
+    "button-hover": {
+      "cssName": "store-button-hover", "scope": "scheme",
+      "label": { "ar": "الأزرار عند المرور", "en": "Button hover" },
+      "job": "Primary button background on hover and press.",
+      "allowedOn": ["background", "border"],
+      "rule": { "rule": "hover", "of": "token:button", "label": "token:on-button" }
+    },
+    "accent": {
+      "cssName": "store-accent", "scope": "global",
+      "label": { "ar": "لون التمييز", "en": "Accent" },
+      "job": "Small attention fills: badges, the announcement bar, highlights. Whole accent sections use the highlight scheme; no accent fills inside highlight sections.",
+      "allowedOn": ["background"],
+      "rule": { "rule": "input", "from": "input:accent" }
+    },
+    "on-accent": {
+      "cssName": "store-on-accent", "scope": "global",
+      "label": { "ar": "النص على لون التمييز", "en": "Text on accent" },
+      "job": "Text and icons on an accent fill.",
+      "allowedOn": ["text", "icon"],
+      "rule": { "rule": "onColor", "of": "token:accent" }
+    },
+    "link": {
+      "cssName": "store-link", "scope": "scheme",
+      "label": { "ar": "اللينكات", "en": "Link" },
+      "job": "Text links inside body copy (always underlined there), and any text Breakdance colours with its brand colour (active tab, current page number). The button colour, adjusted until readable.",
+      "allowedOn": ["text", "icon"],
+      "rule": { "rule": "ensure", "from": "token:button", "on": ["token:bg", "token:surface"], "min": 4.5 }
+    },
+    "focus": {
+      "cssName": "store-focus", "scope": "scheme",
+      "label": { "ar": "إطار التحديد", "en": "Focus ring" },
+      "job": "Keyboard focus outline on links, buttons and fields.",
+      "allowedOn": ["outline", "border", "shadow"],
+      "rule": { "rule": "ensure", "from": "token:button", "on": ["token:bg", "token:surface"], "min": 3 }
+    },
+    "success-soft": {
+      "cssName": "store-success-soft", "scope": "scheme",
+      "label": { "ar": "خلفية رسالة النجاح", "en": "Success background" },
+      "job": "Background of success notices (added to cart, order placed).",
+      "allowedOn": ["background"],
+      "rule": { "rule": "mix", "a": "token:bg", "b": "fixed:success", "amount": 0.12, "guard": { "fg": "token:text", "min": 4.5 } }
+    },
+    "success": {
+      "cssName": "store-success", "scope": "scheme",
+      "label": { "ar": "النجاح", "en": "Success" },
+      "job": "Success text and icons, 'in stock'.",
+      "allowedOn": ["text", "icon", "border"],
+      "rule": { "rule": "ensure", "from": "fixed:success", "on": ["token:bg", "token:surface", "token:success-soft"], "min": 4.5 }
+    },
+    "warning-soft": {
+      "cssName": "store-warning-soft", "scope": "scheme",
+      "label": { "ar": "خلفية رسالة التنبيه", "en": "Warning background" },
+      "job": "Background of warning notices.",
+      "allowedOn": ["background"],
+      "rule": { "rule": "mix", "a": "token:bg", "b": "fixed:warning", "amount": 0.12, "guard": { "fg": "token:text", "min": 4.5 } }
+    },
+    "warning": {
+      "cssName": "store-warning", "scope": "scheme",
+      "label": { "ar": "التنبيه", "en": "Warning" },
+      "job": "Warning text and icons, 'only 2 left'.",
+      "allowedOn": ["text", "icon", "border"],
+      "rule": { "rule": "ensure", "from": "fixed:warning", "on": ["token:bg", "token:surface", "token:warning-soft"], "min": 4.5 }
+    },
+    "error-soft": {
+      "cssName": "store-error-soft", "scope": "scheme",
+      "label": { "ar": "خلفية رسالة الخطأ", "en": "Error background" },
+      "job": "Background of error notices.",
+      "allowedOn": ["background"],
+      "rule": { "rule": "mix", "a": "token:bg", "b": "fixed:error", "amount": 0.1, "guard": { "fg": "token:text", "min": 4.5 } }
+    },
+    "error": {
+      "cssName": "store-error", "scope": "scheme",
+      "label": { "ar": "الخطأ", "en": "Error" },
+      "job": "Form errors, failed payments, 'out of stock'.",
+      "allowedOn": ["text", "icon", "border"],
+      "rule": { "rule": "ensure", "from": "fixed:error", "on": ["token:bg", "token:surface", "token:error-soft"], "min": 4.5 }
+    },
+    "sale": {
+      "cssName": "store-sale", "scope": "scheme",
+      "label": { "ar": "سعر الخصم", "en": "Sale price" },
+      "job": "The discounted price. Sale badges use accent / on-accent, not this.",
+      "allowedOn": ["text"],
+      "rule": { "rule": "ensure", "from": "fixed:error", "on": ["token:bg", "token:surface"], "min": 4.5 }
+    },
+    "rating": {
+      "cssName": "store-rating", "scope": "scheme",
+      "label": { "ar": "نجوم التقييم", "en": "Rating stars" },
+      "job": "Review stars. Amber, darkened only as far as needed to be seen (Breakdance's default yellow is under 2:1 on white).",
+      "allowedOn": ["icon"],
+      "rule": { "rule": "ensure", "from": "fixed:rating", "on": ["token:bg", "token:surface"], "min": 3 }
+    },
+    "shadow": {
+      "cssName": "store-shadow", "scope": "global",
+      "label": { "ar": "الظل", "en": "Shadow" },
+      "job": "The colour of box and text shadows (cards, product tiles, popups). Already includes its opacity: use it as the shadow colour as-is.",
+      "allowedOn": ["shadow"],
+      "alpha": 0.16,
+      "rule": { "rule": "mix", "a": "fixed:dark", "b": "input:brand", "amount": 0.2 }
+    },
+    "scrim": {
+      "cssName": "store-scrim", "scope": "global",
+      "label": { "ar": "تغميق الصور", "en": "Photo scrim" },
+      "job": "The dark overlay on photos that carry text (media scheme). Already includes its 60% opacity: use it as a plain background colour on a full-cover layer, with no extra opacity and no gradient.",
+      "allowedOn": ["overlay"],
+      "alpha": 0.6,
+      "rule": { "rule": "input", "from": "fixed:scrim" }
+    }
+  },
+
+  "_schemesAbout": "merchantSelectable is false everywhere: the template chooses each section's look and merchants can't switch it (decided 2026-11-01). It stays so a later switch has a place to say which looks it offers. A scheme is how one section looks. The section gets the scheme's class and NOTHING else colour-related; everything inside reads the tokens, which the class redefines. Only scope:scheme tokens are re-derived; overrides replace a token's rule inside that scheme. outputTransparent tokens are derived and checked against the base but printed as transparent. extraChecks add contrast pairs against colours that are not tokens.",
+  "schemes": {
+    "default": {
+      "class": "store-scheme-default",
+      "label": { "ar": "عادي", "en": "Default" },
+      "merchantSelectable": false,
+      "base": "input:bg"
+    },
+    "alt": {
+      "class": "store-scheme-alt",
+      "label": { "ar": "خلفية تانية", "en": "Alternate" },
+      "merchantSelectable": false,
+      "base": "default:surface",
+      "overrides": {
+        "surface": { "rule": "input", "from": "default:bg" }
+      }
+    },
+    "inverse": {
+      "class": "store-scheme-inverse",
+      "label": { "ar": "بلون البراند", "en": "Brand" },
+      "merchantSelectable": false,
+      "base": "input:brand",
+      "overrides": {
+        "button": { "rule": "firstVisible", "candidates": ["input:button", "input:accent", "token:text"], "on": ["token:bg"], "metric": "deltaE", "min": 5 }
+      }
+    },
+    "highlight": {
+      "class": "store-scheme-highlight",
+      "label": { "ar": "بلون التمييز", "en": "Highlight" },
+      "merchantSelectable": false,
+      "base": "input:accent",
+      "overrides": {
+        "button": { "rule": "firstVisible", "candidates": ["input:button", "input:brand", "token:text"], "on": ["token:bg"], "metric": "deltaE", "min": 5 }
+      }
+    },
+    "media": {
+      "class": "store-scheme-media",
+      "label": { "ar": "على صورة", "en": "On a photo" },
+      "merchantSelectable": false,
+      "_about": "For text placed on a photo, which must carry the scrim layer. Checked against both extremes under the scrim: a white photo (packshots often are; the worst case for light text) and a black one (the worst case for dark buttons and focus rings). No cards, fields or notices on photos, so surface is the photo too and prints transparent. Checked at the AA minimum only: reaching 7:1 over a white photo needs a 70% scrim, which hides the photo.",
+      "base": { "rule": "mix", "a": "fixed:light", "b": "fixed:scrim", "amount": 0.6 },
+      "outputTransparent": ["bg", "surface"],
+      "warnings": false,
+      "overrides": {
+        "surface": { "rule": "input", "from": "token:bg" },
+        "button": { "rule": "firstVisible", "candidates": ["input:button", "input:accent", "fixed:light"], "on": ["token:bg", { "rule": "mix", "a": "#000000", "b": "fixed:scrim", "amount": 0.6 }], "min": 2 },
+        "focus": { "rule": "ensure", "from": "token:button", "on": ["token:bg", { "rule": "mix", "a": "#000000", "b": "fixed:scrim", "amount": 0.6 }], "min": 3 }
+      },
+      "extraChecks": [
+        { "fg": "button", "bg": { "rule": "mix", "a": "#000000", "b": "fixed:scrim", "amount": 0.6 }, "min": 2, "label": "button over a dark photo" },
+        { "fg": "focus", "bg": { "rule": "mix", "a": "#000000", "b": "fixed:scrim", "amount": 0.6 }, "min": 3, "label": "focus ring over a dark photo" },
+        { "fg": "text", "bg": { "rule": "mix", "a": "#000000", "b": "fixed:scrim", "amount": 0.6 }, "min": 4.5, "label": "text over a dark photo" }
+      ]
+    }
+  },
+
+  "_checksAbout": "Contrast pairs (WCAG 2.x ratio; metric deltaE = OKLab colour difference x 100 instead), run in every scheme. bg may also be a colour or rule instead of a token. Below min = fail. Below warn, or above warnAbove = warning (schemes with warnings:false skip warnings). scope default = only in the default scheme (the pair is identical everywhere). skipSchemes = schemes where the pair is excluded by a rule. tone = only for templates of that tone.",
+  "checks": [
+    { "fg": "text",          "bg": "bg",           "min": 4.5, "warn": 7 },
+    { "fg": "text",          "bg": "surface",      "min": 4.5, "warn": 7 },
+    { "fg": "text-muted",    "bg": "bg",           "min": 4.5 },
+    { "fg": "text-muted",    "bg": "surface",      "min": 4.5 },
+    { "fg": "brand-text",    "bg": "bg",           "min": 4.5 },
+    { "fg": "brand-text",    "bg": "surface",      "min": 4.5 },
+    { "fg": "link",          "bg": "bg",           "min": 4.5 },
+    { "fg": "link",          "bg": "surface",      "min": 4.5 },
+    { "fg": "on-button",     "bg": "button",       "min": 4.5 },
+    { "fg": "on-button",     "bg": "button-hover", "min": 4.5 },
+    { "fg": "button-hover",  "bg": "button",       "min": 1.1, "_about": "the hover state must be visible" },
+    { "fg": "button",        "bg": "bg",           "metric": "deltaE", "min": 5, "_about": "the button must not vanish into the section; judged by colour difference, because contrast ignores hue. WCAG does not require a labelled button's fill to contrast with the page: the label identifies it" },
+    { "fg": "border-strong", "bg": "bg",           "min": 3 },
+    { "fg": "border-strong", "bg": "surface",      "min": 3 },
+    { "fg": "focus",         "bg": "bg",           "min": 3 },
+    { "fg": "focus",         "bg": "surface",      "min": 3 },
+    { "fg": "success",       "bg": "success-soft", "min": 4.5 },
+    { "fg": "warning",       "bg": "warning-soft", "min": 4.5 },
+    { "fg": "error",         "bg": "error-soft",   "min": 4.5 },
+    { "fg": "error",         "bg": "bg",           "min": 4.5 },
+    { "fg": "sale",          "bg": "bg",           "min": 4.5 },
+    { "fg": "sale",          "bg": "surface",      "min": 4.5 },
+    { "fg": "rating",        "bg": "bg",           "min": 3 },
+    { "fg": "rating",        "bg": "surface",      "min": 3 },
+    { "fg": "on-brand",      "bg": "brand",        "min": 4.5, "scope": "default" },
+    { "fg": "on-accent",     "bg": "accent",       "min": 4.5, "scope": "default" },
+    { "fg": "brand",         "bg": "bg",           "metric": "deltaE", "min": 0, "warn": 5, "skipSchemes": ["inverse", "media"], "_about": "a brand band or shape should not melt into the section (design QA only; colour difference, because contrast ignores hue)" },
+    { "fg": "accent",        "bg": "bg",           "metric": "deltaE", "min": 0, "warn": 5, "skipSchemes": ["highlight", "media"], "_about": "a badge or announcement bar should not melt into the section (design QA only; colour difference, because contrast ignores hue)" },
+    { "fg": "bg",            "bg": "#FFFFFF",      "metric": "deltaE", "min": 0, "warnAbove": 6, "scope": "default", "tone": "light", "_about": "white product photos show as boxes on a page background this far from white (design QA only)" }
+  ],
+
+  "_extrasAbout": "A template may add up to maxExtras colours of its own. Each needs a job, a `use`, a scope (scheme or global) and a rule built from core tokens, inputs and fixed colours, so a merchant's custom colours recolour it too. Literal colours only for use=decorative. use=text is checked like text-muted; use=fill needs `on` (a core token) for its label; use=border is checked at 3:1; use=decorative is never checked and must not carry meaning.",
+  "extras": {
+    "maxExtras": 4,
+    "cssPrefix": "store-x-",
+    "uses": ["decorative", "text", "fill", "border"],
+    "scopes": ["scheme", "global"]
+  },
+
+  "_launchTonesAbout": "Template tones accepted by the checker (fixtures exempt). Dark templates are on hold since 2026-11-01. Three things break on a dark page today: the merchant's one (usually dark) logo vanishes, white product photos become white boxes, and about ten built-in parts stay white until the storefront stylesheet ships (built locally 2026-11-02, not shipped). The dark rules stay; add 'dark' here once those are solved.",
+  "launchTones": ["light"],
+
+  "_templateIdAbout": "The colour file's `template` id: a lowercase slug, unique across templates. It keys the stored colour file, the scheme CSS and the merchant's saved choice. It is never derived from the template's address (a *.myglowply.com template site has no path).",
+  "templateIdPattern": "^[a-z0-9][a-z0-9-]{1,63}$",
+
+  "_storefrontPiecesAbout": "How Glowply's own storefront pieces use the tokens (decided 2026-11-01; COLORS.md 'Glowply's own storefront pieces'). Token names, so they follow the palette and are re-derived per section where the piece sits inside one. The WhatsApp button and social icons live in glowply-elements; the badge in glowply-dashboard.",
+  "storefrontPieces": {
+    "whatsapp": {
+      "_about": "A fourth colour preset beside WhatsApp green (still the default), Glowply green and dark. Saved as a mode, not a hex, so it follows palette changes. The icon uses the label token in every preset that uses store colours; the bubble always follows the page's card and text colours. Stores that saved a hex keep it.",
+      "storePresetLabel": { "ar": "لون الأزرار", "en": "Your button colour" },
+      "button": "button",
+      "icon": "on-button",
+      "bubble": "surface",
+      "bubbleText": "text"
+    },
+    "socialIcons": {
+      "_about": "A third mode beside platform colours and one colour. Filled shapes use button / on-button, plain icons use text; all re-derived per section, so they stay visible in a brand-coloured footer, where platform colours like X's #000000 and TikTok's #111111 vanish. New-format stores start on this mode: the import sets it the first time a colour file is stored on the site, never again, so a merchant's later switch to platform colours sticks.",
+      "storeModeLabel": { "ar": "ألوان المتجر", "en": "Store colours" },
+      "filled": "button",
+      "filledGlyph": "on-button",
+      "plain": "text"
+    },
+    "badge": {
+      "_about": "The 'Made with Glowply' badge prints after the footer, outside it. A small script copies the scheme class of the section right above it, so its background and text continue the footer. The heart keeps its fixed Glowply pink.",
+      "copiesSchemeFrom": "the last top-level section before the badge"
+    }
+  },
+
+  "_setupToolAbout": "The Glowply setup tool on a template's authoring site (decided 2026-11-01; built locally 2026-11-02 as glowply-builder-patch module template-seed, not shipped; COLORS.md 'Building a template with the MCP' and 'Where the code lives'). A glowply/* MCP ability (MCP tool glowply-seed-template-colors; needs manage_options; registered only while GLOWPLY_ALLOW_AGENTS is true and Breakdance's MCP module is loaded), which survives the agent safety switch (that removes only breakdance/* abilities). It runs in PHP and can't run the engine, so it takes {seed, dry_run?, replace_template?}, the seed made by `check-colors.mjs <file> --seed seed.json`: the colour file, its first palette's Variable values and scheme CSS, the scheme class names (selectors) and the global-settings links (globalSettings: breakdance.globalSettings as {var-<cssName>}, plus globalSettingsLiterals). Seeds without selectors or globalSettings are refused: make them again. Under the shared Glowply Variables lock (glowply_bp_with_variables_lock; 15 s wait, then WP_Error glowply_variables_busy) it checks everything before writing, and any refusal writes nothing; a seed for another template id than the one the site holds is refused unless replace_template. It upserts the fixed-id Variables by id (keeping every other id), creates the five scheme selectors, deep-merges the global-settings leaf paths, stores the file in delivery.options.file ({file, version, source: '', status: 'authored', fetched_at: null, imported_at: null}; version = sha1 of wp_json_encode(file, JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE)) and the CSS in delivery.options.schemeCss, and records what it wrote in the authoring-site option glowply_template_seed (autoload off; read by glowply/template-seed-status, never by the import). Re-running the same seed is a no-op (no new revision). The module also exports glowply_bp_upsert_variables() and glowply_bp_refresh_design_store() for Store Setup's save. Stores never use the seed's values: the import derives them again with the same engine.",
+  "setupTool": {
+    "ability": "glowply/seed-template-colors",
+    "seedFormat": "glowply-template-seed/0.1"
+  },
+
+  "_deliveryAbout": "How a template's colour file reaches a store (decided 2026-11-01; COLORS.md 'Delivery'). The template's own site serves it; the store fetches it server to server during the import's read-only check, re-fetches it before saving, and binds it to the template record at the end. Names here are shared by the template-site handler, the store actions, import.js and Store Setup.",
+  "delivery": {
+    "providerAction": "glowply_template_colors_for_design_library",
+    "_providerActionAbout": "admin-ajax on the template site, unauthenticated (also wp_ajax_nopriv_), gated by Breakdance's checkDesignLibraryAccess() including its optional password. Answers {file, version} or {legacy: true}. version is the one stored beside the file (sha1 of wp_json_encode(file, JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE), computed by the setup tool); the handler must answer with that stored version, never a recomputed one. It sends Cache-Control: no-store. An unknown action (WordPress answers 0 with HTTP 400, as on library subsites) also means legacy.",
+    "storeActions": {
+      "check": "glowply_onboarding_template_colors",
+      "store": "glowply_onboarding_store_template_colors"
+    },
+    "_storeActionsAbout": "admin-ajax on the store, manage_options plus the breakdance_ajax nonce, like the other onboarding actions. check: read-only; fetches the file and answers {format: 'new', file, version} or {format: 'legacy'}; any other outcome is an error. store: re-fetches, compares version, checks that every colour Variable the file names (the 26 tokens and its extras, by id, never by the store- prefix) and the five scheme selectors exist, then writes the options (format new) or deletes them (format legacy). It also checks chapter 3's 18 type Variables by id; those only decide whether type is new-format and never stop the import. Both are safe to repeat.",
+    "options": {
+      "file": "glowply_template_colors",
+      "schemeCss": "glowply_store_scheme_css",
+      "merchantChoice": "glowply_store_setup_colors"
+    },
+    "_optionsAbout": "glowply_template_colors = {file, version, source, status, fetched_at, imported_at}; source is the template site's URL ('' where the file was authored). glowply_store_scheme_css = {template, palette, css}, printed only while template equals the colour file's id and its status is authored or imported. glowply_store_setup_colors = {template, palette, inputs, background}, ignored when template does not match; background is the swatch choice (resolved to inputs.bg through engine.resolveBackground on every load, so a brand tint follows the brand). All are normal options (they survive the clone and the fresh-clone reset; never transients).",
+    "statuses": ["authored", "importing", "imported"],
+    "allowedHosts": ["glowplylibrary.com", "*.myglowply.com"],
+    "_allowedHostsAbout": "The store fetches only https URLs that are in its own server-side copy of the template feed (getDesignProviders()) and on these hosts (filterable). wp_safe_remote_post, 25-second timeout, query string kept for the design-library password. No signing.",
+    "timeoutSeconds": 25
+  },
+
+  "_breakdanceAbout": "How the tokens are wired into Breakdance 3.0.1. From a code reading of stock 3.0.1 plus a headless-Chrome test of the scheme CSS against Breakdance's real CSS (2026-11-01); COLORS.md has the evidence. Paths in _unconfirmed have not been written through the builder yet.",
+  "breakdance": {
+    "variables": {
+      "_about": "Each core token and extra is one Breakdance Variable. id = cssVariableName = label = the token's cssName. Readable ids work (no UUID check in PHP or the builder; ids must not contain { } or \"). Created by the Glowply setup tool through \\Breakdance\\Variables\\saveVariables(), never through the builder or the MCP, which mint UUIDs. Leave optional fields out instead of writing null. Values come from engine.variables(), which applies alpha.",
+      "collection": "Glowply",
+      "example": { "id": "store-bg", "cssVariableName": "store-bg", "label": "store-bg", "collection": "Glowply", "type": "color", "value": "#FBF8F2" },
+      "_renameGuard": "A label edit in the builder (Variables panel, or the Edit button on any variable in a colour picker) regenerates cssVariableName and breaks every scheme. So a breakdance_variables filter forces cssVariableName = label = id for ids in the Glowply collection, and the builder hides .variables-chooser-variable__edit for them. Value edits there are overwritten by the next Store Setup save."
+    },
+
+    "selectors": {
+      "_about": "The five scheme classes are Breakdance class selectors, seeded with fixed ids (id = class name, type class, no properties) by the same tool. html-to-page then reuses them by name, so sections keep their scheme on any store. Readable selector ids still need a builder test.",
+      "example": { "id": "store-scheme-inverse", "name": "store-scheme-inverse", "type": "class" }
+    },
+
+    "_globalSettingsAbout": "Written once into each template's global settings as {var-<id>} tokens, by the setup tool, never by hand and never again by Store Setup. Keys are paths under global_settings_json_string.settings. A hover value is the sibling key <slug>_hover. Values are token names; globalSettingsLiterals holds the non-colour values.",
+    "globalSettings": {
+      "colors.brand": "button",
+      "colors.brand_hover": "button-hover",
+      "colors.text": "text",
+      "colors.headings": "text",
+      "colors.links": "link",
+      "colors.links_hover": "link",
+      "colors.background": "bg",
+      "buttons.primary.background": "button",
+      "buttons.primary.background_hover": "button-hover",
+      "buttons.primary.typography.color": "on-button",
+      "buttons.primary.typography.color_hover": "on-button",
+      "buttons.secondary.color": "border-strong",
+      "buttons.secondary.color_hover": "button",
+      "buttons.secondary.background_hover": "button",
+      "buttons.secondary.typography.color": "text",
+      "buttons.secondary.typography.color_hover": "on-button",
+      "forms.fields.background": "surface",
+      "forms.fields.focused.background": "surface",
+      "forms.fields.focused.border": "focus",
+      "forms.fields.placeholder": "text-muted",
+      "forms.fields.required.color": "error",
+      "forms.fields.advanced.radio_checkbox.color": "button",
+      "forms.typography.labels.color": "text",
+      "forms.typography.values.color": "text",
+      "woocommerce.colors.brand": "button",
+      "woocommerce.colors.brand_hover": "button-hover",
+      "woocommerce.colors.text": "text",
+      "woocommerce.colors.headings": "text",
+      "woocommerce.colors.borders": "border",
+      "woocommerce.colors.text_on_brand": "on-button",
+      "woocommerce.other.notices.success.background": "success-soft",
+      "woocommerce.other.notices.success.text": "success",
+      "woocommerce.other.notices.success.icon": "success",
+      "woocommerce.other.notices.success.link": "success",
+      "woocommerce.other.notices.error.background": "error-soft",
+      "woocommerce.other.notices.error.text": "error",
+      "woocommerce.other.notices.error.icon": "error",
+      "woocommerce.other.notices.error.link": "error",
+      "woocommerce.other.notices.info.background": "surface",
+      "woocommerce.other.notices.info.text": "text",
+      "woocommerce.other.notices.info.icon": "text",
+      "woocommerce.other.notices.info.link": "link",
+      "woocommerce.other.sale_badge.background": "accent",
+      "woocommerce.other.sale_badge.text": "on-accent",
+      "woocommerce.other.ratings.star_color": "rating",
+      "woocommerce.other.product_images.border_color": "border",
+      "woocommerce.other.wrappers.background": "surface",
+      "woocommerce.other.wrappers.border": "border",
+      "woocommerce.other.tables.header": "surface",
+      "woocommerce.other.tables.background": "bg",
+      "woocommerce.other.tables.border": "border",
+      "woocommerce.other.payment_box.background": "surface",
+      "woocommerce.other.payment_box.border_color": "border",
+      "woocommerce.other.widgets.chip_background_hover": "surface",
+      "woocommerce.other.widgets.chip_text": "text",
+      "woocommerce.other.widgets.chip_text_hover": "link",
+      "woocommerce.other.misc.remove_item_from_cart": "text-muted",
+      "woocommerce.other.misc.select2_active_item": "surface",
+      "woocommerce.buttons_links.text_links.color": "link",
+      "woocommerce.buttons_links.text_links.color_hover": "link",
+      "woocommerce.buttons_links.disabled.background": "surface",
+      "woocommerce.buttons_links.disabled.text": "text-muted"
+    },
+    "globalSettingsLiterals": {
+      "buttons.secondary.outline": true
+    },
+    "_globalSettingsNotes": [
+      "Always set a button's text colour with its background: the button macro forces white text otherwise.",
+      "buttons.secondary must be set: without it WooCommerce re-points every outline button (the product-loop Add to cart, apply coupon, update cart) at the brand colour on each .breakdance-woocommerce element and checkout wrapper, which beats the scheme remap. The macro writes these values on the button selectors themselves, which wins.",
+      "buttons.secondary.typography.color_hover is required: without it the hover label falls back to white."
+    ],
+    "_unconfirmed": [
+      "woocommerce.other.*, woocommerce.buttons_links.*: every key exists in the control tree (dumped from Breakdance's PHP), but none has been written through the builder yet",
+      "woocommerce.buttons_links.destructive_buttons: target error-soft background with error text",
+      "woocommerce.forms.fields.advanced.quantity_input: target bg background, text-muted icons, surface on hover",
+      "after the paths are confirmed: render a checkout page and compare a few variables inside #payment (a .bde-global-css-vars wrapper, where Breakdance re-applies its defaults for any setting that wasn't written) with the page root"
+    ],
+    "_leaveUnset": "settings.typography.* colours (body, headings, links): they are printed after the Colors section and override it. settings.forms.fields.borders: the scheme classes rebuild the field-border shorthands assuming Breakdance's default 1px solid on all four sides. Breakdance's own per-section colour feature and the Section element's Text Colors: never used; schemes replace them.",
+
+    "_schemeRemapAbout": "Breakdance declares most of its colour variables once at :root, and a var() inside a custom property resolves where it is declared. So a section that only redefined --store-* would leave headings, body text, links, outline buttons, labels, notices and WooCommerce parts on page colours. Every scheme class therefore re-declares these variables, pointing at the store tokens; the same list is printed once under rootRemapSelector for the variables no global setting reaches. This is the list of colour variables a section can show, checked against global-css-vars.css.twig, breakdance-woocommerce.css and the element CSS. Deliberately left out: --bde-button-custom-* (preset buttons, opt-in), the variation-swatch variables (only with a swatch plugin), --bde-woo-forms__inputs-select2-* and --bde-woo-widgets__handle-shadow-hover (minor greys), --checkbox-/--radiobutton-svg-icon-color (declared but unused; ticks are white inside an SVG). bde-text-color is the Column element's variable that Text and Rich Text read.",
+    "rootRemapSelector": "html:root",
+    "schemeRemap": {
+      "bde-background-color": "bg",
+      "bde-body-text-color": "text",
+      "bde-text-color": "text",
+      "bde-headings-color": "text",
+      "bde-links-color": "link",
+      "bde-links-color-hover": "link",
+      "bde-brand-primary-color": "button",
+      "bde-brand-primary-color-hover": "button-hover",
+      "bde-button-primary-background-color": "button",
+      "bde-button-primary-background-color-hover": "button-hover",
+      "bde-button-primary-border-color": "button",
+      "bde-button-primary-border-color-hover": "button-hover",
+      "bde-button-primary-text-color": "on-button",
+      "bde-button-primary-text-color-hover": "on-button",
+      "bde-button-secondary-border-color": "border-strong",
+      "bde-button-secondary-border-color-hover": "button",
+      "bde-button-secondary-text-color": "text",
+      "bde-button-secondary-background-color-hover": "button",
+      "bde-button-secondary-text-color-hover": "on-button",
+      "bde-button-text-text-color": "link",
+      "bde-button-text-text-color-hover": "link",
+      "bde-form-input-background-color": "surface",
+      "bde-form-input-focused-background-color": "surface",
+      "bde-form-input-placeholder-color": "text-muted",
+      "bde-form-input-border-color": "border-strong",
+      "bde-form-input-focused-border-color": "focus",
+      "bde-form-label-color": "text",
+      "bde-form-label-required-color": "error",
+      "bde-form-text-color": "text",
+      "bde-form-checkbox-selected-color": "button",
+      "bde-skip-link-background-color": "surface",
+      "bde-skip-link-background-color-hover": "surface",
+      "bde-woo-base-text-color": "text",
+      "bde-woo-base-headings-color": "text",
+      "bde-woo-base-primary-color": "button",
+      "bde-woo-base-primary-color-hover": "button-hover",
+      "bde-woo-base-border-color": "border",
+      "bde-woo-base-text-on-primary-color": "on-button",
+      "bde-woo-buttons-and-links__text-link-color": "link",
+      "bde-woo-buttons-and-links__text-link-color-hover": "link",
+      "bde-woo-buttons-and-links__nav-link-color": "text",
+      "bde-woo-buttons-and-links__nav-link-color-hover": "link",
+      "bde-woo-buttons-and-links__nav-link-color-active": "text",
+      "bde-woo-buttons-and-links__nav-link-background-active": "surface",
+      "bde-woo-buttons-and-links__disabled-button-color": "surface",
+      "bde-woo-buttons-and-links__disabled-button-text-color": "text-muted",
+      "bde-woo-forms__labels-color": "text",
+      "bde-woo-forms__labels-required-color": "error",
+      "bde-woo-forms__inputs-background-color": "surface",
+      "bde-woo-forms__inputs-background-color-focused": "surface",
+      "bde-woo-forms__inputs-text-color": "text",
+      "bde-woo-forms__inputs-placeholder-color": "text-muted",
+      "bde-woo-forms__inputs-border-color": "border-strong",
+      "bde-woo-forms__inputs-border-color-focused": "focus",
+      "bde-woo-notices__success-background": "success-soft",
+      "bde-woo-notices__success-text": "success",
+      "bde-woo-notices__success-link-text": "success",
+      "bde-woo-notices__success-link-text-hover": "success",
+      "bde-woo-notices__error-background": "error-soft",
+      "bde-woo-notices__error-text": "error",
+      "bde-woo-notices__error-link-text": "error",
+      "bde-woo-notices__error-link-text-hover": "error",
+      "bde-woo-notices__info-background": "surface",
+      "bde-woo-notices__info-text": "text",
+      "bde-woo-notices__info-link-text": "link",
+      "bde-woo-notices__info-link-text-hover": "link",
+      "success-svg-icon-color": "success",
+      "error-svg-icon-color": "error",
+      "info-svg-icon-color": "text",
+      "chevron-svg-icon-color": "text",
+      "show-password-svg-icon-color": "text",
+      "hide-password-svg-icon-color": "text",
+      "bde-woo-sale-badge__background-color": "accent",
+      "bde-woo-sale-badge__text-color": "on-accent",
+      "bde-woo-ratings__star-color": "rating",
+      "bde-woo-product-images__border-color": "border",
+      "bde-woo-wrappers__background-color": "surface",
+      "bde-woo-wrappers__border-color": "border",
+      "bde-woo-tables__header-color": "surface",
+      "bde-woo-tables__background-color": "bg",
+      "bde-woo-tables__border-color": "border",
+      "bde-woo-widgets__chip-background-color-hover": "surface",
+      "bde-woo-widgets__chip-text-color": "text",
+      "bde-woo-widgets__chip-text-color-hover": "link",
+      "bde-woo-widgets__handle-border-color": "border-strong",
+      "bde-woo-widgets__handle-border-color-hover": "focus",
+      "bde-woo-widgets__handle-background-color": "bg",
+      "bde-woo-widgets__handle-background-color-hover": "surface",
+      "bde-woo-widgets__remove-item-from-cart-color": "text-muted",
+      "bde-woo-select2__active-item-background-color": "surface",
+      "bde-woo-payment-box-background-color": "surface",
+      "bde-woo-payment-box-border-color": "border",
+      "bde-woo-quicklook-modal-background-color": "bg",
+      "bde-woo-quicklook-close-button-color": "text",
+      "bde-woo-quicklook-arrow-background-color": "button",
+      "bde-woo-quicklook-arrow-color": "on-button"
+    },
+
+    "_schemeCompositesAbout": "Variables whose value combines a colour with other parts, declared by Breakdance at ':root, .bde-global-css-vars' and so resolved once at the root. Each scheme class re-declares them whole, in Breakdance's own form, so they re-resolve against the scheme's colours. {token} is replaced with var(--<token cssName>). Printed in scheme classes only, never at html:root (where they already resolve correctly, and where html:root would beat a template's own forms.fields.borders).",
+    "schemeComposites": {
+      "bde-form-input-border-top": "var(--bde-form-input-border-width) solid var(--bde-form-input-border-color)",
+      "bde-form-input-border-right": "var(--bde-form-input-border-width) solid var(--bde-form-input-border-color)",
+      "bde-form-input-border-bottom": "var(--bde-form-input-border-width) solid var(--bde-form-input-border-color)",
+      "bde-form-input-border-left": "var(--bde-form-input-border-width) solid var(--bde-form-input-border-color)",
+      "bde-form-input-focused-shadow": "{focus} 0 0 2px",
+      "bde-woo-forms__inputs-shadow-focused": "var(--bde-form-input-focused-shadow)"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_about": "Test fixture, not a template. Today's 8 Store Setup palettes (glowply-dashboard/store-setup/brand-palettes.php:65-72) run through the new rules, with white as the background and their surface/text values pinned. Shows how the derivation treats palettes nobody designed for it.",
+  "format": "glowply-template-colors/0.1",
+  "template": "current-palettes",
+  "tone": "light",
+  "fixture": true,
+  "palettes": [
+    { "id": "mono",   "name": { "ar": "أحادي أنيق",  "en": "Elegant mono" },        "inputs": { "brand": "#111111", "button": "#111111", "accent": "#E9E9E9", "bg": "#FFFFFF" }, "pins": { "surface": "#F5F5F5", "text": "#1A1A1A" } },
+    { "id": "olive",  "name": { "ar": "زيتوني هادئ", "en": "Calm olive" },          "inputs": { "brand": "#2F3E2E", "button": "#4F6F52", "accent": "#D9E4C1", "bg": "#FFFFFF" }, "pins": { "surface": "#F3F4EE", "text": "#22291F" } },
+    { "id": "navy",   "name": { "ar": "بحري",        "en": "Navy" },                "inputs": { "brand": "#0F2A44", "button": "#1D5C96", "accent": "#FFD166", "bg": "#FFFFFF" }, "pins": { "surface": "#EEF3F8", "text": "#14213D" } },
+    { "id": "earth",  "name": { "ar": "ترابي دافئ",  "en": "Warm earth" },          "inputs": { "brand": "#3B2A21", "button": "#B4552D", "accent": "#F2C078", "bg": "#FFFFFF" }, "pins": { "surface": "#F7F1EA", "text": "#2B211C" } },
+    { "id": "rose",   "name": { "ar": "وردي ناعم",   "en": "Soft rose" },           "inputs": { "brand": "#3D2233", "button": "#BA5176", "accent": "#FBD7E3", "bg": "#FFFFFF" }, "pins": { "surface": "#FBF4F6", "text": "#2E1F28" } },
+    { "id": "gold",   "name": { "ar": "ذهبي فاخر",   "en": "Luxe gold" },           "inputs": { "brand": "#1C1A17", "button": "#8D7037", "accent": "#E9D8A6", "bg": "#FFFFFF" }, "pins": { "surface": "#F6F3EC", "text": "#1F1C18" } },
+    { "id": "coral",  "name": { "ar": "مرجاني",      "en": "Coral" },               "inputs": { "brand": "#263238", "button": "#F26B5B", "accent": "#FFE3DC", "bg": "#FFFFFF" }, "pins": { "surface": "#F8F6F4", "text": "#22282C" } },
+    { "id": "forest", "name": { "ar": "أخضر غامق",   "en": "Deep green" },          "inputs": { "brand": "#16181D", "button": "#245C4F", "accent": "#E8FF8B", "bg": "#FFFFFF" }, "pins": { "surface": "#F4F3EF", "text": "#23262B" } }
+  ]
+}

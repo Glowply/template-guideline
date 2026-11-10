@@ -1,0 +1,102 @@
+{
+  "_how": "Send only the \"settings\" object with breakdance/set-global-settings. Replace the hex values in colors.background and colors.palette.colors with the template's own; keep every name, label and var() link exactly as written. Labels are what Store Setup reads to know each colour's job (glowply_store_setup_brand_guess_role), and the var() links are what make it count each colour as used. The first five palette entries are the template's live colours. The -2 and -3 sets are the template's own extra palettes (2 to 4 of them; each needs all five, and its entries share one label, \"English / عربي\"); never link anything to them. The palette list is replaced as a whole, so always send the live colours and the extra sets together.",
+  "settings": {
+    "colors": {
+      "background": "#FFFFFF",
+      "brand": "var(--bde-palette-button)",
+      "links": "var(--bde-palette-button)",
+      "text": "var(--bde-palette-text)",
+      "headings": "var(--bde-palette-text)",
+      "palette": {
+        "colors": [
+          { "label": "Text", "cssVariableName": "bde-palette-text", "value": "#1A1A1A" },
+          { "label": "Button", "cssVariableName": "bde-palette-button", "value": "#111111" },
+          { "label": "Footer", "cssVariableName": "bde-palette-footer", "value": "#111111" },
+          { "label": "Accent", "cssVariableName": "bde-palette-accent", "value": "#E9E9E9" },
+          { "label": "Surface", "cssVariableName": "bde-palette-surface", "value": "#F5F5F5" },
+          { "label": "Sand / رملي", "cssVariableName": "bde-palette-text-2", "value": "#2A241D" },
+          { "label": "Sand / رملي", "cssVariableName": "bde-palette-button-2", "value": "#9C6B3C" },
+          { "label": "Sand / رملي", "cssVariableName": "bde-palette-footer-2", "value": "#3B2F25" },
+          { "label": "Sand / رملي", "cssVariableName": "bde-palette-accent-2", "value": "#EED9B7" },
+          { "label": "Sand / رملي", "cssVariableName": "bde-palette-surface-2", "value": "#F7F0E4" },
+          { "label": "Olive / زيتوني", "cssVariableName": "bde-palette-text-3", "value": "#22291F" },
+          { "label": "Olive / زيتوني", "cssVariableName": "bde-palette-button-3", "value": "#4F6F52" },
+          { "label": "Olive / زيتوني", "cssVariableName": "bde-palette-footer-3", "value": "#2F3E2E" },
+          { "label": "Olive / زيتوني", "cssVariableName": "bde-palette-accent-3", "value": "#D9E4C1" },
+          { "label": "Olive / زيتوني", "cssVariableName": "bde-palette-surface-3", "value": "#F3F4EE" }
+        ]
+      }
+    },
+    "typography": {
+      "heading_font": "gfont-alexandria",
+      "body_font": "gfont-ibmplexsansarabic"
+    },
+    "buttons": {
+      "primary": {
+        "background": "var(--bde-palette-button)",
+        "background_hover": "var(--bde-palette-footer)",
+        "typography": {
+          "color": { "breakpoint_base": "#FFFFFF" },
+          "color_hover": { "breakpoint_base": "#FFFFFF" }
+        }
+      },
+      "secondary": {
+        "outline": true,
+        "color": "var(--bde-palette-text)",
+        "background_hover": "var(--bde-palette-text)"
+      }
+    },
+    "woocommerce": {
+      "colors": {
+        "brand": "var(--bde-palette-button)",
+        "brand_hover": "var(--bde-palette-footer)",
+        "text": "var(--bde-palette-text)",
+        "headings": "var(--bde-palette-text)",
+        "borders": "#00000014",
+        "text_on_brand": "#FFFFFF"
+      },
+      "buttons_links": {
+        "primary_buttons": {
+          "background": "var(--bde-palette-button)",
+          "background_hover": "var(--bde-palette-footer)",
+          "typography": {
+            "color": { "breakpoint_base": "#FFFFFF" },
+            "color_hover": { "breakpoint_base": "#FFFFFF" }
+          }
+        },
+        "secondary_buttons": {
+          "outline": true,
+          "color": "var(--bde-palette-text)",
+          "background_hover": "var(--bde-palette-text)"
+        },
+        "text_links": {
+          "color": "var(--bde-palette-text)",
+          "color_hover": "var(--bde-palette-button)"
+        }
+      },
+      "forms": {
+        "fields": {
+          "background": "#FFFFFF",
+          "focused": { "background": "#FFFFFF", "border": "var(--bde-palette-text)" },
+          "placeholder": "#0000008C"
+        }
+      },
+      "other": {
+        "sale_badge": { "background": "var(--bde-palette-accent)", "text": "var(--bde-palette-text)" },
+        "ratings": { "star_color": "#B7791F" },
+        "notices": {
+          "info": {
+            "background": "var(--bde-palette-surface)",
+            "text": "var(--bde-palette-text)",
+            "icon": "var(--bde-palette-text)",
+            "link": "var(--bde-palette-text)",
+            "link_hover": "var(--bde-palette-button)"
+          }
+        },
+        "payment_box": { "background": "var(--bde-palette-surface)", "border_color": "#00000014" },
+        "tables": { "background": "#FFFFFF", "border": "#00000014", "header": "var(--bde-palette-surface)" },
+        "wrappers": { "background": "#FFFFFF", "border": "#00000014" }
+      }
+    }
+  }
+}
