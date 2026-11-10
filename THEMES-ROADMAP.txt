@@ -28,9 +28,9 @@ What we don't take:
 ============================================================
 2. HOW MANY TEMPLATES PER CATEGORY
 ============================================================
-PHASE 1: every EasyOrders category gets one pack, and fashion two. 22 packs.
+PHASE 1: every EasyOrders category gets one demo, and fashion two. 22 demos.
 PHASE 2: every category grows to a quarter of EasyOrders' depth (demos / 4, at least
-         one). 41 packs.
+         one). 41 demos.
 PHASE 3: deeper only where the picker shows demand (which templates stores pick).
 
   EasyOrders category       demos  share | Phase 1 | Phase 2
@@ -60,33 +60,35 @@ PHASE 3: deeper only where the picker shows demand (which templates stores pick)
 Their "Digital Products" demos are all gaming stores, so we build a gaming-gear store.
 Glowply doesn't deliver digital codes.
 
-Inside a category, packs use different designs, so a merchant gets a real choice of
+Inside a category, demos use different designs, so a merchant gets a real choice of
 looks, not the same layout twice. Fashion's sub-niches follow EasyOrders' own demos:
 modest, casual and menswear, women's, sportswear, and catalogue.
 
 ============================================================
-3. HOW BULK WORKS: DESIGNS x PACKS
+3. HOW BULK WORKS: THEMES (DESIGNS) x DEMOS
 ============================================================
-DESIGN = built once from scratch, like «نسمة».
+THEME (design) = built once from scratch, like «نسمة». In files: ship-now/themes/<theme>/
+  layout.php and theme.json.
 - It has its own layout, its own class prefix, a font pair and its own set of sections.
 - It's general-purpose, like EasyOrders' layouts: one design serves several categories.
 - You review it in full.
 
-PACK = one design re-filled for one category, on its own library subsite.
+DEMO = one theme re-filled for one category, on its own library subsite. In files:
+  ship-now/themes/<theme>/demos/<name>.json, content only.
 - It changes the photos, copy, 3 categories, 6 demo products, and the palettes
   (the original plus 2 alternatives).
 - It keeps the design's layout, classes and fonts.
 - You review the photos and the copy only.
 
-The only new machinery: turn a design's build scripts into one script that reads a
-pack file (JSON: texts, photo ids, categories, products, palettes). Build it after the
-second design, so it's shaped by two real designs.
+Building a demo: write its demo file, then run tools/build-demo.js (check-file, create,
+setup, data, layout, check, feed). See ship-now/themes/README.md. «لمعة» is split this way;
+«نسمة» is still hand-built and gets split when its next demo is made.
 
 Naming:
 - Subsite slug: <design>-<category>, for example lamaa-perfume.
 - Picker name: «‹design› · ‹category›», for example «لمعة · عطور».
 
-Packs don't depend on each other, so they can run in parallel sessions.
+Demos don't depend on each other, so they can run in parallel sessions.
 
 ============================================================
 4. THE DESIGNS (8)
@@ -135,7 +137,7 @@ D8 «فرن» Forn. Food
               note band for opening hours and delivery areas (the merchant fills it in).
 
 ============================================================
-5. THE PACKS
+5. THE DEMOS
 ============================================================
 PHASE 1 (22): what has to exist before the old library is switched off
   Fashion & Clothing      «نسمة · أزياء محتشمة» (done) · «شارع · كاجوال ورجالي»
@@ -179,21 +181,21 @@ PHASE 2 (+19, 41 in total)
 
 Order of work:
 1. «لمعة · عطور», the second full design.
-2. The pack-file script.
-3. The other Phase 1 designs, each with its first pack.
-4. The remaining Phase 1 packs.
+2. Split «لمعة» into theme + demo files (done), then build «لمعة · مجوهرات» from a demo file.
+3. The other Phase 1 designs, each with its first demo.
+4. The remaining Phase 1 demos.
 5. The switch-over (section 6).
 6. Phase 2.
 
 Effort, judged from «نسمة» (check again after «لمعة»):
 - A design is one long session plus your review.
-- A pack is mostly photo hunting and copy, once the pack-file script exists.
+- A demo is mostly photo hunting and copy, now that themes and demo files are split.
 
 ============================================================
 6. RETIRING THE OLD LIBRARY
 ============================================================
 Nothing in the new library is based on the old one, and nothing is carried over.
-1. As each new pack passes its checks, it goes into the feed deactivated
+1. As each new demo passes its checks, it goes into the feed deactivated
    (glowply/add-website with active false).
 2. Switch-over, once Phase 1's 22 are in:
    - deactivate every old entry in Glowply Websites: the 28 old store templates, plus
@@ -217,8 +219,8 @@ Nothing in the new library is based on the old one, and nothing is carried over.
   Dark"). Our colour contract assumes dark text on a light page, so a dark design
   needs a contract change first.
 - Food ordering features: delivery areas, time slots, minimum order. Those are platform
-  work; the «فرن» packs ship without them.
-- Digital delivery for gaming codes. The gaming pack sells physical gear.
+  work; the «فرن» demos ship without them.
+- Digital delivery for gaming codes. The gaming demo sells physical gear.
 - Their dropshipping extras: order-form-first product pages, fake visitors and timers,
   one-click submit to dropship suppliers.
 
@@ -226,7 +228,7 @@ Nothing in the new library is based on the old one, and nothing is carried over.
 8. BEFORE THE SWITCH-OVER
 ============================================================
 MUST
-[ ] Pack-file script, built after «لمعة» from the two designs' build scripts.
+[ ] Split «لمعة» into a theme script and demo files (ship-now/themes/, tools/build-demo.js). Done 2026-11-10.
 [x] Feed abilities in glowply-websites-manager (list / add / set-websites-active):
     v1.10.0, deployed and checked live 2026-11-10.
 [ ] Update glowply-elements on the library (Social Icons; logo placeholder size).
@@ -237,21 +239,21 @@ MUST
 [ ] Picker categories: the 21 above, in Arabic, as feed categories, so a merchant can
     filter by category.
 [ ] Thumbnails: one screenshot recipe (desktop home page, same size) for every entry.
-[ ] Review rule: you review every design in full; for packs, photos and copy only.
+[ ] Review rule: you review every design in full; for demos, photos and copy only.
 SHOULD
 [ ] Copy template images into the store's media library on import, so the library
     stops being every store's image host.
 [ ] Decide sample products. Two options:
-    - Ship each pack's 6 products to stores as a CSV. The store importer looks for
+    - Ship each demo's 6 products to stores as a CSV. The store importer looks for
       a CSV named after the template's first URL segment.
     - Start stores empty, with the Arabic empty states.
 
 ============================================================
-9. PER-PACK CHECKLIST (on top of BUILD-PROMPT's self-check)
+9. PER-DEMO CHECKLIST (on top of BUILD-PROMPT's self-check)
 ============================================================
 - Photos fit the category and the Egyptian market. No brand logos; for electronics,
   gaming and supplements that usually means plain product shots on neutral backgrounds.
-- Copy is written for this category. No lines carried over from another pack.
+- Copy is written for this category. No lines carried over from another demo.
 - The 3 categories and 6 products are believable for the category, with plausible
   EGP prices.
 - The 2 alternative palettes suit the category.
@@ -260,7 +262,7 @@ SHOULD
 ============================================================
 10. OPEN QUESTIONS FOR YOU
 ============================================================
-1. Switch when all 22 Phase 1 packs are in, or as soon as there are enough to cover
+1. Switch when all 22 Phase 1 demos are in, or as soon as there are enough to cover
    your current signups?
 2. A live store importing a new template loses its pages: warn, block, or allow?
 3. Sample products: ship them to stores, or start stores empty?

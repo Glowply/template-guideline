@@ -1,0 +1,94 @@
+<?php
+/**
+ * Demo data step, the same for every theme. Runs on the demo's library
+ * subsite through WP-CLI (`eval`), with `$demo` already set by build-demo.js:
+ *
+ *   global_settings  the merged set-global-settings payload (palettes + theme fonts)
+ *   photos           role => {pexels, width, alt, credit}
+ *   categories       [{slug, name, photo}]
+ *   products         [{name, price, sale, category, photo, featured, description}]
+ *
+ * Applies the subsite settings, colours and fonts, imports the photos with
+ * glowply/import-image, sets EGP, adds the categories and products, gives
+ * WooCommerce's pages Arabic titles, and saves the photo ids in the
+ * glowply_demo_build option for the theme's layout step. Prints JSON.
+ */
+
+$out = ['photos' => [], 'errors' => []];
+$run = function ($name, $input) use (&$out) {
+    $r = wp_get_ability($name)->execute($input);
+    if (is_wp_error($r)) {
+        $out['errors'][] = [$name, $r->get_error_message(), $r->get_error_data()];
+        echo wp_json_encode($out, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        exit;
+    }
+    return $r;
+};
+
+$run('breakdance/set-settings', [
+    'theme' => ['theme_disabled' => true],
+    'advanced' => ['modern_normalize_enabled' => true],
+    'design_library' => [
+        'copy_from_frontend_enabled' => true,
+        'relies_on_global_settings' => true,
+        'relies_on_design_presets' => true,
+        'full_site_import_enabled' => true,
+    ],
+]);
+$run('breakdance/set-global-settings', $demo['global_settings']);
+
+$import = wp_get_ability('glowply/import-image');
+foreach ($demo['photos'] as $role => $p) {
+    $id = (int) $p['pexels'];
+    $url = "https://images.pexels.com/photos/$id/pexels-photo-$id.jpeg?auto=compress&cs=tinysrgb&w=" . (int) $p['width'];
+    $r = $import->execute(['url' => $url, 'alt' => $p['alt'], 'title' => $p['alt']]);
+    if (is_wp_error($r)) {
+        $out['errors'][] = [$role, $r->get_error_message()];
+        continue;
+    }
+    update_post_meta($r['id'], '_glowply_photo_credit', "Pexels $id, {$p['credit']}");
+    $out['photos'][$role] = $r['id'];
+}
+if ($out['errors']) {
+    echo wp_json_encode($out, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    return;
+}
+
+update_option('woocommerce_currency', 'EGP');
+update_option('woocommerce_price_num_decimals', 0);
+update_option('woocommerce_currency_pos', 'right_space');
+
+$cat = [];
+foreach ($demo['categories'] as $c) {
+    $t = term_exists($c['slug'], 'product_cat') ?: wp_insert_term($c['name'], 'product_cat', ['slug' => $c['slug']]);
+    $tid = (int) (is_array($t) ? $t['term_id'] : $t);
+    update_term_meta($tid, 'thumbnail_id', $out['photos'][$c['photo']]);
+    $cat[$c['slug']] = $tid;
+}
+$out['categories'] = $cat;
+
+$out['products'] = [];
+foreach ($demo['products'] as $d) {
+    $existing = get_posts(['post_type' => 'product', 'title' => $d['name'], 'post_status' => 'any', 'numberposts' => 1]);
+    $p = $existing ? wc_get_product($existing[0]->ID) : new WC_Product_Simple();
+    $p->set_name($d['name']);
+    $p->set_status('publish');
+    $p->set_regular_price((string) $d['price']);
+    $p->set_sale_price(empty($d['sale']) ? '' : (string) $d['sale']);
+    $p->set_category_ids([$cat[$d['category']]]);
+    $p->set_image_id($out['photos'][$d['photo']]);
+    $p->set_featured(!empty($d['featured']));
+    $p->set_short_description($d['description']);
+    $p->set_description($d['description']);
+    $p->set_manage_stock(false);
+    $p->set_stock_status('instock');
+    $out['products'][] = $p->save();
+}
+
+foreach (['shop' => 'المتجر', 'cart' => 'السلة', 'checkout' => 'إتمام الطلب', 'my-account' => 'حسابي'] as $slug => $title) {
+    $pg = get_page_by_path($slug);
+    if ($pg) { wp_update_post(['ID' => $pg->ID, 'post_title' => $title]); }
+}
+
+update_option('glowply_demo_build', ['photos' => $out['photos'], 'categories' => $cat], false);
+echo wp_json_encode($out, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);

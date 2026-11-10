@@ -2,6 +2,8 @@
 
 Give these to the Claude session that builds a template, together with a filled-in [BRIEF.md](BRIEF.md). Written 2026-11-08 from the ship-now proof (library subsite → real store, verified end to end). [SHIP-NOW.md](SHIP-NOW.md) explains why each rule exists.
 
+This file is for building a **new theme**. A new **demo** of an existing theme (same layout, another store type) needs only a demo file and `tools/build-demo.js`: see [themes/README.md](themes/README.md). A new theme is finished by splitting it the same way: `themes/<theme>/layout.php` + `theme.json`.
+
 ---
 
 ## Your job

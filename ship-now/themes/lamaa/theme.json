@@ -1,0 +1,38 @@
+{
+  "name": "لمعة",
+  "name_en": "Lamaa",
+  "mood": "Luxe and editorial, deep tones. Full-bleed photo hero with a dark overlay, centred-logo header, collection photo beside products, quote band on the Footer colour, sharp corners.",
+  "fonts": {
+    "heading": "gfont-markazitext",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Wide (3:2 or wider), dark or moody. The subject sits on the RIGHT: the headline is on the left over a dark gradient. Import at 1920.",
+    "collection": "Portrait (4:5), a still life or detail that sums up the store. Import at 1600."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "hero_eyebrow": "Two or three words above the headline.",
+    "hero_title": "The headline, two to four words.",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "cats_eyebrow": "Small line above the category tiles' heading.",
+    "cats_title": "Category tiles' heading.",
+    "collection_eyebrow": "Small line above the featured products' heading.",
+    "collection_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "quote": "One line for the quote band, about the product type.",
+    "quote_sub": "One short line under the quote.",
+    "quote_button": "Button to /shop/ in the quote band.",
+    "sale_eyebrow": "Small line above the sale row's heading.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_state": "Shown in a product row while the store has no products."
+  }
+}

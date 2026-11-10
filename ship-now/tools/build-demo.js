@@ -1,0 +1,165 @@
+#!/usr/bin/env node
+/**
+ * Build one demo of a theme on its own glowplylibrary.com subsite.
+ *
+ *   node tools/build-demo.js check-file <demo.json>        validate the demo file against its theme
+ *   node tools/build-demo.js command <demo.json> <step>     print the WP-CLI command for a step
+ *   node tools/build-demo.js setup <demo.json>              run Breakdance's one-time setup on the subsite
+ *   node tools/build-demo.js check <demo.json>              read what the subsite exports to stores
+ *
+ * Steps, in order (run each printed command with the library's wp-cli tool):
+ *   command create    create the subsite (main site)
+ *   setup             trigger Breakdance's setup before anything else
+ *   command data      settings, colours + fonts, photos, EGP, categories, products (tools/demo-data.php)
+ *   command layout    home, header, footer, product, shop, cart pages (themes/<theme>/layout.php)
+ *   check             export list, palette, classes
+ *   command feed      add the demo to the template feed, deactivated (main site)
+ *
+ * A demo file holds content only; the layout lives in themes/<theme>/layout.php.
+ * Paths are relative to ship-now/.
+ */
+const fs = require('fs');
+const path = require('path');
+
+const LIBRARY = 'https://glowplylibrary.com';
+const ROOT = path.resolve(__dirname, '..');
+const ROLES = ['text', 'button', 'footer', 'accent', 'surface'];
+const LABELS = { text: 'Text', button: 'Button', footer: 'Footer', accent: 'Accent', surface: 'Surface' };
+
+function load(demoPath) {
+  const demo = JSON.parse(fs.readFileSync(demoPath, 'utf8'));
+  const themeDir = path.join(ROOT, 'themes', demo.theme || '');
+  const theme = JSON.parse(fs.readFileSync(path.join(themeDir, 'theme.json'), 'utf8'));
+  return { demo, theme, themeDir, url: `${LIBRARY}/${demo.slug}/` };
+}
+
+/** HSL lightness in %, the measure BUILD-PROMPT's colour rules use. */
+function lightness(hex) {
+  const n = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+  return ((Math.max(...n) + Math.min(...n)) / 2) * 100;
+}
+const RULES = {
+  text: [(l) => l < 25, 'dark (under 25%)'],
+  button: [(l) => l <= 80, 'lightness 80% or less'],
+  footer: [(l) => l < 25, 'dark (under 25%)'],
+  accent: [(l) => l > 60, 'lightness above 60%'],
+  surface: [(l) => l >= 82 && l <= 95, 'lightness 82-95%'],
+};
+
+function problems({ demo, theme }) {
+  const p = [];
+  if (!/^[a-z0-9-]+$/.test(demo.slug || '')) p.push('slug: lowercase letters, digits and dashes only');
+  if (!(demo.slug || '').startsWith(`${demo.theme}-`)) p.push(`slug must start with "${demo.theme}-" (Breakdance takes the class prefix from it)`);
+  if (!demo.title) p.push('title: the English site title');
+  if (!demo.picker || !demo.picker.name) p.push('picker.name: the Arabic name stores see');
+
+  const pal = demo.palettes || [];
+  if (pal.length < 3 || pal.length > 5) p.push('palettes: the original plus 2-4 alternatives');
+  pal.forEach((set, i) => {
+    if (i > 0 && !/^[^/]+ \/ .*\p{Script=Arabic}/u.test(set.name || '')) p.push(`palettes[${i}].name: "English / عربي"`);
+    for (const r of ROLES) {
+      const v = set[r];
+      if (!/^#[0-9A-Fa-f]{6}$/.test(v || '')) { p.push(`palettes[${i}].${r}: #RRGGBB`); continue; }
+      const [ok, rule] = RULES[r];
+      if (!ok(lightness(v))) p.push(`palettes[${i}].${r} ${v}: must be ${rule}, is ${lightness(v).toFixed(1)}%`);
+    }
+  });
+
+  const photos = demo.photos || {};
+  for (const role of Object.keys(theme.photos)) if (!photos[role]) p.push(`photos.${role}: the theme needs it (${theme.photos[role]})`);
+  for (const [role, ph] of Object.entries(photos)) {
+    if (!Number.isInteger(ph.pexels)) p.push(`photos.${role}.pexels: the Pexels photo id`);
+    if (!/\p{Script=Arabic}/u.test(ph.alt || '')) p.push(`photos.${role}.alt: Arabic alt text`);
+    if (!ph.credit) p.push(`photos.${role}.credit: the photographer`);
+  }
+
+  const cats = demo.categories || [];
+  if (cats.length !== 3) p.push('categories: three');
+  const slugs = new Set(cats.map((c) => c.slug));
+  cats.forEach((c, i) => { if (!photos[c.photo]) p.push(`categories[${i}].photo "${c.photo}" is not in photos`); });
+  const prods = demo.products || [];
+  if (prods.length !== 6) p.push('products: six');
+  if (prods.filter((x) => x.featured).length < 4) p.push('products: at least four featured (the collection row shows four)');
+  if (!prods.some((x) => x.sale)) p.push('products: at least one on sale (the sale row)');
+  prods.forEach((x, i) => {
+    if (!slugs.has(x.category)) p.push(`products[${i}].category "${x.category}" is not a category`);
+    if (!photos[x.photo]) p.push(`products[${i}].photo "${x.photo}" is not in photos`);
+    if (x.sale && !(x.sale < x.price)) p.push(`products[${i}].sale must be below the price`);
+  });
+
+  const text = demo.text || {};
+  for (const k of Object.keys(theme.text)) if (!text[k]) p.push(`text.${k}: ${theme.text[k]}`);
+  for (const k of Object.keys(text)) if (!(k in theme.text)) p.push(`text.${k}: not used by the ${demo.theme} theme`);
+  return p;
+}
+
+/** The set-global-settings payload: the shared contract with this demo's palettes and the theme's fonts. */
+function globalSettings({ demo, theme }) {
+  const base = JSON.parse(fs.readFileSync(path.join(ROOT, 'global-settings.json'), 'utf8'));
+  const settings = base.settings;
+  const colors = [];
+  demo.palettes.forEach((set, i) => {
+    for (const r of ROLES) {
+      colors.push({ label: i === 0 ? LABELS[r] : set.name, cssVariableName: `bde-palette-${r}${i === 0 ? '' : `-${i + 1}`}`, value: set[r].toUpperCase() });
+    }
+  });
+  settings.colors.palette.colors = colors;
+  settings.typography = { heading_font: theme.fonts.heading, body_font: theme.fonts.body };
+  return { settings };
+}
+
+const b64 = (s) => Buffer.from(s, 'utf8').toString('base64');
+const phpFile = (file) => fs.readFileSync(file, 'utf8').replace(/^<\?php\s*/, '');
+const evalWith = (url, data, php) => `--url=${url} --user=glowply eval '$demo = json_decode(base64_decode("${b64(JSON.stringify(data))}"), true); eval(base64_decode("${b64(php)}"));'`;
+
+function command(ctx, step) {
+  const { demo, themeDir, url } = ctx;
+  switch (step) {
+    case 'create':
+      return `site create --slug=${demo.slug} --title="${demo.title}" --private --porcelain`;
+    case 'data':
+      return evalWith(url, { global_settings: globalSettings(ctx), photos: demo.photos, categories: demo.categories, products: demo.products }, phpFile(path.join(ROOT, 'tools', 'demo-data.php')));
+    case 'layout':
+      return evalWith(url, { text: demo.text }, phpFile(path.join(themeDir, 'layout.php')));
+    case 'feed': {
+      const entry = { name: demo.picker.name, url, active: false, categories: demo.picker.categories || ['ecommerce'] };
+      return `--user=glowply eval '$e = json_decode(base64_decode("${b64(JSON.stringify(entry))}"), true); $r = wp_get_ability("glowply/add-website")->execute($e); echo wp_json_encode(is_wp_error($r) ? ["error" => $r->get_error_message()] : $r, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);'`;
+    }
+    default:
+      throw new Error('step must be create, data, layout or feed');
+  }
+}
+
+async function post(url, action) {
+  const res = await fetch(`${url}wp-admin/admin-ajax.php`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: `action=${action}` });
+  return { status: res.status, body: await res.text() };
+}
+
+async function check({ url, demo }) {
+  const list = await post(url, 'breakdance_design_lib_get_ids_of_posts_and_pages_to_export');
+  const gs = await post(url, 'breakdance_get_global_settings_for_design_library');
+  const sel = await post(url, 'breakdance_get_oxy_selectors_for_design_library');
+  const uniq = (re, s) => [...new Set(s.match(re) || [])];
+  return {
+    export_list: list.body,
+    palette_entries: uniq(/bde-palette-[a-z]+(-[0-9])?/g, gs.body).length,
+    fonts: uniq(/gfont-[a-z]+/g, gs.body),
+    classes: uniq(new RegExp(`${demo.theme}-[a-z-]+`, 'g'), sel.body).length,
+    font_family_in_classes: (sel.body.match(/font-family/g) || []).length,
+    colours_in_classes: uniq(/#[0-9A-Fa-f]{3,8}\b/g, sel.body),
+  };
+}
+
+async function main() {
+  const [cmd, demoPath, step] = process.argv.slice(2);
+  if (!cmd || !demoPath) { console.log(fs.readFileSync(__filename, 'utf8').split('*/')[0]); process.exit(1); }
+  const ctx = load(demoPath);
+  const bad = problems(ctx);
+  if (cmd === 'check-file') { console.log(bad.length ? bad.map((x) => `- ${x}`).join('\n') : 'ok'); process.exit(bad.length ? 1 : 0); }
+  if (bad.length && cmd === 'command') { console.error(`Fix the demo file first:\n${bad.map((x) => `- ${x}`).join('\n')}`); process.exit(1); }
+  if (cmd === 'command') { process.stdout.write(command(ctx, step)); return; }
+  if (cmd === 'setup') { const r = await post(ctx.url, 'breakdance_get_design_set'); console.log(`setup: HTTP ${r.status}`); return; }
+  if (cmd === 'check') { console.log(JSON.stringify(await check(ctx), null, 2)); return; }
+  throw new Error(`unknown command ${cmd}`);
+}
+main().catch((e) => { console.error(e.message); process.exit(1); });

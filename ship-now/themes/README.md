@@ -1,0 +1,46 @@
+# Themes and demos
+
+A **theme** is a layout built once: `themes/<theme>/layout.php` (home, header, footer, product, shop and cart pages, with every Arabic string a `{{placeholder}}`) and `theme.json` (its fonts, and the text and photo slots a demo must fill).
+
+A **demo** is one store type in that theme: `themes/<theme>/demos/<name>.json`. It holds content only:
+- photos;
+- Arabic text for every slot;
+- three categories;
+- six products;
+- the original palette plus two to four alternative palettes.
+
+Each demo becomes its own glowplylibrary.com subsite and its own entry in the template feed. Demos of one theme share the layout; what makes each unique is its content.
+
+## Building a demo
+
+Write the demo file first, then, from `ship-now/`:
+
+```
+node tools/build-demo.js check-file themes/lamaa/demos/jewelry.json
+node tools/build-demo.js command themes/lamaa/demos/jewelry.json create   # run with the library's wp-cli tool
+node tools/build-demo.js setup   themes/lamaa/demos/jewelry.json
+node tools/build-demo.js command themes/lamaa/demos/jewelry.json data     # run with wp-cli
+node tools/build-demo.js command themes/lamaa/demos/jewelry.json layout   # run with wp-cli
+node tools/build-demo.js check   themes/lamaa/demos/jewelry.json
+node tools/build-demo.js command themes/lamaa/demos/jewelry.json feed     # run with wp-cli: adds it deactivated
+```
+
+Then do BUILD-PROMPT's "Before you report" browser checks:
+- desktop and 390px;
+- each alternative palette;
+- a test import into a store.
+
+`check-file` refuses a demo file that breaks a rule: a slug without the theme prefix, colours outside the lightness rules, a missing text slot, or a product pointing at a missing photo or category.
+
+## Rules for demo files
+
+- `slug` starts with the theme name and a dash (`lamaa-jewelry`). Breakdance derives the class prefix from it, and the layout's classes use that prefix.
+- Photos come from Pexels, chosen per BUILD-PROMPT rule 5. Look at each one before using it: no brand names, logos or watermarks. Record the photographer in `credit`.
+- Text is Egyptian Arabic, written for this store type. Rule 9 still applies: no invented reviews, timers, delivery promises or discounts.
+- At least four products are featured, because the collection row shows four. At least one is on sale, for the sale row.
+
+## Themes
+
+| Theme | Demos |
+| --- | --- |
+| `lamaa`, «لمعة» | perfume: built by hand before this split, as glowplylibrary.com/lamaa-perfume/ (blog 98) |
