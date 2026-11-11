@@ -4,6 +4,16 @@ Written 2026-11-10, rewritten the same day. Decisions so far:
 - The old library has no value to carry over: all of it gets deactivated.
 How one design is built: ship-now/BUILD-PROMPT.md. Platform blockers: TO-GO-OVER.txt.
 
+Why the old library goes:
+- 30 third-party demos written in English, left to right, with Arabic as a
+  translation layer on top.
+- Store Setup has to guess each colour's job from the author's labels. Only 2 of
+  about 30 were ever checked by hand, and 14 keep a hidden copy of their colours
+  (--bdp-*) that never changes.
+- 20 of 29 store templates are fashion.
+- Its import is fragile: duplicate pages, a window where a failed import leaves a
+  store with no pages, and the shop page being recreated.
+
 ============================================================
 1. THE SOURCE: EASYORDERS' CATALOGUE
 ============================================================
@@ -32,6 +42,8 @@ PHASE 1: every EasyOrders category gets one demo, and fashion two. 22 demos.
 PHASE 2: every category grows to a quarter of EasyOrders' depth (demos / 4, at least
          one). 41 demos.
 PHASE 3: deeper only where the picker shows demand (which templates stores pick).
+         glowply.com already logs template choices; also check which of those
+         stores stay active, and what the first customers actually sell.
 
   EasyOrders category       demos  share | Phase 1 | Phase 2
   Fashion & Clothing          19   12.1% |    2    |    5
@@ -97,6 +109,8 @@ Every design needs a real structural difference: hero, category display, card sh
 one signature section. Otherwise it's just a re-skin, and palettes already cover that.
 There are only 6 approved font pairs for 8 designs, so pairs repeat; the layout is
 what tells designs apart. Like EasyOrders, only one design (food) is tied to an industry.
+Designs differ in look, never in shopping behaviour: cart, checkout, the product page
+and every claim (delivery, stock, reviews, payment methods) work the same in all of them.
 
 D1 «نسمة» Nesma. Soft, airy, calm. DONE (blog 97)
    Fonts:     Readex Pro + Tajawal.
@@ -210,6 +224,9 @@ Nothing in the new library is based on the old one, and nothing is carried over.
    load their photos from glowplylibrary.com/<old-slug>/wp-content/uploads/.
 4. Existing stores keep their design. Leave the old-template code in glowply-dashboard
    (Store Setup's fallback colours, the --bdp-* mirror layer) for them.
+   They also keep English as their default language: switching an existing store
+   breaks its /ar/ links and orphans its translations, so it would need redirects
+   and a translation migration.
 5. Decide separately whether the sections library and glowply-academy stay in the picker.
 
 ============================================================
@@ -240,6 +257,7 @@ MUST
     filter by category.
 [ ] Thumbnails: one screenshot recipe (desktop home page, same size) for every entry.
 [ ] Review rule: you review every design in full; for demos, photos and copy only.
+    Nothing is activated in the picker before your sign-off.
 SHOULD
 [ ] Copy template images into the store's media library on import, so the library
     stops being every store's image host.
@@ -257,10 +275,26 @@ SHOULD
 - The 3 categories and 6 products are believable for the category, with plausible
   EGP prices.
 - The 2 alternative palettes suit the category.
-- Import test into a store: home, shop, product, cart, checkout and my-account.
+- Import test into a store: home, shop, product, cart, checkout and my-account, plus
+  the empty cart and a search with no results.
 
 ============================================================
-10. OPEN QUESTIONS FOR YOU
+10. RISKS
+============================================================
+- Photo and copy quality decide whether a design looks premium. That is where
+  EasyOrders' demos fail, and it doesn't come from code.
+- Breakdance's right-to-left gaps (forced left alignment in every Section, and
+  similar) touch every page.
+- MCP limits: it only adds elements, has no shortcuts for cart, checkout or Glowply
+  elements, and every image arrives hotlinked. BUILD-PROMPT's rules and the media
+  tools cover these, but every build depends on them.
+- Live stores built from old templates load their photos from glowplylibrary.com
+  until a media migration exists (section 6).
+- Scope: 22 demos before the switch-over. Check the effort estimate (section 5)
+  after each new design.
+
+============================================================
+11. OPEN QUESTIONS FOR YOU
 ============================================================
 1. Switch when all 22 Phase 1 demos are in, or as soon as there are enough to cover
    your current signups?

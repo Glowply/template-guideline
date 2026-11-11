@@ -1019,7 +1019,7 @@ None right now. Every base-kit question raised so far is answered in "Decisions 
 
 ### Owner actions before launch
 
-These aren't decisions. Each is something only the owner can do. These five touch the base kit; the report's section 8 ("What's left for you") has the full list.
+These aren't decisions. Each is something only the owner can do. These five touch the base kit. Other open owner actions are in [TO-GO-OVER.txt](../TO-GO-OVER.txt) and [THEMES-ROADMAP.txt](../THEMES-ROADMAP.txt).
 
 1. **Arrange the legal review** of the generated policy wording (decision 39). It is needed before launch and doesn't block building templates.
 2. **Buy the stock-photo licence** (decision 45). Until then, designs are built with placeholder images.

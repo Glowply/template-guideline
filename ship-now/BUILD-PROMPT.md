@@ -17,6 +17,7 @@ Work in Arabic, right to left, phone first. Write all copy in Egyptian Arabic fo
 - **Connection:** you're connected to glowplylibrary.com's main site. Breakdance's tools act on whichever site the request reaches, so run them on your subsite through WP-CLI: `node tools/run-ability.js <ability> <params.json> <subsite-url>` prints the command; pass it to `agent-connector-for-wp/wp-cli`. For a long build, put several tool calls in one PHP script and run it once (see "Build").
 - **Use WP-CLI only for:** `site create`, `media import`, demo content (`wp wc`, `wp option update`), running Breakdance abilities on your subsite, and read-only checks. Never use the shell, file, PHP-eval or login-link tools, and never touch another subsite or the main site.
 - **Read Breakdance's guides first:** call `breakdance/get-instructions` and `breakdance/get-ecommerce-instructions` before building. **Where they disagree with this file, this file wins.** The differences are listed under "Rules".
+- **Stop and ask** when an input is missing, a check fails, or something would be deleted (deletes are permanent). When a rule needs a Glowply element the library doesn't have, leave its slot empty and list it in the report; never imitate it in HTML.
 
 ## Steps
 
@@ -98,6 +99,7 @@ Only these, from [global-settings.json](global-settings.json):
   - show no visible brand names, logos or text, and no watermarks.
 - No AI-generated images.
 - Photos must still look right with every alternative palette: neutral backgrounds travel best.
+- Every image arrives set to load lazily. Set the hero image to load first.
 
 ### 6. Shop parts
 
@@ -108,6 +110,7 @@ Only these, from [global-settings.json](global-settings.json):
 - **Shop page:** a template with `template_type: "all-product-archives"`, built around `bd-woo="shop"`. Its heading is `bd-bind="archive_title"` with `bd-params='{"disable_prefix":"true"}'`; without that it reads "Archives: …" or "Category: …".
 - **Cart, checkout and account pages:** a store permanently deletes its own copies before an import and keeps the template's, but the library only exports builder pages. So turn the subsite's `cart`, `checkout` and `my-account` pages into builder pages. Empty their WordPress content, which holds WooCommerce's block markup. Then add a heading and one `EssentialElements\Woopageshoppingcart`, `Woopagecheckout` or `Woopageaccount` element. Keep the slugs. Glowply owns the checkout fields; don't rebuild them.
 - **Header:** `bd-woo="mini-cart"` and `bd-woo="search"`, never hand-built.
+- **Inserted elements bring Breakdance's sample content.** Overwrite every default they come with (sample text, English labels).
 
 ### 7. Arabic, right to left, phones
 
@@ -154,7 +157,7 @@ Default home page, top to bottom. Leave out what the brief says to leave out:
 - body text 16px, line height 1.7–1.8;
 - headings line height 1.3–1.4.
 
-**Batching:** build each page with one script that runs the tools in sequence (create, Sections, logo, `html-to-page` per Section, image and product-row updates). Stop on the first error. Rebuilding a page means deleting its root elements and running the script again on the same page id.
+**Batching:** build each page with one script that runs the tools in sequence (create, Sections, logo, `html-to-page` per Section, image and product-row updates). Stop on the first error. After each `html-to-page`, read its warnings and check the result with `get-post-tree` and `preview-post`. Rebuilding a page means deleting its root elements and running the script again on the same page id.
 
 ## Before you report
 

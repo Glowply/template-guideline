@@ -1,3 +1,5 @@
+> **Deprecated 2026-11-11.** Kept for the record only; see [README.md](README.md) for what replaced it.
+
 # How Claude builds store templates through the Breakdance MCP
 
 Draft, 2026-11-03. This is the working method: who does what, in which order, with which tools, and how we know a template is right. The rules a template must follow are in the three chapters ([Colours](colors/COLORS.md), [Base kit](base-kit/BASE-KIT.md), [Typography](typography/TYPOGRAPHY.md)). Why we are replacing the old library is in the [report](TEMPLATE-LIBRARY-REPORT.md). This draft doesn't repeat either; it links to them.

@@ -13,7 +13,8 @@ Written 2026-11-08. Nothing here blocks SHIP-NOW.md. Tick or strike items as we 
     gallery shows the featured photo last; Purchase pixel fires on unpaid Kashier
     orders; variation threshold; retire glowply-checkout-form; front-end bar offset;
     Arabic-Indic digits in phone fields; WhatsApp button over the mini cart and the
-    place-order button; .gwa-left under the language floater.
+    place-order button; .gwa-left under the language floater; SiteLogo printing
+    the store name, not the Glowply mark, until a logo is uploaded.
 [ ] glowplylibrary.com runs glowply-elements 0.3.0 (network-active); stores run
     0.7.0. On the library there is no Social Icons element (so «نسمة» ships
     without social links) and the logo placeholder draws at 150px. Update the
@@ -89,14 +90,21 @@ Docs
 [ ] content pack format + how one demo site shows several packs' products
     (BLOCKS the pack part of the pilot)
 [ ] update policy: what a template fix reaches on stores that already imported it
+[ ] demo products are all simple. One variable product (sizes or colours, a photo
+    per option, one combination sold out) would show the product page's options
+    and sold-out states on every demo.
 
 ------------------------------------------------------------
 4. TEXT TO FIX
 ------------------------------------------------------------
 [ ] best-sellers rows allowed in BASE-KIT rule 9, forbidden in guide.md
 [ ] slim checkout header required by rule 7, but no working recipe exists
-[ ] TEMPLATE-LIBRARY-REPORT section 4 is an older copy of the workflow
-[ ] where the folder lives: glowply-dashboard or a private repo (undecided)
+[x] TEMPLATE-LIBRARY-REPORT section 4 is an older copy of the workflow. Both
+    files moved to deprecated/ on 2026-11-11; what still applied went into
+    THEMES-ROADMAP.txt, BUILD-PROMPT.md and this file.
+[x] where the folder lives: its own repo, Glowply/template-guideline.
+[ ] SHIP-NOW.md build step 5 lists a 404 template, but BUILD-PROMPT.md and the
+    themes build none.
 [ ] glowply-certificates repo listed as a template blocker; it isn't one
 [ ] decisions marked "approved as written" on 2026-11-02 were Claude's calls
     after "settle everything"; mark them as not reviewed by the owner
@@ -138,4 +146,6 @@ Docs
     trees, not in global classes (glowply_store_setup_usage). SHIP-NOW works
     around it; a 15-line fix would remove the workaround.
 [ ] The import should set the storefront to Arabic for Arabic templates (by
-    hand for the pilot today).
+    hand for the pilot today). Only on a store's first import, during
+    onboarding: re-importing from the Template Library never changes a store's
+    default language (decided 2026-11-02).

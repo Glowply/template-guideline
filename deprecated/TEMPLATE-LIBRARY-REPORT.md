@@ -1,3 +1,5 @@
+> **Deprecated 2026-11-11.** Kept for the record only; see [README.md](README.md) for what replaced it.
+
 # The template library: what Glowply should do next
 
 Report, 2026-11-01, updated 2026-11-02 with the decisions settled that day. It sums up the findings and decisions of the template work so far. The detailed specs are chapter 1 ([Colours](colors/COLORS.md)), chapter 2 ([Base kit](base-kit/BASE-KIT.md)) and chapter 3 ([Typography](typography/TYPOGRAPHY.md)). When building starts, this report moves into glowply-dashboard with the chapters, as part of `template-guideline/`.
