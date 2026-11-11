@@ -1,0 +1,211 @@
+# Template Guideline Report
+
+Exported from the living doc on 2026-11-11: https://claude.ai/artifact/CQzDiA4B8KZt6hG7cugYTi. Edit the doc, then refresh this file so the two match.
+
+## Summary
+
+Glowply is replacing its old design library with a new set of store templates that Claude builds through the Breakdance MCP. Two designs exist: «نسمة» (Nesma, fashion) and «لمعة» (Lamaa: perfume and jewelry demos). The plan is 8 designs re-filled into 22 demos, one per store category, before the old library is switched off.
+
+The `template-guideline` folder holds everything behind this. It has its own repo, [Glowply/template-guideline](https://github.com/Glowply/template-guideline). It carries two tracks:
+
+- **Ship-now** (`ship-now/`): what we build with today. It uses Breakdance's existing palette slots and today's Store Setup, so it needs no new platform code. Where it disagrees with the chapters, ship-now wins.
+- **The full system** (the chapters in `colors/`, `typography/` and `base-kit/`): a fuller colour, type and feature contract for later. It is mostly designed and partly built locally, but none of it is shipped.
+
+A scope review on 2026-11-08 found the full system overbuilt for a small team. The direction since then: ship designs on the simple path, cut or defer the extras, and write only the short practical rules that are still missing.
+
+## Why we are rebuilding
+
+The old library and the first unguided MCP build both break the tools merchants rely on.
+
+**The old library (glowplylibrary.com):**
+
+- 30 complete-site templates, 20 of them fashion.
+- English source text translated to Arabic, so stores render left to right by default.
+- Each template has its own colour setup, so Store Setup has to guess which colour does which job. Every template needed a manual palette review.
+  - Images are never copied into stores. Every existing store still loads its photos from glowplylibrary.com, so the old subsites must stay online even after they leave the picker.
+
+**The first MCP build, «Naseej» (2026-10-31 audit):**
+
+- Colours were free-form Variables, so Store Setup could reach only 4 of them.
+- The logo was typed text, not the SiteLogo element, so uploading a logo changed nothing.
+- Sections were Containers, so the "hide sections" step found 0 of them.
+- Hotlinked images, category loops with another site's ids, dark headings on dark bands.
+- It also leaked into the live picker as "test template 3".
+
+The lesson: building with the MCP works, but only inside a written contract that matches Store Setup, the content editor and the checkout. The guideline is that contract.
+
+**The competitor (EasyOrders, reviewed 2026-11-01 and 2026-11-10):** 18 layouts × 144 demos in 21 categories. They win on breadth and lose on care: all demos are English with Latin fonts, and they show fake timers, identical fake reviews, copy borrowed from other store types, AI images with watermarks, and payment logos on cash-on-delivery stores. Our edge is native Arabic right to left and honest, consistent content.
+
+## Our thinking: the principles and main decisions
+
+**Principles**
+
+1. **A template system, not a pile of templates.** Every design follows the same contract, so Store Setup, the content editor and checkout work on all of them with no per-template review.
+2. **Names are fixed, values are not.** Each colour and font has a fixed name with one job. Each template brings its own values and its own palettes.
+3. **Merchants get a few controls, not a colour per element.** Pick a palette or change a few main colours; everything else follows. Section looks are fixed by the template (the section-look switch is parked).
+4. **Arabic right to left first.** Storefronts default to Arabic at `/`, English optional at `/en/` (decided 2026-11-01). Copy is Egyptian Arabic, written for the store type.
+5. **Honest content.** No invented reviews, timers, visitor counts, discounts, delivery promises or payment logos. One badge style, one price format.
+6. **Small scale, not enterprise** (your call, 2026-11-08). The smallest version that is correct; polish, tooling and machinery wait until a real store needs them.
+7. **Templates differ in look, never in behaviour.** Cart, checkout, account and the buy box behave the same on every design.
+
+**Main decisions**
+
+| Area | Decision | Date |
+| --- | --- | --- |
+| Storefront language | Arabic RTL default; set by hand on pilot stores for now | 2026-11-01 |
+| Colours (ship-now) | Five labelled palette colours (Text, Button, Footer, Accent, Surface) plus the page background; alternatives stored as numbered palette sets | 2026-11-08 |
+| Per-template palettes | Store Setup shows the template's own palettes instead of the 8 shared ones; shipped in glowply-dashboard 1.113.0 | 2026-11-08 |
+| Fonts | 6 approved Arabic pairs; fonts stay on Breakdance's Google link | 2026-11-01 |
+| Photos | Licensed stock only (Pixabay through its API; Pexels only when you pick a photo), no AI images, no visible brands or text | 2026-11-02, 2026-11-08 |
+| Structure | Every home section is a root Section, so merchants can hide it | 2026-11-08 |
+| Theme × demo model | A design is built once; demos re-fill it per category with photos, copy and palettes only | 2026-11-10 |
+| Library content | Categories and their weights come from EasyOrders' catalogue; nothing carried over from the old library | 2026-11-10 |
+| Dark templates | On hold; light templates only at launch | 2026-11-01 |
+
+Many decisions dated 2026-11-02 in the chapters were Claude's calls after you asked to settle everything. They are reversible and haven't all been reviewed by you.
+
+## What each file is for
+
+Read the top-level files first, then `ship-now/`, which is what building uses today. The chapters are the later plan and reference.
+
+**Top level: strategy and tracking**
+
+| File | What it is for | Status |
+| --- | --- | --- |
+| `TEMPLATE-GUIDELINE-REPORT.md` | This report: what the guideline is, our thinking, every file, where we're heading. Exported from the living doc; refreshed whenever the doc or the folder changes | Current (2026-11-11) |
+| `THEMES-ROADMAP.txt` | The library plan: why the old library goes, 21 categories from EasyOrders, 8 designs, 22 Phase 1 and 41 Phase 2 demos, the switch-over, risks, open questions | Current (2026-11-10, updated 2026-11-11) |
+| `TO-GO-OVER.txt` | The parking lot: urgent live-site fixes, cuts to approve, missing pieces to write, text to fix, items for later | Current (2026-11-08, updated since) |
+| `deprecated/` | The old strategy report (`TEMPLATE-LIBRARY-REPORT.md`) and working method (`AI-TEMPLATE-WORKFLOW.md`), both written for the full system. Its README says what replaced each file and where their still-valid points went. | Archived 2026-11-11; don't build from it |
+
+**`ship-now/`: what we build with today**
+
+| File | What it is for |
+| --- | --- |
+| `SHIP-NOW.md` | The short path and why each rule exists, plus the proofs from 2026-11-08: test site, library subsite, and library to a real store end to end |
+| `BRIEF.md` | The 12-field form you fill in per design (name, store type, buyers, feel, colours, fonts, photos, form of address, things to avoid), with Nesma as the example |
+| `BUILD-PROMPT.md` | The instruction sheet for the building session: steps, 9 rules, the default home page, layout defaults, the self-check list and the report format |
+| `global-settings.json` | The colour and font settings every template starts from; only its hex values change |
+| `themes/README.md` | How themes and demos work, and the build-demo commands |
+| `themes/nesma/` | «نسمة»: `layout.php` (pages with `{{placeholder}}` text) and `theme.json` (fonts, text and photo slots) |
+| `themes/lamaa/` | «لمعة»: the same, plus `demos/jewelry.json`, the first demo written as a content-only file |
+| `tools/build-demo.js` | Checks a demo file and prints the commands that create the subsite, load data and layout, check the export and add it to the feed (deactivated) |
+| `tools/demo-data.php` | Loads settings, colours, fonts, photos, EGP, 3 categories and 6 products on a subsite |
+| `tools/run-ability.js` | Turns one Breakdance ability call into a WP-CLI command for a library subsite |
+
+**`colors/`: chapter 1, the full colour system (later)**
+
+| File | What it is for |
+| --- | --- |
+| `COLORS.md` | 4 merchant inputs (brand, button, accent, background) derive 26 `--store-*` tokens; 5 section looks; delivery, Store Setup and Breakdance wiring; what's built and not |
+| `glowply-colors.json` | The source of truth: token names, jobs, rules, section looks, checks, wiring |
+| `colors-engine.js` | The one implementation of the rules, used in node and the browser |
+| `check-colors.mjs` | Checks every palette × section look for contrast and format; writes CSS and a preview page into `out/` |
+| `template-colors.example.json`, `fixtures/` | One template's colour file (Naseej) and test palettes |
+
+**`typography/`: chapter 3, the full font system (later)**
+
+| File | What it is for |
+| --- | --- |
+| `TYPOGRAPHY.md` | Two font roles, a 12-font catalog, per-font size factors and line-height minimums, 18 type Variables |
+| `glowply-type.json`, `type-engine.js`, `check-type.mjs` | The catalog, the rules and the checker |
+| `template-type.example.json` | One template's type file |
+| `tools/` | Font measuring tools and the type sheet for native readers. The measuring is done. |
+
+**`base-kit/`: chapter 2, shared store features**
+
+| File | What it is for |
+| --- | --- |
+| `BASE-KIT.md` | Every shared piece (header, product card, product page, cart, checkout, policies), rules, honesty rules, platform bugs found, and 52 backlog items |
+
+There is no README yet; this report can serve as one until it's written.
+
+## Two tracks: ship-now today, the full system later
+
+We build with ship-now now because it works with code that is already on stores. The full system stays as the plan for when its limits start to hurt.
+
+|  | Ship-now (today) | Full system (later) |
+| --- | --- | --- |
+| Colours | 5 labelled Breakdance palette colours + page background; alternatives as numbered palette sets | 4 merchant inputs derive 26 `--store-*` tokens; 5 section looks with automatic contrast |
+| Custom colours | Text on Footer and Button fills is always white, so a light pick loses contrast | Text colours chosen automatically; contrast always passes |
+| Fonts | 6 pairs; switching doesn't re-tune sizes | Per-font size factors and line-height minimums keep sizes even |
+| Delivery | Normal Breakdance import from the library subsite | Colour and type files fetched at import (a planned reversal would ship them inside glowply-dashboard instead) |
+| New platform code | None beyond glowply-dashboard 1.113.0 (template palettes) | Store Setup's new path, import steps, storefront stylesheet, linter and more |
+| Status | Two designs built; proved end to end on 2026-11-08 | Mostly designed; parts built locally; nothing shipped |
+
+**How a design is built today:**
+
+1. You fill in `BRIEF.md`.
+2. A Claude session follows `BUILD-PROMPT.md`: it creates a library subsite, triggers Breakdance's setup, sends the settings and colours, imports Pixabay photos, loads demo products, then builds header, footer, home, product, shop, cart, checkout and account pages.
+3. It runs the self-check: the export returns colours and classes, every section is hideable, no hand-typed colours or fonts, no fake or English content, 390px checked, every alternative palette checked.
+4. It reports, and the demo goes into the picker feed deactivated.
+5. You review: the full design for a new theme; photos and copy only for a new demo.
+
+**Moving later:** each ship-now template will need converting from palette colours to `--store-*` tokens, by a converter or a rebuild. That's an open item in `TO-GO-OVER.txt`.
+
+## Where we are heading
+
+The target is 22 demos across 21 categories, built from 8 designs, before the old library is switched off. After that, 41 demos, then more only where merchants' picks show demand.
+
+**Phases** (from `THEMES-ROADMAP.txt`):
+
+1. **Phase 1, 22 demos:** every EasyOrders category gets one demo, fashion gets two. This is the condition for the switch-over.
+2. **Phase 2, 41 demos:** each category grows to about a quarter of EasyOrders' depth.
+3. **Phase 3:** deeper only where the picker shows demand.
+
+**The 8 designs** (each must differ in structure, not just colour):
+
+| Design | Feel | Signature | Phase 1 demos | Status |
+| --- | --- | --- | --- | --- |
+| «نسمة» Nesma | soft, airy | split hero, photo category tiles, 3:4 cards, brand story | 3 | Done (library blog 97) |
+| «لمعة» Lamaa | luxe, editorial, deep tones | full-bleed dark hero, centred logo, collection rows, 4:5 cards | 3 | Perfume built (blog 98), jewelry demo built (blog 99) |
+| «شارع» Shareh | bold, big type | oversized headline on Accent, category chips, 1:1 cards | 3 | Not started |
+| «سوق» Souq | catalogue first | category menu, wide search, banners, dense grids | 5 | Not started |
+| «بيت» Beit | roomy, lifestyle | "shop by room" tiles, 4:3 cards, materials-and-care block | 2 | Not started |
+| «طاقة» Taqa | energetic, sporty | product hero with benefits, "by goal" tiles, FAQ | 2 | Not started |
+| «شطّور» Shattour | playful, rounded | rounded cards, CSS accent shapes, "by age" tiles | 3 | Not started |
+| «فرن» Forn | food | big food hero, menu-style categories, occasion block | 1 | Not started |
+
+**Order of work:** finish «لمعة», then each remaining design with its first demo, then the rest of the Phase 1 demos, then the switch-over, then Phase 2. A design is about one long session plus your review. A demo is mostly photo hunting and copy, and demos can run in parallel sessions.
+
+**Switch-over:** new demos go into the feed deactivated as they pass checks. When Phase 1 is complete, one call deactivates the 28 old templates (plus supa, samba and elements) and another activates the 22 new ones. Reversing the two calls undoes it. Old subsites are deactivated, never deleted, because live stores still load their photos from them.
+
+**Left out for now:** dark designs, food ordering features (delivery areas, time slots, minimum order), digital code delivery, and EasyOrders' dropshipping extras.
+
+## Status, blockers and open questions
+
+The build path works and two designs exist. What stands between us and the switch-over is mostly platform fixes and a few product calls, not more guideline writing.
+
+**Done**
+
+- Ship-now path proved end to end, library subsite to a real store (2026-11-08).
+- Template palettes in Store Setup: glowply-dashboard 1.113.0.
+- Feed tools in glowply-websites-manager 1.10.0: list, add and activate entries (2026-11-10).
+- Breakdance 3.0.1.2 on main and deployed (2026-11-08); the glowply-builder-patch repo exists.
+- «نسمة» built; «لمعة» split into theme and demo files, with perfume and jewelry demos.
+
+**Must fix before the switch-over** (from `THEMES-ROADMAP.txt` and `TO-GO-OVER.txt`)
+
+- [ ] Update glowply-elements on the library (Social Icons is missing; logo placeholder size).
+- [ ] Clear a saved font choice when a different template is imported (seen on a test store 2026-11-10).
+- [ ] Decide what happens when a live store imports a new template: today its home, cart, checkout, account and shop pages are permanently deleted.
+- [ ] Current library templates leave stores with no My account page.
+- [ ] Picker categories: the 21 categories, in Arabic, so merchants can filter.
+- [ ] One thumbnail recipe for every entry.
+- [ ] Remove "test template 3" from the live feed.
+- [ ] Block public access to the onboarding log.
+- [ ] Ship the platform bug fixes: gallery order, Purchase pixel on unpaid orders, Arabic digits in phone fields, overlapping floating buttons.
+
+**Writing still missing** (all short): a README, homepage section menu, layout numbers, image specs, copy voice, icon/motion/SEO/accessibility basics, a content pack format, and a template update policy. Plus the small fixes to `BRIEF.md` and `BUILD-PROMPT.md`: use the brief's form of address, product-page delivery and cash-on-delivery info, empty states for category tiles, and the social-icons conflict.
+
+**Cuts waiting for your approval:** the slim-down list in `TO-GO-OVER.txt` section 2 (bottom nav, free-delivery bar, "Order now" mode, hidden review sections, and similar).
+
+**Open questions for you**
+
+1. Switch when all 22 Phase 1 demos are in, or as soon as there are enough to cover current signups?
+2. A live store importing a new template loses its pages: warn, block or allow?
+3. Sample products: ship each demo's 6 products to stores, or start stores empty with Arabic empty states?
+4. Copy template images into stores on import: now, or after the switch?
+5. Keep the sections library and glowply-academy in the picker?
+6. Delivery of colour and type files for the full system: keep fetching from the template site, or ship them in glowply-dashboard?
+
+**Next steps I suggest:** fix the import page-loss and font-reset problems, then build «شارع» as the third design, while demos of existing designs run in parallel.
