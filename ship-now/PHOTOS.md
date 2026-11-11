@@ -1,0 +1,71 @@
+# Photos
+
+How to choose the photos for a theme or a demo. Written 2026-11-11. [BUILD-PROMPT.md](BUILD-PROMPT.md) rule 5 says how they get into the media library; this page says which photos to pick. Photos and copy are what make a demo look real or fake, and they're most of the work in a demo.
+
+## 1. Sources
+
+- **Pixabay first,** through its API ([BUILD-PROMPT.md](BUILD-PROMPT.md) step 6). In a demo file: `{"pixabay": <id>}`.
+- **Pexels is allowed too.** Pexels no longer issues API keys, so use it when you already have a photo's id or file link. In a demo file: `{"pexels": <id>, "width": 1600}`.
+- **Unsplash, for a new theme only,** and only from a direct link ending in `.jpg` or `.jpeg`: other Unsplash links have no file extension, and WordPress refuses them. Demo files can't take Unsplash photos.
+- **No other sources,** and no AI-generated images.
+- **Every licence:** don't sell a photo as it is, don't use photos with recognisable brands or logos, and don't suggest that a person in a photo endorses the store.
+- **Record every photo:** source, id, page URL and photographer. Demo files keep the photographer in `credit`; the data step stores it on the attachment.
+
+## 2. What to pick
+
+- **One look per demo.** Every photo in a demo shares the same light, colour temperature and kind of setting, as if from one shoot.
+- **Neutral backgrounds.** White, cream, grey, wood, linen, stone. They work with every alternative palette; a strong colour cast fights two of them.
+- **The product is clear.** Real-looking products that fit the category, in focus, not tiny in a busy scene.
+- **Local fit.** Dress, homes, food and settings an Egyptian shopper relates to.
+- **Skin tones.** When people appear in a photo, choose light or medium skin tones. Do not choose photos featuring people with dark skin tones.
+- **Fits the slot.** Check the theme's `theme.json` (`photos`) for each slot's shape and where the subject must sit (section 4).
+- **Product photos look like one catalogue.** All six on similar backgrounds, at a similar distance.
+
+## 3. Images to avoid
+
+**Never:**
+- AI images, watermarks, or text inside the photo.
+- A visible brand: logos, readable packaging, a recognisable product such as a bitten-apple laptop.
+- Price tags or signs in $, € or another currency.
+- Revealing clothing, swimwear or lingerie on models.
+- Alcohol, pork, bars, nightlife or gambling.
+- Religious symbols used as decoration, flags, or anything political.
+- Before/after shots, injections, pills or medical-looking scenes. This matters most for supplements, beauty and fitness demos.
+- The same photo in two demos.
+
+**Avoid unless the store type needs it:**
+- Seasons that don't fit Egypt: snow, autumn leaves, Christmas scenes.
+- Close-up faces. A recognisable face reads as the person endorsing the store. Prefer hands, details and shots cropped below the eyes, and never a child's face.
+- Busy or strongly tinted backgrounds, heavy filters, very dark or very bright photos (except Lamaa's dark hero).
+- Small or soft photos (section 4).
+
+## 4. Sizes per slot
+
+| Theme | Slot | Shape | Notes |
+| --- | --- | --- | --- |
+| «نسمة» Nesma | hero | portrait, 4:5 | Light and calm, beside the headline. On phones it shows as a 260px-high strip, so keep the subject in the middle. |
+| «نسمة» Nesma | story | square, 1:1 | A close-up or texture that says how the products are chosen or made. |
+| «نسمة» Nesma | categories, products | portrait, 3:4 | Cropped to 3:4 on cards and tiles. |
+| «لمعة» Lamaa | hero | wide, 3:2 or wider | Dark or moody. The subject sits on the right; the headline is on the left over a dark gradient. |
+| «لمعة» Lamaa | collection | portrait, 4:5 | A still life or detail that sums up the store. Cropped to 4:3 on phones, so keep the subject central. |
+| «لمعة» Lamaa | categories, products | portrait, 4:5 | Cropped to 4:5 on cards and tiles. |
+
+- **Resolution:** at least 1280px on the long side. Pixabay's API files stop at 1280px, which is enough everywhere except a full-width hero on a large screen. For Lamaa's hero, a landscape Pixabay photo (1280 wide) is acceptable, and a Pexels photo at 1920 is better.
+- **Format:** JPEG. Skip PNG files: they're large and uncompressed.
+- **Weight:** check the attachment after import. Over 500 KB, pick another photo.
+- **Crops:** every slot is cropped to its shape, so check that nothing important sits at an edge.
+- A new theme adds its slots to this table.
+
+## 5. Alt text
+
+- Egyptian Arabic, one short sentence describing what is in the photo: «بنت بتحط سيروم بقطارة قدام المراية».
+- Describe, don't sell: no prices, offers or "best quality".
+- Every photo has its own alt text, even product photos.
+
+## 6. Before a demo is done
+
+- [ ] Every photo comes from an allowed source (section 1), with its source and photographer recorded.
+- [ ] Nothing from section 3's "Never" list, checked by looking at each photo at full size.
+- [ ] The photos look like one shoot, and the product photos like one catalogue.
+- [ ] Every alternative palette still looks right with the photos.
+- [ ] Each crop works on desktop and at 390px, and the hero subject is where the theme needs it.
