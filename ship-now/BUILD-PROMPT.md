@@ -158,6 +158,7 @@ Default home page, top to bottom. Leave out what the brief says to leave out:
 
 ## Before you report
 
+- [ ] The site is live, not in maintenance mode. WooCommerce's coming-soon mode and Breakdance's maintenance mode are both off, so a logged-out visitor sees the home, product, shop and cart pages. A new subsite starts in coming-soon mode; turn it off with `wp option update woocommerce_coming_soon no`.
 - [ ] `breakdance_get_global_settings_for_design_library` and `breakdance_get_oxy_selectors_for_design_library`, POSTed to the subsite's `admin-ajax.php`, both return non-empty data. The first must include your palette.
 - [ ] `breakdance_design_lib_get_ids_of_posts_and_pages_to_export`, POSTed the same way, lists the home, cart, checkout and my-account pages.
 - [ ] Every home section is a root Section with a palette background, and all five colours appear on the home page.

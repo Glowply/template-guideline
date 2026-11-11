@@ -30,7 +30,7 @@ Then do BUILD-PROMPT's "Before you report" browser checks:
 - each alternative palette;
 - a test import into a store.
 
-The library subsites are in WooCommerce's coming-soon mode. Logged-out visitors see the home page, but the product, shop and cart pages show "coming soon", so check those signed in.
+Every library website must be live, not in maintenance mode: WooCommerce's coming-soon mode and Breakdance's maintenance mode both off. A new subsite starts in coming-soon mode, where logged-out visitors get "coming soon" on the product, shop and cart pages. Turn it off before you report, and check every page logged out.
 
 `check-file` refuses a demo file that breaks a rule: a slug without the theme prefix, colours outside the lightness rules, a missing text slot, or a product pointing at a missing photo or category.
 
