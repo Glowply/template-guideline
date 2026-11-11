@@ -30,6 +30,8 @@ Then do BUILD-PROMPT's "Before you report" browser checks:
 - each alternative palette;
 - a test import into a store.
 
+The library subsites are in WooCommerce's coming-soon mode. Logged-out visitors see the home page, but the product, shop and cart pages show "coming soon", so check those signed in.
+
 `check-file` refuses a demo file that breaks a rule: a slug without the theme prefix, colours outside the lightness rules, a missing text slot, or a product pointing at a missing photo or category.
 
 ## Rules for demo files
@@ -43,4 +45,4 @@ Then do BUILD-PROMPT's "Before you report" browser checks:
 
 | Theme | Demos |
 | --- | --- |
-| `lamaa`, «لمعة» | perfume: built by hand before this split, as glowplylibrary.com/lamaa-perfume/ (blog 98) |
+| `lamaa`, «لمعة» | perfume: built by hand before this split, as glowplylibrary.com/lamaa-perfume/ (blog 98)<br>jewelry: `demos/jewelry.json`, glowplylibrary.com/lamaa-jewelry/ (blog 99) |

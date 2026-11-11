@@ -1,0 +1,62 @@
+{
+  "theme": "lamaa",
+  "slug": "lamaa-jewelry",
+  "title": "Lamaa",
+  "picker": { "name": "لمعة · مجوهرات وإكسسوارات", "categories": ["ecommerce", "jewelry"] },
+  "palettes": [
+    { "text": "#1C1A20", "button": "#3E2C52", "footer": "#1D1726", "accent": "#E5DDEC", "surface": "#F1EDF5" },
+    { "name": "Sapphire / ياقوتي", "text": "#151A24", "button": "#1F3A5F", "footer": "#111827", "accent": "#DCE4F0", "surface": "#EDF1F7" },
+    { "name": "Rose / وردي", "text": "#241B1D", "button": "#7A3E48", "footer": "#2A1C20", "accent": "#F0DCD8", "surface": "#F6EDEB" }
+  ],
+  "photos": {
+    "hero": { "pexels": 13340660, "width": 1920, "alt": "تلات خواتم دهب على خلفية غامقة", "credit": "Harold Robles" },
+    "collection": { "pexels": 34365842, "width": 1600, "alt": "تشكيلة حلقان وخواتم دهبي في علبة سودا", "credit": "Bulat843" },
+    "cat_rings": { "pexels": 33299097, "width": 1200, "alt": "إيد لابسة خواتم فضة", "credit": "Viktorya Sergeeva" },
+    "cat_necklaces": { "pexels": 13924051, "width": 1200, "alt": "سلاسل دهبي فوق بلوزة بياقة عالية", "credit": "Gökhan Yetimova" },
+    "cat_earrings": { "pexels": 15785528, "width": 1200, "alt": "حلق دائري دهبي", "credit": "COPPERTIST WU" },
+    "p_gold_rings": { "pexels": 28933799, "width": 1200, "alt": "خواتم دهبي على ستاند", "credit": "Vedat Kandemir" },
+    "p_silver_set": { "pexels": 7700270, "width": 1200, "alt": "خاتم وسلسلة فضة على خلفية سودا", "credit": "Emre Vonal" },
+    "p_gold_necklace": { "pexels": 4735885, "width": 1200, "alt": "سلسلة دهبي بدلاية وردة", "credit": "kaboompics" },
+    "p_silver_pendant": { "pexels": 14579309, "width": 1200, "alt": "سلاسل فضة بدلايات منقوشة", "credit": "sarayu P" },
+    "p_hoops": { "pexels": 12753202, "width": 1200, "alt": "حلق دائري دهبي وأسورة على صينية زجاج", "credit": "Harper Sunday" },
+    "p_bracelet": { "pexels": 28933801, "width": 1200, "alt": "أسورة دهبي على ستاند", "credit": "Vedat Kandemir" }
+  },
+  "categories": [
+    { "slug": "rings", "name": "خواتم", "photo": "cat_rings" },
+    { "slug": "necklaces", "name": "سلاسل وقلادات", "photo": "cat_necklaces" },
+    { "slug": "earrings-bracelets", "name": "حلقان وأساور", "photo": "cat_earrings" }
+  ],
+  "products": [
+    { "name": "خاتم مطلي دهب محفور", "price": 650, "sale": null, "category": "rings", "photo": "p_gold_rings", "featured": true, "description": "خاتم بنقشة ناعمة وطلاء دهبي، ينفع لوحده أو مع خواتم تانية." },
+    { "name": "طقم فضة خاتم وسلسلة", "price": 1450, "sale": null, "category": "rings", "photo": "p_silver_set", "featured": true, "description": "طقم فضة من خاتم وسلسلة بفص لامع، مناسب للهدايا." },
+    { "name": "سلسلة دهبي بدلاية وردة", "price": 780, "sale": null, "category": "necklaces", "photo": "p_gold_necklace", "featured": true, "description": "سلسلة رفيعة بدلاية على شكل وردة، تنفع للبس اليومي." },
+    { "name": "سلسلة فضة بدلاية منقوشة", "price": 920, "sale": 790, "category": "necklaces", "photo": "p_silver_pendant", "featured": false, "description": "دلاية فضة بنقشة شرقية على سلسلة ناعمة." },
+    { "name": "طقم حلق دائري وأسورة دهبي", "price": 890, "sale": null, "category": "earrings-bracelets", "photo": "p_hoops", "featured": true, "description": "حلق دائري وأسورة سلسلة بدلايات بطلاء دهبي، تنفع مع بعض أو كل قطعة لوحدها." },
+    { "name": "أسورة مطلية دهب", "price": 690, "sale": 590, "category": "earrings-bracelets", "photo": "p_bracelet", "featured": false, "description": "أسورة عريضة بخطوط بارزة وطلاء دهبي." }
+  ],
+  "text": {
+    "strip": "مجوهرات وإكسسوارات مختارة بعناية لكل مناسبة",
+    "hero_eyebrow": "مجموعة جديدة",
+    "hero_title": "تفاصيل بتلمع",
+    "hero_lead": "خواتم وسلاسل وحلقان بتصميمات ناعمة، تكمّل إطلالتك كل يوم وفي المناسبات.",
+    "hero_button": "تسوّق المجموعة",
+    "cats_eyebrow": "تسوّق حسب النوع",
+    "cats_title": "لكل إطلالة قطعة",
+    "collection_eyebrow": "اختيارات المجموعة",
+    "collection_title": "قطع تفضل معاك",
+    "see_all": "شوف الكل",
+    "quote": "القطعة الصغيرة بتفرق في الإطلالة كلها.",
+    "quote_sub": "اختار اللي يشبهك من مجموعتنا.",
+    "quote_button": "اكتشف المجموعة",
+    "sale_eyebrow": "العروض",
+    "sale_title": "عروض مختارة",
+    "trust_1_title": "اطلب في دقايق",
+    "trust_1_text": "اختار القطعة وكمّل طلبك بخطوات بسيطة.",
+    "trust_2_title": "مساعدة على واتساب",
+    "trust_2_text": "عندك سؤال عن مقاس خاتم أو خامة؟ كلّمنا ونساعدك.",
+    "trust_3_title": "استرجاع واضح",
+    "trust_3_text": "حسب سياسة الاسترجاع بتاعة المتجر.",
+    "footer_line": "مجوهرات وإكسسوارات مختارة بعناية، لكل إطلالة ولكل مناسبة.",
+    "empty_state": "المنتجات هتظهر هنا أول ما تضيفها."
+  }
+}

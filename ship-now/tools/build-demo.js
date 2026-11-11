@@ -20,6 +20,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const zlib = require('zlib');
 
 const LIBRARY = 'https://glowplylibrary.com';
 const ROOT = path.resolve(__dirname, '..');
@@ -109,8 +110,10 @@ function globalSettings({ demo, theme }) {
 }
 
 const b64 = (s) => Buffer.from(s, 'utf8').toString('base64');
+// Raw deflate + base64, read back with gzinflate(): keeps the layout command about a quarter of the size.
+const packed = (s) => zlib.deflateRawSync(Buffer.from(s, 'utf8'), { level: 9 }).toString('base64');
 const phpFile = (file) => fs.readFileSync(file, 'utf8').replace(/^<\?php\s*/, '');
-const evalWith = (url, data, php) => `--url=${url} --user=glowply eval '$demo = json_decode(base64_decode("${b64(JSON.stringify(data))}"), true); eval(base64_decode("${b64(php)}"));'`;
+const evalWith = (url, data, php) => `--url=${url} --user=glowply eval '$demo = json_decode(gzinflate(base64_decode("${packed(JSON.stringify(data))}")), true); eval(gzinflate(base64_decode("${packed(php)}")));'`;
 
 function command(ctx, step) {
   const { demo, themeDir, url } = ctx;
