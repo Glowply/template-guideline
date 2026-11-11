@@ -56,7 +56,7 @@ The lesson: building with the MCP works, but only inside a written contract that
 | Colours (ship-now) | Five labelled palette colours (Text, Button, Footer, Accent, Surface) plus the page background; alternatives stored as numbered palette sets | 2026-11-08 |
 | Per-template palettes | Store Setup shows the template's own palettes instead of the 8 shared ones; shipped in glowply-dashboard 1.113.0 | 2026-11-08 |
 | Fonts | 6 approved Arabic pairs; fonts stay on Breakdance's Google link | 2026-11-01 |
-| Photos | Licensed stock only (Pixabay through its API; Pexels only when you pick a photo), no AI images, no visible brands or text | 2026-11-02, 2026-11-08 |
+| Photos | Licensed stock only (Pixabay through its API first; Pexels allowed too), no AI images, no visible brands or text | 2026-11-02, 2026-11-08 |
 | Structure | Every home section is a root Section, so merchants can hide it | 2026-11-08 |
 | Theme × demo model | A design is built once; demos re-fill it per category with photos, copy and palettes only | 2026-11-10 |
 | Library content | Categories and their weights come from EasyOrders' catalogue; nothing carried over from the old library | 2026-11-10 |
@@ -81,15 +81,16 @@ Read the top-level files first, then `ship-now/`, which is what building uses to
 
 | File | What it is for |
 | --- | --- |
-| `SHIP-NOW.md` | The short path and why each rule exists, plus the proofs from 2026-11-08: test site, library subsite, and library to a real store end to end |
+| `SHIP-NOW.md` | The rules and why each exists, a short version of the build steps on a library subsite, the done checklist (Store Setup checks run on a test store after import), and the proofs from 2026-11-08 |
 | `BRIEF.md` | The 12-field form you fill in per design (name, store type, buyers, feel, colours, fonts, photos, form of address, things to avoid), with Nesma as the example |
 | `BUILD-PROMPT.md` | The instruction sheet for the building session: steps, 9 rules, the default home page, layout defaults, the self-check list and the report format |
 | `global-settings.json` | The colour and font settings every template starts from; only its hex values change |
-| `themes/README.md` | How themes and demos work, and the build-demo commands |
-| `themes/nesma/` | «نسمة»: `layout.php` (pages with `{{placeholder}}` text) and `theme.json` (fonts, text and photo slots) |
-| `themes/lamaa/` | «لمعة»: the same, plus `demos/jewelry.json`, the first demo written as a content-only file |
-| `tools/build-demo.js` | Checks a demo file and prints the commands that create the subsite, load data and layout, check the export and add it to the feed (deactivated) |
-| `tools/demo-data.php` | Loads settings, colours, fonts, photos, EGP, 3 categories and 6 products on a subsite |
+| `themes/README.md` | How themes and demos work, the build-demo commands, the empty-states step and the rules for demo files |
+| `themes/nesma/` | «نسمة»: `layout.php` (pages with `{{placeholder}}` text), `theme.json` (fonts, text and photo slots, empty-state settings) and `demos/beauty.json` |
+| `themes/lamaa/` | «لمعة»: the same, with `demos/jewelry.json` |
+| `tools/build-demo.js` | Checks a demo file and prints the commands that create the subsite, load data and layout, add empty states, check the export and add it to the feed (deactivated). Looks up Pixabay photo links on this computer, where the API key stays |
+| `tools/demo-data.php` | Loads settings, colours, fonts, photos (Pixabay or Pexels), EGP, 3 categories and 6 products on a subsite |
+| `tools/empty-states.php` | Makes the home page work with no products: the first row falls back to the newest products, empty rows hide for visitors, and the owner sees how to fill them |
 | `tools/run-ability.js` | Turns one Breakdance ability call into a WP-CLI command for a library subsite |
 
 **`colors/`: chapter 1, the full colour system (later)**

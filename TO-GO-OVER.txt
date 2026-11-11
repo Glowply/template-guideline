@@ -90,6 +90,8 @@ Docs
 [ ] content pack format + how one demo site shows several packs' products
     (BLOCKS the pack part of the pilot)
 [ ] update policy: what a template fix reaches on stores that already imported it
+[ ] no theme builds a 404 page, so stores show Breakdance's default one. Decide
+    whether each theme's layout.php should add a 404 template.
 [ ] demo products are all simple. One variable product (sizes or colours, a photo
     per option, one combination sold out) would show the product page's options
     and sold-out states on every demo.
@@ -103,8 +105,8 @@ Docs
     files moved to deprecated/ on 2026-11-11; what still applied went into
     THEMES-ROADMAP.txt, BUILD-PROMPT.md and this file.
 [x] where the folder lives: its own repo, Glowply/template-guideline.
-[ ] SHIP-NOW.md build step 5 lists a 404 template, but BUILD-PROMPT.md and the
-    themes build none.
+[x] SHIP-NOW.md build step 5 listed a 404 template that nothing builds. Fixed
+    2026-11-11: SHIP-NOW now says no theme builds one (open item in section 3).
 [ ] glowply-certificates repo listed as a template blocker; it isn't one
 [ ] decisions marked "approved as written" on 2026-11-02 were Claude's calls
     after "settle everything"; mark them as not reviewed by the owner

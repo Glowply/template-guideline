@@ -2,15 +2,15 @@
 
 Written 2026-11-08. This is the short path: Claude builds a store template through the Breakdance MCP, and today's import and today's Store Setup handle it with **no new platform code**. The chapters in this folder describe the fuller system for later. For templates built now, this file wins where they disagree. Things deliberately left for later are in [TO-GO-OVER.txt](../TO-GO-OVER.txt).
 
-Files: this page, and [global-settings.json](global-settings.json), the colour and font settings each template starts from.
+This page holds the rules and why each exists. Templates are built on glowplylibrary.com subsites; the steps are in [BUILD-PROMPT.md](BUILD-PROMPT.md) for a new theme and [themes/README.md](themes/README.md) for a new demo of an existing theme. [global-settings.json](global-settings.json) holds the colour and font settings each template starts from.
 
 ## What a store needs
 
 | Need | Why | Today |
 | --- | --- | --- |
-| **Breakdance 3.0.1 and glowply-builder-patch** | The MCP builds pages from elements that only exist in 3.0 (Text, Image, Text Link). A store on 2.6 shows them empty. The 3.0.1 import brings the template's global settings, presets, variables and classes. | Customer stores run the 2.6 fork (glowply-builder `main`, 2.6.55). nxndbdndndtest runs stock 3.0.1 and builder-patch. |
+| **Breakdance 3.0.1 and glowply-builder-patch** | The MCP builds pages from elements that only exist in 3.0 (Text, Image, Text Link). A store on 2.6 shows them empty. The 3.0.1 import brings the template's global settings, presets, variables and classes. | Customer stores got Breakdance 3.0.1.2 on 2026-11-08, and glowply-builder-patch after it. The library subsites run 3.0.1 and builder-patch too. |
 | **An Arabic storefront** | Templates are written in Arabic, right to left. | Stores default to English, with Arabic only at `/ar/`. After importing an Arabic template, set the store's default language to Arabic in Glowply Translate and install WooCommerce's Arabic language pack (updates are blocked, so install it on purpose). By hand for the pilot. |
-| **A listing that only reaches 3.0.1 stores** | The picker reads one shared feed on every store. A 2.6 store that imports an AI template breaks. | Add the template to the feed only once every store that sees the feed runs 3.0.1. Until then, pilot stores only. |
+| **A listing that only reaches 3.0.1 stores** | The picker reads one shared feed on every store. A 2.6 store that imports an AI template breaks. | Met since customer stores moved to 3.0.1 on 2026-11-08. New demos still go into the feed deactivated until the switch-over ([THEMES-ROADMAP.txt](../THEMES-ROADMAP.txt) section 6). |
 
 ## Rules
 
@@ -58,7 +58,7 @@ Never write `font-family`. Headings take the heading font and everything else th
 
 Every home-page section is a **root `EssentialElements\Section`**, added with `edit-post`. Its content then goes in with `html-to-page`, using that Section as `parent_id`. Store Setup's Sections step can only hide root Sections.
 
-Set each Section's background on the Section itself, to `var(--bde-background-color)`, `var(--bde-palette-surface)` or `var(--bde-palette-footer)`.
+Set each Section's background on the Section itself, to `var(--bde-background-color)`, `var(--bde-palette-surface)` or `var(--bde-palette-footer)`, or `var(--bde-palette-accent)` for the announcement strip.
 
 ### 4. Logo and store details
 
@@ -68,9 +68,10 @@ Set each Section's background on the Section itself, to `var(--bde-background-co
 
 ### 5. Photos
 
-- Every photo comes from the authoring site's media library: find it with `search-media`, then set it on the Image with `edit-post`. Never use `<img src="https://…">`, because the content editor offers a linked image as text, not as a photo the merchant can swap.
+- Every photo is an attachment in the library subsite's media library, set on the Image with `edit-post`. Never use `<img src="https://…">`, because the content editor offers a linked image as text, not as a photo the merchant can swap.
+- Sources: Pixabay through its API first; Pexels is allowed too. A new theme imports them with WP-CLI (BUILD-PROMPT step 6); a demo file lists their photo ids and the data step imports them.
 - Photos must be licensed: no AI images, and no text or watermarks inside the picture.
-- Stores load these photos from the authoring site, so that site has to stay up.
+- Stores load these photos from the library subsite, so it has to stay up.
 
 ### 6. Arabic and right to left
 
@@ -101,27 +102,21 @@ Set each Section's background on the Section itself, to `var(--bde-background-co
 
 ## Build steps
 
-0. **Authoring site.** It needs:
-   - 3.0.1 and builder-patch, with `GLOWPLY_ALLOW_AGENTS`;
-   - Modern Normalize on;
-   - Glowply Translate set to Arabic by default;
-   - licensed photos uploaded to Media;
-   - a few real products for the demo.
-1. **Prototype.** The home page as one HTML page, phone first, published for the owner to approve.
-2. **Colours and fonts.** Send `global-settings.json` with the template's values.
-3. **Header and footer.** Create them with `create-template`, shown everywhere. Add the root Sections, then the logo, menu and social icons with `edit-post`, then the rest with `html-to-page` inside.
-4. **Home.** Create the page with `create-post`. For each section, add a root Section with `edit-post`, then fill it with `html-to-page`. Then run `set-home-page`.
-5. **Product, shop, cart, checkout and 404** (rule 9).
-6. **Photos.** Replace every placeholder with a media-library photo (rule 5).
+The full steps are in [BUILD-PROMPT.md](BUILD-PROMPT.md) (a new theme) and [themes/README.md](themes/README.md) (a new demo). In short:
+
+0. **Library subsite.** Created on glowplylibrary.com with WP-CLI. Breakdance's one-time setup is triggered before anything else, then the settings: theme off, Modern Normalize on, and the design-library export switches on.
+1. **Colours and fonts.** Send `global-settings.json` with the template's values.
+2. **Photos.** Import them into the subsite's media library (rule 5).
+3. **Demo content.** EGP, 3 categories and 6 products, so the design previews like a real store. Stores never get these.
+4. **Header and footer.** Create them with `create-template`, shown everywhere. Add the logo, menu and social icons with `edit-post`, then the rest with `html-to-page`.
+5. **Home.** Create the page with `create-post`. For each section, add a root Section with `edit-post`, then fill it with `html-to-page`. Then run `set-home-page`.
+6. **Product, shop, cart, checkout and account** (rule 9). No theme builds a 404 page yet, so stores show the default one ([TO-GO-OVER.txt](../TO-GO-OVER.txt)).
 7. **Check.** Work through the checklist below.
-8. **Publish** (owner):
-   - a thumbnail;
-   - a feed entry on glowplylibrary.com: name, the authoring site's URL, type `complete_site`, categories;
-   - only once the listing rule above is met.
+8. **Publish.** The demo goes into the feed deactivated (the build-demo `feed` step, or `glowply/add-website` with `active: false`). You review it and add a thumbnail; it's activated at the switch-over.
 
 ## Done checklist
 
-On the authoring site, open Store Setup (`/?glowply-store-setup=1`) and look only; don't save anything:
+Store Setup and the content editor aren't on the library, so check these on a store after a test import. Open Store Setup (`/?glowply-store-setup=1`) and look only; don't save anything:
 - [ ] The Colours step shows five colours, one per job.
 - [ ] The palette cards are the template's original plus its own sets, under their Arabic names.
 - [ ] Each palette recolours the whole page, with nothing left in the template's own colours.
@@ -131,7 +126,7 @@ On the authoring site, open Store Setup (`/?glowply-store-setup=1`) and look onl
 - [ ] The Sections step lists every home section, and hiding one hides it.
 - [ ] In the content editor (`?glowply-edit=1`), every text and every photo can be changed.
 
-On the storefront, in Arabic, at 390px and on desktop:
+On the library subsite and on the test store, in Arabic, at 390px and on desktop:
 - [ ] Right to left, nothing scrolls sideways, and products show on the first screen.
 - [ ] Every word is written for this store type: no English, and no copy left over from another type.
 - [ ] No AI images, text inside photos or watermarks.

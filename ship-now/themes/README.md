@@ -45,7 +45,8 @@ The shop, category and search pages' empty state is store-wide, in glowply-dashb
 ## Rules for demo files
 
 - `slug` starts with the theme name and a dash (`lamaa-jewelry`). Breakdance derives the class prefix from it, and the layout's classes use that prefix.
-- Photos come from Pexels, chosen per BUILD-PROMPT rule 5. Look at each one before using it: no brand names, logos or watermarks. Record the photographer in `credit`.
+- Photos are chosen per BUILD-PROMPT rule 5. Each one is `{"pixabay": <id>}` (preferred) or `{"pexels": <id>, "width": 1600}`, plus `alt` and `credit`. Look at each one before using it: no brand names, logos or watermarks. Record the photographer in `credit`.
+- A Pixabay photo's file link is looked up on this computer when the `data` command is printed (the key in `~/.glowply/stock-keys.env` never leaves it). The link is short-lived, so run that command straight away.
 - Text is Egyptian Arabic, written for this store type. Rule 9 still applies: no invented reviews, timers, delivery promises or discounts.
 - At least four products are featured, because the collection row shows four. At least one is on sale, for the sale row.
 

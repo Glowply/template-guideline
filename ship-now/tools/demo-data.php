@@ -4,7 +4,8 @@
  * subsite through WP-CLI (`eval`), with `$demo` already set by build-demo.js:
  *
  *   global_settings  the merged set-global-settings payload (palettes + theme fonts)
- *   photos           role => {pexels, width, alt, credit}
+ *   photos           role => {pixabay + url | pexels + width, alt, credit}
+ *                    (build-demo.js looks up a Pixabay photo's url)
  *   categories       [{slug, name, photo}]
  *   products         [{name, price, sale, category, photo, featured, description}]
  *
@@ -39,14 +40,20 @@ $run('breakdance/set-global-settings', $demo['global_settings']);
 
 $import = wp_get_ability('glowply/import-image');
 foreach ($demo['photos'] as $role => $p) {
-    $id = (int) $p['pexels'];
-    $url = "https://images.pexels.com/photos/$id/pexels-photo-$id.jpeg?auto=compress&cs=tinysrgb&w=" . (int) $p['width'];
+    if (!empty($p['pixabay'])) {
+        $source = 'Pixabay ' . (int) $p['pixabay'];
+        $url = $p['url'];
+    } else {
+        $id = (int) $p['pexels'];
+        $source = "Pexels $id";
+        $url = "https://images.pexels.com/photos/$id/pexels-photo-$id.jpeg?auto=compress&cs=tinysrgb&w=" . (int) $p['width'];
+    }
     $r = $import->execute(['url' => $url, 'alt' => $p['alt'], 'title' => $p['alt']]);
     if (is_wp_error($r)) {
         $out['errors'][] = [$role, $r->get_error_message()];
         continue;
     }
-    update_post_meta($r['id'], '_glowply_photo_credit', "Pexels $id, {$p['credit']}");
+    update_post_meta($r['id'], '_glowply_photo_credit', "$source, {$p['credit']}");
     $out['photos'][$role] = $r['id'];
 }
 if ($out['errors']) {

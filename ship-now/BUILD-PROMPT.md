@@ -88,7 +88,7 @@ Only these, from [global-settings.json](global-settings.json):
 
 - **Differs from Breakdance's guide:** every image is a media-library attachment. Write `<img src>` with any placeholder in `html-to-page`, then set the Image to `{"from":"media_library","media":{"id":N}}` with `edit-post`. The content editor only lets merchants swap library images.
 - **Source: Pixabay, through its API.** Its licence allows free commercial use and changes without credit.
-  - Pexels' licence also allows templates, but Pexels no longer issues API keys. Use a Pexels photo only when the owner picks it, imported from its direct file link.
+  - Pexels' licence also allows templates, but Pexels no longer issues API keys, so Pixabay comes first. A Pexels photo is fine when you already have its id or file link; earlier demo files use Pexels ids.
   - Unsplash links end without a file extension, and WordPress refuses them. Use Unsplash only for a direct link ending in `.jpg` or `.jpeg`.
   - No other sources.
   - Under both licences: don't sell a photo as it is, don't use photos with recognisable brands or logos, and don't suggest that a person in a photo endorses the store.

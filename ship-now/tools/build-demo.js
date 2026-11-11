@@ -70,7 +70,7 @@ function problems({ demo, theme }) {
   const photos = demo.photos || {};
   for (const role of Object.keys(theme.photos)) if (!photos[role]) p.push(`photos.${role}: the theme needs it (${theme.photos[role]})`);
   for (const [role, ph] of Object.entries(photos)) {
-    if (!Number.isInteger(ph.pexels)) p.push(`photos.${role}.pexels: the Pexels photo id`);
+    if (Number.isInteger(ph.pixabay) === Number.isInteger(ph.pexels)) p.push(`photos.${role}: one photo id, "pixabay" or "pexels"`);
     if (!/\p{Script=Arabic}/u.test(ph.alt || '')) p.push(`photos.${role}.alt: Arabic alt text`);
     if (!ph.credit) p.push(`photos.${role}.credit: the photographer`);
   }
@@ -116,13 +116,35 @@ const packed = (s) => zlib.deflateRawSync(Buffer.from(s, 'utf8'), { level: 9 }).
 const phpFile = (file) => fs.readFileSync(file, 'utf8').replace(/^<\?php\s*/, '');
 const evalWith = (url, data, php) => `--url=${url} --user=glowply eval '$demo = json_decode(gzinflate(base64_decode("${packed(JSON.stringify(data))}")), true); eval(gzinflate(base64_decode("${packed(php)}")));'`;
 
-function command(ctx, step) {
+const STOCK_KEYS = path.join(require('os').homedir(), '.glowply', 'stock-keys.env');
+
+/**
+ * Pixabay photos get their file link here, on this computer, because the API key stays
+ * here. The link is short-lived, so run the printed data command straight away.
+ */
+async function withPixabayUrls(photos) {
+  const ids = Object.values(photos).filter((ph) => Number.isInteger(ph.pixabay));
+  if (!ids.length) return photos;
+  const line = fs.existsSync(STOCK_KEYS) && fs.readFileSync(STOCK_KEYS, 'utf8').match(/^PIXABAY_API_KEY=(.+)$/m);
+  if (!line) throw new Error(`PIXABAY_API_KEY not found in ${STOCK_KEYS}`);
+  const out = {};
+  for (const [role, ph] of Object.entries(photos)) {
+    if (!Number.isInteger(ph.pixabay)) { out[role] = ph; continue; }
+    const res = await fetch(`https://pixabay.com/api/?key=${encodeURIComponent(line[1].trim())}&id=${ph.pixabay}`);
+    const hit = res.ok ? ((await res.json()).hits || [])[0] : null;
+    if (!hit || !hit.largeImageURL) throw new Error(`photos.${role}: Pixabay photo ${ph.pixabay} not found (HTTP ${res.status})`);
+    out[role] = { ...ph, url: hit.largeImageURL };
+  }
+  return out;
+}
+
+async function command(ctx, step) {
   const { demo, themeDir, url } = ctx;
   switch (step) {
     case 'create':
       return `site create --slug=${demo.slug} --title="${demo.title}" --private --porcelain`;
     case 'data':
-      return evalWith(url, { global_settings: globalSettings(ctx), photos: demo.photos, categories: demo.categories, products: demo.products }, phpFile(path.join(ROOT, 'tools', 'demo-data.php')));
+      return evalWith(url, { global_settings: globalSettings(ctx), photos: await withPixabayUrls(demo.photos), categories: demo.categories, products: demo.products }, phpFile(path.join(ROOT, 'tools', 'demo-data.php')));
     case 'layout':
       return evalWith(url, { text: demo.text }, phpFile(path.join(themeDir, 'layout.php')));
     case 'empty':
@@ -163,7 +185,7 @@ async function main() {
   const bad = problems(ctx);
   if (cmd === 'check-file') { console.log(bad.length ? bad.map((x) => `- ${x}`).join('\n') : 'ok'); process.exit(bad.length ? 1 : 0); }
   if (bad.length && cmd === 'command') { console.error(`Fix the demo file first:\n${bad.map((x) => `- ${x}`).join('\n')}`); process.exit(1); }
-  if (cmd === 'command') { process.stdout.write(command(ctx, step)); return; }
+  if (cmd === 'command') { process.stdout.write(await command(ctx, step)); return; }
   if (cmd === 'setup') { const r = await post(ctx.url, 'breakdance_get_design_set'); console.log(`setup: HTTP ${r.status}`); return; }
   if (cmd === 'check') { console.log(JSON.stringify(await check(ctx), null, 2)); return; }
   throw new Error(`unknown command ${cmd}`);
