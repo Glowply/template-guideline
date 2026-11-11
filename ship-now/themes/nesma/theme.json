@@ -1,0 +1,36 @@
+{
+  "name": "نسمة",
+  "name_en": "Nesma",
+  "mood": "Soft, airy, calm. Split hero with the photo beside the headline, rounded corners (12px), light Surface bands, a story block about the store, bordered trust cards, footer on the Footer colour.",
+  "fonts": {
+    "heading": "gfont-readexpro",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero": "Portrait (4:5), light and calm, beside the headline. On phones it shows as a 260px-high strip above the text, so keep the subject in the middle. Import at 1600.",
+    "story": "Square (1:1), a close-up or texture that says how the products are chosen or made. Import at 1600."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "hero_eyebrow": "Two or three words above the headline.",
+    "hero_title": "The headline, three to five words.",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "story_eyebrow": "Small line above the story heading, e.g. about the store.",
+    "story_title": "Story heading.",
+    "story_body": "Two sentences on how the store picks its products, no claims that need proof.",
+    "story_button": "Outline button to /shop/ under the story.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_state": "Shown in a product row while the store has no products."
+  }
+}

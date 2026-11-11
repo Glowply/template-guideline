@@ -81,8 +81,8 @@ DEMO = one theme re-filled for one category, on its own library subsite. In file
 - You review the photos and the copy only.
 
 Building a demo: write its demo file, then run tools/build-demo.js (check-file, create,
-setup, data, layout, check, feed). See ship-now/themes/README.md. «لمعة» is split this way;
-«نسمة» is still hand-built and gets split when its next demo is made.
+setup, data, layout, check, feed). See ship-now/themes/README.md. «لمعة» and «نسمة» are
+split this way; their first demos (عطور, أزياء محتشمة) stay hand-built.
 
 Naming:
 - Subsite slug: <design>-<category>, for example lamaa-perfume.
@@ -147,8 +147,8 @@ PHASE 1 (22): what has to exist before the old library is switched off
   Furniture & Decor       «بيت · أثاث وديكور»
   Health & Fitness        «طاقة · مكملات غذائية»
   Toys & Hobbies          «شطّور · ألعاب»
-  Accessories & Jewelry   «لمعة · مجوهرات وإكسسوارات»
-  Cosmetics               «نسمة · عناية بالبشرة ومكياج»
+  Accessories & Jewelry   «لمعة · مجوهرات وإكسسوارات» (done)
+  Cosmetics               «نسمة · عناية بالبشرة ومكياج» (done)
   Watches & Eyewear       «لمعة · ساعات ونظارات»
   Gifts & Handmade        «نسمة · هاند ميد وهدايا»
   Garden & Outdoor        «بيت · نباتات وحدائق»

@@ -46,3 +46,4 @@ Every library website must be live, not in maintenance mode: WooCommerce's comin
 | Theme | Demos |
 | --- | --- |
 | `lamaa`, «لمعة» | perfume: built by hand before this split, as glowplylibrary.com/lamaa-perfume/ (blog 98)<br>jewelry: `demos/jewelry.json`, glowplylibrary.com/lamaa-jewelry/ (blog 99) |
+| `nesma`, «نسمة» | fashion: built by hand before this split, as glowplylibrary.com/nesma-fashion/ (blog 97)<br>beauty: `demos/beauty.json`, glowplylibrary.com/nesma-beauty/ (blog 100) |
