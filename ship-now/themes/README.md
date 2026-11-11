@@ -21,6 +21,7 @@ node tools/build-demo.js command themes/lamaa/demos/jewelry.json create   # run 
 node tools/build-demo.js setup   themes/lamaa/demos/jewelry.json
 node tools/build-demo.js command themes/lamaa/demos/jewelry.json data     # run with wp-cli
 node tools/build-demo.js command themes/lamaa/demos/jewelry.json layout   # run with wp-cli
+node tools/build-demo.js command themes/lamaa/demos/jewelry.json empty    # run with wp-cli: empty states (below)
 node tools/build-demo.js check   themes/lamaa/demos/jewelry.json
 node tools/build-demo.js command themes/lamaa/demos/jewelry.json feed     # run with wp-cli: adds it deactivated
 ```
@@ -30,7 +31,14 @@ Then do BUILD-PROMPT's "Before you report" browser checks:
 - each alternative palette;
 - a test import into a store.
 
-Every library website must be live, not in maintenance mode: WooCommerce's coming-soon mode and Breakdance's maintenance mode both off. A new subsite starts in coming-soon mode, where logged-out visitors get "coming soon" on the product, shop and cart pages. Turn it off before you report, and check every page logged out.
+Every library website must be live, not in maintenance mode: WooCommerce's coming-soon mode and Breakdance's maintenance mode both off. A new subsite starts in coming-soon mode; the data step turns it off. Check every page logged out.
+
+The `empty` step (`tools/empty-states.php`, options under `empty_states` in theme.json) handles the home page while a store has no products:
+- the first product row falls back to the newest products;
+- with no products at all, visitors see `empty_title` / `empty_state` and the store owner gets an add-product button;
+- the sale row and category tiles hide for visitors while empty, and show the owner a short how-to.
+
+The shop, category and search pages' empty state is store-wide, in glowply-dashboard (`storefront-empty-states.php`).
 
 `check-file` refuses a demo file that breaks a rule: a slug without the theme prefix, colours outside the lightness rules, a missing text slot, or a product pointing at a missing photo or category.
 

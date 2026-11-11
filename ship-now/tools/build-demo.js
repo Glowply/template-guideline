@@ -12,6 +12,7 @@
  *   setup             trigger Breakdance's setup before anything else
  *   command data      settings, colours + fonts, photos, EGP, categories, products (tools/demo-data.php)
  *   command layout    home, header, footer, product, shop, cart pages (themes/<theme>/layout.php)
+ *   command empty     empty states for the home page's product rows and category tiles (tools/empty-states.php)
  *   check             export list, palette, classes
  *   command feed      add the demo to the template feed, deactivated (main site)
  *
@@ -124,12 +125,14 @@ function command(ctx, step) {
       return evalWith(url, { global_settings: globalSettings(ctx), photos: demo.photos, categories: demo.categories, products: demo.products }, phpFile(path.join(ROOT, 'tools', 'demo-data.php')));
     case 'layout':
       return evalWith(url, { text: demo.text }, phpFile(path.join(themeDir, 'layout.php')));
+    case 'empty':
+      return evalWith(url, { text: demo.text, empty: ctx.theme.empty_states }, phpFile(path.join(ROOT, 'tools', 'empty-states.php')));
     case 'feed': {
       const entry = { name: demo.picker.name, url, active: false, categories: demo.picker.categories || ['ecommerce'] };
       return `--user=glowply eval '$e = json_decode(base64_decode("${b64(JSON.stringify(entry))}"), true); $r = wp_get_ability("glowply/add-website")->execute($e); echo wp_json_encode(is_wp_error($r) ? ["error" => $r->get_error_message()] : $r, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);'`;
     }
     default:
-      throw new Error('step must be create, data, layout or feed');
+      throw new Error('step must be create, data, layout, empty or feed');
   }
 }
 

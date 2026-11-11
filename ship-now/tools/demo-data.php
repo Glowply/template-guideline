@@ -57,6 +57,8 @@ if ($out['errors']) {
 update_option('woocommerce_currency', 'EGP');
 update_option('woocommerce_price_num_decimals', 0);
 update_option('woocommerce_currency_pos', 'right_space');
+// Library demos are live, never in coming-soon mode (a new subsite starts in it).
+update_option('woocommerce_coming_soon', 'no');
 
 $cat = [];
 foreach ($demo['categories'] as $c) {

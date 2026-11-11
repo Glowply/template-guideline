@@ -33,6 +33,15 @@
     "trust_3_title": "Returns, title.",
     "trust_3_text": "Returns per the store's policy, one line, no promises.",
     "footer_line": "One line about the store in the footer, editable by the merchant.",
-    "empty_state": "Shown in a product row while the store has no products."
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "lamaa",
+    "radius": "2px",
+    "title_size": "26px",
+    "title_weight": 400,
+    "first_row": [2, 2, 2],
+    "bands": { "cats": [72, 40], "sale": [72, 40] }
   }
 }
