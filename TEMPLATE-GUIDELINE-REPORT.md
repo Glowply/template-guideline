@@ -4,7 +4,7 @@ Exported from the living doc on 2026-11-11: https://claude.ai/artifact/CQzDiA4B8
 
 ## Summary
 
-Glowply is replacing its old design library with a new set of store templates that Claude builds through the Breakdance MCP. Two designs exist: «نسمة» (Nesma, fashion) and «لمعة» (Lamaa: perfume and jewelry demos). The plan is 8 designs re-filled into 22 demos, one per store category, before the old library is switched off.
+Glowply is replacing its old design library with a new set of store templates that Claude builds through the Breakdance MCP. All 8 designs exist, and 13 demos are live in the picker (2026-11-12). The plan is 8 designs re-filled into 22 demos, one per store category, before the old library is switched off.
 
 The `template-guideline` folder holds everything behind this. It has its own repo, [Glowply/template-guideline](https://github.com/Glowply/template-guideline). It carries two tracks:
 
@@ -149,6 +149,8 @@ We build with ship-now now because it works with code that is already on stores.
 
 The target is 22 demos across 21 categories, built from 8 designs, before the old library is switched off. After that, 41 demos, then more only where merchants' picks show demand.
 
+The full plan, with what's left and in what order, is in the [Template Library Expansion Plan](https://claude.ai/artifact/XzeJe5F88pYnibebrytpB8). As of 2026-11-12, 13 of the 22 Phase 1 demos are live and the old library is inactive.
+
 **Phases** (from `THEMES-ROADMAP.txt`):
 
 1. **Phase 1, 22 demos:** every EasyOrders category gets one demo, fashion gets two. This is the condition for the switch-over.
@@ -159,14 +161,14 @@ The target is 22 demos across 21 categories, built from 8 designs, before the ol
 
 | Design | Feel | Signature | Phase 1 demos | Status |
 | --- | --- | --- | --- | --- |
-| «نسمة» Nesma | soft, airy | split hero, photo category tiles, 3:4 cards, brand story | 3 | Done (library blog 97) |
-| «لمعة» Lamaa | luxe, editorial, deep tones | full-bleed dark hero, centred logo, collection rows, 4:5 cards | 3 | Perfume built (blog 98), jewelry demo built (blog 99) |
-| «شارع» Shareh | bold, big type | oversized headline on Accent, category chips, 1:1 cards | 3 | Not started |
-| «سوق» Souq | catalogue first | category menu, wide search, banners, dense grids | 5 | Done: general (library blog 103), electronics with AI photos (blog 109) |
-| «بيت» Beit | roomy, lifestyle | "shop by room" tiles, 4:3 cards, materials-and-care block | 2 | Not started |
-| «طاقة» Taqa | energetic, sporty | product hero with benefits, "by goal" tiles, FAQ | 2 | Not started |
-| «شطّور» Shattour | playful, rounded | rounded cards, CSS accent shapes, "by age" tiles | 3 | Not started |
-| «فرن» Forn | food | big food hero, menu-style categories, occasion block | 1 | Not started |
+| «نسمة» Nesma | soft, airy | split hero, photo category tiles, 3:4 cards, brand story | 3 | Done: fashion (blog 97), beauty (100), handmade (101) |
+| «لمعة» Lamaa | luxe, editorial, deep tones | full-bleed dark hero, centred logo, collection rows, 4:5 cards | 3 | Done: perfume (98), jewelry (99), watches (102) |
+| «شارع» Shareh | bold, big type | oversized headline on Accent, category chips, 1:1 cards | 3 | Built: casual (105); 2 to build |
+| «سوق» Souq | catalogue first | category menu, wide search, banners, dense grids | 5 | Built: general (103), electronics with AI photos (109); 3 to build |
+| «بيت» Beit | roomy, lifestyle | "shop by room" tiles, 4:3 cards, materials-and-care block | 2 | Built: furniture (108); 1 to build |
+| «طاقة» Taqa | energetic, sporty | product hero with benefits, "by goal" tiles, FAQ | 2 | Built: supplements (106); 1 to build |
+| «شطّور» Shattour | playful, rounded | rounded cards, CSS accent shapes, "by age" tiles | 3 | Built: baby (107); 2 to build |
+| «فرن» Forn | food | big food hero, menu-style categories, occasion block | 1 | Done: bakery (104) |
 
 **Order of work:** finish «لمعة», then each remaining design with its first demo, then the rest of the Phase 1 demos, then the switch-over, then Phase 2. A design is about one long session plus your review. A demo is mostly photo hunting and copy, and demos can run in parallel sessions.
 
