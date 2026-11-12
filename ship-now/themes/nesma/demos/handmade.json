@@ -1,0 +1,61 @@
+{
+  "theme": "nesma",
+  "slug": "nesma-handmade",
+  "title": "Nesma",
+  "picker": { "name": "نسمة · هاند ميد وهدايا", "categories": ["ecommerce", "handmade"] },
+  "palettes": [
+    { "text": "#2A231E", "button": "#94643C", "footer": "#352820", "accent": "#F0DFCB", "surface": "#F8F0E6" },
+    { "name": "Olive / زيتوني", "text": "#22261E", "button": "#5B6838", "footer": "#2A2F20", "accent": "#E3E7CC", "surface": "#F2F4E8" },
+    { "name": "Lavender / لافندر", "text": "#25222B", "button": "#6C5A88", "footer": "#2D2838", "accent": "#E4DCEF", "surface": "#EFEAF6" }
+  ],
+  "photos": {
+    "hero": { "pexels": 7233924, "width": 1600, "alt": "إيدين بتجهّز بوكسات هدايا كرافت جنب شموع بيضا", "credit": "Yan Krukau" },
+    "story": { "pexels": 7233965, "width": 1600, "alt": "إيد بتزيّن شمعة بوردة مجففة بملقاط صغير", "credit": "Yan Krukau" },
+    "cat_candles": { "pexels": 6755758, "width": 1200, "alt": "برطمانات شموع بيضا بفتايل خشب على ترابيزة خشب", "credit": "Vlada Karpovich" },
+    "cat_crochet": { "pexels": 8806656, "width": 1200, "alt": "كبّتين خيط قطن لونهم أوف وايت فوق بعض", "credit": "Viktorya Sergeeva" },
+    "cat_gifts": { "pexels": 4271686, "width": 1200, "alt": "علب هدايا بدرجات الوردي والبيج فوق بعض", "credit": "alleksana" },
+    "p_rose_candle": { "pexels": 36471953, "width": 1200, "alt": "شمعة في برطمان إزاز حواليها ورد مجفف على قماش أبيض", "credit": "şule" },
+    "p_wavy_candles": { "pexels": 19981911, "width": 1200, "alt": "شموع بأشكال مموّجة بدرجات البيج والأبيض على صينية", "credit": "Sara Dery" },
+    "p_crochet_flowers": { "pexels": 19558765, "width": 1200, "alt": "ورد كروشيه عباد شمس وجوري ولافندر في فازتين بيض", "credit": "Muhammad Haris" },
+    "p_crochet_bag": { "pexels": 30859912, "width": 1200, "alt": "شنطتين كروشيه صغيرين بلون أوف وايت على قماش أبيض", "credit": "Nur Tok" },
+    "p_gift_box": { "pexels": 6831676, "width": 1200, "alt": "بوكس كرافت فيه شموع صغيرة وورد مجفف", "credit": "Maahid Photos" },
+    "p_kraft_box": { "pexels": 8015884, "width": 1200, "alt": "علبة كرافت مفتوحة جواها كيس كتان صغير", "credit": "Cup of Couple" }
+  },
+  "categories": [
+    { "slug": "candles", "name": "شموع", "photo": "cat_candles" },
+    { "slug": "crochet", "name": "كروشيه", "photo": "cat_crochet" },
+    { "slug": "gift-boxes", "name": "بوكسات هدايا", "photo": "cat_gifts" }
+  ],
+  "products": [
+    { "name": "شمعة صويا بالورد المجفف", "price": 320, "sale": null, "category": "candles", "photo": "p_rose_candle", "featured": true, "description": "شمعة من شمع الصويا في برطمان إزاز، متزيّنة من فوق بورد ولافندر مجفف." },
+    { "name": "شموع ديكور بأشكال مموّجة", "price": 450, "sale": 380, "category": "candles", "photo": "p_wavy_candles", "featured": false, "description": "شموع بأشكال ملفوفة ومموّجة بدرجات البيج والأبيض، تتحط ديكور على ترابيزة أو رف وتتولّع وقت ما تحبي." },
+    { "name": "بوكيه ورد كروشيه", "price": 650, "sale": null, "category": "crochet", "photo": "p_crochet_flowers", "featured": true, "description": "عباد شمس ووردة جوري وسنابل لافندر معمولين كروشيه بخيط قطن، ورد مبيدبلش ويفضل ذكرى. الفازة مش ضمن المنتج." },
+    { "name": "شنطة كروشيه كروس صغيرة", "price": 420, "sale": 360, "category": "crochet", "photo": "p_crochet_bag", "featured": false, "description": "شنطة كروس صغيرة بخيط قطن أوف وايت، عليها وردة متطرّزة باليد، تساع الموبايل والمفاتيح." },
+    { "name": "بوكس هدية بالشموع والورد المجفف", "price": 850, "sale": null, "category": "gift-boxes", "photo": "p_gift_box", "featured": true, "description": "بوكس كرافت فيه تلات شموع صغيرة وورد مجفف ملفوفين بورق ناعم، جاهز تقدّميه هدية." },
+    { "name": "علبة هدية كرافت بكيس كتان", "price": 140, "sale": null, "category": "gift-boxes", "photo": "p_kraft_box", "featured": true, "description": "علبة كرافت بغطا وجواها كيس كتان برباط، تحطي فيها هديتك الصغيرة وتقفليها." }
+  ],
+  "text": {
+    "strip": "كل قطعة عندنا معمولة باليد",
+    "hero_eyebrow": "هدايا معمولة باليد",
+    "hero_title": "هدية تفرّح اللي بتحبيهم",
+    "hero_lead": "شموع وكروشيه وبوكسات هدايا بتتعمل قطعة قطعة، اختاري منها اللي يفرّح حبايبك.",
+    "hero_button": "اختاري هديتك",
+    "cats_title": "اتفرّجي على الأقسام",
+    "featured_title": "من شغل إيدينا",
+    "see_all": "كل المنتجات",
+    "story_eyebrow": "حكايتنا",
+    "story_title": "كل قطعة بتتعمل على مهل",
+    "story_body": "بنصبّ الشموع ونشتغل الكروشيه ونلفّ البوكسات بإيدينا، فممكن تلاقي فرق بسيط بين قطعة والتانية. وبنكتب مقاس كل قطعة وخامتها في الوصف، عشان تختاري وانتي مطمّنة.",
+    "story_button": "اتعرّفي على شغلنا",
+    "sale_title": "قطع بسعر أقل",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري القطعة وكمّلي طلبك من غير تعقيد.",
+    "trust_2_title": "كلّمينا على واتساب",
+    "trust_2_text": "محتارة في هدية؟ ابعتيلنا ونساعدك تختاري.",
+    "trust_3_title": "لو حبيتي ترجّعي",
+    "trust_3_text": "الاسترجاع والاستبدال حسب سياسة المتجر.",
+    "footer_line": "هدايا هاند ميد من شموع وكروشيه وبوكسات، بنجهّزها لكل مناسبة.",
+    "empty_title": "القطع الجديدة لسه بتتعمل",
+    "empty_state": "ارجعي زورينا تاني وشوفي اللي خلص."
+  }
+}
