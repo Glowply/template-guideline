@@ -1,0 +1,68 @@
+{
+  "theme": "souq",
+  "slug": "souq-general",
+  "title": "Souq",
+  "picker": { "name": "سوق · متجر عام", "categories": ["ecommerce"] },
+  "palettes": [
+    { "text": "#18212E", "button": "#1E5AA8", "footer": "#142033", "accent": "#FFD38C", "surface": "#EBF0F6" },
+    { "name": "Green / أخضر", "text": "#18241E", "button": "#1F7A4D", "footer": "#13281D", "accent": "#B9E3C8", "surface": "#ECF4EF" },
+    { "name": "Terracotta / طوبي", "text": "#2A1E18", "button": "#B4532A", "footer": "#2B1A12", "accent": "#F6CDA8", "surface": "#F8EEE6" }
+  ],
+  "photos": {
+    "hero": { "pexels": 6213674, "width": 1600, "alt": "كوبايات سيراميك بيج وأبيض على رف أبيض", "credit": "Vladimir Gladkov" },
+    "side_1": { "pexels": 7795406, "width": 1200, "alt": "زجاجات عنبري بضاغط وفوط مطبقة ومراية صغيرة", "credit": "Alesia Kozik" },
+    "side_2": { "pexels": 12572107, "width": 1200, "alt": "شنطة جلد بني بيد خشب جنب نضارة شمس", "credit": "kevser" },
+    "cat_home": { "pexels": 6794075, "width": 1200, "alt": "برطمان حمص وقزازة بيضا وأطباق سيراميك على ترابيزة", "credit": "Kaboompics" },
+    "cat_care": { "pexels": 7691114, "width": 1200, "alt": "علب كريم بيضا فوق فوطة بيضا", "credit": "Roman Odintsov" },
+    "cat_bags": { "pexels": 3850490, "width": 1200, "alt": "شنطة قماش برباط ونضارة شمس على رخام", "credit": "ready made" },
+    "p_mugs": { "pexels": 6312184, "width": 1200, "alt": "مجين سيراميك رمادي فاتح وغامق على صينية خشب", "credit": "Katrin Bolovtsova" },
+    "p_jar": { "pexels": 34263267, "width": 1200, "alt": "برطمان زجاج مضلّع بغطا بامبو ومعلقة خشب", "credit": "Fernanda Neitzel" },
+    "p_towels": { "pexels": 7691101, "width": 1200, "alt": "أربع فوط بيضا مطبقة فوق بعض", "credit": "Roman Odintsov" },
+    "p_comb": { "pexels": 15694771, "width": 1200, "alt": "مشط خشب جنب فرع كافور ناشف", "credit": "hello aesthe" },
+    "p_tote": { "pexels": 8148587, "width": 1200, "alt": "إيد ماسكة شنطة كانفاس جملي جنب زرعة", "credit": "Vie Studio" },
+    "p_wallet": { "pexels": 28086457, "width": 1200, "alt": "محافظ جلد صغيرة بكبسون نحاسي فوق بعض", "credit": "Gül Işık" }
+  },
+  "categories": [
+    { "slug": "home-kitchen", "name": "البيت والمطبخ", "photo": "cat_home" },
+    { "slug": "personal-care", "name": "العناية الشخصية", "photo": "cat_care" },
+    { "slug": "bags-accessories", "name": "شنط وإكسسوارات", "photo": "cat_bags" }
+  ],
+  "products": [
+    { "name": "طقم مجين سيراميك بصينية خشب", "price": 480, "sale": null, "category": "home-kitchen", "photo": "p_mugs", "featured": true, "description": "مجين سيراميك مطفي بلونين، ومعاهم صينية خشب للتقديم." },
+    { "name": "برطمان زجاج بغطا بامبو", "price": 220, "sale": 185, "category": "home-kitchen", "photo": "p_jar", "featured": true, "description": "برطمان زجاج مضلّع بغطا بامبو ومعلقة خشب، للسكر والبن والتوابل." },
+    { "name": "طقم فوط قطن 4 قطع", "price": 650, "sale": null, "category": "personal-care", "photo": "p_towels", "featured": true, "description": "أربع فوط قطن بيضا بمقاسات مختلفة للوش والإيد والجسم." },
+    { "name": "مشط خشب طبيعي", "price": 95, "sale": null, "category": "personal-care", "photo": "p_comb", "featured": true, "description": "مشط خشب بسنان عريضة، خفيف وسهل تشيله في الشنطة." },
+    { "name": "شنطة كانفاس كبيرة", "price": 280, "sale": 240, "category": "bags-accessories", "photo": "p_tote", "featured": true, "description": "شنطة كانفاس واسعة بيد طويلة، للشغل والجامعة والمشاوير." },
+    { "name": "محفظة جلد بكبسون", "price": 420, "sale": 360, "category": "bags-accessories", "photo": "p_wallet", "featured": false, "description": "محفظة جلد صغيرة بكبسون نحاسي، فيها مكان للكروت والفلوس." }
+  ],
+  "text": {
+    "strip": "حاجات البيت والعناية والإكسسوارات في مكان واحد",
+    "search_placeholder": "بتدوّر على إيه؟",
+    "hero_eyebrow": "للبيت والمطبخ",
+    "hero_title": "حاجات بيتك في مكان واحد",
+    "hero_lead": "أدوات مطبخ وتخزين وحاجات يومية مختارة، تلاقيها كلها من غير ما تلف على محلات.",
+    "hero_button": "تسوّق دلوقتي",
+    "side_1_title": "العناية الشخصية",
+    "side_1_text": "فوط وأمشاط وحاجات الحمّام",
+    "side_2_title": "شنط وإكسسوارات",
+    "side_2_text": "شنط ومحافظ للخروج وكل يوم",
+    "cats_title": "تسوّق حسب القسم",
+    "see_all": "شوف الكل",
+    "featured_title": "مختارات من المتجر",
+    "sale_tag": "خصومات",
+    "sale_title": "عروض على منتجات مختارة",
+    "sale_text": "أسعار مخفّضة على حاجات من أقسام مختلفة.",
+    "sale_button": "تصفّح المتجر",
+    "trust_1_title": "اطلب بسهولة",
+    "trust_1_text": "اختار منتجاتك وكمّل الطلب في خطوات بسيطة.",
+    "trust_2_title": "اسألنا على واتساب",
+    "trust_2_text": "محتار بين منتجين؟ ابعتلنا ونساعدك تختار.",
+    "trust_3_title": "سياسة استرجاع واضحة",
+    "trust_3_text": "اعرف شروط الاسترجاع من سياسة المتجر.",
+    "trust_4_title": "لاقي اللي عايزه بسرعة",
+    "trust_4_text": "دوّر بالاسم أو اختار القسم من فوق.",
+    "footer_line": "متجر لحاجات البيت والعناية الشخصية والإكسسوارات، كله في مكان واحد.",
+    "empty_title": "الرفوف بتتجهّز",
+    "empty_state": "بنرصّ المنتجات على الرفوف دلوقتي."
+  }
+}

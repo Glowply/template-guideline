@@ -1,0 +1,52 @@
+{
+  "name": "سوق",
+  "name_en": "Souq",
+  "mood": "Catalogue first, many products. Two-row header with a wide search and a category menu, one main banner beside two side banners, up to 8 square category tiles, dense white product cards (5 / 3 / 2) on a Surface band, a sale row led by a Footer-coloured card, a benefits bar, 8px corners everywhere, sections 1280px wide.",
+  "fonts": {
+    "heading": "gfont-ibmplexsansarabic",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Main banner, wide (3:2 or wider), shown about 2:1. The subject sits on the LEFT: the headline is on the right over a dark gradient. Light and calm. Import at 1600.",
+    "side_1": "First side banner, wide (3:2), shown about 2:1 on desktop and phones. Its title sits bottom right over a dark gradient, so keep the subject in the middle or top. Import at 1200.",
+    "side_2": "Second side banner, same shape and rules as side_1. Import at 1200."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the wide header search, a short question.",
+    "hero_eyebrow": "Main banner: two or three words above the headline (hidden on phones).",
+    "hero_title": "Main banner headline, three to five words.",
+    "hero_lead": "Main banner: one sentence under the headline.",
+    "hero_button": "Main banner button to /shop/.",
+    "side_1_title": "First side banner title, two or three words (usually a category name).",
+    "side_1_text": "First side banner line, a few words (hidden on phones).",
+    "side_2_title": "Second side banner title, two or three words.",
+    "side_2_text": "Second side banner line, a few words (hidden on phones).",
+    "cats_title": "Category tiles' heading.",
+    "see_all": "Link to /shop/ beside the category and product headings.",
+    "featured_title": "Featured products' heading.",
+    "sale_tag": "Small badge on the sale card, one or two words.",
+    "sale_title": "Sale card heading, a short line.",
+    "sale_text": "Sale card line: honest, no percentages or dates.",
+    "sale_button": "Sale card link to /shop/.",
+    "trust_1_title": "Benefit 1, ordering: title.",
+    "trust_1_text": "Benefit 1: one honest line.",
+    "trust_2_title": "Benefit 2, help on WhatsApp: title.",
+    "trust_2_text": "Benefit 2: one honest line.",
+    "trust_3_title": "Benefit 3, returns: title.",
+    "trust_3_text": "Benefit 3: returns per the store's policy, no promises.",
+    "trust_4_title": "Benefit 4, finding things (search and category menu): title.",
+    "trust_4_text": "Benefit 4: one honest line.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "souq",
+    "radius": "8px",
+    "title_size": "18px",
+    "title_weight": 700,
+    "first_row": [5, 3, 2],
+    "bands": { "cats": [32, 20], "sale": [40, 24] }
+  }
+}

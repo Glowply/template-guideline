@@ -125,7 +125,7 @@ D3 «شارع» Shāreʿ. Bold, high contrast, big type
    Fonts:     Alexandria + IBM Plex Sans Arabic.
    Signature: an oversized headline on a solid Accent block with one product photo;
               category chips; 1:1 cards with a bold price; a "new in" row.
-D4 «سوق» Souq. Catalogue first, many products
+D4 «سوق» Souq. Catalogue first, many products. DONE (blog 103)
    Fonts:     IBM Plex Sans Arabic for both.
    Signature: a category menu and a wide search in the header; one main banner plus 2
               side banners; 8 category tiles; dense grids (5/3/2); a sale row; a
@@ -173,7 +173,7 @@ PHASE 1 (22): what has to exist before the old library is switched off
   Gaming                  «طاقة · جيمنج»
   Home & Kitchen          «سوق · أدوات منزلية ومطبخ»
   Automotive              «شارع · إكسسوارات سيارات»
-  General Store           «سوق · متجر عام»
+  General Store           «سوق · متجر عام» (built 2026-11-11, blog 103, in the feed deactivated)
   Tools & Equipment       «سوق · عدد وأدوات»
   Per design: نسمة 3 · لمعة 3 · شارع 3 · سوق 5 · بيت 2 · طاقة 2 · شطّور 3 · فرن 1.
 
