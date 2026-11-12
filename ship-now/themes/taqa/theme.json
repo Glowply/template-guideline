@@ -1,0 +1,58 @@
+{
+  "name": "طاقة",
+  "name_en": "Taqa",
+  "mood": "Energetic and sporty. Product hero with a slanted Accent block behind the photo and three benefit lines, slanted Accent tags, 'by goal' photo tiles (term loop), white 1:1 cards on a Surface band, a bundles row of wide cards on the Footer colour (the sale row), an FAQ accordion (native details/summary), 6px corners, bold Cairo headings, sections 1200px wide.",
+  "fonts": {
+    "heading": "gfont-cairo",
+    "body": "gfont-almarai"
+  },
+  "photos": {
+    "hero": "The product hero: one product on a plain, light background, square (1:1) or portrait (4:5), no label or logo on the pack. Shown 1:1 on desktop over a slanted Accent block; on phones a 180px-high strip, so keep the product in the middle. Import at 1600."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "hero_eyebrow": "Slanted tag above the headline: the product type, two or three words.",
+    "hero_title": "The headline, three to five words, energetic.",
+    "hero_lead": "One sentence under the headline (hidden on phones).",
+    "benefit_1": "Benefit line 1 about the product itself (flavour, format, use). Never an effect on the body or a result.",
+    "benefit_2": "Benefit line 2, same rule.",
+    "benefit_3": "Benefit line 3, same rule.",
+    "hero_button": "Button to /shop/.",
+    "goals_eyebrow": "Slanted tag above the goal tiles' heading.",
+    "goals_title": "Goal tiles' heading (the tiles are the store's categories).",
+    "see_all": "Link to /shop/ beside the tiles and product rows.",
+    "featured_title": "Featured products' heading. No 'best seller' or other claims.",
+    "bundles_tag": "Slanted tag on the bundles band, one or two words.",
+    "bundles_title": "Bundles row heading (the row shows products on sale).",
+    "bundles_text": "One honest line under it: no percentages or dates.",
+    "faq_eyebrow": "Small line above the FAQ heading.",
+    "faq_title": "FAQ heading.",
+    "faq_lead": "One sentence beside the questions.",
+    "faq_button": "Outline button to /shop/ under it.",
+    "faq_1_q": "Question 1.",
+    "faq_1_a": "Answer 1: describes the product or the store, never a health claim or a promise.",
+    "faq_2_q": "Question 2.",
+    "faq_2_a": "Answer 2, same rule.",
+    "faq_3_q": "Question 3.",
+    "faq_3_a": "Answer 3, same rule.",
+    "faq_4_q": "Question 4.",
+    "faq_4_a": "Answer 4, same rule.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "taqa",
+    "radius": "6px",
+    "title_size": "20px",
+    "title_weight": 700,
+    "first_row": [4, 3, 2],
+    "bands": { "cats": [48, 28], "sale": [56, 32] }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "شارع",
+  "name_en": "Shaare",
+  "mood": "Bold, high contrast, big type. A dark announcement band, then an oversized headline on a solid Accent block beside one framed product photo with a hard offset shadow; category chips (square thumbnail + name, 2px outline); a «new in» row of 1:1 cards with the price on an Accent tag; a story block; a sale row on the Footer colour led by a big headline; a three-part trust row. Square corners (0px) and 2px Text-coloured lines everywhere, sections 1200px wide.",
+  "fonts": {
+    "heading": "gfont-alexandria",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Portrait (4:5): one product on a plain light background, framed on the Accent block beside the oversized headline. On phones it shrinks to a narrow 4:5 column beside the headline, so keep the product centred. Import at 1200.",
+    "story": "Landscape (3:2 or 4:3): the clothes or products in use, a person cropped below the eyes, or a detail. Cropped to 4:3 everywhere, so keep the subject central. Import at 1200."
+  },
+  "text": {
+    "strip": "Announcement band (dark), one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search, a short prompt.",
+    "hero_tag": "Small dark label above the headline, two or three words.",
+    "hero_title": "The oversized headline, two to four short words (it is set very large).",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Heading above the category chips.",
+    "see_all": "Link to /shop/ beside the chips and the new-in heading.",
+    "new_title": "Heading of the new-in row (the newest products), two or three words.",
+    "story_eyebrow": "Small line above the story heading.",
+    "story_title": "Story heading, a short line.",
+    "story_body": "Two sentences on what the store sells and how it picks it, no claims that need proof.",
+    "story_button": "Outline button to /shop/ under the story.",
+    "sale_tag": "Small Accent label on the sale band, one or two words.",
+    "sale_title": "Big headline of the sale band, a short line.",
+    "sale_text": "One honest line on the sale band: no percentages or dates.",
+    "sale_button": "Link to /shop/ on the sale band.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "shaare",
+    "radius": "0px",
+    "title_size": "20px",
+    "title_weight": 700,
+    "first_row": [4, 2, 2],
+    "bands": { "cats": [28, 18], "sale": [64, 40] }
+  }
+}
