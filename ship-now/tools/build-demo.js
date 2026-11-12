@@ -70,7 +70,10 @@ function problems({ demo, theme }) {
   const photos = demo.photos || {};
   for (const role of Object.keys(theme.photos)) if (!photos[role]) p.push(`photos.${role}: the theme needs it (${theme.photos[role]})`);
   for (const [role, ph] of Object.entries(photos)) {
-    if (Number.isInteger(ph.pixabay) === Number.isInteger(ph.pexels)) p.push(`photos.${role}: one photo id, "pixabay" or "pexels"`);
+    const isAi = typeof ph.ai === 'string' && /^https:\/\//.test(ph.url || '') && !!ph.prompt;
+    if ([Number.isInteger(ph.pixabay), Number.isInteger(ph.pexels), isAi].filter(Boolean).length !== 1) {
+      p.push(`photos.${role}: one source: a "pixabay" or "pexels" id, or "ai" (the model) with its "prompt" and generated "url"`);
+    }
     if (!/\p{Script=Arabic}/u.test(ph.alt || '')) p.push(`photos.${role}.alt: Arabic alt text`);
     if (!ph.credit) p.push(`photos.${role}.credit: the photographer`);
   }

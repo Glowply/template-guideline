@@ -7,9 +7,10 @@ How to choose the photos for a theme or a demo. Written 2026-11-11. [BUILD-PROMP
 - **Pixabay first,** through its API ([BUILD-PROMPT.md](BUILD-PROMPT.md) step 6). In a demo file: `{"pixabay": <id>}`.
 - **Pexels is allowed too.** Pexels no longer issues API keys, so use it when you already have a photo's id or file link. In a demo file: `{"pexels": <id>, "width": 1600}`.
 - **Unsplash, for a new theme only,** and only from a direct link ending in `.jpg` or `.jpeg`: other Unsplash links have no file extension, and WordPress refuses them. Demo files can't take Unsplash photos.
-- **No other sources,** and no AI-generated images.
+- **AI images, through fal.ai** (owner's call, 2026-11-12, first used for «سوق · إلكترونيات»). Use `google/nano-banana-2.1` at 2K JPEG: in a side-by-side test it drew the most generic products and the most local settings, with no stray text. Every prompt ends with "No logos, no text, no brand marks, no recognisable brand design. Photorealistic." In a demo file: `{"ai": "google/nano-banana-2.1", "prompt": "…", "url": "<fal link>", "credit": "fal.ai"}`. fal links are short-lived, so run the data step soon after generating.
+- **No other sources.**
 - **Every licence:** don't sell a photo as it is, don't use photos with recognisable brands or logos, and don't suggest that a person in a photo endorses the store.
-- **Record every photo:** source, id, page URL and photographer. Demo files keep the photographer in `credit`; the data step stores it on the attachment.
+- **Record every photo:** source, id, page URL and photographer. Demo files keep the photographer in `credit`; the data step stores it on the attachment. For an AI photo, the demo file keeps the model and the prompt.
 
 ## 2. What to pick
 
@@ -24,8 +25,9 @@ How to choose the photos for a theme or a demo. Written 2026-11-11. [BUILD-PROMP
 ## 3. Images to avoid
 
 **Never:**
-- AI images, watermarks, or text inside the photo.
+- Watermarks, or text inside the photo.
 - A visible brand: logos, readable packaging, a recognisable product such as a bitten-apple laptop.
+- An AI product that copies a known design. Models drift towards them: a square smartwatch with a side crown and pin-and-tuck band, a small fabric puck speaker, a white cube charger with flat US pins, a phone with a well-known camera bump. Ask for a different shape (a round watch face, a cylinder speaker, Egyptian round two-pin plugs) and look at every product photo at full size.
 - Price tags or signs in $, € or another currency.
 - Revealing clothing, swimwear or lingerie on models.
 - Alcohol, pork, bars, nightlife or gambling.

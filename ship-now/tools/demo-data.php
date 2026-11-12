@@ -4,8 +4,8 @@
  * subsite through WP-CLI (`eval`), with `$demo` already set by build-demo.js:
  *
  *   global_settings  the merged set-global-settings payload (palettes + theme fonts)
- *   photos           role => {pixabay + url | pexels + width, alt, credit}
- *                    (build-demo.js looks up a Pixabay photo's url)
+ *   photos           role => {pixabay + url | pexels + width | ai + prompt + url, alt, credit}
+ *                    (build-demo.js looks up a Pixabay photo's url; an AI photo's url is its fal.ai file)
  *   categories       [{slug, name, photo}]
  *   products         [{name, price, sale, category, photo, featured, description}]
  *
@@ -42,6 +42,10 @@ $import = wp_get_ability('glowply/import-image');
 foreach ($demo['photos'] as $role => $p) {
     if (!empty($p['pixabay'])) {
         $source = 'Pixabay ' . (int) $p['pixabay'];
+        $url = $p['url'];
+    } elseif (!empty($p['ai'])) {
+        // AI-generated: `ai` names the model, `url` is the generated file (fal.ai links are short-lived, so build soon after).
+        $source = 'AI ' . $p['ai'];
         $url = $p['url'];
     } else {
         $id = (int) $p['pexels'];

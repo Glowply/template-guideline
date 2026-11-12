@@ -56,7 +56,7 @@ The lesson: building with the MCP works, but only inside a written contract that
 | Colours (ship-now) | Five labelled palette colours (Text, Button, Footer, Accent, Surface) plus the page background; alternatives stored as numbered palette sets | 2026-11-08 |
 | Per-template palettes | Store Setup shows the template's own palettes instead of the 8 shared ones; shipped in glowply-dashboard 1.113.0 | 2026-11-08 |
 | Fonts | 6 approved Arabic pairs; fonts stay on Breakdance's Google link | 2026-11-01 |
-| Photos | Licensed stock only (Pixabay through its API first; Pexels allowed too), no AI images, no visible brands or text; rules in ship-now/PHOTOS.md | 2026-11-02, 2026-11-08 |
+| Photos | Licensed stock (Pixabay through its API first; Pexels allowed too) or AI images from Nano Banana 2.1 on fal.ai; no visible brands, brand look-alikes or text; rules in ship-now/PHOTOS.md | 2026-11-02, 2026-11-08, 2026-11-12 |
 | Structure | Every home section is a root Section, so merchants can hide it | 2026-11-08 |
 | Theme × demo model | A design is built once; demos re-fill it per category with photos, copy and palettes only | 2026-11-10 |
 | Library content | Categories and their weights come from EasyOrders' catalogue; nothing carried over from the old library | 2026-11-10 |
@@ -90,7 +90,7 @@ Read the top-level files first, then `ship-now/`, which is what building uses to
 | `themes/nesma/` | «نسمة»: `layout.php` (pages with `{{placeholder}}` text), `theme.json` (fonts, text and photo slots, empty-state settings) and `demos/beauty.json` |
 | `themes/lamaa/` | «لمعة»: the same, with `demos/jewelry.json` |
 | `tools/build-demo.js` | Checks a demo file and prints the commands that create the subsite, load data and layout, add empty states, check the export and add it to the feed (deactivated). Looks up Pixabay photo links on this computer, where the API key stays |
-| `tools/demo-data.php` | Loads settings, colours, fonts, photos (Pixabay or Pexels), EGP, 3 categories and 6 products on a subsite |
+| `tools/demo-data.php` | Loads settings, colours, fonts, photos (Pixabay, Pexels or AI files from fal.ai), EGP, 3 categories and 6 products on a subsite |
 | `tools/empty-states.php` | Makes the home page work with no products: the first row falls back to the newest products, empty rows hide for visitors, and the owner sees how to fill them |
 | `tools/run-ability.js` | Turns one Breakdance ability call into a WP-CLI command for a library subsite |
 
@@ -161,7 +161,7 @@ The target is 22 demos across 21 categories, built from 8 designs, before the ol
 | «نسمة» Nesma | soft, airy | split hero, photo category tiles, 3:4 cards, brand story | 3 | Done (library blog 97) |
 | «لمعة» Lamaa | luxe, editorial, deep tones | full-bleed dark hero, centred logo, collection rows, 4:5 cards | 3 | Perfume built (blog 98), jewelry demo built (blog 99) |
 | «شارع» Shareh | bold, big type | oversized headline on Accent, category chips, 1:1 cards | 3 | Not started |
-| «سوق» Souq | catalogue first | category menu, wide search, banners, dense grids | 5 | Not started |
+| «سوق» Souq | catalogue first | category menu, wide search, banners, dense grids | 5 | Done: general (library blog 103), electronics with AI photos (blog 109) |
 | «بيت» Beit | roomy, lifestyle | "shop by room" tiles, 4:3 cards, materials-and-care block | 2 | Not started |
 | «طاقة» Taqa | energetic, sporty | product hero with benefits, "by goal" tiles, FAQ | 2 | Not started |
 | «شطّور» Shattour | playful, rounded | rounded cards, CSS accent shapes, "by age" tiles | 3 | Not started |

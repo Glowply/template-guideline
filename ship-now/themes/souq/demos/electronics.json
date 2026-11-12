@@ -1,0 +1,140 @@
+{
+  "theme": "souq",
+  "slug": "souq-electronics",
+  "title": "Souq",
+  "picker": { "name": "سوق · إلكترونيات", "categories": ["ecommerce", "technology"] },
+  "palettes": [
+    { "text": "#151B26", "button": "#2449C8", "footer": "#111827", "accent": "#A9D1FF", "surface": "#ECF0F7" },
+    { "name": "Teal / فيروزي", "text": "#12201F", "button": "#0F766E", "footer": "#0F1F1E", "accent": "#99E2D6", "surface": "#EAF4F2" },
+    { "name": "Orange / برتقالي", "text": "#221A14", "button": "#C2410C", "footer": "#24160D", "accent": "#FFC99A", "surface": "#F8EFE7" }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Wide e-commerce hero photo for an electronics store: generic matte black over-ear wireless headphones, a generic smartwatch with a ROUND black face and a black fabric strap, and a plain black slab smartphone lying face down showing a matte back with no camera branding, arranged on a light oak desk on the LEFT third of the frame. The right two-thirds is calm, softly lit, empty light-grey wall with nothing on it. Bright natural daylight, light airy tones. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab22524/8pC-EUhYB3o8d4UGl_mrV_NK7xAyra.jpg",
+      "alt": "سماعة رأس سودا وساعة ذكية وموبايل على مكتب خشب فاتح",
+      "credit": "fal.ai"
+    },
+    "side_1": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Product photo of unbranded matte black over-ear wireless headphones resting on a light grey stone surface, placed in the upper middle of the frame, soft daylight, clean minimal light background, the lower part of the frame plain and empty. No logos, no text, no brand marks. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224c0/WeP-oigs-4F_VGHrntULl_LBYjeVlT.jpg",
+      "alt": "سماعة رأس سودا على سطح حجر رمادي فاتح",
+      "credit": "fal.ai"
+    },
+    "side_2": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Flat lay of generic phone accessories: a rounded white wall charger with two ROUND European-style plug pins (Europlug), a coiled white USB-C cable and a slim matte grey power bank, on a pale blue-grey surface, grouped in the upper middle of the frame, soft even light, the lower part of the frame plain and empty. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224e0/rNKLsIHnYC_SR34RKDPQu_6ysiXhq7.jpg",
+      "alt": "شاحن أبيض بفيشة رفيعة وكابل وباور بانك رمادي على سطح أزرق فاتح",
+      "credit": "fal.ai"
+    },
+    "cat_audio": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square product photo: unbranded white wireless earbuds in a small open charging case beside unbranded matte black over-ear headphones, on a soft light-grey background, studio light, gentle shadows. No logos, no text, no brand marks. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224c1/R78rbx-sQlf3M3fMDKCoZ_6PZUKc5G.jpg",
+      "alt": "سماعات أذن بيضا في علبتها جنب سماعة رأس سودا",
+      "credit": "fal.ai"
+    },
+    "cat_mobile": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square product photo: a smartphone with a dark blank screen standing on a minimal aluminium desk stand next to a plain white charger and a white cable, light warm-grey background, soft studio light. No logos, no text, no brand marks. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224c0/_Ji77ASayI-Ux2hR_aI1o_vAz2nYnR.jpg",
+      "alt": "موبايل على ستاند ألومنيوم جنب شاحن وكابل أبيض",
+      "credit": "fal.ai"
+    },
+    "cat_smart": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square product photo: a generic smartwatch with a round black face and a sand-coloured band lying beside a compact cylindrical smart speaker wrapped in sand-beige fabric, on a light beige surface, soft studio light, gentle shadows. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224c9/ZEcf1nBeFaAKWrpiHZGQK_pdIublPS.jpg",
+      "alt": "ساعة ذكية بشاشة دايرية جنب سماعة ذكية بقماش بيج",
+      "credit": "fal.ai"
+    },
+    "p_earbuds": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a pair of plain white wireless earbuds in an open charging case, no logos, no text, no brand marks, on a light warm-grey seamless background, soft diffused light, gentle shadow, centered, e-commerce catalogue style, photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab22487/MJuAKVG3d2zs2Bvhm1NrI_gtCBhcxs.jpg",
+      "alt": "سماعات أذن لاسلكية بيضا في علبة شحن مفتوحة",
+      "credit": "fal.ai"
+    },
+    "p_headphones": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of unbranded matte black over-ear wireless headphones, three-quarter view, on a light warm-grey seamless background, soft diffused light, gentle shadow, centered, e-commerce catalogue style. No logos, no text, no brand marks. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224c0/wG-Q_3H2-iauSOrzmWt42_GnKisjK2.jpg",
+      "alt": "سماعة رأس لاسلكية سودا مطفية",
+      "credit": "fal.ai"
+    },
+    "p_charger": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a plain white USB-C wall charger with a short coiled white cable, on a light warm-grey seamless background, soft diffused light, gentle shadow, centered, e-commerce catalogue style. No logos, no text, no markings. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224c0/xR6iLpjZ3gk9UkqgQa6EF_mVjSQdPF.jpg",
+      "alt": "شاحن جداري أبيض بكابل USB-C ملفوف",
+      "credit": "fal.ai"
+    },
+    "p_powerbank": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a slim matte grey power bank with one small LED dot, lying at a slight angle on a light warm-grey seamless background, soft diffused light, gentle shadow, centered, e-commerce catalogue style. No logos, no text, no markings. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224c1/Sgws60vcwPQr1y2k6QNNT_3kH3zACf.jpg",
+      "alt": "باور بانك رمادي رفيع",
+      "credit": "fal.ai"
+    },
+    "p_watch": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a generic smartwatch with a ROUND black face, a thin brushed-steel bezel and a sand-coloured silicone sport band, on a light warm-grey seamless background, soft diffused light, gentle shadow, centered, e-commerce catalogue style. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224c9/h-TdIVbwZbDHweVn5nbhJ_asDF6BBT.jpg",
+      "alt": "ساعة ذكية بشاشة دايرية وأستيك بيج",
+      "credit": "fal.ai"
+    },
+    "p_speaker": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a generic compact cylindrical smart speaker wrapped in sand-beige fabric, with a thin light ring on its flat top, standing upright on a light warm-grey seamless background, soft diffused light, gentle shadow, centered, e-commerce catalogue style. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab224c9/r0pLvZDNmPfT8xo-Zn039_sf1S484I.jpg",
+      "alt": "سماعة ذكية أسطوانية بقماش بيج وحلقة نور فوقها",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    { "slug": "audio", "name": "سماعات وصوتيات", "photo": "cat_audio" },
+    { "slug": "phone-accessories", "name": "إكسسوارات موبايل", "photo": "cat_mobile" },
+    { "slug": "smart-devices", "name": "ساعات وأجهزة ذكية", "photo": "cat_smart" }
+  ],
+  "products": [
+    { "name": "سماعة لاسلكية بعلبة شحن", "price": 850, "sale": null, "category": "audio", "photo": "p_earbuds", "featured": true, "description": "سماعات أذن لاسلكية خفيفة، وعلبة الشحن صغيرة تتشال في الجيب." },
+    { "name": "سماعة رأس لاسلكية فوق الأذن", "price": 1450, "sale": 1250, "category": "audio", "photo": "p_headphones", "featured": true, "description": "سماعة رأس بوسادات طرية بتغطي الودن، للمذاكرة والشغل والسفر." },
+    { "name": "شاحن جداري USB-C", "price": 350, "sale": null, "category": "phone-accessories", "photo": "p_charger", "featured": true, "description": "شاحن جداري صغير بمخرج USB-C، ومعاه كابل ملفوف مايتلخبطش في الشنطة." },
+    { "name": "باور بانك محمول", "price": 650, "sale": 550, "category": "phone-accessories", "photo": "p_powerbank", "featured": true, "description": "باور بانك رفيع قد الموبايل، تشحن بيه وانت برّه البيت." },
+    { "name": "ساعة ذكية بشاشة دايرية", "price": 1800, "sale": null, "category": "smart-devices", "photo": "p_watch", "featured": true, "description": "ساعة ذكية بشاشة دايرية وأستيك سيليكون مريح تلبسه طول اليوم." },
+    { "name": "سماعة ذكية للبيت", "price": 1200, "sale": 990, "category": "smart-devices", "photo": "p_speaker", "featured": false, "description": "سماعة صغيرة متغطية بقماش، شكلها هادي ويناسب أي ركن في البيت." }
+  ],
+  "text": {
+    "strip": "سماعات وشواحن وإكسسوارات موبايل في مكان واحد",
+    "search_placeholder": "بتدوّر على جهاز ولا إكسسوار؟",
+    "hero_eyebrow": "سماعات وأجهزة",
+    "hero_title": "أجهزتك وإكسسواراتها في مكان واحد",
+    "hero_lead": "سماعات وشواحن وساعات ذكية مختارة لشغلك ومذاكرتك وخروجاتك.",
+    "hero_button": "تصفّح المنتجات",
+    "side_1_title": "سماعات وصوتيات",
+    "side_1_text": "سماعات أذن ورأس لكل يوم",
+    "side_2_title": "إكسسوارات موبايل",
+    "side_2_text": "شواحن وكابلات وباور بانك",
+    "cats_title": "اختار القسم",
+    "see_all": "شوف الكل",
+    "featured_title": "أجهزة مختارة ليك",
+    "sale_tag": "عروض",
+    "sale_title": "أسعار أقل على أجهزة مختارة",
+    "sale_text": "خصومات على سماعات وإكسسوارات من أقسام مختلفة.",
+    "sale_button": "شوف العروض",
+    "trust_1_title": "اطلب في خطوات قليلة",
+    "trust_1_text": "اختار الجهاز وكمّل بياناتك وخلّص طلبك.",
+    "trust_2_title": "اسأل قبل ما تشتري",
+    "trust_2_text": "مش متأكد الشاحن يناسب موبايلك؟ ابعتلنا على واتساب.",
+    "trust_3_title": "الاسترجاع حسب السياسة",
+    "trust_3_text": "شروط الاسترجاع والاستبدال مكتوبة في سياسة المتجر.",
+    "trust_4_title": "دوّر بالاسم أو القسم",
+    "trust_4_text": "اكتب اسم الجهاز في البحث أو اختار القسم من القايمة.",
+    "footer_line": "متجر لسماعات وشواحن وإكسسوارات الموبايل والأجهزة الذكية.",
+    "empty_title": "الأجهزة في الطريق",
+    "empty_state": "بنجهّز المنتجات دلوقتي."
+  }
+}
