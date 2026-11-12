@@ -1,0 +1,63 @@
+{
+  "theme": "lamaa",
+  "slug": "lamaa-watches",
+  "title": "Lamaa",
+  "picker": { "name": "لمعة · ساعات ونظارات", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#1E1A17", "button": "#5A3A22", "footer": "#1A1411", "accent": "#E8D9C6", "surface": "#F3ECE3" },
+    { "name": "Steel / فولاذي", "text": "#171A1E", "button": "#34434F", "footer": "#12161B", "accent": "#D9E0E6", "surface": "#EDF0F3" },
+    { "name": "Olive / زيتوني", "text": "#1B1D17", "button": "#4A5233", "footer": "#171A12", "accent": "#DFE2CF", "surface": "#F0F1E8" }
+  ],
+  "photos": {
+    "hero": { "pexels": 11516772, "width": 1920, "alt": "نظارة شمس بفريم معدن مدوّر في إضاءة خافتة", "credit": "Ruslan Sikunov" },
+    "collection": { "pexels": 29638626, "width": 1600, "alt": "ساعة بقرص فاتح وأستيك شبك أسود على قماش غامق", "credit": "Ivan Georgiev" },
+    "cat_men": { "pexels": 6011222, "width": 1200, "alt": "إيد راجل لابس ساعة وماسك نظارة نظر", "credit": "Bruchin Noeka" },
+    "cat_women": { "pexels": 33218676, "width": 1200, "alt": "إيد لابسة ساعة دهبي صغيرة وأساور رفيعة جنب شنطة خوص", "credit": "Nisa Eser" },
+    "cat_sunglasses": { "pexels": 29538717, "width": 1200, "alt": "تلات نظارات شمس هافانا وسودا على خلفية بيج", "credit": "Amar Preciado" },
+    "p_white_dial": { "pexels": 34837833, "width": 1200, "alt": "ساعة بقرص أبيض وأستيك جلد عنابي على قطعة خشب", "credit": "Timotei Dumbrăveanu" },
+    "p_rose_leather": { "pexels": 5058216, "width": 1200, "alt": "ساعة روز جولد بقرص أبيض وأستيك جلد بني على خشب", "credit": "Max Avans" },
+    "p_rose_bracelet": { "pexels": 30639797, "width": 1200, "alt": "ساعة حريمي روز جولد بأستيك معدن على إيد", "credit": "Fahad Puthawala" },
+    "p_square_gold": { "pexels": 10557834, "width": 1200, "alt": "ساعة دهبي مربعة بأرقام رومانية على بلوفر تريكو", "credit": "Kader D. Kahraman" },
+    "p_cat_eye": { "pexels": 29538699, "width": 1200, "alt": "نظارة شمس سودا كات آي على خلفية بيج", "credit": "Amar Preciado" },
+    "p_havana": { "pexels": 29538708, "width": 1200, "alt": "نظارة شمس هافانا بعدسة بني على خلفية بيج", "credit": "Amar Preciado" }
+  },
+  "categories": [
+    { "slug": "men-watches", "name": "ساعات رجالي", "photo": "cat_men" },
+    { "slug": "women-watches", "name": "ساعات حريمي", "photo": "cat_women" },
+    { "slug": "sunglasses", "name": "نظارات شمس", "photo": "cat_sunglasses" }
+  ],
+  "products": [
+    { "name": "ساعة كلاسيك بقرص أبيض وجلد عنابي", "price": 1850, "sale": null, "category": "men-watches", "photo": "p_white_dial", "featured": true, "description": "قرص أبيض بسيط بعقارب سودا وعلبة فضي، على أستيك جلد عنابي. شكل هادي يمشي مع القميص والكاجوال." },
+    { "name": "ساعة روز جولد بأستيك جلد بني", "price": 2100, "sale": null, "category": "men-watches", "photo": "p_rose_leather", "featured": true, "description": "علبة روز جولد رفيعة وقرص أبيض من غير أرقام، مع أستيك جلد بني. ساعة كلاسيك تنفع هدية." },
+    { "name": "ساعة حريمي روز جولد بأستيك معدن", "price": 1650, "sale": null, "category": "women-watches", "photo": "p_rose_bracelet", "featured": true, "description": "قرص روز بلمعة خفيفة وأستيك معدن رفيع بنفس اللون، شكلها ناعم على الإيد." },
+    { "name": "ساعة حريمي مربعة بأرقام رومانية", "price": 1450, "sale": 1250, "category": "women-watches", "photo": "p_square_gold", "featured": false, "description": "قرص مربع بأرقام رومانية وأستيك معدن دهبي، تتلبس لوحدها أو مع أسورة رفيعة." },
+    { "name": "نظارة شمس كات آي سودا", "price": 650, "sale": null, "category": "sunglasses", "photo": "p_cat_eye", "featured": true, "description": "فريم أسود بقصّة كات آي وعدسة غامقة، بيدّي الوش شكل حاد وأنيق." },
+    { "name": "نظارة شمس هافانا بعدسة بني", "price": 750, "sale": 620, "category": "sunglasses", "photo": "p_havana", "featured": false, "description": "فريم هافانا عريض بعدسة بني دافية، يليق مع الألوان الفاتحة واللبس الصيفي." }
+  ],
+  "text": {
+    "strip": "ساعات ونظارات شمس تكمّل شياكتك كل يوم",
+    "hero_eyebrow": "ساعات ونظارات",
+    "hero_title": "اللمسة اللي بتكمّل لوكك",
+    "hero_lead": "ساعات رجالي وحريمي ونظارات شمس بتصميمات بسيطة، تنفع للشغل وللخروج ولكل يوم.",
+    "hero_button": "تسوّق التشكيلة",
+    "cats_eyebrow": "الأقسام",
+    "cats_title": "ساعتك ونظارتك في مكان واحد",
+    "collection_eyebrow": "مختارات المتجر",
+    "collection_title": "تمشي مع كل لبس",
+    "see_all": "كل المنتجات",
+    "quote": "الساعة والنظارة أول حاجة بتتشاف في اللوك.",
+    "quote_sub": "اختيار صغير بيقول عنك كتير.",
+    "quote_button": "شوف كل الموديلات",
+    "sale_eyebrow": "تخفيضات",
+    "sale_title": "موديلات بسعر أقل",
+    "trust_1_title": "طلبك في خطوات بسيطة",
+    "trust_1_text": "اختار الموديل، ضيفه للسلة، وكمّل بياناتك.",
+    "trust_2_title": "اسألنا على واتساب",
+    "trust_2_text": "محتار في مقاس الساعة أو شكل الفريم؟ ابعتلنا ونساعدك تختار.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "ماشيين على سياسة الاسترجاع المكتوبة في المتجر.",
+    "footer_line": "ساعات ونظارات شمس بتصميمات بسيطة، تكمّل لوكك في كل مشوار.",
+    "empty_title": "لسه بنرتّب الرفوف",
+    "empty_state": "زورنا تاني عشان تشوف الساعات والنظارات."
+  }
+}
