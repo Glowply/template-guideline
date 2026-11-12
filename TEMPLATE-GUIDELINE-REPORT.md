@@ -56,7 +56,7 @@ The lesson: building with the MCP works, but only inside a written contract that
 | Colours (ship-now) | Five labelled palette colours (Text, Button, Footer, Accent, Surface) plus the page background; alternatives stored as numbered palette sets | 2026-11-08 |
 | Per-template palettes | Store Setup shows the template's own palettes instead of the 8 shared ones; shipped in glowply-dashboard 1.113.0 | 2026-11-08 |
 | Fonts | 6 approved Arabic pairs; fonts stay on Breakdance's Google link | 2026-11-01 |
-| Photos | Licensed stock (Pixabay through its API first; Pexels allowed too) or AI images from Nano Banana 2.1 on fal.ai; no visible brands, brand look-alikes or text; rules in ship-now/PHOTOS.md | 2026-11-02, 2026-11-08, 2026-11-12 |
+| Photos | Licensed stock first (Pixabay through its API; Pexels too). AI images from Nano Banana 2.1 on fal.ai only when stock has nothing that fits a slot. No visible brands, brand look-alikes or text; rules in ship-now/PHOTOS.md and OWNER-RULES.txt rule 3 | 2026-11-02, 2026-11-08, 2026-11-12 |
 | Structure | Every home section is a root Section, so merchants can hide it | 2026-11-08 |
 | Theme × demo model | A design is built once; demos re-fill it per category with photos, copy and palettes only | 2026-11-10 |
 | Library content | Categories and their weights come from EasyOrders' catalogue; nothing carried over from the old library | 2026-11-10 |
@@ -73,6 +73,7 @@ Read the top-level files first, then `ship-now/`, which is what building uses to
 | File | What it is for | Status |
 | --- | --- | --- |
 | `TEMPLATE-GUIDELINE-REPORT.md` | This report: what the guideline is, our thinking, every file, where we're heading. Exported from the living doc; refreshed whenever the doc or the folder changes | Current (2026-11-11) |
+| `OWNER-RULES.txt` | The owner's standing rules for every build: never push until told; feed entry and thumbnail are automatic; stock photos first, fal.ai only when stock has nothing that fits; never delete a template; every library site is live; nothing is activated without sign-off | Current (2026-11-12) |
 | `THEMES-ROADMAP.txt` | The library plan: why the old library goes, 21 categories from EasyOrders, 8 designs, 22 Phase 1 and 41 Phase 2 demos, the switch-over, risks, open questions | Current (2026-11-10, updated 2026-11-11) |
 | `TO-GO-OVER.txt` | The parking lot: urgent live-site fixes, cuts to approve, missing pieces to write, text to fix, items for later | Current (2026-11-08, updated since) |
 | `deprecated/` | The old strategy report (`TEMPLATE-LIBRARY-REPORT.md`) and working method (`AI-TEMPLATE-WORKFLOW.md`), both written for the full system. Its README says what replaced each file and where their still-valid points went. | Archived 2026-11-11; don't build from it |

@@ -15,7 +15,7 @@ glowplylibrary.com. Newest first.
    thumbnail without asking. The SSH upload to the library server is pre-approved
    for this.
    - Feed: the build-demo `feed` step adds it INACTIVE. It stays inactive until the
-     owner signs off (rule 5).
+     owner signs off (rule 6).
    - Thumbnail:
      a. Capture the demo's home page logged out, full page, 1440 wide (headless
         Chrome). Name it screencapture-glowplylibrary-<slug>.jpg.
@@ -28,19 +28,26 @@ glowplylibrary.com. Newest first.
         Inactive entries are in the main site's gwm_inactive_entries option; change
         only the entry with the matching URL.
 
+3. STOCK PHOTOS FIRST. FAL.AI ONLY WHEN STOCK HAS NOTHING THAT FITS.
+   Photos come from Pexels and Pixabay, as before. When you can't find the image a
+   slot needs there, generate it on fal.ai with the recommended model:
+   google/nano-banana-2.1, 2K, JPEG. Follow ship-now/PHOTOS.md: the closing words
+   of every prompt, no brand look-alikes, and look at every photo at full size.
+   The demo file keeps the model and the prompt.
+
 ------------------------------------------------------------
 2026-11-11
 ------------------------------------------------------------
-3. NEVER DELETE ANY TEMPLATE.
+4. NEVER DELETE ANY TEMPLATE.
    Library subsites, feed entries, pages, templates and media stay forever.
    Retiring a template means deactivating its feed entry, nothing else. Stores
    built from a template still load its images from the library.
 
-4. EVERY LIBRARY SITE IS LIVE.
+5. EVERY LIBRARY SITE IS LIVE.
    No WooCommerce coming-soon mode and no Breakdance maintenance mode. A new
    subsite starts in coming-soon; the build-demo `data` step turns it off. Check
    every page logged out.
 
-5. NOTHING IS ACTIVATED IN THE PICKER WITHOUT THE OWNER'S SIGN-OFF.
+6. NOTHING IS ACTIVATED IN THE PICKER WITHOUT THE OWNER'S SIGN-OFF.
    The owner reviews every design in full. For a demo of an existing design, the
    owner reviews the photos and the copy only.
