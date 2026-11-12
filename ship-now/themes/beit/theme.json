@@ -1,0 +1,56 @@
+{
+  "name": "بيت",
+  "name_en": "Beit",
+  "mood": "Roomy and lifestyle. A wide photo hero with the headline under it, 'shop by room / by use' tiles (4:3 photos with a name chip), roomy 4:3 product cards (WooCommerce's card thumbnails are cropped to 4:3 on the demo subsite), a materials-and-care block of general advice, a sale band led by an Accent panel, a divided trust row, 14px corners everywhere, sections 1280px wide.",
+  "fonts": {
+    "heading": "gfont-notokufiarabic",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero": "Wide lifestyle or room photo (3:2 or wider), light and calm. Shown about 16:7 on desktop (centred a little below the middle, so keep the furniture in the lower two thirds), 16:9 on tablets and 4:3 on phones. The headline sits under the photo, not on it. Import at 1920.",
+    "care": "Portrait (4:5) close-up of a material: fabric, wood grain, weave. Shown 4:5 on desktop and 4:3 on phones, so keep the texture filling the frame. Import at 1200."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search, a short question.",
+    "hero_eyebrow": "Two or three words above the headline (the store type).",
+    "hero_title": "The headline under the photo, three to five words.",
+    "hero_lead": "One sentence beside the headline.",
+    "hero_button": "Button to /shop/.",
+    "rooms_eyebrow": "Small line above the category tiles' heading, e.g. shop by room / by use.",
+    "rooms_title": "Category tiles' heading.",
+    "see_all": "Link to /shop/ beside the tiles' and products' headings.",
+    "featured_eyebrow": "Small line above the featured products' heading.",
+    "featured_title": "Featured products' heading.",
+    "care_eyebrow": "Small line above the materials-and-care heading.",
+    "care_title": "Materials-and-care heading.",
+    "care_lead": "One sentence introducing the advice.",
+    "care_1_title": "Advice 1 title: a material or a part of the product type.",
+    "care_1_text": "Advice 1: general care advice that is true for this product type in any store. No claims about this store's products (materials, origin, quality, warranty, delivery) that the merchant hasn't written.",
+    "care_2_title": "Advice 2 title.",
+    "care_2_text": "Advice 2: general care advice, same rule as advice 1.",
+    "care_3_title": "Advice 3 title, e.g. sizes or choosing.",
+    "care_3_text": "Advice 3: a general tip before ordering, same rule as advice 1.",
+    "sale_eyebrow": "Small line on the sale panel.",
+    "sale_title": "Sale panel heading, a short line.",
+    "sale_text": "Sale panel line: honest, no percentages, dates or stock claims.",
+    "sale_button": "Sale panel link to /shop/.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "beit",
+    "radius": "14px",
+    "title_size": "19px",
+    "title_weight": 700,
+    "first_row": [4, 2, 2],
+    "bands": { "cats": [40, 28], "sale": [56, 36] }
+  }
+}

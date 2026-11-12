@@ -1,0 +1,72 @@
+{
+  "theme": "beit",
+  "slug": "beit-furniture",
+  "title": "Beit",
+  "picker": { "name": "بيت · أثاث وديكور", "categories": ["ecommerce", "homedecor"] },
+  "palettes": [
+    { "text": "#2B2420", "button": "#8A5A3B", "footer": "#2E2620", "accent": "#E9C9A6", "surface": "#F4EDE4" },
+    { "name": "Olive / زيتوني", "text": "#22261E", "button": "#5F6B3C", "footer": "#23291C", "accent": "#D7DCB4", "surface": "#EEF0E3" },
+    { "name": "Slate / رمادي أزرق", "text": "#1E242B", "button": "#42607A", "footer": "#1F2731", "accent": "#CBD7E3", "surface": "#EDF1F5" }
+  ],
+  "photos": {
+    "hero": { "pexels": 8135267, "width": 1920, "alt": "كنبة وفوتيه قطيفة بيج بإطار دهبي على سجادة بني في ركن صالون", "credit": "Max Vakhtbovych" },
+    "care": { "pexels": 15226179, "width": 1200, "alt": "إيد كنبة متنجّدة بقماش رمادي منسوج وجنبها مخدة بنقشة هندسية", "credit": "Designecologist" },
+    "cat_living": { "pexels": 8135268, "width": 1200, "alt": "كنبة ركنة قطيفة بيج عليها مخدات كحلي وبيضا فوق سجادة زرقا", "credit": "Max Vakhtbovych" },
+    "cat_dining": { "pexels": 8135272, "width": 1200, "alt": "ترابيزة سفرة بيضاوي بلون العسل حواليها ست كراسي متنجّدة رمادي فاتح", "credit": "Max Vakhtbovych" },
+    "cat_bedroom": { "pexels": 8135248, "width": 1200, "alt": "سرير بضهر عالي كابيتونيه رمادي وعلى جنبه كومودينو أبيض وأباجورة", "credit": "Max Vakhtbovych" },
+    "p_wingbacks": { "pexels": 8135280, "width": 1200, "alt": "فوتيهين بضهر عالي وإيدين مدوّرة بقماش منقوش بني وبيج", "credit": "Max Vakhtbovych" },
+    "p_console": { "pexels": 8135270, "width": 1200, "alt": "كونسول خشب بلون الجوز برجول محفورة وتلات أدراج", "credit": "Max Vakhtbovych" },
+    "p_table": { "pexels": 8135264, "width": 1200, "alt": "ترابيزة سفرة بيضاوي خشب بلون العسل على قاعدتين محفورين", "credit": "Max Vakhtbovych" },
+    "p_buffet": { "pexels": 8135256, "width": 1200, "alt": "بوفيه خشب غامق بست أدراج ورجول دهبي وفوقه مراية وأباجورتين", "credit": "Max Vakhtbovych" },
+    "p_desk": { "pexels": 8135292, "width": 1200, "alt": "مكتب كلاسيك وردي فاتح برجول محفورة وقدامه كرسي بقماش منقوش", "credit": "Max Vakhtbovych" },
+    "p_bench": { "pexels": 8135287, "width": 1200, "alt": "بنش خشب أبيض بجناب محفورة وقعدة قماش رمادي", "credit": "Max Vakhtbovych" }
+  },
+  "categories": [
+    { "slug": "living-room", "name": "الصالون والأنتريه", "photo": "cat_living" },
+    { "slug": "dining-room", "name": "السفرة", "photo": "cat_dining" },
+    { "slug": "bedroom", "name": "أوضة النوم", "photo": "cat_bedroom" }
+  ],
+  "products": [
+    { "name": "طقم 2 فوتيه بضهر عالي", "price": 18500, "sale": null, "category": "living-room", "photo": "p_wingbacks", "featured": true, "description": "فوتيهين بضهر عالي وإيدين مدوّرة، متنجّدين بقماش منقوش بدرجات البني والبيج، ومع كل فوتيه مخدة من نفس القماش." },
+    { "name": "كونسول خشب بتلات أدراج", "price": 7900, "sale": 6900, "category": "living-room", "photo": "p_console", "featured": false, "description": "كونسول خشب بلون الجوز برجول محفورة وتلات أدراج بمقابض معدن، يتحط في المدخل أو على حيطة الصالة." },
+    { "name": "ترابيزة سفرة بيضاوي", "price": 16500, "sale": null, "category": "dining-room", "photo": "p_table", "featured": true, "description": "ترابيزة سفرة بيضاوي بلون العسل، واقفة على قاعدتين خشب محفورين. الكراسي بتتباع لوحدها." },
+    { "name": "بوفيه خشب بمراية", "price": 24000, "sale": null, "category": "dining-room", "photo": "p_buffet", "featured": true, "description": "بوفيه خشب غامق بست أدراج محزّزة ورجول دهبي، ومعاه مراية بإطار خشب. الأباجورات والديكور اللي في الصورة للعرض بس." },
+    { "name": "مكتب وكرسي كلاسيك", "price": 13500, "sale": null, "category": "bedroom", "photo": "p_desk", "featured": true, "description": "مكتب كلاسيك وردي فاتح برجول محفورة وتلات أدراج، ومعاه كرسي بقعدة وضهر من قماش منقوش." },
+    { "name": "بنش خشب بقعدة قماش", "price": 4600, "sale": 3950, "category": "bedroom", "photo": "p_bench", "featured": false, "description": "بنش خشب أبيض بجناب محفورة وقعدة متنجّدة بقماش رمادي، لآخر السرير أو جنب الدولاب." }
+  ],
+  "text": {
+    "strip": "أثاث لكل أوضة في بيتك، من الصالون للسفرة لأوضة النوم",
+    "search_placeholder": "بتدوّر على قطعة معيّنة؟",
+    "hero_eyebrow": "أثاث وديكور",
+    "hero_title": "أثاث يليق ببيتك وبذوقك",
+    "hero_lead": "أنتريهات وسفرة وقطع لأوضة النوم بتصميمات كلاسيك هادية، تختار منها اللي يناسب مساحتك.",
+    "hero_button": "تسوّق الأثاث",
+    "rooms_eyebrow": "تسوّق حسب الأوضة",
+    "rooms_title": "اختار الأوضة اللي بتجهّزها",
+    "see_all": "شوف الكل",
+    "featured_eyebrow": "مختارات",
+    "featured_title": "قطع مختارة للبيت",
+    "care_eyebrow": "الخامات والعناية",
+    "care_title": "إزاي تحافظ على عفشك",
+    "care_lead": "نصايح بسيطة للخشب والقماش بتفرق في شكل القطعة مع الوقت.",
+    "care_1_title": "الخشب",
+    "care_1_text": "امسحه بقماشة ناشفة أو مبلولة سِنّة، وبعّده عن الشمس المباشرة والرطوبة.",
+    "care_2_title": "القماش والقطيفة",
+    "care_2_text": "نضّف أي بقعة بسرعة بقماشة نضيفة من غير فرك، وشفّط التراب من عليه كل فترة.",
+    "care_3_title": "المقاسات",
+    "care_3_text": "قبل ما تطلب، قيس المكان والباب والسلّم وقارنهم بمقاس القطعة.",
+    "sale_eyebrow": "عروض",
+    "sale_title": "أسعار مخفّضة على قطع مختارة",
+    "sale_text": "قطع من أوض مختلفة بسعر أقل من سعرها الأصلي.",
+    "sale_button": "تصفّح كل القطع",
+    "trust_1_title": "اطلب من البيت",
+    "trust_1_text": "اختار القطعة اللي عجبتك واطلبها من غير لف على المعارض.",
+    "trust_2_title": "اسألنا على واتساب",
+    "trust_2_text": "محتار في المقاس أو اللون؟ ابعتلنا صورة المكان ونساعدك تختار.",
+    "trust_3_title": "سياسة استرجاع واضحة",
+    "trust_3_text": "اقرا شروط الاسترجاع والاستبدال في سياسة المتجر قبل ما تطلب.",
+    "footer_line": "أثاث وديكور للصالون والسفرة وأوضة النوم، بتصميمات تناسب البيت المصري.",
+    "empty_title": "المعرض بيتجهّز",
+    "empty_state": "بنرتّب القطع في المعرض دلوقتي."
+  }
+}
