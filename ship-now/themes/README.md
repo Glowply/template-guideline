@@ -57,3 +57,4 @@ The shop, category and search pages' empty state is store-wide, in glowply-dashb
 | `lamaa`, «لمعة» | perfume: built by hand before this split, as glowplylibrary.com/lamaa-perfume/ (blog 98)<br>jewelry: `demos/jewelry.json`, glowplylibrary.com/lamaa-jewelry/ (blog 99) |
 | `nesma`, «نسمة» | fashion: built by hand before this split, as glowplylibrary.com/nesma-fashion/ (blog 97)<br>beauty: `demos/beauty.json`, glowplylibrary.com/nesma-beauty/ (blog 100) |
 | `souq`, «سوق» | general: `demos/general.json`, glowplylibrary.com/souq-general/ (blog 103) |
+| `beit`, «بيت» | furniture: `demos/furniture.json`, glowplylibrary.com/beit-furniture/ (blog 108) |

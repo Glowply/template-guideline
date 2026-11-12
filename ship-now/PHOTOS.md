@@ -52,6 +52,9 @@ How to choose the photos for a theme or a demo. Written 2026-11-11. [BUILD-PROMP
 | «سوق» Souq | hero | wide, 3:2 or wider | Main banner, shown about 2:1. The subject sits on the left; the headline is on the right over a dark gradient. |
 | «سوق» Souq | side_1, side_2 | wide, 3:2 | Side banners, shown about 2:1. The title sits bottom right over a dark gradient, so keep the subject central or high. |
 | «سوق» Souq | categories, products | any | Cropped to 1:1 on tiles and cards (WooCommerce crops the centre square), so keep the product in the middle. |
+| «بيت» Beit | hero | wide, 3:2 or wider | A light room or furniture set. Shown about 16:7 on desktop (centred a little below the middle), 16:9 on tablets and 4:3 on phones. The headline sits under the photo, so keep the furniture in the lower two thirds. Import at 1920. |
+| «بيت» Beit | care | portrait, 4:5 | A close-up of a material (fabric, wood grain, weave) for the materials-and-care block. Cropped to 4:3 on phones, so keep the texture filling the frame. |
+| «بيت» Beit | categories, products | landscape, 3:2 | Cropped to 4:3 on tiles and cards (the layout step makes WooCommerce crop the subsite's card thumbnails to 4:3), so keep the whole piece inside the middle 4:3. The product page shows the whole photo. |
 
 - **Resolution:** at least 1280px on the long side. Pixabay's API files stop at 1280px, which is enough everywhere except a full-width hero on a large screen. For Lamaa's hero, a landscape Pixabay photo (1280 wide) is acceptable, and a Pexels photo at 1920 is better.
 - **Format:** JPEG. Skip PNG files: they're large and uncompressed.
