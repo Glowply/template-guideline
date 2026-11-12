@@ -1,0 +1,65 @@
+{
+  "theme": "shaare",
+  "slug": "shaare-casual",
+  "title": "Shaare",
+  "picker": { "name": "شارع · كاجوال ورجالي", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#141414", "button": "#1C1C1C", "footer": "#0E0E0E", "accent": "#DDF55B", "surface": "#F0F0EB" },
+    { "name": "Red / أحمر", "text": "#1C1414", "button": "#D3262C", "footer": "#1E1112", "accent": "#FFD54A", "surface": "#F6EFE6" },
+    { "name": "Cobalt / كوبالت", "text": "#10172B", "button": "#2445D6", "footer": "#0D1530", "accent": "#9FC0FF", "surface": "#E9EEF8" }
+  ],
+  "photos": {
+    "hero": { "pexels": 9558761, "width": 1200, "alt": "تيشيرت أوفر سايز بمبي متعلّق على شماعة في راك أبيض", "credit": "MART PRODUCTION" },
+    "story": { "pexels": 6140370, "width": 1200, "alt": "شاب لابس أوفرشيرت زيتي على تيشيرت أبيض وماسك كوباية قهوة", "credit": "William Fortunato" },
+    "cat_tees": { "pexels": 6347892, "width": 1200, "alt": "تيشيرتات رمادي وأخضر وطوبي متعلّقة على شماعات خشب", "credit": "Liza Summer" },
+    "cat_shirts": { "pexels": 7671168, "width": 1200, "alt": "قميصين كاجوال بيج متعلّقين على الحيطة", "credit": "Ivan S" },
+    "cat_hoodies": { "pexels": 9594679, "width": 1200, "alt": "هوديز بيج وأخضر فاتح على راك هدوم", "credit": "Ron Lach" },
+    "p_orange_tee": { "pexels": 8148577, "width": 1200, "alt": "إيد ماسكة شماعة عليها تيشيرت برتقالي", "credit": "Vie Studio" },
+    "p_blue_shirt": { "pexels": 9558723, "width": 1200, "alt": "قميص أزرق فاتح متعلّق على راك أبيض", "credit": "MART PRODUCTION" },
+    "p_black_tee": { "pexels": 8532616, "width": 1200, "alt": "تيشيرت أسود سادة على شماعة قدام حيطة بيضا", "credit": "Hanna Pad" },
+    "p_white_tee": { "pexels": 18257675, "width": 1200, "alt": "تيشيرت أبيض سادة على شماعة بيضا", "credit": "dayong tien" },
+    "p_olive_shirt": { "pexels": 9594952, "width": 1200, "alt": "إيد ماسكة قميص أكسفورد زيتي على شماعة خشب", "credit": "Ron Lach" },
+    "p_hoodie": { "pexels": 6786666, "width": 1200, "alt": "إيد ماسكة هودي بيج على شماعة بيضا", "credit": "Artem Podrez" }
+  },
+  "categories": [
+    { "slug": "t-shirts", "name": "تيشيرتات", "photo": "cat_tees" },
+    { "slug": "shirts", "name": "قمصان", "photo": "cat_shirts" },
+    { "slug": "hoodies", "name": "هوديز وسويتشيرت", "photo": "cat_hoodies" }
+  ],
+  "products": [
+    { "name": "تيشيرت قطن مغسول برتقالي", "price": 450, "sale": 380, "category": "t-shirts", "photo": "p_orange_tee", "featured": false, "description": "تيشيرت قطن بغسلة بتدّي اللون شكل باهت خفيف، برقبة مدوّرة وقصّة مريحة." },
+    { "name": "قميص قطن أزرق فاتح", "price": 850, "sale": 720, "category": "shirts", "photo": "p_blue_shirt", "featured": true, "description": "قميص قطن بكم طويل، تلبسه مقفول في الشغل أو مفتوح على تيشيرت في الخروجة." },
+    { "name": "تيشيرت أوفر سايز أسود", "price": 550, "sale": null, "category": "t-shirts", "photo": "p_black_tee", "featured": true, "description": "تيشيرت قطن تقيل بقصّة أوفر سايز وكتف واقع، سادة عشان يمشي مع أي حاجة." },
+    { "name": "تيشيرت قطن أبيض أساسي", "price": 390, "sale": null, "category": "t-shirts", "photo": "p_white_tee", "featured": true, "description": "تيشيرت أبيض سادة برقبة مدوّرة، تلبسه لوحده أو تحت قميص مفتوح." },
+    { "name": "قميص أكسفورد زيتي", "price": 950, "sale": null, "category": "shirts", "photo": "p_olive_shirt", "featured": true, "description": "قميص أكسفورد بياقة بزراير وجيب على الصدر، لونه زيتي هادي يمشي مع الجينز والبيج." },
+    { "name": "هودي قطن بيج", "price": 1250, "sale": null, "category": "hoodies", "photo": "p_hoodie", "featured": true, "description": "هودي قطن بكابيشون وقصّة واسعة شوية، للخروجات والجو البارد." }
+  ],
+  "text": {
+    "strip": "لبس رجالي كاجوال للشغل والجامعة والخروج",
+    "search_placeholder": "دوّر على تيشيرت، قميص، هودي…",
+    "hero_tag": "كاجوال رجالي",
+    "hero_title": "البس على مزاجك",
+    "hero_lead": "تيشيرتات وقمصان وهوديز بقصّات مريحة وألوان سهلة تنسّقها مع بعض.",
+    "hero_button": "تسوّق دلوقتي",
+    "cats_title": "اختار القسم",
+    "see_all": "شوف الكل",
+    "new_title": "وصل جديد",
+    "story_eyebrow": "إزاي بنختار",
+    "story_title": "قطع أساسية تتلبس كتير",
+    "story_body": "بنختار قصّات بسيطة وألوان تمشي مع بعض، عشان تطلع بلبس كامل من غير تفكير. نفس القميص تلبسه مع الجينز في الجامعة ومع البنطلون القماش في الشغل.",
+    "story_button": "شوف المنتجات",
+    "sale_tag": "تخفيضات",
+    "sale_title": "عروض على قطع مختارة",
+    "sale_text": "أسعار مخفّضة على شوية تيشيرتات وقمصان من المحل.",
+    "sale_button": "تصفّح المتجر",
+    "trust_1_title": "اطلب بسهولة",
+    "trust_1_text": "اختار المقاس واللون وكمّل الطلب في خطوات بسيطة.",
+    "trust_2_title": "محتار في المقاس؟",
+    "trust_2_text": "ابعتلنا على واتساب ونساعدك تختار المقاس المناسب.",
+    "trust_3_title": "استبدال واسترجاع",
+    "trust_3_text": "اعرف شروط الاستبدال والاسترجاع من سياسة المتجر.",
+    "footer_line": "محل لبس رجالي كاجوال: تيشيرتات وقمصان وهوديز للشغل والخروج وكل يوم.",
+    "empty_title": "الكولكشن بيتجهّز",
+    "empty_state": "بنعلّق القطع على الرف دلوقتي، ارجعلنا تاني."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "theme": "forn",
+  "slug": "forn-bakery",
+  "title": "Forn",
+  "picker": { "name": "فرن · حلويات ومخبوزات", "categories": ["ecommerce", "dessert"] },
+  "palettes": [
+    { "text": "#2A1D14", "button": "#9A4A1F", "footer": "#2B1A10", "accent": "#F4D7A8", "surface": "#FAF1E4" },
+    { "name": "Pistachio / فستقي", "text": "#1C2117", "button": "#5E7A2E", "footer": "#1A2214", "accent": "#DDE8BF", "surface": "#F2F5E8" },
+    { "name": "Rose / وردي", "text": "#2A1A1E", "button": "#A8445A", "footer": "#2A151B", "accent": "#F5CFD6", "surface": "#F8E9EC" }
+  ],
+  "photos": {
+    "hero": { "pixabay": 5158697, "alt": "عشوش كنافة بالفستق مرصوصة على لوح خشب", "credit": "luckyhand2010" },
+    "occasion": { "pixabay": 7118242, "alt": "تورتة صغيرة متزينة بورد بمبي على ترابيزة خشب", "credit": "u_ac3cwo3chx" },
+    "cat_sharqi": { "pixabay": 5158707, "alt": "أصابع كنافة بالفستق على لوح خشب", "credit": "luckyhand2010" },
+    "cat_bakery": { "pixabay": 1284438, "alt": "كرواسون مرصوص في سبت مفروش بقماش", "credit": "Pexels" },
+    "cat_cakes": { "pixabay": 2771296, "alt": "كيكة بالجوز والكريمة على قاعدة خشب", "credit": "4175959" },
+    "p_konafa": { "pixabay": 5158700, "alt": "عشوش كنافة عليها فستق مطحون", "credit": "luckyhand2010" },
+    "p_basbousa": { "pixabay": 5158702, "alt": "مربعات بسبوسة بالقشطة والفستق على خشب", "credit": "luckyhand2010" },
+    "p_croissant": { "pixabay": 1191391, "alt": "كرواسون مورّق على لوح خشب", "credit": "1314997" },
+    "p_feteer": { "pixabay": 5158701, "alt": "فطاير مورّقة بالقشطة جنب فستق مطحون", "credit": "luckyhand2010" },
+    "p_walnut": { "pixabay": 2771290, "alt": "كيكة طبقتين بالكريمة وأنصاص الجوز", "credit": "4175959" },
+    "p_blackforest": { "pixabay": 1227842, "alt": "حتة تورتة شوكولاتة بالكريمة والكريز في طبق", "credit": "Couleur" }
+  },
+  "categories": [
+    { "slug": "oriental-sweets", "name": "حلويات شرقية", "photo": "cat_sharqi" },
+    { "slug": "baked-goods", "name": "مخبوزات", "photo": "cat_bakery" },
+    { "slug": "cakes", "name": "تورت وكيك", "photo": "cat_cakes" }
+  ],
+  "products": [
+    { "name": "كنافة عش بالفستق", "price": 240, "sale": null, "category": "oriental-sweets", "photo": "p_konafa", "featured": true, "description": "عشوش كنافة مقرمشة متسقية شربات، ووشها فستق مطحون." },
+    { "name": "بسبوسة بالقشطة", "price": 220, "sale": 190, "category": "oriental-sweets", "photo": "p_basbousa", "featured": false, "description": "مربعات بسبوسة طرية بطبقة قشطة، ووشها فستق." },
+    { "name": "كرواسون بالزبدة", "price": 160, "sale": null, "category": "baked-goods", "photo": "p_croissant", "featured": true, "description": "كرواسون مورّق بالزبدة، مقرمش من بره وطري من جوه." },
+    { "name": "فطاير مورّقة بالقشطة", "price": 180, "sale": 150, "category": "baked-goods", "photo": "p_feteer", "featured": false, "description": "عجينة مورّقة محشية قشطة ومخبوزة لحد ما تحمرّ." },
+    { "name": "كيكة الجوز بالكريمة", "price": 550, "sale": null, "category": "cakes", "photo": "p_walnut", "featured": true, "description": "طبقتين كيك بالجوز بينهم كريمة، ووشها أنصاص جوز." },
+    { "name": "تورتة بلاك فورست", "price": 650, "sale": null, "category": "cakes", "photo": "p_blackforest", "featured": true, "description": "كيك شوكولاتة بطبقات كريمة وكريز، ومتزينة بشوكولاتة مبشورة." }
+  ],
+  "text": {
+    "strip": "اختار من المنيو واطلب حلوياتك أونلاين",
+    "search_placeholder": "نفسك في إيه؟",
+    "hero_eyebrow": "حلويات ومخبوزات",
+    "hero_title": "حلويات تحلّي أي قعدة",
+    "hero_lead": "كنافة وبسبوسة وكرواسون وتورت، اختار اللي نفسك فيه من المنيو واطلبه بسهولة.",
+    "hero_button": "شوف المنيو",
+    "menu_eyebrow": "المنيو",
+    "menu_title": "اختار من أقسامنا",
+    "menu_more": "القسم كله",
+    "see_all": "شوف الكل",
+    "featured_title": "اختيارات الفرن",
+    "occasion_eyebrow": "للمناسبات",
+    "occasion_title": "عندك مناسبة؟ اطلب لها بدري",
+    "occasion_text": "عيد ميلاد أو خطوبة أو عزومة في البيت؟ اختار التورتة أو الحلويات اللي تناسبك، ولو عايز حاجة مخصوص كلّمنا على واتساب ونتفق على التفاصيل.",
+    "occasion_1": "أعياد ميلاد",
+    "occasion_2": "خطوبة وكتب كتاب",
+    "occasion_3": "عزومات وتجمّعات",
+    "occasion_button": "اختار من المنيو",
+    "sale_title": "عروض الفرن",
+    "note_title": "قبل ما تطلب",
+    "note_hours_title": "مواعيد الشغل",
+    "note_hours": "اسألنا عن مواعيد استلام الطلبات، وهنكتبها هنا أول بأول.",
+    "note_areas_title": "مناطق التوصيل",
+    "note_areas": "ابعتلنا منطقتك على واتساب ونقولك لو بنوصل لها.",
+    "note_help_title": "طلبات خاصة",
+    "note_help": "كميات كبيرة أو طلب مخصوص؟ كلّمنا ونتفق على التفاصيل.",
+    "footer_line": "حلويات شرقية ومخبوزات وتورت، بنجهّزها لطلبك ونستناك تجرّب.",
+    "empty_title": "الفرن بيسخن",
+    "empty_state": "بنجهّز أصناف المنيو دلوقتي."
+  }
+}

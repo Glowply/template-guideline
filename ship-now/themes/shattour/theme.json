@@ -1,0 +1,48 @@
+{
+  "name": "شطّور",
+  "name_en": "Shattour",
+  "mood": "Playful and rounded. Split hero with the photo in an arch, surrounded by CSS-only shapes (an Accent sun, a Surface blob, a Button ring, a dot grid); round \"by type\" category tiles in Accent frames with pill labels; 1:1 product cards with 24px corners and pill buttons; a Footer-coloured story card with a round photo and bubbles; trust cards with round badges; dotted header edge and a footer with rounded top corners. Sections 1200px wide.",
+  "fonts": {
+    "heading": "gfont-cairo",
+    "body": "gfont-almarai"
+  },
+  "photos": {
+    "hero": "Portrait (2:3 or 4:5), light and calm: a flat lay or a room scene, no faces. Cropped to a 4:5 arch on desktop and to a 220px-high strip with rounded shoulders on phones, so keep the subject in the middle. Import at 1200.",
+    "story": "Portrait or square, calm, shown as a circle (1:1 centre crop) on the Footer colour, so keep the subject central with some air around it. Import at 1200."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search, a short question.",
+    "hero_eyebrow": "Pill above the headline, two or three words.",
+    "hero_title": "The headline, three to six words.",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading (\"by type\" or \"by age\", as the categories are).",
+    "cats_sub": "One short line under the category heading.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Pill link to /shop/ beside the product rows' headings.",
+    "story_eyebrow": "Pill above the story heading, e.g. about the store.",
+    "story_title": "Story heading.",
+    "story_body": "Two sentences on how the store picks its products, no claims that need proof (no safety, material or age claims).",
+    "story_button": "Button to /shop/ in the story card.",
+    "sale_tag": "Pill above the sale row's heading, one or two words.",
+    "sale_title": "Sale row's heading: honest, no percentages or dates.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "shattour",
+    "radius": "24px",
+    "title_size": "19px",
+    "title_weight": 700,
+    "first_row": [4, 3, 2],
+    "bands": { "cats": [48, 32], "sale": [56, 36] }
+  }
+}
