@@ -56,7 +56,7 @@ The lesson: building with the MCP works, but only inside a written contract that
 | Colours (ship-now) | Five labelled palette colours (Text, Button, Footer, Accent, Surface) plus the page background; alternatives stored as numbered palette sets | 2026-11-08 |
 | Per-template palettes | Store Setup shows the template's own palettes instead of the 8 shared ones; shipped in glowply-dashboard 1.113.0 | 2026-11-08 |
 | Fonts | 6 approved Arabic pairs; fonts stay on Breakdance's Google link | 2026-11-01 |
-| Photos | Licensed stock only (Pixabay through its API first; Pexels allowed too), no AI images, no visible brands or text | 2026-11-02, 2026-11-08 |
+| Photos | Licensed stock only (Pixabay through its API first; Pexels allowed too), no AI images, no visible brands or text; rules in ship-now/PHOTOS.md | 2026-11-02, 2026-11-08 |
 | Structure | Every home section is a root Section, so merchants can hide it | 2026-11-08 |
 | Theme × demo model | A design is built once; demos re-fill it per category with photos, copy and palettes only | 2026-11-10 |
 | Library content | Categories and their weights come from EasyOrders' catalogue; nothing carried over from the old library | 2026-11-10 |
@@ -84,6 +84,7 @@ Read the top-level files first, then `ship-now/`, which is what building uses to
 | `SHIP-NOW.md` | The rules and why each exists, a short version of the build steps on a library subsite, the done checklist (Store Setup checks run on a test store after import), and the proofs from 2026-11-08 |
 | `BRIEF.md` | The 12-field form you fill in per design (name, store type, buyers, feel, colours, fonts, photos, form of address, things to avoid), with Nesma as the example |
 | `BUILD-PROMPT.md` | The instruction sheet for the building session: steps, 9 rules, the default home page, layout defaults, the self-check list and the report format |
+| `PHOTOS.md` | How to choose photos for a theme or demo: sources and licences, what to pick, images to avoid, sizes per slot, Arabic alt text, and a five-point check |
 | `global-settings.json` | The colour and font settings every template starts from; only its hex values change |
 | `themes/README.md` | How themes and demos work, the build-demo commands, the empty-states step and the rules for demo files |
 | `themes/nesma/` | «نسمة»: `layout.php` (pages with `{{placeholder}}` text), `theme.json` (fonts, text and photo slots, empty-state settings) and `demos/beauty.json` |
@@ -196,7 +197,7 @@ The build path works and two designs exist. What stands between us and the switc
 - [ ] Block public access to the onboarding log.
 - [ ] Ship the platform bug fixes: gallery order, Purchase pixel on unpaid orders, Arabic digits in phone fields, overlapping floating buttons.
 
-**Writing still missing** (all short): a README, homepage section menu, layout numbers, image specs, copy voice, icon/motion/SEO/accessibility basics, a content pack format, and a template update policy. Plus the small fixes to `BRIEF.md` and `BUILD-PROMPT.md`: use the brief's form of address, product-page delivery and cash-on-delivery info, empty states for category tiles, and the social-icons conflict.
+**Writing still missing** (all short): a README, homepage section menu, layout numbers, copy voice, icon/motion/SEO/accessibility basics, a content pack format, and a template update policy. Plus the small fixes to `BRIEF.md` and `BUILD-PROMPT.md`: use the brief's form of address, product-page delivery and cash-on-delivery info, empty states for category tiles, and the social-icons conflict.
 
 **Cuts waiting for your approval:** the slim-down list in `TO-GO-OVER.txt` section 2 (bottom nav, free-delivery bar, "Order now" mode, hidden review sections, and similar).
 

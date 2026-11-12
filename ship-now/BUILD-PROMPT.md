@@ -87,18 +87,7 @@ Only these, from [global-settings.json](global-settings.json):
 ### 5. Photos
 
 - **Differs from Breakdance's guide:** every image is a media-library attachment. Write `<img src>` with any placeholder in `html-to-page`, then set the Image to `{"from":"media_library","media":{"id":N}}` with `edit-post`. The content editor only lets merchants swap library images.
-- **Source: Pixabay, through its API.** Its licence allows free commercial use and changes without credit.
-  - Pexels' licence also allows templates, but Pexels no longer issues API keys, so Pixabay comes first. A Pexels photo is fine when you already have its id or file link; earlier demo files use Pexels ids.
-  - Unsplash links end without a file extension, and WordPress refuses them. Use Unsplash only for a direct link ending in `.jpg` or `.jpeg`.
-  - No other sources.
-  - Under both licences: don't sell a photo as it is, don't use photos with recognisable brands or logos, and don't suggest that a person in a photo endorses the store.
-- **Choose photos that:**
-  - suit the store type and the brief's buyers;
-  - share one look across the design (light, colour temperature, setting);
-  - fit the Egyptian market (dress and settings a local shopper relates to);
-  - show no visible brand names, logos or text, and no watermarks.
-- No AI-generated images.
-- Photos must still look right with every alternative palette: neutral backgrounds travel best.
+- **Choose every photo by [PHOTOS.md](PHOTOS.md):** sources and licences, what to pick, what to avoid, sizes per slot and Arabic alt text. Pixabay comes first, through its API (step 6).
 - Every image arrives set to load lazily. Set the hero image to load first.
 
 ### 6. Shop parts

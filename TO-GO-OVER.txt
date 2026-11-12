@@ -81,8 +81,9 @@ Docs
 [ ] homepage section menu: which sections, order, min/max, slots, copy lengths
 [ ] layout numbers: container width, gutter, products per row per breakpoint,
     header and footer shape
-[ ] image specs: hero desktop + phone sizes, tile ratios, format, file-size cap,
-    art direction, licence record per photo
+[x] image specs: hero desktop + phone sizes, tile ratios, format, file-size cap,
+    art direction, licence record per photo. Written 2026-11-11 as
+    ship-now/PHOTOS.md.
 [ ] copy voice: who we address (masculine/feminine/neutral), button wording,
     text lengths. Conflict today: COLORS.md says «تسوقي دلوقتي», guide.md says
     «تسوّق دلوقتي».
