@@ -113,7 +113,7 @@ $cards = <<<'HTML'
 .shaare-products.breakdance-woocommerce ul.products li.product:hover .bde-woo-product-image img { transform: scale(1.04); }
 .shaare-products.breakdance-woocommerce ul.products li.product .onsale { top: 10px; right: 10px; left: auto; z-index: 2; margin: 0; padding: 4px 10px; min-height: 0; min-width: 0; border-radius: 0; background: var(--bde-palette-footer); color: #FFFFFF; font-size: 12px; font-weight: 700; line-height: 1.5; }
 .shaare-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { margin: 14px 0 8px; color: var(--bde-palette-text); font-size: 15px; line-height: 1.6; font-weight: 500; }
-.shaare-products.breakdance-woocommerce ul.products li.product .price { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; padding: 2px 10px; background: var(--bde-palette-accent); color: var(--bde-palette-text); font-size: 19px; line-height: 1.5; font-weight: 700; }
+.shaare-products.breakdance-woocommerce ul.products li.product .price { display: inline-flex; flex-wrap: wrap; align-items: baseline; align-self: flex-start; width: fit-content; max-width: 100%; gap: 2px 8px; padding: 2px 10px; background: var(--bde-palette-accent); color: var(--bde-palette-text); font-size: 19px; line-height: 1.5; font-weight: 700; }
 .shaare-products.breakdance-woocommerce ul.products li.product .price del { opacity: 0.6; font-size: 14px; font-weight: 400; }
 .shaare-products.breakdance-woocommerce ul.products li.product .price ins { text-decoration: none; }
 .shaare-products.breakdance-woocommerce ul.products li.product .bde-woo-product-footer { margin-top: auto; padding-top: 12px; }
@@ -398,9 +398,11 @@ $html($hid, <<<'HTML'
 .shaare-cart { flex-shrink: 0; }
 @media (max-width: 767px) {
 .shaare-header-row { flex-wrap: wrap; gap: 10px 12px; padding: 10px 16px 0; }
-.shaare-logo-slot { order: 1; }
+.shaare-logo-slot { order: 1; max-width: 110px; }
+.shaare-logo-slot .bde-glowply-site-logo { min-width: 0; max-width: 100%; }
 .shaare-logo-slot .glogo-img { max-height: 44px; }
 .shaare-search { order: 2; flex: 1 1 0; margin-inline-start: 0; }
+.shaare-cart .bde-mini-cart-toggle__subtotal { display: none; }
 .shaare-search .bde-search-form-v2__form .bde-search-form-v2__field { height: 40px; font-size: 14px; }
 .shaare-cart { order: 3; }
 .shaare-nav { order: 4; flex-basis: 100%; gap: 22px; overflow-x: auto; scrollbar-width: none; padding: 4px 0 10px; }
