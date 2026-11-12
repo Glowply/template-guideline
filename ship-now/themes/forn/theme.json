@@ -1,0 +1,52 @@
+{
+  "name": "فرن",
+  "name_en": "Forn",
+  "mood": "Food. A large food photo with a white headline card resting on its corner, the categories laid out as menu sections (each one a photo, the category name over an Accent rule, and its first four items as menu lines with a dotted leader to the price), product cards with a one-line description, an 'order for an occasion' panel on the Footer colour beside a photo, and a dashed note card the merchant fills with opening hours and delivery areas. 14px corners everywhere, sections 1200px wide.",
+  "fonts": {
+    "heading": "gfont-notokufiarabic",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero": "Wide (3:2), one appetising close-up of the store's food, warm and light. Shown about 2.1:1 on desktop with a white card over its bottom-right corner, and as a 40svh strip on phones, so keep the food across the middle and nothing important bottom right. Import at 1280 or wider.",
+    "occasion": "Wide (3:2) or square, a cake or tray for a celebration (birthday, engagement, gathering) on a light background. Cropped to fill half of a wide panel (about 4:3), and to a 220px strip on phones, so keep the subject central."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search, a short question.",
+    "hero_eyebrow": "Two or three words in the small pill above the headline.",
+    "hero_title": "The headline, three to five words.",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/ (the menu).",
+    "menu_eyebrow": "Small pill above the menu heading, one word.",
+    "menu_title": "Heading of the menu sections (the category loop).",
+    "menu_more": "Link beside each category name to that category, two words.",
+    "see_all": "Link to /shop/ beside the menu and product headings.",
+    "featured_title": "Featured products' heading.",
+    "occasion_eyebrow": "Small pill on the occasion panel, one or two words.",
+    "occasion_title": "Occasion panel heading, a short question or line.",
+    "occasion_text": "Two short sentences about ordering for an occasion; special requests go to WhatsApp. No dates, lead times or promises.",
+    "occasion_1": "First occasion chip, two or three words.",
+    "occasion_2": "Second occasion chip.",
+    "occasion_3": "Third occasion chip.",
+    "occasion_button": "Occasion panel button to /shop/.",
+    "sale_title": "Sale row's heading.",
+    "note_title": "Heading of the note card.",
+    "note_hours_title": "Note card, opening hours: label.",
+    "note_hours": "Note card, opening hours: the merchant writes their hours here. The demo keeps neutral wording and invents no hours.",
+    "note_areas_title": "Note card, delivery areas: label.",
+    "note_areas": "Note card, delivery areas: the merchant lists their areas here. The demo invents no areas and promises no delivery.",
+    "note_help_title": "Note card, special orders or help: label.",
+    "note_help": "Note card, special orders or help on WhatsApp: one honest line.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "forn",
+    "radius": "14px",
+    "title_size": "18px",
+    "title_weight": 700,
+    "first_row": [4, 3, 2],
+    "bands": { "cats": [56, 36], "sale": [56, 36] }
+  }
+}
