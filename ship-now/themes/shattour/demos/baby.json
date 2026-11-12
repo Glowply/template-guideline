@@ -1,0 +1,64 @@
+{
+  "theme": "shattour",
+  "slug": "shattour-baby",
+  "title": "Shattour",
+  "picker": { "name": "شطّور · مستلزمات أطفال", "categories": ["ecommerce", "kids"] },
+  "palettes": [
+    { "text": "#23302C", "button": "#3E7A6B", "footer": "#1F3530", "accent": "#F6D27E", "surface": "#EAF1EC" },
+    { "name": "Blush / وردي", "text": "#3A2630", "button": "#B4506A", "footer": "#3B2230", "accent": "#F7C6CF", "surface": "#F6E4E8" },
+    { "name": "Sky / سماوي", "text": "#1E2A3A", "button": "#3B6EAD", "footer": "#1A2A40", "accent": "#FFCBA4", "surface": "#E8F0F8" }
+  ],
+  "photos": {
+    "hero": { "pexels": 4964273, "width": 1200, "alt": "سرير بيبي أبيض جنب كرسي خشب وسلة خوص فيها لعب", "credit": "Karolina Grabowska (Kaboompics)" },
+    "story": { "pexels": 4964349, "width": 1200, "alt": "رايات قماش ملوّنة على الحيطة فوق سرير بيبي عليه بطانية وردي", "credit": "Karolina Grabowska (Kaboompics)" },
+    "cat_clothes": { "pexels": 4964277, "width": 1400, "alt": "بلوفر مستردة وفانلة مقلّمة متعلقين على سرير بيبي", "credit": "Karolina Grabowska (Kaboompics)" },
+    "cat_toys": { "pexels": 4964494, "width": 1200, "alt": "فيل تريكو على مخدة سحابة فوق بطاطين متطبقة", "credit": "Karolina Grabowska (Kaboompics)" },
+    "cat_essentials": { "pexels": 4964343, "width": 1200, "alt": "كرسي خشب عليه بطانية رمادي وتحته سلة خوص", "credit": "Karolina Grabowska (Kaboompics)" },
+    "p_sweater": { "pexels": 4964290, "width": 1400, "alt": "بلوفر تريكو مستردة متعلق على سرير بيبي", "credit": "Karolina Grabowska (Kaboompics)" },
+    "p_tank": { "pexels": 4964275, "width": 1200, "alt": "فانلة حمالات بخطوط حمرا متعلقة على شماعة خشب", "credit": "Karolina Grabowska (Kaboompics)" },
+    "p_elephant": { "pexels": 4964297, "width": 1200, "alt": "فيل تريكو رمادي قاعد على بطاطين متطبقة", "credit": "Karolina Grabowska (Kaboompics)" },
+    "p_blocks": { "pexels": 4964375, "width": 1200, "alt": "مكعبات خشب برسومات حيوانات على مفرش أبيض", "credit": "Karolina Grabowska (Kaboompics)" },
+    "p_blankets": { "pexels": 4964278, "width": 1400, "alt": "بطاطين رمادي ووردي متطبقة على كرسي خشب", "credit": "Karolina Grabowska (Kaboompics)" },
+    "p_clip": { "pexels": 4964291, "width": 1200, "alt": "مشبك سكاتة بخرز ملوّن على ترابيزة خشب", "credit": "Karolina Grabowska (Kaboompics)" }
+  },
+  "categories": [
+    { "slug": "baby-clothes", "name": "ملابس", "photo": "cat_clothes" },
+    { "slug": "baby-toys", "name": "ألعاب", "photo": "cat_toys" },
+    { "slug": "baby-essentials", "name": "مستلزمات", "photo": "cat_essentials" }
+  ],
+  "products": [
+    { "name": "بلوفر تريكو مستردة", "price": 450, "sale": null, "category": "baby-clothes", "photo": "p_sweater", "featured": true, "description": "بلوفر تريكو بلون مستردة، بأكمام طويلة ورقبة مدوّرة، للخروجات والأيام الساقعة." },
+    { "name": "فانلة حمالات مقلّمة", "price": 220, "sale": 185, "category": "baby-clothes", "photo": "p_tank", "featured": false, "description": "فانلة خفيفة بحمالات وخطوط حمرا على أبيض، للبس البيت في الأيام الحر." },
+    { "name": "فيل تريكو محشي", "price": 380, "sale": null, "category": "baby-toys", "photo": "p_elephant", "featured": true, "description": "فيل محشي بملمس تريكو وعيون مطرّزة ووِدان مقلّمة، لعبة حضن لطيفة وهدية حلوة للمولود." },
+    { "name": "مكعبات خشب بالرسومات", "price": 290, "sale": null, "category": "baby-toys", "photo": "p_blocks", "featured": true, "description": "مكعبات خشب عليها حروف ورسومات حيوانات، للرصّ والعدّ واللعب سوا." },
+    { "name": "طقم بطاطين 3 قطع", "price": 650, "sale": 560, "category": "baby-essentials", "photo": "p_blankets", "featured": false, "description": "بطانيتين رمادي بطبعة حيوانات وواحدة وردي فاتح، للسرير والعربية والخروج." },
+    { "name": "مشبك سكاتة بخرز ملوّن", "price": 160, "sale": null, "category": "baby-essentials", "photo": "p_clip", "featured": true, "description": "مشبك للسكاتة بخرز ملوّن وشكل لاما، بيتشبك في هدوم البيبي علشان السكاتة تفضل قريبة." }
+  ],
+  "text": {
+    "strip": "هدوم ولعب ومستلزمات للبيبي في مكان واحد",
+    "search_placeholder": "بتدوّر على إيه للبيبي؟",
+    "hero_eyebrow": "للبيبي والأطفال",
+    "hero_title": "حاجات حلوة لأحلى بيبي",
+    "hero_lead": "هدوم ولعب ومستلزمات مختارة بألوان هادية، علشان تجهّز لبيبي من غير ما تلف على محلات.",
+    "hero_button": "تسوّق دلوقتي",
+    "cats_title": "تسوّق حسب النوع",
+    "cats_sub": "اختار القسم اللي محتاجه وابدأ",
+    "featured_title": "اختيارات للبيبي",
+    "see_all": "شوف الكل",
+    "story_eyebrow": "عن المتجر",
+    "story_title": "بنختار كل قطعة كأنها لبيبي عندنا",
+    "story_body": "بنجمع هدوم ولعب ومستلزمات بألوان هادية وتفاصيل لطيفة. وكل منتج بنعرضه بصوره ووصفه، علشان تعرف بتشتري إيه بالظبط.",
+    "story_button": "اتفرّج على المنتجات",
+    "sale_tag": "عروض",
+    "sale_title": "أسعار مخفّضة على قطع مختارة",
+    "trust_1_title": "اطلب بسهولة",
+    "trust_1_text": "اختار اللي عاجبك وكمّل طلبك في خطوات بسيطة.",
+    "trust_2_title": "اسألنا على واتساب",
+    "trust_2_text": "محتار في مقاس أو لون؟ ابعتلنا ونساعدك تختار.",
+    "trust_3_title": "استرجاع واضح",
+    "trust_3_text": "اعرف شروط الاسترجاع والاستبدال من سياسة المتجر.",
+    "footer_line": "متجر لهدوم ولعب ومستلزمات البيبي والأطفال، بنختارها بألوان هادية وتفاصيل لطيفة.",
+    "empty_title": "بنجهّز حاجات البيبي",
+    "empty_state": "بنرتّب المنتجات على الرفوف دلوقتي، ارجعلنا تاني."
+  }
+}
