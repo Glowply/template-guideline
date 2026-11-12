@@ -140,8 +140,8 @@ HTML,
 }
 @media (max-width: 767px) {
 .forn-hero { flex-direction: column; align-items: stretch; min-height: 0; border-radius: 0; overflow: visible; background: none; }
-.forn-hero-media { position: relative; height: 40svh; min-height: 220px; border-radius: 14px; overflow: hidden; }
-.forn-hero-card { gap: 10px; max-width: none; margin: -40px 12px 0; padding: 20px; }
+.forn-hero-media { position: relative; height: 28svh; min-height: 200px; border-radius: 14px; overflow: hidden; }
+.forn-hero-card { gap: 10px; max-width: none; margin: -32px 12px 0; padding: 18px; }
 .forn-hero-title { font-size: 28px; }
 .forn-hero-lead { font-size: 15px; line-height: 1.7; }
 .forn-btn { padding: 11px 22px; font-size: 15px; }
@@ -320,22 +320,23 @@ foreach ($sections as $i => $markup) {
 }
 
 // 3. Menu lines: a product loop inside each menu section, limited to the section's category.
+// html-to-page never converts a bd-loop inside a global block, so the line is its own block and the
+// loop that repeats it goes into the menu section's block with edit-post.
 $menuBlock = (int) ($results[2]['created_blocks'][0]['post_id'] ?? 0);
 if (!$menuBlock) {
     echo wp_json_encode(['error' => 'The menu term loop created no block.', 'result' => $results[2]], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     return;
 }
 $out['menu_block'] = $menuBlock;
-$lines = $html($menuBlock, <<<'HTML'
-<div class="forn-menu-items" bd-loop="products" bd-limit="4" bd-orderby="date" bd-loop-name="Forn menu line">
-  <a class="forn-line" bd-href="post_permalink">
-    <img class="forn-line-img" bd-src="post_featured_image" bd-alt="post_title">
-    <div class="forn-line-body">
-      <div class="forn-line-top"><span class="forn-line-name" bd-bind="post_title"></span><span class="forn-line-dots"></span><span class="forn-line-price" bd-bind="product_price"></span></div>
-      <p class="forn-line-desc" bd-bind="post_excerpt"></p>
-    </div>
-  </a>
-</div>
+$lineBlock = (int) $run('breakdance/create-reusable-global-block', ['title' => 'Forn menu line', 'preview' => ['width' => 400]])['post_id'];
+$html($lineBlock, <<<'HTML'
+<a class="forn-line" bd-href="post_permalink">
+  <img class="forn-line-img" bd-src="post_featured_image" bd-alt="post_title">
+  <div class="forn-line-body">
+    <div class="forn-line-top"><span class="forn-line-name" bd-bind="post_title"></span><span class="forn-line-dots"></span><span class="forn-line-price" bd-bind="product_price"></span></div>
+    <span class="forn-line-desc" bd-bind="post_excerpt"></span>
+  </div>
+</a>
 <style>
 .forn-menu-items { display: flex; flex-direction: column; gap: 14px; }
 .forn-line { display: flex; align-items: center; gap: 12px; min-width: 0; text-decoration: none; }
@@ -348,7 +349,8 @@ $lines = $html($menuBlock, <<<'HTML'
 .forn-line-price { flex-shrink: 0; color: var(--bde-palette-text); font-size: 15px; line-height: 1.5; font-weight: 700; white-space: nowrap; }
 .forn-line-price del { display: none; }
 .forn-line-price ins { text-decoration: none; }
-.forn-line-desc { margin: 0; overflow: hidden; color: var(--bde-palette-text); opacity: 0.7; font-size: 13px; line-height: 1.6; white-space: nowrap; text-overflow: ellipsis; }
+.forn-line-desc { display: block; margin: 0; overflow: hidden; color: var(--bde-palette-text); opacity: 0.7; font-size: 13px; line-height: 1.6; white-space: nowrap; text-overflow: ellipsis; }
+.forn-line-desc p { display: inline; margin: 0; }
 @media (max-width: 767px) {
 .forn-menu-items { gap: 12px; }
 .forn-line-img { width: 52px; height: 52px; }
@@ -356,17 +358,33 @@ $lines = $html($menuBlock, <<<'HTML'
 .forn-line-price { font-size: 14px; }
 }
 </style>
-HTML, $byClass($menuBlock, 'forn-menu-body'));
-$lineLoop = $lines['created_blocks'][0]['loop_element_id'] ?? null;
-if (!$lineLoop) {
-    echo wp_json_encode(['error' => 'The menu line loop was not created.', 'result' => $lines], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
-    return;
-}
+HTML);
+// Bound images default to the full upload with a 1280px `sizes`: load a small size, lazily, instead.
+$smallImage = function ($pid, $size) use ($run, $find) {
+    $t = $run('breakdance/get-post-tree', ['post_id' => $pid]);
+    $imgs = []; $find($t['root'], 'EssentialElements\\FImage', $imgs);
+    $ops = [];
+    foreach ($imgs as $id) {
+        $ops[] = ['op' => 'update', 'payload' => ['element_id' => $id, 'properties' => ['content' => ['image' => ['size' => $size, 'disable_srcset_sizes' => true, 'lazy_load' => true]]]]];
+    }
+    if ($ops) { $run('breakdance/edit-post', ['post_id' => $pid, 'operations' => $ops]); }
+};
+$smallImage($lineBlock, 'thumbnail');
+$smallImage($menuBlock, 'medium_large');
+$itemsClass = $run('breakdance/get-css-selectors', ['names' => ['forn-menu-items']])['selectors'][0]['id'] ?? null;
+// Raw mode, like the loops html-to-page builds: the block's markup repeats with no wrappers, so .forn-menu-items lays the lines out.
 $lineQuery = "post_type=product&post_status=publish&posts_per_page=4&orderby=date&order=DESC&tax_query[0][taxonomy]=product_cat&tax_query[0][field]=term_id&tax_query[0][terms]=[breakdance_dynamic field='term_id']";
 $run('breakdance/edit-post', ['post_id' => $menuBlock, 'operations' => [
-    ['op' => 'update', 'payload' => ['element_id' => $lineLoop, 'properties' => ['content' => ['query' => ['query' => ['active' => 'text', 'text' => $lineQuery, 'php' => '']]]]]],
+    ['op' => 'insert', 'payload' => ['element_type' => 'EssentialElements\\PostsLoop', 'parent_id' => $byClass($menuBlock, 'forn-menu-body'), 'properties' => [
+        'content' => [
+            'repeated_block' => ['global_block' => $lineBlock],
+            'advanced' => ['raw_mode' => true],
+            'query' => ['query' => ['active' => 'text', 'text' => $lineQuery, 'php' => '', 'custom' => ['source' => 'post_types', 'postTypes' => ['product'], 'postsPerPage' => 4]]],
+        ],
+        'meta' => ['classes' => array_values(array_filter([$itemsClass]))],
+    ]]],
 ]]);
-$out['menu_line_block'] = (int) ($lines['created_blocks'][0]['post_id'] ?? 0);
+$out['menu_line_block'] = $lineBlock;
 
 // 4. Photos and product rows, found by type in the saved tree (document order).
 $tree = $run('breakdance/get-post-tree', ['post_id' => $pid]);
@@ -512,6 +530,7 @@ $html($ppid, <<<'HTML'
 .forn-pdp > .product { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: start; }
 .forn-pdp-media { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .forn-gallery { aspect-ratio: 1 / 1; max-height: min(80vh, 600px); border-radius: 14px; overflow: hidden; background: var(--bde-palette-surface); }
+.forn-gallery .bde-swiper__image { width: 100%; height: 100% !important; object-fit: cover !important; }
 .forn-thumbs .swiper-slide { position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 14px; overflow: hidden; opacity: 0.6; transition: opacity 0.2s; }
 .forn-thumbs .bde-swiper__slide { position: absolute; inset: 0; display: block; }
 .forn-thumbs .bde-swiper__image { width: 100%; height: 100%; object-fit: cover; }

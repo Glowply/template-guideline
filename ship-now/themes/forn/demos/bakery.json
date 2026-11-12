@@ -19,7 +19,7 @@
     "p_croissant": { "pixabay": 1191391, "alt": "كرواسون مورّق على لوح خشب", "credit": "1314997" },
     "p_feteer": { "pixabay": 5158701, "alt": "فطاير مورّقة بالقشطة جنب فستق مطحون", "credit": "luckyhand2010" },
     "p_walnut": { "pixabay": 2771290, "alt": "كيكة طبقتين بالكريمة وأنصاص الجوز", "credit": "4175959" },
-    "p_blackforest": { "pixabay": 1227842, "alt": "حتة تورتة شوكولاتة بالكريمة والكريز في طبق", "credit": "Couleur" }
+    "p_chococake": { "pexels": 2144200, "width": 1200, "alt": "تورتة شوكولاتة متقطّعة بكريمة وفراولة على لوح خشب", "credit": "Quang Nguyen Vinh" }
   },
   "categories": [
     { "slug": "oriental-sweets", "name": "حلويات شرقية", "photo": "cat_sharqi" },
@@ -32,7 +32,7 @@
     { "name": "كرواسون بالزبدة", "price": 160, "sale": null, "category": "baked-goods", "photo": "p_croissant", "featured": true, "description": "كرواسون مورّق بالزبدة، مقرمش من بره وطري من جوه." },
     { "name": "فطاير مورّقة بالقشطة", "price": 180, "sale": 150, "category": "baked-goods", "photo": "p_feteer", "featured": false, "description": "عجينة مورّقة محشية قشطة ومخبوزة لحد ما تحمرّ." },
     { "name": "كيكة الجوز بالكريمة", "price": 550, "sale": null, "category": "cakes", "photo": "p_walnut", "featured": true, "description": "طبقتين كيك بالجوز بينهم كريمة، ووشها أنصاص جوز." },
-    { "name": "تورتة بلاك فورست", "price": 650, "sale": null, "category": "cakes", "photo": "p_blackforest", "featured": true, "description": "كيك شوكولاتة بطبقات كريمة وكريز، ومتزينة بشوكولاتة مبشورة." }
+    { "name": "تورتة شوكولاتة بالفراولة", "price": 650, "sale": null, "category": "cakes", "photo": "p_chococake", "featured": true, "description": "كيك بكريمة الشوكولاتة، ووشها فراولة وورد كريمة وشوكولاتة ملفوفة." }
   ],
   "text": {
     "strip": "اختار من المنيو واطلب حلوياتك أونلاين",
