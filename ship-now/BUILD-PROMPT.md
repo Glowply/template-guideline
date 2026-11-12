@@ -168,5 +168,5 @@ Default home page, top to bottom. Leave out what the brief says to leave out:
 4. **Fonts:** the pair you chose.
 5. **Photos:** attachment id, Pixabay (or Pexels) page URL and photographer for each.
 6. **Checklist:** each line pass or fail, and what you fixed.
-7. **Defaults you chose,** and anything left for the owner (thumbnail, demo products, feed entry).
+7. **Defaults you chose,** and anything left for the owner (demo products, sign-off). The thumbnail and the inactive feed entry are done for you ([OWNER-RULES.txt](../OWNER-RULES.txt)).
 8. **Screenshots:** home on desktop and at 390px.

@@ -112,7 +112,7 @@ The full steps are in [BUILD-PROMPT.md](BUILD-PROMPT.md) (a new theme) and [them
 5. **Home.** Create the page with `create-post`. For each section, add a root Section with `edit-post`, then fill it with `html-to-page`. Then run `set-home-page`.
 6. **Product, shop, cart, checkout and account** (rule 9). No theme builds a 404 page yet, so stores show the default one ([TO-GO-OVER.txt](../TO-GO-OVER.txt)).
 7. **Check.** Work through the checklist below.
-8. **Publish.** The demo goes into the feed deactivated (the build-demo `feed` step, or `glowply/add-website` with `active: false`). You review it and add a thumbnail; it's activated at the switch-over.
+8. **Publish.** The demo goes into the feed deactivated (the build-demo `feed` step, or `glowply/add-website` with `active: false`) and gets its thumbnail, both without asking ([OWNER-RULES.txt](../OWNER-RULES.txt) rule 2). It's activated after the owner's sign-off. Never push template-guideline to GitHub until the owner says so (rule 1).
 
 ## Done checklist
 

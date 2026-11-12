@@ -1,0 +1,46 @@
+OWNER RULES: standing rules for every template and demo build
+Set by the owner. They apply to every session that works in template-guideline or on
+glowplylibrary.com. Newest first.
+
+------------------------------------------------------------
+2026-11-12
+------------------------------------------------------------
+1. NEVER PUSH TEMPLATE-GUIDELINE TO GITHUB.
+   The owner says when to push. Until then everything stays local: commits are fine
+   (auto-commits happen anyway), pushes are not. When the owner says push, push
+   only what's asked.
+
+2. THE THUMBNAIL AND THE FEED ENTRY ARE AUTOMATIC.
+   When a demo passes its checks, add it to the template feed and give it its
+   thumbnail without asking. The SSH upload to the library server is pre-approved
+   for this.
+   - Feed: the build-demo `feed` step adds it INACTIVE. It stays inactive until the
+     owner signs off (rule 5).
+   - Thumbnail:
+     a. Capture the demo's home page logged out, full page, 1440 wide (headless
+        Chrome). Name it screencapture-glowplylibrary-<slug>.jpg.
+     b. scp it to glowplyl1@209.112.89.215: (server5, home
+        /var/www/83063e61-75d1-438e-9828-c6c822fc5b9a).
+     c. Import it on the main site through the library's wp-cli ability:
+        --url=https://glowplylibrary.com/ media import <absolute path> --porcelain
+        Then remove the copy from the home folder.
+     d. Set the feed entry's meta.thumbnailUrl (not a top-level thumbnailUrl).
+        Inactive entries are in the main site's gwm_inactive_entries option; change
+        only the entry with the matching URL.
+
+------------------------------------------------------------
+2026-11-11
+------------------------------------------------------------
+3. NEVER DELETE ANY TEMPLATE.
+   Library subsites, feed entries, pages, templates and media stay forever.
+   Retiring a template means deactivating its feed entry, nothing else. Stores
+   built from a template still load its images from the library.
+
+4. EVERY LIBRARY SITE IS LIVE.
+   No WooCommerce coming-soon mode and no Breakdance maintenance mode. A new
+   subsite starts in coming-soon; the build-demo `data` step turns it off. Check
+   every page logged out.
+
+5. NOTHING IS ACTIVATED IN THE PICKER WITHOUT THE OWNER'S SIGN-OFF.
+   The owner reviews every design in full. For a demo of an existing design, the
+   owner reviews the photos and the copy only.
