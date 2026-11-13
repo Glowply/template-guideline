@@ -1,0 +1,68 @@
+{
+  "theme": "souq",
+  "slug": "souq-kitchen",
+  "title": "Souq",
+  "picker": { "name": "سوق · أدوات منزلية ومطبخ", "categories": ["ecommerce"] },
+  "palettes": [
+    { "text": "#231817", "button": "#B3261E", "footer": "#2A1513", "accent": "#FFDB8A", "surface": "#F7EAE6" },
+    { "name": "Olive / زيتوني", "text": "#1D2016", "button": "#5C6B22", "footer": "#1C2012", "accent": "#D8E39B", "surface": "#EFF1E3" },
+    { "name": "Plum / برقوقي", "text": "#24161F", "button": "#7E2F5E", "footer": "#2A1222", "accent": "#F2C4DC", "surface": "#F6ECF1" }
+  ],
+  "photos": {
+    "hero": { "pexels": 6996095, "width": 1600, "alt": "رف أطباق وأدوات مطبخ متعلقة على حيطة سيراميك بيضا جنب البوتاجاز", "credit": "Pavel Danilyuk" },
+    "side_1": { "pexels": 6996097, "width": 1200, "alt": "حامل أطباق ومغارف وبرطمانات بهارات على سطح مطبخ خشب", "credit": "Pavel Danilyuk" },
+    "side_2": { "pexels": 6996098, "width": 1200, "alt": "برطمانات زجاج للسكر والفلفل على حامل خشب جنب إبريق لبن أبيض", "credit": "Pavel Danilyuk" },
+    "cat_cookware": { "pexels": 20430667, "width": 1200, "alt": "تلات حلل مينا أحمر وكحلي وأبيض على ترابيزة خشب", "credit": "Chaos Tyrone" },
+    "cat_tools": { "pexels": 6996092, "width": 1200, "alt": "مغارف ومقلّب ومضرب بيض متعلقين جنب مبشرة", "credit": "Pavel Danilyuk" },
+    "cat_storage": { "pexels": 6996094, "width": 1200, "alt": "تلات برطمانات بهارات زجاج قدام لوح تقطيع خشب", "credit": "Pavel Danilyuk" },
+    "p_pot": { "pexels": 20430671, "width": 1200, "alt": "حلة مينا حمرا فيها فلفل ألوان وغطاها جنبها", "credit": "Chaos Tyrone" },
+    "p_pot_set": { "pexels": 20430670, "width": 1200, "alt": "تلات حلل مينا أبيض وأحمر وكحلي فوق بعض", "credit": "Chaos Tyrone" },
+    "p_board": { "pexels": 4197823, "width": 1200, "alt": "لوح تقطيع خشب بيد جلد عليه أنصاص لمون", "credit": "Kaboompics" },
+    "p_spoons": { "pexels": 8640347, "width": 1200, "alt": "معلقة ومغرفة ومقلّب خشب متعلقين بخيط", "credit": "Georgie Devlin" },
+    "p_glass_boxes": { "pexels": 1640775, "width": 1200, "alt": "تلات علب زجاج فيها رز وعدس وخضار", "credit": "Ella Olsson" },
+    "p_canisters": { "pexels": 8289909, "width": 1200, "alt": "علب تخزين شفافة بأغطية برتقالي فيها حمص وبندق ولب", "credit": "Meruyert Gonullu" }
+  },
+  "categories": [
+    { "slug": "cookware", "name": "حلل وأواني طبخ", "photo": "cat_cookware" },
+    { "slug": "kitchen-tools", "name": "أدوات المطبخ", "photo": "cat_tools" },
+    { "slug": "storage", "name": "تخزين وتنظيم", "photo": "cat_storage" }
+  ],
+  "products": [
+    { "name": "حلة مينا حمرا بغطا", "price": 690, "sale": null, "category": "cookware", "photo": "p_pot", "featured": true, "description": "حلة مينا لونها أحمر من بره وأبيض من جوه، بإيدين وغطا بزرار خشب." },
+    { "name": "طقم 3 حلل مينا بألوان", "price": 1850, "sale": 1590, "category": "cookware", "photo": "p_pot_set", "featured": true, "description": "تلات حلل مينا بالأبيض والأحمر والكحلي، بتترص فوق بعض وتوفّر مكان في الدولاب." },
+    { "name": "لوح تقطيع خشب بيد جلد", "price": 260, "sale": null, "category": "kitchen-tools", "photo": "p_board", "featured": true, "description": "لوح خشب طبيعي للتقطيع والتقديم، إيده ملفوفة بجلد وفيها علّاقة." },
+    { "name": "طقم مغارف خشب 3 قطع", "price": 210, "sale": 175, "category": "kitchen-tools", "photo": "p_spoons", "featured": true, "description": "معلقة ومغرفة ومقلّب من الخشب، مربوطين بخيط عشان تعلّقهم جنب البوتاجاز." },
+    { "name": "علب زجاج لتحضير الأكل 3 قطع", "price": 450, "sale": null, "category": "storage", "photo": "p_glass_boxes", "featured": true, "description": "علب زجاج مستطيلة تحضّر فيها أكل الأسبوع وتشيلها في التلاجة." },
+    { "name": "طقم علب تخزين بغطا برتقالي", "price": 520, "sale": 440, "category": "storage", "photo": "p_canisters", "featured": false, "description": "علب بلاستيك شفافة بمقاسات مختلفة، للبقول والمكسرات والحبوب في الدولاب." }
+  ],
+  "text": {
+    "strip": "حلل وأدوات وعلب تخزين لكل مطبخ مصري",
+    "search_placeholder": "محتاج إيه لمطبخك؟",
+    "hero_eyebrow": "أدوات منزلية ومطبخ",
+    "hero_title": "مطبخ مترتّب وطبخ أسهل",
+    "hero_lead": "حلل مينا وأدوات تحضير وعلب تخزين تخلّي شغل المطبخ كل يوم أخف.",
+    "hero_button": "ابدأ التسوّق",
+    "side_1_title": "أدوات المطبخ",
+    "side_1_text": "مغارف وألواح تقطيع ومبشرات",
+    "side_2_title": "تخزين وتنظيم",
+    "side_2_text": "علب وبرطمانات للرف والدولاب",
+    "cats_title": "اختار من الأقسام",
+    "see_all": "عرض الكل",
+    "featured_title": "ترشيحاتنا لمطبخك",
+    "sale_tag": "عروض",
+    "sale_title": "حلل وأدوات بسعر أقل",
+    "sale_text": "أسعار أقل على قطع مختارة من الحلل والأدوات وعلب التخزين.",
+    "sale_button": "شوف العروض",
+    "trust_1_title": "طلبك في خطوات قليلة",
+    "trust_1_text": "ضيف اللي محتاجه للسلة وابعت طلبك من الموبايل بسهولة.",
+    "trust_2_title": "مساعدة على واتساب",
+    "trust_2_text": "اسألنا عن المقاسات والخامات قبل ما تطلب.",
+    "trust_3_title": "استرجاع حسب السياسة",
+    "trust_3_text": "تفاصيل الاستبدال والاسترجاع موجودة في سياسة المتجر.",
+    "trust_4_title": "بحث وأقسام واضحة",
+    "trust_4_text": "اكتب اسم الأداة في البحث أو افتح قسمها من قايمة الأقسام.",
+    "footer_line": "متجر أدوات منزلية ومطبخ: حلل وأدوات تحضير وعلب تخزين لكل بيت.",
+    "empty_title": "المطبخ بيتجهّز",
+    "empty_state": "بنضيف الحلل والأدوات للمتجر دلوقتي."
+  }
+}

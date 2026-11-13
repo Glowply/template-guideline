@@ -1,0 +1,64 @@
+{
+  "theme": "shattour",
+  "slug": "shattour-toys",
+  "title": "Shattour",
+  "picker": { "name": "شطّور · ألعاب", "categories": ["ecommerce", "kids"] },
+  "palettes": [
+    { "text": "#1F2440", "button": "#D2462F", "footer": "#1B2340", "accent": "#FFC94A", "surface": "#E3EEF9" },
+    { "name": "Meadow / أخضر", "text": "#1E2B22", "button": "#2A7D4D", "footer": "#1C3326", "accent": "#FFB4A2", "surface": "#EAF4E4" },
+    { "name": "Grape / بنفسجي", "text": "#2A2238", "button": "#6B4BB8", "footer": "#261C3A", "accent": "#8EDCC8", "surface": "#EDE6F8" }
+  ],
+  "photos": {
+    "hero": { "pexels": 8923952, "width": 1200, "alt": "رفوف خشب بيضا عليها ألعاب خشب ملوّنة جنب شجرة مرسومة على الحيطة", "credit": "Mikhail Nilov" },
+    "story": { "pexels": 3661222, "width": 1200, "alt": "زرافة وفيل وتمساح خشب واقفين فوق كتب قديمة", "credit": "cottonbro studio" },
+    "cat_wooden": { "pexels": 8923957, "width": 1200, "alt": "لوحات أشكال خشب وأوتاد ملوّنة على ترابيزة بيضا", "credit": "Mikhail Nilov" },
+    "cat_plush": { "pexels": 38807149, "width": 1600, "alt": "دبدوب برتقاني بقبعة وببيونة كاروه أزرق قدام خلفية بيضا", "credit": "Christopher Welsch Leveroni" },
+    "cat_crafts": { "pexels": 8014337, "width": 1600, "alt": "إيد بتشكّل قوس قزح من صلصال ملوّن على ترابيزة بيضا", "credit": "Cup of Couple" },
+    "p_shapes": { "pexels": 8923956, "width": 1200, "alt": "لوحات خشب فيها دواير ومربعات متقسّمة لقطع ملوّنة", "credit": "Mikhail Nilov" },
+    "p_xylophone": { "pexels": 6743164, "width": 1600, "alt": "إكسيليفون بألوان قوس قزح وعصاية خشب جنب حلقات ملوّنة", "credit": "Polina Tankilevitch" },
+    "p_teddy": { "pexels": 15130371, "width": 1200, "alt": "دبدوب بني بمنديل كاروه أحمر قاعد على ترابيزة بيضا", "credit": "Tuğba Kobal Yılmaz" },
+    "p_owl": { "pexels": 1364562, "width": 1600, "alt": "بومة قطيفة تركواز بعيون مطرّزة ورجلين برتقاني منقّطة", "credit": "Ingrid Dietrich" },
+    "p_clay": { "pexels": 8014324, "width": 1200, "alt": "سبع أصابع صلصال بألوان قوس قزح جنب بعض على خلفية بيضا", "credit": "Cup of Couple" },
+    "p_plaster": { "pexels": 20722592, "width": 1200, "alt": "مجسّمات جبس بيضا حوالين علبة ألوان فيها فُرش", "credit": "RANA HAROON AKRAM" }
+  },
+  "categories": [
+    { "slug": "wooden-toys", "name": "ألعاب خشب", "photo": "cat_wooden" },
+    { "slug": "plush-toys", "name": "دباديب وقطيفة", "photo": "cat_plush" },
+    { "slug": "craft-kits", "name": "أشغال يدوية", "photo": "cat_crafts" }
+  ],
+  "products": [
+    { "name": "طقم لوحات أشكال وكسور خشب", "price": 450, "sale": null, "category": "wooden-toys", "photo": "p_shapes", "featured": true, "description": "لوحات خشب فيها دواير ومربعات ومثلثات متقسّمة لقطع ملوّنة، وكل قطعة ليها مكانها في اللوحة." },
+    { "name": "إكسيليفون خشب بألوان قوس قزح", "price": 380, "sale": 320, "category": "wooden-toys", "photo": "p_xylophone", "featured": false, "description": "إكسيليفون بقاعدة خشب وألواح ملوّنة بترتيب قوس قزح، ومعاه عصاية خشب للعزف." },
+    { "name": "دبدوب بمنديل كاروه", "price": 350, "sale": null, "category": "plush-toys", "photo": "p_teddy", "featured": true, "description": "دبدوب بني بفرو منفوش ومنديل كاروه أحمر حوالين رقبته، لعبة حضن وهدية لطيفة." },
+    { "name": "بومة قطيفة صغيرة", "price": 180, "sale": 150, "category": "plush-toys", "photo": "p_owl", "featured": false, "description": "بومة قطيفة تركواز بعيون مطرّزة وبطن مشجّر ورجلين برتقاني منقّطة، صغيرة وتتشال في الشنطة." },
+    { "name": "طقم صلصال 7 ألوان", "price": 95, "sale": null, "category": "craft-kits", "photo": "p_clay", "featured": true, "description": "سبع أصابع صلصال بألوان قوس قزح، للعجن والتشكيل وعمل مجسمات صغيرة على الترابيزة." },
+    { "name": "طقم تلوين مجسّمات جبس", "price": 320, "sale": null, "category": "craft-kits", "photo": "p_plaster", "featured": true, "description": "مجسّمات جبس بيضا على شكل ديناصورات وفراشة ووردة، ومعاها ألوان وفُرش علشان تتلوّن بالشكل اللي تحبه." }
+  ],
+  "text": {
+    "strip": "لعب تتلعب بالإيد: خشب ودباديب وأشغال يدوية",
+    "search_placeholder": "بتدوّر على لعبة إيه؟",
+    "hero_eyebrow": "لعب وهوايات",
+    "hero_title": "لعب بتشغّل الإيد والخيال",
+    "hero_lead": "ألعاب خشب ودباديب وأطقم صلصال وتلوين، مختارة علشان وقت اللعب في البيت يبقى أحلى.",
+    "hero_button": "تسوّق الألعاب",
+    "cats_title": "اختار حسب نوع اللعبة",
+    "cats_sub": "من الخشب للقطيفة للأشغال اليدوية",
+    "featured_title": "لعب اخترناها لكم",
+    "see_all": "كل الألعاب",
+    "story_eyebrow": "حكايتنا",
+    "story_title": "بندوّر على اللعبة اللي تتلعب كتير",
+    "story_body": "بنختار ألعاب تتلعب بأكتر من طريقة: تترص وتتفك وتتلوّن وتتحضن. ولكل لعبة بنكتب وصف بسيط يقولك فيها إيه وبتتلعب إزاي.",
+    "story_button": "اختار لعبتك",
+    "sale_tag": "تخفيضات",
+    "sale_title": "ألعاب سعرها نزل",
+    "trust_1_title": "الطلب سهل",
+    "trust_1_text": "حط اللعبة في السلة وكمّل طلبك في خطوات قليلة.",
+    "trust_2_title": "واتساب للمساعدة",
+    "trust_2_text": "محتار تختار هدية؟ ابعتلنا على واتساب ونساعدك تختار.",
+    "trust_3_title": "استرجاع بشروط واضحة",
+    "trust_3_text": "قبل ما تطلب، اقرا سياسة الاسترجاع والاستبدال بتاعة المتجر.",
+    "footer_line": "متجر لألعاب الخشب والدباديب وأطقم الأشغال اليدوية، لأوقات لعب حلوة في البيت.",
+    "empty_title": "بنجهّز صندوق اللعب",
+    "empty_state": "لسه بنضيف الألعاب للمتجر، عدّي علينا تاني."
+  }
+}

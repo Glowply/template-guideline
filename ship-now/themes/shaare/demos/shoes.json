@@ -1,0 +1,107 @@
+{
+  "theme": "shaare",
+  "slug": "shaare-shoes",
+  "title": "Shaare",
+  "picker": { "name": "شارع · أحذية وشنط", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#161412", "button": "#1E1B18", "footer": "#100E0C", "accent": "#FF9F5A", "surface": "#F3EEE8" },
+    { "name": "Green / أخضر", "text": "#10201A", "button": "#1F7A4D", "footer": "#0C1A14", "accent": "#B8E986", "surface": "#EDF4EA" },
+    { "name": "Plum / برقوقي", "text": "#1E1420", "button": "#6B2D73", "footer": "#1A101C", "accent": "#F2B8D8", "surface": "#F6EEF3" }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Portrait e-commerce product photo of one single unbranded off-white smooth leather low-top sneaker, seen from the side in a three-quarter view with the toe pointing to the left. Plain tonal leather panels with fine tonal stitching, no stripes, no perforations, no side emblem, flat off-white cotton laces, a slightly thick cream rubber cupsole, a plain rounded heel with no tab and no label. The sneaker sits in the exact centre of the frame with generous empty space above and below. Seamless white studio backdrop with a very slight cool-grey tone, soft diffused daylight, a soft natural shadow under the shoe, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab24938/rpIdQa1zUgZ6VnZs8mWDN_shaare-shoes-hero.jpg",
+      "alt": "كوتشي جلد أوف وايت سادة على خلفية بيضا",
+      "credit": "fal.ai"
+    },
+    "story": { "pexels": 37853534, "width": 1200, "alt": "جوز باليرينا جلد عسلي بأستك متقاطع على رف خشب في محل", "credit": "Muhammad Khawar Nazir" },
+    "cat_sneakers": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of a pair of unbranded sand-beige knit lace-up sneakers with plain knit uppers, no stripes, no overlays, no side emblem, matching beige laces and a thick plain white rubber sole, one shoe placed slightly in front of the other in a three-quarter view from slightly above. The pair is centred with even margins on all sides. Seamless white studio backdrop with a very slight cool-grey tone, soft diffused daylight, a soft natural shadow under the shoes, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab24938/O0gIH4CuvvFM2mWCkiPY2_shaare-shoes-cat-sneakers.jpg",
+      "alt": "جوز كوتشي تريكو بيج بنعل أبيض",
+      "credit": "fal.ai"
+    },
+    "cat_shoes": { "pexels": 40325298, "width": 1200, "alt": "جوز حذاء نوبوك كحلي برباط ونعل رمادي", "credit": "Valentin Ivantsov" },
+    "cat_bags": { "pexels": 36367488, "width": 1200, "alt": "شنطة توت لبني ووراها شنطة بيج غامق على خلفية بيضا", "credit": "Valentin Ivantsov" },
+    "p_white_sneaker": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of a pair of unbranded off-white smooth leather low-top sneakers with plain tonal panels and fine tonal stitching, no stripes, no perforations, no side emblem, flat off-white cotton laces, a slightly thick cream rubber cupsole and a plain heel with no tab or label. One shoe placed slightly in front of the other, three-quarter view from slightly above. The pair is centred with even margins on all sides. Seamless white studio backdrop with a very slight cool-grey tone, soft diffused daylight, a soft natural shadow under the shoes, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab24938/sqBrm9kEuLKdyj1ScBk31_shaare-shoes-p-white.jpg",
+      "alt": "جوز كوتشي جلد أوف وايت بنعل كريمي",
+      "credit": "fal.ai"
+    },
+    "p_canvas_sneaker": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of a pair of unbranded navy blue cotton canvas low-top lace-up sneakers with white flat laces, small navy eyelets, a thin plain white rubber sole with no toe cap, no coloured stripe around the sole, no heel tab and no patch or label anywhere. One shoe placed slightly in front of the other, three-quarter view from slightly above. The pair is centred with even margins on all sides. Seamless white studio backdrop with a very slight cool-grey tone, soft diffused daylight, a soft natural shadow under the shoes, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab24938/fxMI_F18DeASXgRIAfbrb_shaare-shoes-p-canvas.jpg",
+      "alt": "جوز كوتشي كانفاس كحلي برباط أبيض",
+      "credit": "fal.ai"
+    },
+    "p_sandal": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of a pair of unbranded women's flat sandals in tan smooth leather: two wide leather straps crossing over the front of the foot, a thin ankle strap with a small plain brass buckle, and a thin flat tan sole. One sandal placed slightly in front of the other, three-quarter view from slightly above. The pair is centred with even margins on all sides. Seamless white studio backdrop with a very slight cool-grey tone, soft diffused daylight, a soft natural shadow under the sandals, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab24939/LeB6_R9OYXjqzXQvq0QiF_shaare-shoes-p-sandal.jpg",
+      "alt": "جوز صندل جلد فلات عسلي بسيور متقاطعة",
+      "credit": "fal.ai"
+    },
+    "p_crossbody": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one unbranded small rectangular crossbody bag in dark brown pebbled leather with a top zip, a plain front slip pocket, plain brass zip pulls and rings, and a thin adjustable leather shoulder strap curled loosely in front of it. No emblem, no embossing, no stamped mark anywhere on the leather. The bag stands upright in a three-quarter view, centred with even margins on all sides. Seamless white studio backdrop with a very slight cool-grey tone, soft diffused daylight, a soft natural shadow under the bag, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab24939/RrNEfRYB2oEbLp12j4kah_shaare-shoes-p-crossbody.jpg",
+      "alt": "شنطة كروس جلد بني غامق بحزام رفيع",
+      "credit": "fal.ai"
+    },
+    "p_backpack": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one unbranded everyday backpack made entirely of olive green heavy cotton canvas, including the base, with a rounded top, a two-way top zip with plain olive fabric pull loops, one plain front zip pocket, and two padded olive shoulder straps visible at the side. No leather parts, no patch, no badge, no stripes and no label anywhere. The backpack stands upright in a three-quarter view, centred with even margins on all sides. Seamless white studio backdrop with a very slight cool-grey tone, soft diffused daylight, a soft natural shadow under the bag, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab24939/UB4mUYj03USnxjH3M3s3y_shaare-shoes-p-backpack.jpg",
+      "alt": "شنطة ظهر كانفاس زيتي بجيب أمامي",
+      "credit": "fal.ai"
+    },
+    "p_slipon": { "pexels": 15059773, "width": 1200, "alt": "جوز سليب أون شمواه أزرق على خلفية بيضا", "credit": "Collab Media" }
+  },
+  "categories": [
+    { "slug": "sneakers", "name": "كوتشيات", "photo": "cat_sneakers" },
+    { "slug": "shoes-sandals", "name": "جزم وصنادل", "photo": "cat_shoes" },
+    { "slug": "bags", "name": "شنط", "photo": "cat_bags" }
+  ],
+  "products": [
+    { "name": "صندل جلد فلات بسيور متقاطعة", "price": 650, "sale": 540, "category": "shoes-sandals", "photo": "p_sandal", "featured": false, "description": "صندل حريمي فلات بسيرين عريضين متقاطعين وسير ورا الكعب بتوكة، خفيف للمشاوير وأيام الحر." },
+    { "name": "كوتشي كانفاس كحلي", "price": 590, "sale": 490, "category": "sneakers", "photo": "p_canvas_sneaker", "featured": false, "description": "كوتشي كانفاس خفيف بنعل أبيض ورباط أبيض، بيمشي مع الجينز والشورت والتيشيرتات." },
+    { "name": "شنطة ظهر كانفاس زيتي", "price": 890, "sale": null, "category": "bags", "photo": "p_backpack", "featured": true, "description": "شنطة ظهر من الكانفاس التقيل بجيب قدّامي بسوستة، تشيل كتبك وحاجات يومك." },
+    { "name": "سليب أون شمواه أزرق", "price": 950, "sale": null, "category": "shoes-sandals", "photo": "p_slipon", "featured": true, "description": "حذاء سليب أون شمواه بأستك على الجنبين، تلبسه وتقلعه بسرعة من غير رباط." },
+    { "name": "شنطة كروس جلد بني", "price": 780, "sale": null, "category": "bags", "photo": "p_crossbody", "featured": true, "description": "شنطة كروس صغيرة بسوستة من فوق وجيب قدّامي، وحزامها بيتظبط عشان تلبسها على الكتف أو بالعرض." },
+    { "name": "كوتشي جلد أوف وايت", "price": 1250, "sale": null, "category": "sneakers", "photo": "p_white_sneaker", "featured": true, "description": "كوتشي جلد سادة بلون أوف وايت ونعل كريمي، شكله بسيط ويتلبس مع أي طقم." }
+  ],
+  "text": {
+    "strip": "جزم وكوتشيات وشنط لكل يوم، للرجالة والستات",
+    "search_placeholder": "دوّر على كوتشي، صندل، شنطة…",
+    "hero_tag": "أحذية وشنط",
+    "hero_title": "امشي براحتك",
+    "hero_lead": "كوتشيات وجزم وشنط يومية بخامات مريحة وألوان سهلة تمشي مع لبسك.",
+    "hero_button": "شوف الموديلات",
+    "cats_title": "بتدوّر على إيه؟",
+    "see_all": "كل الموديلات",
+    "new_title": "لسه نازل",
+    "story_eyebrow": "بنختار على إيه",
+    "story_title": "الراحة الأول، والشكل كمان",
+    "story_body": "بنختار موديلات بسيطة بنعل مريح وألوان سهلة تلبسها مع الجينز والقماش. ولو محتار تنسّق، جزمة وشنطة من نفس اللون دايمًا اختيار مضمون.",
+    "story_button": "تصفّح المجموعة",
+    "sale_tag": "أوكازيون",
+    "sale_title": "جوز حلو بسعر أقل",
+    "sale_text": "نزّلنا سعر موديلات مختارة من الكوتشيات والصنادل.",
+    "sale_button": "شوف العروض",
+    "trust_1_title": "اطلب من موبايلك",
+    "trust_1_text": "حدّد الموديل ومقاس رجلك، وأكّد الطلب من غير لف ودوران.",
+    "trust_2_title": "مقاسك مش واضح؟",
+    "trust_2_text": "كلّمنا واتساب وقولنا بتلبس مقاس كام عادةً، ونساعدك تختار.",
+    "trust_3_title": "لو المقاس ماظبطش",
+    "trust_3_text": "الاستبدال والاسترجاع حسب سياسة المتجر، اقرأها قبل ما تطلب.",
+    "footer_line": "محل أحذية وشنط للرجالة والستات: كوتشيات وصنادل وشنط لمشاوير كل يوم.",
+    "empty_title": "الرفوف بتتملي",
+    "empty_state": "بنرصّ الموديلات الجديدة على الرفوف، زورنا تاني."
+  }
+}

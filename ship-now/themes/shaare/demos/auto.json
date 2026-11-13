@@ -1,0 +1,65 @@
+{
+  "theme": "shaare",
+  "slug": "shaare-auto",
+  "title": "Shaare",
+  "picker": { "name": "شارع · إكسسوارات سيارات", "categories": ["ecommerce", "automotive"] },
+  "palettes": [
+    { "text": "#151719", "button": "#1D2125", "footer": "#0F1113", "accent": "#FFC93C", "surface": "#EEF0F1" },
+    { "name": "Orange / برتقالي", "text": "#1A1410", "button": "#E2531B", "footer": "#1C120C", "accent": "#FFB37A", "surface": "#F4ECE4" },
+    { "name": "Racing green / أخضر سباق", "text": "#0F1A17", "button": "#1F6B52", "footer": "#0C1A15", "accent": "#9EE6C4", "surface": "#E6F0EC" }
+  ],
+  "photos": {
+    "hero": { "ai": "google/nano-banana-2.1", "prompt": "Vertical e-commerce product photo of one generic car phone holder for an air-conditioning vent: a sturdy matte black clamp with two padded side arms and a round ball-joint at the back, holding a plain black smartphone seen from the front with a blank dark switched-off screen and thin even bezels. The holder and phone stand upright in the centre of the frame on a plain seamless very light grey background, soft studio light, a soft shadow below, generous empty space around the product. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab248c4/SS0EpzVJ7qebjHiAmZk7U_hvs2yAQY.jpg", "alt": "حامل موبايل أسود لفتحة التكييف ماسك موبايل، على خلفية رمادي فاتح", "credit": "fal.ai" },
+    "story": { "ai": "google/nano-banana-2.1", "prompt": "Landscape lifestyle photo inside a modern car with a light grey and black interior, soft natural daylight: close-up of a man's hand with light skin placing a plain black smartphone with a blank dark switched-off screen into a black air-vent phone holder on the dashboard. Only the hand and forearm are visible, no face. The vent and holder sit in the centre of the frame; through the windscreen a sunny street with sand-coloured buildings is softly out of focus. No steering wheel in view, no screen content, no number plates. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab248c4/OPEslKYvOHxVRaGQiZ2eN_X9MKbFcH.jpg", "alt": "إيد بتركّب موبايل في حامل على تابلوه العربية وقدامها شارع مشمس", "credit": "fal.ai" },
+    "cat_electronics": { "ai": "google/nano-banana-2.1", "prompt": "Square close-up product photo inside a car with a light grey interior, soft natural daylight: a compact generic matte black car charger with two plain ports plugged into the 12V socket in the centre console, a coiled black charging cable hanging from it. The charger sits in the centre of the frame, the background softly blurred. No symbols or lettering on the charger or the console. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab248c4/I9BjMsye7BQQK8RGRRqyp_z0hFHJbM.jpg", "alt": "شاحن عربية أسود متركّب في الولّاعة وطالع منه سلك سوستة", "credit": "fal.ai" },
+    "cat_covers": { "pixabay": 1099624, "alt": "كراسي عربية قدام متلبّسة فرش جلد بني بحياكة مربعات", "credit": "lqiuz" },
+    "cat_care": { "ai": "google/nano-banana-2.1", "prompt": "Square close-up photo inside a car with a light grey interior, soft natural daylight: a hand with light skin wiping a plain smooth dark grey dashboard with a folded blue microfibre cloth. Only the hand and wrist are visible. The dashboard surface is plain, with no buttons, screens or labels. The cloth sits in the centre of the frame. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab248c4/GbSjH6FGXzBM2JInfTyP9_HzY1yfHb.jpg", "alt": "إيد بتمسح تابلوه العربية بفوطة مايكروفايبر زرقا", "credit": "fal.ai" },
+    "p_holder": { "ai": "google/nano-banana-2.1", "prompt": "Square e-commerce lifestyle product photo inside a car with a dark grey dashboard, soft natural daylight: a generic matte black phone holder clipped onto a round air-conditioning vent, holding a modern smartphone upright in a plain matte black case. The phone shows an edge-to-edge dark switched-off screen with very thin even bezels, no visible earpiece and no visible side buttons. The holder and phone sit in the centre of the frame, the windscreen behind softly blurred into light. No steering wheel in view, no screen content. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab248fb/GHbyefNzJn4HoQukOFzjl_CA34fLmr.jpg", "alt": "حامل موبايل متركّب في فتحة تكييف مدوّرة وماسك موبايل طولي", "credit": "fal.ai" },
+    "p_dashcam": { "ai": "google/nano-banana-2.1", "prompt": "Square product photo seen from inside a car: a small generic matte black dash camera with a rounded rectangular body and one round lens, fixed with a small adhesive bracket to the inside of the windscreen just beside the rear-view mirror. Soft daylight, the road outside blurred into soft bright light. The camera sits in the centre of the frame. No screen content, no lettering on the camera. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab248c4/o4MOvdYSlRhBWkZN2DpU__1Ine9cWI.jpg", "alt": "كاميرا داش كام سودا متلزّقة على الزجاج الأمامي جنب المراية", "credit": "fal.ai" },
+    "p_covers": { "pixabay": 1099622, "alt": "كنبة العربية الورانية متلبّسة فرش جلد بني بوسط شمواه", "credit": "lqiuz" },
+    "p_mats": { "ai": "google/nano-banana-2.1", "prompt": "Square product photo of the front footwell of a car with a black interior, seen through the open door in soft daylight: a custom-fit black faux-leather floor mat with diamond quilted stitching in beige thread and a removable grey loop-carpet top layer, clean and new. The mat fills the centre of the frame, part of a grey seat at the edge. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab248c4/lkMqPOcqAPamJAsHgbi8L_pA9lgL39.jpg", "alt": "دواسة جلد سودا بخياطة معيّنات وعليها طبقة موكيت رمادي قدام كرسي السواق", "credit": "fal.ai" },
+    "p_organiser": { "ai": "google/nano-banana-2.1", "prompt": "Square product photo inside a car with a light grey interior, soft natural daylight: a black fabric back-seat organiser hanging on the back of a front seat, with several mesh and zip pockets holding a plain unlabelled water bottle, a plain white tissue box and a small closed notebook. The organiser sits in the centre of the frame, seen straight on from the back seat. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab248c4/LqayDjL6Lv-JmSWBd8zkK_ZaJ08RBs.jpg", "alt": "منظّم أسود متعلّق على ضهر الكرسي وفي جيوبه زمزمية وعلبة مناديل ونوتة", "credit": "fal.ai" },
+    "p_cleaning": { "ai": "google/nano-banana-2.1", "prompt": "Square product photo of an interior car-cleaning kit laid out neatly on a light grey fabric car seat, soft natural daylight from the side window: three folded microfibre cloths in grey, blue and yellow, a soft detailing brush with a light wooden handle, a round foam applicator pad and an empty plain white spray bottle with no label. The products are grouped in the centre of the frame, seen from slightly above. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab248c5/SPKnHWo0DdaR9y2YTCLA4_iIeV3HR3.jpg", "alt": "فوط مايكروفايبر وفرشة وإسفنجة وبخّاخة بيضا على كرسي عربية رمادي", "credit": "fal.ai" }
+  },
+  "categories": [
+    { "slug": "car-electronics", "name": "إلكترونيات العربية", "photo": "cat_electronics" },
+    { "slug": "seat-covers-mats", "name": "فرش ودواسات", "photo": "cat_covers" },
+    { "slug": "cleaning-organisers", "name": "تنظيف وتنظيم", "photo": "cat_care" }
+  ],
+  "products": [
+    { "name": "حامل موبايل لفتحة التكييف", "price": 350, "sale": 299, "category": "car-electronics", "photo": "p_holder", "featured": true, "description": "حامل بيتشبك في فتحة التكييف ودراعاته بتقفل على جناب الموبايل، وراسه بتلف عشان تخلّي الموبايل طولي أو عرضي." },
+    { "name": "كاميرا داش كام أمامية", "price": 1850, "sale": 1600, "category": "car-electronics", "photo": "p_dashcam", "featured": true, "description": "كاميرا صغيرة بتتلزق على الزجاج الأمامي جنب المراية وبتصوّر الطريق قدامك وإنت سايق، وبتاخد كهربا من شاحن الولّاعة." },
+    { "name": "طقم فرش جلد للكراسي", "price": 3200, "sale": null, "category": "seat-covers-mats", "photo": "p_covers", "featured": true, "description": "طقم فرش جلد صناعي للكراسي القدام والكنبة الورانية، بوسط شمواه وحياكة مربعات. ابعتلنا نوع عربيتك وسنة الصنع قبل الطلب عشان نتأكد من المقاس." },
+    { "name": "دواسات جلد بطبقة موكيت", "price": 1400, "sale": null, "category": "seat-covers-mats", "photo": "p_mats", "featured": true, "description": "دواسات جلد صناعي بخياطة معيّنات بتغطي أرضية العربية، وفوقها طبقة موكيت بتتشال وتتنفض لوحدها." },
+    { "name": "منظّم لضهر الكرسي", "price": 450, "sale": null, "category": "cleaning-organisers", "photo": "p_organiser", "featured": true, "description": "شنطة بجيوب شبك وسوستة بتتعلّق على ضهر الكرسي القدام، تشيل فيها الزمزمية والمناديل وحاجات الطريق." },
+    { "name": "طقم تنظيف داخلي للعربية", "price": 520, "sale": null, "category": "cleaning-organisers", "photo": "p_cleaning", "featured": false, "description": "تلات فوط مايكروفايبر وفرشة ناعمة بإيد خشب وإسفنجة مدوّرة وبخّاخة فاضية، لتنضيف التابلوه والكراسي والشبابيك من جوّه." }
+  ],
+  "text": {
+    "strip": "إكسسوارات لعربيتك من جوّه: حوامل وشواحن وفرش ودواسات",
+    "search_placeholder": "دوّر على حامل، فرش، دواسات…",
+    "hero_tag": "إكسسوارات عربيات",
+    "hero_title": "ظبّط عربيتك من جوّه",
+    "hero_lead": "حوامل موبايل وشواحن وفرش ودواسات وأدوات تنظيف، تخلّي مشوارك اليومي أريح وأنضف.",
+    "hero_button": "شوف الإكسسوارات",
+    "cats_title": "تسوّق بالقسم",
+    "see_all": "كل المنتجات",
+    "new_title": "جديد المحل",
+    "story_eyebrow": "بنجرّب الأول",
+    "story_title": "حاجات بتستعملها كل يوم في العربية",
+    "story_body": "بنختار إكسسوارات بتسهّل المشوار: حامل يمسك الموبايل قدام عينك، وشاحن في الولّاعة، وفرش ودواسات تحافظ على العربية من جوّه. وفي وصف كل منتج بنكتب طريقة تركيبه، ولو مش متأكد إنه هيناسب عربيتك اسألنا قبل ما تطلب.",
+    "story_button": "تصفّح الإكسسوارات",
+    "sale_tag": "عروض",
+    "sale_title": "وفّر في تجهيز عربيتك",
+    "sale_text": "منتجات سعرها نازل دلوقتي، والسعر القديم مشطوب جنب الجديد.",
+    "sale_button": "تصفّح كل المنتجات",
+    "trust_1_title": "الطلب سهل",
+    "trust_1_text": "اختار المنتج، اكتب عنوانك، وأكّد الطلب من موبايلك.",
+    "trust_2_title": "مش عارف هيركب ولا لأ؟",
+    "trust_2_text": "ابعتلنا نوع عربيتك وسنة الصنع على واتساب ونقولك المنتج يناسبها ولا لأ.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "شروط الاستبدال والاسترجاع مكتوبة بالتفصيل في سياسة المتجر.",
+    "footer_line": "محل إكسسوارات عربيات: حوامل موبايل وشواحن وفرش ودواسات وأدوات تنظيف للعربية من جوّه.",
+    "empty_title": "الرفوف لسه بتتملي",
+    "empty_state": "بنرصّ الإكسسوارات على الرف دلوقتي، عدّي علينا تاني."
+  }
+}

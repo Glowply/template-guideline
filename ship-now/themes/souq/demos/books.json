@@ -1,0 +1,98 @@
+{
+  "theme": "souq",
+  "slug": "souq-books",
+  "title": "Souq",
+  "picker": { "name": "سوق · كتب", "categories": ["ecommerce", "books"] },
+  "palettes": [
+    { "text": "#1E1B18", "button": "#7A2E3A", "footer": "#1C1416", "accent": "#F3D9A4", "surface": "#F5EFE6" },
+    { "name": "Olive / زيتوني", "text": "#1C2016", "button": "#556B2F", "footer": "#1A2012", "accent": "#D9E4B8", "surface": "#F1F3E8" },
+    { "name": "Navy / كحلي", "text": "#141B2B", "button": "#2B4A7E", "footer": "#121A2C", "accent": "#F2C98A", "surface": "#ECF0F6" }
+  ],
+  "photos": {
+    "hero": { "pixabay": 2597033, "alt": "كتب متكوّمة جنب فنجان شاي وكتاب مفتوح على ترابيزة فاتحة", "credit": "StockSnap" },
+    "side_1": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Wide photo for a children's books banner: a small neat stack of thin square children's picture books with soft pastel painted covers showing only simple shapes (a round sun, a plain tree, gentle hills), with absolutely no lettering on covers or spines, and one picture book standing half open beside a small knitted plush elephant, on a light oak table against a warm white wall. The books are grouped in the upper middle of the frame; the lower part of the frame is plain light wood. Bright soft natural daylight, calm airy cream tones. No logos, no text, no letters, no brand marks, no recognisable characters, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248ff/UScBGAIe0Ykjo-lXJ11tm_d32jU4kA.jpg",
+      "alt": "كتب أطفال مصوّرة بألوان هادية جنب فيل صغير متكروشيه",
+      "credit": "fal.ai"
+    },
+    "side_2": { "pixabay": 6152389, "alt": "كشكول بغلاف كرافت وقلم ورق جنب ورق شجر أخضر", "credit": "Monfocus" },
+    "cat_books": { "pixabay": 441866, "alt": "كتب بغلاف مقوّى ألوانها مختلفة فوق بعض", "credit": "Hermann" },
+    "cat_kids": { "pixabay": 2978835, "alt": "إيد طفل بتلوّن رسمة دبدوب على ورقة", "credit": "_Alicja_" },
+    "cat_stationery": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square flat lay photo of stationery on a light oak desk: three plain stapled exercise notebooks with muted matte covers in sage green, sand and dusty pink, fanned slightly, four natural wooden pencils, a plain white eraser and a small plain metal pencil sharpener, grouped in the centre of the frame, bright soft natural daylight, gentle shadows, calm cream tones. No logos, no text, no letters, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248ff/tZywbQ5ZQU4d6tu7Vlf4X_yeNrBW0Z.jpg",
+      "alt": "تلات كراسات بألوان هادية وأقلام رصاص وأستيكة وبرّاية على مكتب خشب",
+      "credit": "fal.ai"
+    },
+    "p_novel": { "pixabay": 4884604, "alt": "كتاب بغلاف قماش بيج مقفول على خلفية بيضا", "credit": "BRRT" },
+    "p_selfdev": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a single closed slim hardcover book with a plain matte cover in muted sage green and a cream cloth spine, lying at a slight angle, on a plain white seamless background, soft diffused daylight, gentle soft shadow, centered, e-commerce catalogue style. The cover and spine are completely blank: no title, no author name, no letters, no publisher mark. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248ff/Jn9CKS-7sZow7G2RDvgM8_fCX2kDgM.jpg",
+      "alt": "كتاب بغلاف أخضر فاتح وكعب بيج على خلفية بيضا",
+      "credit": "fal.ai"
+    },
+    "p_stories": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a set of four thin square children's picture books in soft pastel colours, stacked and slightly fanned so each cover shows, the covers painted with simple gentle illustrations of a round sun, a plain tree, a small sailing boat and a sitting cat, with absolutely no lettering on covers or spines, on a plain white seamless background, soft diffused daylight, gentle soft shadow, centered, e-commerce catalogue style. No logos, no text, no letters, no brand marks, no recognisable characters, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248ff/J7ge2TUGleos7whuACYGm_CbpVIE6V.jpg",
+      "alt": "أربع كتب أطفال صغيرة بأغلفة فاتحة عليها قطة وشجرة ومركب وشمس",
+      "credit": "fal.ai"
+    },
+    "p_coloring": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of an open children's colouring book lying flat, its pages showing simple black line drawings of a smiling sun, clouds and flowers, partly coloured in with crayon, with four chunky wax crayons in red, yellow, blue and green beside it, on a plain white seamless background, soft diffused daylight, gentle soft shadow, centered, e-commerce catalogue style. No logos, no text, no letters, no numbers, no brand marks, no recognisable characters, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248ff/nA8qTHoq60oJdm_9ubwMG_qY6vjSBY.jpg",
+      "alt": "كتاب تلوين مفتوح فيه شمس وورد متلوّن جنب أربع ألوان شمع",
+      "credit": "fal.ai"
+    },
+    "p_notebook": { "pixabay": 2542530, "alt": "كشكول بغلاف كرافت وأستيك أسود على خلفية بيضا", "credit": "BRRT" },
+    "p_pencils": { "pixabay": 2080043, "alt": "ألوان خشب بسنون ملوّنة جنب بعض على خلفية بيضا", "credit": "moritz320" }
+  },
+  "categories": [
+    { "slug": "books-novels", "name": "كتب وروايات", "photo": "cat_books" },
+    { "slug": "kids-books", "name": "كتب أطفال", "photo": "cat_kids" },
+    { "slug": "notebooks-stationery", "name": "كشاكيل وأدوات مكتبية", "photo": "cat_stationery" }
+  ],
+  "products": [
+    { "name": "رواية عربية معاصرة", "price": 280, "sale": null, "category": "books-novels", "photo": "p_novel", "featured": true, "description": "رواية عربية بغلاف مقوّى، حجمها مناسب تشيلها في الشنطة وتقراها في أي وقت." },
+    { "name": "كتاب تنمية ذاتية", "price": 220, "sale": 190, "category": "books-novels", "photo": "p_selfdev", "featured": true, "description": "كتاب بلغة بسيطة عن تنظيم الوقت وبناء عادات صغيرة تفرق في يومك." },
+    { "name": "مجموعة قصص أطفال", "price": 380, "sale": null, "category": "kids-books", "photo": "p_stories", "featured": true, "description": "أربع قصص مصوّرة برسومات هادية، تتقري للطفل قبل النوم." },
+    { "name": "كتاب تلوين وأنشطة للأطفال", "price": 120, "sale": 95, "category": "kids-books", "photo": "p_coloring", "featured": true, "description": "صفحات رسومات للتلوين يشغل بيها الطفل وقته بعيد عن الشاشة." },
+    { "name": "كشكول بغلاف كرافت", "price": 150, "sale": null, "category": "notebooks-stationery", "photo": "p_notebook", "featured": true, "description": "كشكول بغلاف كرافت وأستيك يقفله وشريط علامة، للمذاكرة والملاحظات." },
+    { "name": "ألوان خشب 12 لون", "price": 180, "sale": 150, "category": "notebooks-stationery", "photo": "p_pencils", "featured": false, "description": "ألوان خشب بسنون جاهزة، للرسم والتلوين في المدرسة والبيت." }
+  ],
+  "text": {
+    "strip": "كتب للكبار والصغار، وكشاكيل وأدوات للمذاكرة",
+    "search_placeholder": "عايز تقرا إيه النهارده؟",
+    "hero_eyebrow": "روايات وكتب",
+    "hero_title": "كتابك الجاي مستنيك هنا",
+    "hero_lead": "روايات عربية وكتب تنمية ذاتية مختارة، تقراها في المواصلات أو قبل النوم.",
+    "hero_button": "اختار كتابك",
+    "side_1_title": "كتب أطفال",
+    "side_1_text": "قصص مصوّرة وكتب تلوين",
+    "side_2_title": "كشاكيل وأدوات",
+    "side_2_text": "للمذاكرة والملاحظات اليومية",
+    "cats_title": "أقسام المكتبة",
+    "see_all": "تصفّح الكل",
+    "featured_title": "اختيارات المكتبة",
+    "sale_tag": "تخفيض",
+    "sale_title": "كتب بأسعار أقل",
+    "sale_text": "روايات وقصص أطفال وأدوات مكتبية بسعر أقل من العادي.",
+    "sale_button": "شوف التخفيضات",
+    "trust_1_title": "طلبك في كام خطوة",
+    "trust_1_text": "حط الكتب في السلة وكمّل بياناتك وخلاص.",
+    "trust_2_title": "محتار تقرا إيه؟",
+    "trust_2_text": "قولّنا بتحب إيه على واتساب ونرشّحلك كتاب.",
+    "trust_3_title": "استرجاع حسب سياستنا",
+    "trust_3_text": "اقرا سياسة الاسترجاع قبل ما تطلب، فيها كل التفاصيل.",
+    "trust_4_title": "دوّر باسم الكتاب",
+    "trust_4_text": "اكتب اسم الكتاب في البحث، أو ادخل على القسم من القايمة.",
+    "footer_line": "مكتبة أونلاين للروايات وكتب الأطفال والكشاكيل والأدوات المكتبية.",
+    "empty_title": "المكتبة بتتجهّز",
+    "empty_state": "الكتب في طريقها للرفوف، ارجعلنا تاني."
+  }
+}

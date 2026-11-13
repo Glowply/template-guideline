@@ -1,0 +1,140 @@
+{
+  "theme": "souq",
+  "slug": "souq-tools",
+  "title": "Souq",
+  "picker": { "name": "سوق · عدد وأدوات", "categories": ["ecommerce", "tools"] },
+  "palettes": [
+    { "text": "#1A2129", "button": "#345A87", "footer": "#131A22", "accent": "#F3C6A2", "surface": "#EBEEF2" },
+    { "name": "Graphite / رصاصي", "text": "#1D1E21", "button": "#4E545C", "footer": "#17181B", "accent": "#C3CFDA", "surface": "#EDEEF0" },
+    { "name": "Copper / نحاسي", "text": "#251B14", "button": "#9A5A30", "footer": "#221811", "accent": "#C9D6E1", "surface": "#F5EEE8" }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Wide e-commerce hero photo for a home tools and hardware store: a tidy light oak workbench against a pale warm-grey plaster wall. Grouped on the LEFT third of the frame: an unbranded cordless drill with a matte graphite-grey body and black rubber grip standing upright, a small open steel-grey metal toolbox holding hand tools with black and grey handles, a claw hammer with a plain wooden handle, and a pair of light grey knit work gloves. The right two-thirds of the frame is a calm, empty stretch of workbench and plain wall with nothing on it. Bright natural daylight from the left, light airy neutral tones, no coloured accents on any tool. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248d8/wEDKExZCbi0XlyuEwB0wM_s9tEQFvI.jpg",
+      "alt": "شنيور رمادي وصندوق عدة وشاكوش وجوانتي على ترابيزة خشب فاتح",
+      "credit": "fal.ai"
+    },
+    "side_1": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Photo for a power tools banner: an unbranded cordless drill and an unbranded compact angle grinder, both with matte graphite-grey bodies and black rubber grips and no coloured accents, lying side by side on a light oak workbench in the upper middle of the frame, a pale grey plaster wall behind, soft natural daylight, the lower part of the frame plain empty wood. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248d8/7v78P-Z50UDtoXg1JSKX3_Xhr6BFqf.jpg",
+      "alt": "شنيور وصاروخ رماديين جنب بعض على ترابيزة شغل خشب",
+      "credit": "fal.ai"
+    },
+    "side_2": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Photo for a measuring and safety gear banner, seen from slightly above: a plain brushed-aluminium spirit level with clear bubble vials and no markings or scale, a compact tape measure with a matte graphite-grey case and its blade fully retracted, clear safety glasses with a slim grey frame, and a pair of light grey knit work gloves with dark grey coated palms, grouped in the upper middle of the frame on a light oak workbench, soft natural daylight, the lower part of the frame plain empty wood. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248d8/54uyWv4dtBlMfaj6h-4zP_GTZl8CLu.jpg",
+      "alt": "ميزان مية ومتر ونضارة حماية وجوانتي على خشب فاتح",
+      "credit": "fal.ai"
+    },
+    "cat_hand": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square top-down flat lay of unbranded hand tools neatly arranged in the centre of a light oak surface: a claw hammer with a plain wooden handle, an adjustable wrench in plain brushed steel, combination pliers with black and grey grips, and three screwdrivers with black and grey handles. Plain steel with no engraving or markings. Soft natural daylight, light neutral tones. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248d8/ZPqOilxuyRlg5CTF_V1yL_75AGuvdB.jpg",
+      "alt": "شاكوش ومفتاح فرنساوي وزردية ومفكات متصففين على خشب فاتح",
+      "credit": "fal.ai"
+    },
+    "cat_power": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square photo: an unbranded cordless drill with a matte graphite-grey body, black rubber grip and black battery pack standing upright beside an unbranded compact angle grinder in the same graphite-grey and black design, centred on a light oak workbench against a pale grey plaster wall, soft natural daylight, no coloured accents. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248d8/UwdBDyvJ3tymTlyp0P96I_AM1bDQnw.jpg",
+      "alt": "شنيور ببطارية واقف قدام صاروخ رمادي على ترابيزة خشب",
+      "credit": "fal.ai"
+    },
+    "cat_measure": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square top-down photo, centred on a light oak surface: clear safety glasses with a slim grey frame, a pair of light grey knit work gloves with dark grey coated palms, a compact tape measure with a matte graphite-grey case and its blade fully retracted, and a short plain brushed-aluminium spirit level with clear bubble vials and no markings. Soft natural daylight, light neutral tones. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248d8/_CCPVHTRsnL033wE0kFwo_T1ivja0q.jpg",
+      "alt": "نضارة حماية وجوانتي ومتر وميزان مية من فوق على خشب فاتح",
+      "credit": "fal.ai"
+    },
+    "p_kit": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of an open hard-shell tool case in matte graphite-grey plastic with a fitted black foam insert holding a claw hammer, combination pliers, an adjustable wrench, two screwdrivers with black and grey handles and a row of screwdriver bits, three-quarter view from above, centred on a pale cool-grey seamless background, soft diffused light, gentle shadow, e-commerce catalogue style. Plain steel with no engraving. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248d8/d4_40XZEUt4M7k_3f9Zdc_rrGEHAAB.jpg",
+      "alt": "شنطة عدة رمادي مفتوحة فيها شاكوش وزردية ومفتاح فرنساوي ومفكات وبنط",
+      "credit": "fal.ai"
+    },
+    "p_screwdrivers": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a set of exactly six screwdrivers with black and grey two-tone rubber handles and polished steel shafts of different lengths, flat and Phillips tips, laid side by side in a neat diagonal row, centred on a pale cool-grey seamless background, soft diffused light, gentle shadow, e-commerce catalogue style. Plain steel with no engraving. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248d8/Rt_YskDl2OoEXe5mOwV8__2FDvIk4u.jpg",
+      "alt": "ست مفكات بإيد سودا ورمادي وأطوال مختلفة",
+      "credit": "fal.ai"
+    },
+    "p_drill": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of an unbranded cordless drill-driver with a matte graphite-grey body, black rubber grip, black keyless chuck and a black slide-on battery pack, side view, no coloured accents, centred on a pale cool-grey seamless background, soft diffused light, gentle shadow, e-commerce catalogue style. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248da/DIrAMuR19skOC5ePXiVVX_DzXVeekB.jpg",
+      "alt": "شنيور لاسلكي رمادي ببطارية سودا من الجنب",
+      "credit": "fal.ai"
+    },
+    "p_grinder": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of an unbranded compact angle grinder with a matte graphite-grey motor body, black rear grip, a black side handle, a steel disc guard and a plain grey grinding disc with no printing, three-quarter view, no coloured accents, centred on a pale cool-grey seamless background, soft diffused light, gentle shadow, e-commerce catalogue style. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248d9/5eUii_dsq6cdWMZn2peGC_gOrY0yJy.jpg",
+      "alt": "صاروخ رمادي بإيد جانبية سودا وحجر تجليخ",
+      "credit": "fal.ai"
+    },
+    "p_tape": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a compact tape measure with a matte graphite-grey case, black rubber corner guards, a black lock button and a plain steel belt clip, its blade fully retracted so only the small metal end hook shows, three-quarter view, centred on a pale cool-grey seamless background, soft diffused light, gentle shadow, e-commerce catalogue style. No logos, no text, no numbers, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248da/9RkKW8Wip5Pssrq4Kbfi__LuphJUFs.jpg",
+      "alt": "متر قياس رمادي بزرار قفل وكلبس معدن",
+      "credit": "fal.ai"
+    },
+    "p_safety": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of clear wrap-around safety glasses with a slim grey frame resting on a pair of light grey knit work gloves with dark grey coated palms, centred on a pale cool-grey seamless background, soft diffused light, gentle shadow, e-commerce catalogue style. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab248da/0iSsPptKuSbPVpbMsCWxN_xq2EVpjS.jpg",
+      "alt": "نضارة حماية شفافة فوق جوانتي شغل رمادي",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    { "slug": "hand-tools", "name": "عدد يدوية", "photo": "cat_hand" },
+    { "slug": "power-tools", "name": "عدد كهربائية", "photo": "cat_power" },
+    { "slug": "measuring-safety", "name": "قياس وسلامة", "photo": "cat_measure" }
+  ],
+  "products": [
+    { "name": "شنطة عدة يدوية للبيت", "price": 1250, "sale": 1090, "category": "hand-tools", "photo": "p_kit", "featured": true, "description": "شاكوش وزردية ومفتاح فرنساوي ومفكين وطقم بنط، كلهم في شنطة بلاستيك قوية بتتقفل وتتشال بإيد." },
+    { "name": "طقم مفكات 6 قطع", "price": 280, "sale": null, "category": "hand-tools", "photo": "p_screwdrivers", "featured": true, "description": "3 مفكات عادة و3 صليبة بأطوال مختلفة، وإيد كاوتش ماتزحلقش من إيدك." },
+    { "name": "شنيور لاسلكي ببطارية", "price": 2450, "sale": 2190, "category": "power-tools", "photo": "p_drill", "featured": true, "description": "شنيور خفيف ببطارية بتتفك، للخرم والربط في الخشب والحيطة من غير ما تدوّر على فيشة." },
+    { "name": "صاروخ قطعية وتجليخ", "price": 1650, "sale": null, "category": "power-tools", "photo": "p_grinder", "featured": true, "description": "صاروخ صغير بسلك وإيد جانبية، للقطع والتجليخ في الحديد والسيراميك." },
+    { "name": "متر قياس 5 متر", "price": 95, "sale": null, "category": "measuring-safety", "photo": "p_tape", "featured": true, "description": "متر شريط بزرار يقفل الشريط وكلبس معدن للحزام، صغير ويتشال في الجيب." },
+    { "name": "طقم حماية: نضارة وجوانتي", "price": 240, "sale": 199, "category": "measuring-safety", "photo": "p_safety", "featured": false, "description": "نضارة شفافة لعينك وجوانتي شغل بكف مطلي لإيدك، البسهم قبل ما تبدأ أي شغلانة." }
+  ],
+  "text": {
+    "strip": "عدد يدوية وكهربائية وأدوات قياس وسلامة للبيت والورشة",
+    "search_placeholder": "محتاج مفك ولا شنيور؟",
+    "hero_eyebrow": "للبيت والورشة",
+    "hero_title": "عدتك جاهزة لأي تصليحة",
+    "hero_lead": "مفكات وشواكيش وشنيور وأدوات قياس وسلامة، اختار منها اللي يناسب شغلك في البيت أو الورشة.",
+    "hero_button": "تسوّق العدد",
+    "side_1_title": "عدد كهربائية",
+    "side_1_text": "شنيور وصاروخ لشغل أسرع",
+    "side_2_title": "قياس وسلامة",
+    "side_2_text": "متر وميزان مية ونضارة وجوانتي",
+    "cats_title": "اختار نوع العدة",
+    "see_all": "كل المنتجات",
+    "featured_title": "اختيارات للبيت والورشة",
+    "sale_tag": "تخفيضات",
+    "sale_title": "عدد بسعر مخفّض",
+    "sale_text": "شنط عدة وعدد كهربائية وأدوات حماية نزل سعرها عن سعرها الأصلي.",
+    "sale_button": "شوف التخفيضات",
+    "trust_1_title": "طلبك في خطوات بسيطة",
+    "trust_1_text": "اختار العدة، اكتب عنوانك، وأكّد الطلب.",
+    "trust_2_title": "مش عارف تختار؟",
+    "trust_2_text": "ابعتلنا على واتساب نوع الشغلانة، ونقولك العدة اللي تناسبها.",
+    "trust_3_title": "اعرف شروط الاسترجاع",
+    "trust_3_text": "كل تفاصيل الاسترجاع والاستبدال في سياسة المتجر.",
+    "trust_4_title": "لاقي العدة بالاسم",
+    "trust_4_text": "اكتب اسم الأداة في البحث، أو ادخل على القسم من القايمة.",
+    "footer_line": "متجر للعدد اليدوية والكهربائية وأدوات القياس والسلامة، للبيت والورشة.",
+    "empty_title": "بنرتّب العدة",
+    "empty_state": "بنحط العدد على الرفوف، وهتظهر هنا أول ما تجهز."
+  }
+}

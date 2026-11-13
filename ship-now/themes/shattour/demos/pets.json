@@ -1,0 +1,64 @@
+{
+  "theme": "shattour",
+  "slug": "shattour-pets",
+  "title": "Shattour",
+  "picker": { "name": "شطّور · مستلزمات الحيوانات الأليفة", "categories": ["ecommerce", "pets"] },
+  "palettes": [
+    { "text": "#2A2320", "button": "#C8562B", "footer": "#2B1F1A", "accent": "#A8DCD1", "surface": "#FDEEE2" },
+    { "name": "Lavender / بنفسجي", "text": "#2A2433", "button": "#6B4FA0", "footer": "#241C33", "accent": "#FFD58A", "surface": "#F0EBF8" },
+    { "name": "Ocean / بحري", "text": "#172A36", "button": "#2A6F97", "footer": "#12293A", "accent": "#FFB59E", "surface": "#E4F1F7" }
+  ],
+  "photos": {
+    "hero": { "pexels": 8473714, "width": 1200, "alt": "كلب بومرينيان قاعد على مخدة بيضا فوق سرير قدام حيطة فاتحة", "credit": "Cup of Couple" },
+    "story": { "pexels": 7726310, "width": 1200, "alt": "قطة صغيرة نايمة متكوّرة في سرير فرو أبيض", "credit": "Arina Krasnikova" },
+    "cat_cats": { "pexels": 7725974, "width": 1200, "alt": "قطة بفرو طويل أبيض وبني قاعدة جنب عمود خربشة", "credit": "Arina Krasnikova" },
+    "cat_dogs": { "pexels": 8473462, "width": 1200, "alt": "كلب بومرينيان صغير واقف على أرضية خشب وباصص للكاميرا", "credit": "Cup of Couple" },
+    "cat_birds": { "pexels": 34165582, "width": 1400, "alt": "عصفور بادجي أبيض وأزرق واقف على أرضية خشب", "credit": "Teresa Wang" },
+    "p_bed": { "pexels": 7725985, "width": 1200, "alt": "قطة أبيض وأسود قاعدة جوه سرير فرو رمادي مدوّر", "credit": "Arina Krasnikova" },
+    "p_post": { "pexels": 16564705, "width": 1400, "alt": "قطة صغيرة بنّي نايمة جنب عمود خربشة ملفوف بحبل", "credit": "Melike B" },
+    "p_litter": { "pexels": 13705497, "width": 1200, "alt": "قطة برتقالي وأبيض خارجة من صندوق رمل رمادي جنب زرعة", "credit": "Nadiye Odabaşı" },
+    "p_bowl": { "pexels": 8434635, "width": 1200, "alt": "طبق أكل ستانلس بقاعدة بيضا فيه أكل ناشف على أرضية خشب", "credit": "MART PRODUCTION" },
+    "p_carrier": { "pexels": 8473673, "width": 1200, "alt": "كلب بومرينيان طالع براسه من شنطة نقل بنّي على أرضية خشب", "credit": "Cup of Couple" },
+    "p_cage": { "pexels": 39593939, "width": 1200, "alt": "عصفور بادجي أزرق واقف على عصاية خشب جوه قفص أبيض جنب المسقّى", "credit": "Natalia S" }
+  },
+  "categories": [
+    { "slug": "pet-cats", "name": "قطط", "photo": "cat_cats" },
+    { "slug": "pet-dogs", "name": "كلاب", "photo": "cat_dogs" },
+    { "slug": "pet-birds", "name": "عصافير", "photo": "cat_birds" }
+  ],
+  "products": [
+    { "name": "سرير قطط فرو مدوّر", "price": 450, "sale": null, "category": "pet-cats", "photo": "p_bed", "featured": true, "description": "سرير مدوّر بفرو رمادي منقّط وحواف عالية، تتكوّر فيه القطة وتنام على راحتها." },
+    { "name": "عمود خربشة بحبل سيزال", "price": 380, "sale": null, "category": "pet-cats", "photo": "p_post", "featured": true, "description": "عمود ملفوف بحبل سيزال على قاعدة مكسوّة قماش رمادي، مكان تخربش فيه القطة وتفرد ضوافرها." },
+    { "name": "صندوق رمل مفتوح", "price": 280, "sale": 240, "category": "pet-cats", "photo": "p_litter", "featured": false, "description": "صندوق رمل بلاستيك رمادي فاتح ومفتوح من فوق، بيتحط في ركن هادي في البيت." },
+    { "name": "طبق أكل ستانلس بقاعدة", "price": 190, "sale": null, "category": "pet-dogs", "photo": "p_bowl", "featured": true, "description": "طبق ستانلس بيتشال من قاعدة بيضا، للأكل الناشف أو المية." },
+    { "name": "شنطة نقل قماش بحزام كتف", "price": 750, "sale": 640, "category": "pet-dogs", "photo": "p_carrier", "featured": false, "description": "شنطة قماش بنّي بإيدين وحزام كتف، للكلاب والقطط الصغيرة في المشاوير وزيارات الدكتور." },
+    { "name": "قفص عصافير بمجاثم خشب", "price": 1100, "sale": null, "category": "pet-birds", "photo": "p_cage", "featured": true, "description": "قفص بسلك أبيض جواه عصيان خشب طبيعي ومسقّى، لعصافير الزينة الصغيرة زي البادجي." }
+  ],
+  "text": {
+    "strip": "مستلزمات القطط والكلاب والعصافير، من السرير لحد اللعبة",
+    "search_placeholder": "محتاج إيه لقطتك أو كلبك؟",
+    "hero_eyebrow": "لكل حيوان أليف",
+    "hero_title": "دلّع قطتك وكلبك بحاجات تفرّحهم",
+    "hero_lead": "سراير وأطباق ولعب وأطواق وشنط نقل، مختارة علشان حيوانك الأليف يرتاح في البيت ويتبسط في الخروجة.",
+    "hero_button": "ابدأ التسوّق",
+    "cats_title": "اختار حسب حيوانك",
+    "cats_sub": "قطط وكلاب وعصافير، ولكل واحد ركنه",
+    "featured_title": "اختيارات لأصحاب الفرو والريش",
+    "see_all": "كل المستلزمات",
+    "story_eyebrow": "مين إحنا",
+    "story_title": "لكل قطة ركن، ولكل كلب خروجة",
+    "story_body": "بنختار المستلزمات على حسب يوم الحيوان في البيت: مكان ينام فيه، وطبق ياكل منه، ولعبة تشغله. وبنرتّب المتجر حسب الحيوان، علشان توصل للي محتاجه من غير ما تدوّر كتير.",
+    "story_button": "اتفرّج على المستلزمات",
+    "sale_tag": "وفّر",
+    "sale_title": "مستلزمات بسعر أقل من العادي",
+    "trust_1_title": "طلبك سهل",
+    "trust_1_text": "حط اللي عاجبك في السلة وكمّل بياناتك في خطوات قليلة.",
+    "trust_2_title": "كلّمنا على واتساب",
+    "trust_2_text": "قولّنا نوع حيوانك وحجمه، ونساعدك تختار المقاس.",
+    "trust_3_title": "الاسترجاع والاستبدال",
+    "trust_3_text": "تفاصيل الاسترجاع موجودة في سياسة المتجر، شوفها قبل الطلب.",
+    "footer_line": "مستلزمات للقطط والكلاب والعصافير، من سرير النوم لحد شنطة الخروج.",
+    "empty_title": "بنرتّب ركن الحيوانات",
+    "empty_state": "لسه بنضيف المنتجات، زورنا تاني وشوف الجديد."
+  }
+}
