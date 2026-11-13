@@ -4,7 +4,7 @@ Exported from the living doc on 2026-11-11: https://claude.ai/artifact/CQzDiA4B8
 
 ## Summary
 
-Glowply is replacing its old design library with a new set of store templates that Claude builds through the Breakdance MCP. All 8 designs and all 22 Phase 1 demos exist, at least one for each of the 21 store categories (2026-11-13). 13 are live in the picker; the 9 built on 2026-11-13 wait in the feed, inactive, for sign-off.
+Glowply is replacing its old design library with a new set of store templates that Claude builds through the Breakdance MCP. All 8 designs and all 22 Phase 1 demos exist, at least one for each of the 21 store categories (2026-11-13). All 22 are live in the picker; the owner signed off the last 9 on 2026-11-13.
 
 The `template-guideline` folder holds everything behind this. It has its own repo, [Glowply/template-guideline](https://github.com/Glowply/template-guideline). It carries two tracks:
 
@@ -149,7 +149,7 @@ We build with ship-now now because it works with code that is already on stores.
 
 The target is 22 demos across 21 categories, built from 8 designs, before the old library is switched off. After that, 41 demos, then more only where merchants' picks show demand.
 
-The full plan, with what's left and in what order, is in the [Template Library Expansion Plan](https://claude.ai/artifact/XzeJe5F88pYnibebrytpB8). As of 2026-11-13, all 22 Phase 1 demos are built: 13 are live, 9 are in the feed inactive until sign-off, and the old library is inactive.
+The full plan, with what's left and in what order, is in the [Template Library Expansion Plan](https://claude.ai/artifact/XzeJe5F88pYnibebrytpB8). As of 2026-11-13, all 22 Phase 1 demos are built and live in the picker, and the old library is inactive.
 
 **Phases** (from `THEMES-ROADMAP.txt`):
 

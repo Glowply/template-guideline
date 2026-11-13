@@ -154,7 +154,7 @@ D8 «فرن» Forn. Food
 5. THE DEMOS
 ============================================================
 PHASE 1 (22): what has to exist before the old library is switched off.
-  All 22 built by 2026-11-13; the 9 newest (blogs 110-118) wait in the feed, inactive, for sign-off.
+  All 22 built and live in the picker by 2026-11-13 (the owner signed off blogs 110-118 that day).
   Fashion & Clothing      «نسمة · أزياء محتشمة» (blog 97) · «شارع · كاجوال ورجالي» (blog 105)
   Shoes & Bags            «شارع · أحذية وشنط» (blog 117)
   Electronics             «سوق · إلكترونيات» (blog 109)
