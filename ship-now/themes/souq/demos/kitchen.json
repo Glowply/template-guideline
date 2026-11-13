@@ -2,7 +2,7 @@
   "theme": "souq",
   "slug": "souq-kitchen",
   "title": "Souq",
-  "picker": { "name": "سوق · أدوات منزلية ومطبخ", "categories": ["ecommerce"] },
+  "picker": { "name": "سوق · أدوات منزلية ومطبخ", "categories": ["ecommerce", "kitchen"] },
   "palettes": [
     { "text": "#231817", "button": "#B3261E", "footer": "#2A1513", "accent": "#FFDB8A", "surface": "#F7EAE6" },
     { "name": "Olive / زيتوني", "text": "#1D2016", "button": "#5C6B22", "footer": "#1C2012", "accent": "#D8E39B", "surface": "#EFF1E3" },

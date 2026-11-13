@@ -2,7 +2,7 @@
   "theme": "beit",
   "slug": "beit-garden",
   "title": "Beit",
-  "picker": { "name": "بيت · نباتات وحدائق", "categories": ["ecommerce", "homedecor"] },
+  "picker": { "name": "بيت · نباتات وحدائق", "categories": ["ecommerce", "garden"] },
   "palettes": [
     { "text": "#1F2A22", "button": "#3E6B48", "footer": "#1C2A20", "accent": "#EBC0A0", "surface": "#EEF2E8" },
     { "name": "Terracotta / فخّاري", "text": "#2A211D", "button": "#A8553A", "footer": "#2B1F1A", "accent": "#CFDDBF", "surface": "#F6ECE4" },

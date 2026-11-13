@@ -153,28 +153,29 @@ D8 «فرن» Forn. Food
 ============================================================
 5. THE DEMOS
 ============================================================
-PHASE 1 (22): what has to exist before the old library is switched off
-  Fashion & Clothing      «نسمة · أزياء محتشمة» (done) · «شارع · كاجوال ورجالي»
-  Shoes & Bags            «شارع · أحذية وشنط»
-  Electronics             «سوق · إلكترونيات»
-  Baby & Kids             «شطّور · مستلزمات أطفال»
-  Furniture & Decor       «بيت · أثاث وديكور»
-  Health & Fitness        «طاقة · مكملات غذائية»
-  Toys & Hobbies          «شطّور · ألعاب»
-  Accessories & Jewelry   «لمعة · مجوهرات وإكسسوارات» (done)
-  Cosmetics               «نسمة · عناية بالبشرة ومكياج» (done)
-  Watches & Eyewear       «لمعة · ساعات ونظارات»
-  Gifts & Handmade        «نسمة · هاند ميد وهدايا»
-  Garden & Outdoor        «بيت · نباتات وحدائق»
-  Perfumes                «لمعة · عطور» (built 2026-11-10, blog 98, in the feed deactivated)
-  Food & Beverages        «فرن · حلويات ومخبوزات»
-  Pet Supplies            «شطّور · مستلزمات الحيوانات الأليفة»
-  Books                   «سوق · كتب»
-  Gaming                  «طاقة · جيمنج»
-  Home & Kitchen          «سوق · أدوات منزلية ومطبخ»
-  Automotive              «شارع · إكسسوارات سيارات»
-  General Store           «سوق · متجر عام» (built 2026-11-11, blog 103, in the feed deactivated)
-  Tools & Equipment       «سوق · عدد وأدوات»
+PHASE 1 (22): what has to exist before the old library is switched off.
+  All 22 built by 2026-11-13; the 9 newest (blogs 110-118) wait in the feed, inactive, for sign-off.
+  Fashion & Clothing      «نسمة · أزياء محتشمة» (blog 97) · «شارع · كاجوال ورجالي» (blog 105)
+  Shoes & Bags            «شارع · أحذية وشنط» (blog 117)
+  Electronics             «سوق · إلكترونيات» (blog 109)
+  Baby & Kids             «شطّور · مستلزمات أطفال» (blog 107)
+  Furniture & Decor       «بيت · أثاث وديكور» (blog 108)
+  Health & Fitness        «طاقة · مكملات غذائية» (blog 106)
+  Toys & Hobbies          «شطّور · ألعاب» (blog 114)
+  Accessories & Jewelry   «لمعة · مجوهرات وإكسسوارات» (blog 99)
+  Cosmetics               «نسمة · عناية بالبشرة ومكياج» (blog 100)
+  Watches & Eyewear       «لمعة · ساعات ونظارات» (blog 102)
+  Gifts & Handmade        «نسمة · هاند ميد وهدايا» (blog 101)
+  Garden & Outdoor        «بيت · نباتات وحدائق» (blog 116)
+  Perfumes                «لمعة · عطور» (blog 98)
+  Food & Beverages        «فرن · حلويات ومخبوزات» (blog 104)
+  Pet Supplies            «شطّور · مستلزمات الحيوانات الأليفة» (blog 115)
+  Books                   «سوق · كتب» (blog 113)
+  Gaming                  «طاقة · جيمنج» (blog 112)
+  Home & Kitchen          «سوق · أدوات منزلية ومطبخ» (blog 118)
+  Automotive              «شارع · إكسسوارات سيارات» (blog 111)
+  General Store           «سوق · متجر عام» (blog 103)
+  Tools & Equipment       «سوق · عدد وأدوات» (blog 110)
   Per design: نسمة 3 · لمعة 3 · شارع 3 · سوق 5 · بيت 2 · طاقة 2 · شطّور 3 · فرن 1.
 
 PHASE 2 (+19, 41 in total)

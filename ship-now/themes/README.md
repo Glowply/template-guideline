@@ -54,7 +54,11 @@ The shop, category and search pages' empty state is store-wide, in glowply-dashb
 
 | Theme | Demos |
 | --- | --- |
-| `lamaa`, «لمعة» | perfume: built by hand before this split, as glowplylibrary.com/lamaa-perfume/ (blog 98)<br>jewelry: `demos/jewelry.json`, glowplylibrary.com/lamaa-jewelry/ (blog 99) |
-| `nesma`, «نسمة» | fashion: built by hand before this split, as glowplylibrary.com/nesma-fashion/ (blog 97)<br>beauty: `demos/beauty.json`, glowplylibrary.com/nesma-beauty/ (blog 100) |
-| `souq`, «سوق» | general: `demos/general.json`, glowplylibrary.com/souq-general/ (blog 103)<br>electronics: `demos/electronics.json`, glowplylibrary.com/souq-electronics/ (blog 109), AI photos |
-| `beit`, «بيت» | furniture: `demos/furniture.json`, glowplylibrary.com/beit-furniture/ (blog 108) |
+| `nesma`, «نسمة» | fashion: built by hand before the theme/demo split, as glowplylibrary.com/nesma-fashion/ (blog 97)<br>beauty: `demos/beauty.json`, glowplylibrary.com/nesma-beauty/ (blog 100)<br>handmade: `demos/handmade.json`, glowplylibrary.com/nesma-handmade/ (blog 101) |
+| `lamaa`, «لمعة» | perfume: built by hand before the theme/demo split, as glowplylibrary.com/lamaa-perfume/ (blog 98)<br>jewelry: `demos/jewelry.json`, glowplylibrary.com/lamaa-jewelry/ (blog 99)<br>watches: `demos/watches.json`, glowplylibrary.com/lamaa-watches/ (blog 102) |
+| `souq`, «سوق» | general: `demos/general.json`, glowplylibrary.com/souq-general/ (blog 103)<br>electronics: `demos/electronics.json`, glowplylibrary.com/souq-electronics/ (blog 109), AI photos<br>tools: `demos/tools.json`, glowplylibrary.com/souq-tools/ (blog 110), AI photos<br>books: `demos/books.json`, glowplylibrary.com/souq-books/ (blog 113)<br>kitchen: `demos/kitchen.json`, glowplylibrary.com/souq-kitchen/ (blog 118) |
+| `forn`, «فرن» | bakery: `demos/bakery.json`, glowplylibrary.com/forn-bakery/ (blog 104) |
+| `shaare`, «شارع» | casual: `demos/casual.json`, glowplylibrary.com/shaare-casual/ (blog 105)<br>automotive: `demos/auto.json`, glowplylibrary.com/shaare-auto/ (blog 111)<br>shoes: `demos/shoes.json`, glowplylibrary.com/shaare-shoes/ (blog 117) |
+| `taqa`, «طاقة» | supplements: `demos/supplements.json`, glowplylibrary.com/taqa-supplements/ (blog 106)<br>gaming: `demos/gaming.json`, glowplylibrary.com/taqa-gaming/ (blog 112), AI photos |
+| `shattour`, «شطّور» | baby: `demos/baby.json`, glowplylibrary.com/shattour-baby/ (blog 107)<br>toys: `demos/toys.json`, glowplylibrary.com/shattour-toys/ (blog 114)<br>pets: `demos/pets.json`, glowplylibrary.com/shattour-pets/ (blog 115) |
+| `beit`, «بيت» | furniture: `demos/furniture.json`, glowplylibrary.com/beit-furniture/ (blog 108)<br>garden: `demos/garden.json`, glowplylibrary.com/beit-garden/ (blog 116) |
