@@ -2,7 +2,7 @@
   "theme": "shaare",
   "slug": "shaare-shoes",
   "title": "Shaare",
-  "picker": { "name": "شارع · أحذية وشنط", "categories": ["ecommerce", "fashion"] },
+  "picker": { "name": "شارع · أحذية وشنط", "categories": ["ecommerce", "shoes"] },
   "palettes": [
     { "text": "#161412", "button": "#1E1B18", "footer": "#100E0C", "accent": "#FF9F5A", "surface": "#F3EEE8" },
     { "name": "Green / أخضر", "text": "#10201A", "button": "#1F7A4D", "footer": "#0C1A14", "accent": "#B8E986", "surface": "#EDF4EA" },
