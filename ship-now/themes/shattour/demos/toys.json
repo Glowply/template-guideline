@@ -2,7 +2,7 @@
   "theme": "shattour",
   "slug": "shattour-toys",
   "title": "Shattour",
-  "picker": { "name": "شطّور · ألعاب", "categories": ["ecommerce", "kids"] },
+  "picker": { "name": "شطّور · ألعاب", "categories": ["ecommerce", "toys"] },
   "palettes": [
     { "text": "#1F2440", "button": "#D2462F", "footer": "#1B2340", "accent": "#FFC94A", "surface": "#E3EEF9" },
     { "name": "Meadow / أخضر", "text": "#1E2B22", "button": "#2A7D4D", "footer": "#1C3326", "accent": "#FFB4A2", "surface": "#EAF4E4" },
