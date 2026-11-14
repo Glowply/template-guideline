@@ -44,6 +44,7 @@ The shop, category and search pages' empty state is store-wide, in glowply-dashb
 
 ## Rules for demo files
 
+- First check the category fits the theme ([BRIEF.md](../BRIEF.md), "Does a new demo fit an existing design?"): its shoppers decide the way the theme was designed for, and every block gets honest content. If it doesn't fit, loosen the layout for the whole group or propose a new theme; don't bend the copy.
 - `slug` starts with the theme name and a dash (`lamaa-jewelry`). Breakdance derives the class prefix from it, and the layout's classes use that prefix.
 - Photos are chosen by [PHOTOS.md](../PHOTOS.md): what to pick, what to avoid, sizes per slot and alt text. Each one is `{"pixabay": <id>}` (preferred), `{"pexels": <id>, "width": 1600}` or an AI photo `{"ai": "google/nano-banana-2.1", "prompt": "…", "url": "<fal link>"}`, plus `alt` and `credit`. Look at each one at full size before using it, and record the photographer in `credit`.
 - A Pixabay photo's file link is looked up on this computer when the `data` command is printed (the key in `~/.glowply/stock-keys.env` never leaves it). The link is short-lived, so run that command straight away.

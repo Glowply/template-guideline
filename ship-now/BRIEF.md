@@ -7,8 +7,9 @@ Fill this in for each design and hand it to the building session with [BUILD-PRO
 | Design name (Arabic / English) | |
 | Subsite slug (lowercase, dashes) | |
 | Store type (what it sells) | |
+| Categories it serves (the first demo's and the ones planned after it) | |
 | Who buys there | |
-| How they decide (browse many products, buy on mood, buy for a room, a goal, an age, an occasion…) | |
+| How they decide (browse many products, buy on mood, buy for a room, a goal, an age, an occasion…). Write it for every category above: they must all decide the same way | |
 | Feel (3–5 words) | |
 | References (stores or sites you like, and what you like about them) | |
 | Colours: the original palette, or "propose 3" | |
@@ -19,7 +20,7 @@ Fill this in for each design and hand it to the building session with [BUILD-PRO
 
 ## Structure
 
-A design is defined by its structure, not its colours. Colours, fonts, photos and copy change with every demo and every merchant; these five dimensions don't. Decide them from "How they decide" above: the home page's job is to support that decision.
+A design is defined by its structure, not its colours. Colours, fonts, photos and copy change with every demo and every merchant; these five dimensions don't. Decide them from "How they decide" above: the home page's job is to support that decision, for every category the design serves, not only the first demo's. One category can need two designs when its shoppers decide in two ways (modest fashion in «نسمة», streetwear in «شارع»).
 
 | Dimension | What to decide | Answer |
 | --- | --- | --- |
@@ -36,6 +37,12 @@ Default home page and layout defaults: BUILD-PROMPT's "Build" section. Leave a d
 - Blur test: blurred to a thumbnail, it doesn't look like any of them.
 - Swap test: with another design's colours, fonts and photos, it's still recognisable.
 - It survives the merchant: every alternative palette, any uploaded photo (text over a photo needs a dark overlay), any home section hidden, a store with no products, right to left, and 390px (say what side-by-side blocks become on phones).
+- Every block has honest content for every category it serves. A block only one category can fill ("by room" tiles) belongs in a design that serves only that kind of category.
+
+**Does a new demo fit an existing design?** Check before writing the demo file:
+- Its shoppers decide the way the design's "How they decide" says.
+- Every block gets honest copy and photos for this category, with nothing forced to fill a block that doesn't suit it.
+- If it doesn't fit, don't bend the copy. Either loosen the layout so the whole group fits (as «شطّور» went from "by age" to "by type" tiles for baby, toys and pets) and check its existing demos still work, or propose a new design for this category (as food got «فرن» instead of a «سوق» demo).
 
 ## Example (pilot)
 
@@ -44,8 +51,9 @@ Default home page and layout defaults: BUILD-PROMPT's "Build" section. Leave a d
 | Design name | «نسمة» / Nesma |
 | Subsite slug | nesma-fashion |
 | Store type | women's modest fashion: abayas, sets, scarves |
+| Categories it serves | women's fashion, then beauty and skincare, then handmade |
 | Who buys there | women 20–40 in Egyptian cities, ordering by phone |
-| How they decide | by the look of the outfit, then the fabric |
+| How they decide | by how it looks and feels: the look first, then the fabric, texture or finish |
 | Feel | calm, soft, elegant, airy |
 | References | |
 | Colours | propose 3 (one warm neutral, one dusty rose, one deep green) |
