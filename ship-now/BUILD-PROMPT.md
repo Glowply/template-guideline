@@ -124,7 +124,7 @@ Only these, from [global-settings.json](global-settings.json):
 
 ## Build
 
-Default home page, top to bottom. Leave out what the brief says to leave out:
+Default home page, top to bottom. Where the brief's Structure section sets elements, order, shape, composition or scale and density, follow the brief instead:
 
 1. **Announcement strip** (Accent): one static line, nothing time-limited.
 2. **Hero** (page background, or a photo with a dark overlay and white text): one headline, one short line, one button to `/shop/`.

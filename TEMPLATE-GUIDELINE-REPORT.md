@@ -83,7 +83,7 @@ Read the top-level files first, then `ship-now/`, which is what building uses to
 | File | What it is for |
 | --- | --- |
 | `SHIP-NOW.md` | The rules and why each exists, a short version of the build steps on a library subsite, the done checklist (Store Setup checks run on a test store after import), and the proofs from 2026-11-08 |
-| `BRIEF.md` | The 12-field form you fill in per design (name, store type, buyers, feel, colours, fonts, photos, form of address, things to avoid), with Nesma as the example |
+| `BRIEF.md` | The form you fill in per design: 12 fields (name, store type, buyers, how they decide, feel, references, colours, fonts, photos, form of address, things to avoid), the five structure dimensions (elements, order, shape, composition, scale and density) and a check that the design really differs from the existing ones, with Nesma as the example |
 | `BUILD-PROMPT.md` | The instruction sheet for the building session: steps, 9 rules, the default home page, layout defaults, the self-check list and the report format |
 | `PHOTOS.md` | How to choose photos for a theme or demo: sources and licences, what to pick, images to avoid, sizes per slot, Arabic alt text, and a five-point check |
 | `global-settings.json` | The colour and font settings every template starts from; only its hex values change |
