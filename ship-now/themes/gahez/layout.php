@@ -292,6 +292,10 @@ $run('breakdance/edit-post', ['post_id' => $pid, 'operations' => [
 $run('breakdance/set-home-page', ['post_id' => $pid]);
 
 // 4. Header: logo, two links, search and mini cart on one row; on phones the search takes its own row.
+// While the SiteLogo still shows the bundled default logo (no logo uploaded), the store name (site title)
+// shows instead, as text. Once a logo is uploaded, the logo shows and the name hides. Without :has()
+// support both :has rules are dropped, so it falls back to the logo alone. The logo image is drawn from
+// the start edge and the mini cart has no side padding, so the header's edges line up with the content.
 $h = $run('breakdance/create-template', ['title' => 'Gahez — الهيدر', 'post_type' => 'breakdance_header', 'template_type' => 'everywhere', 'rule_groups' => []]);
 $hid = (int) $h['post_id'];
 $html($hid, <<<'HTML'
@@ -310,8 +314,14 @@ $html($hid, <<<'HTML'
 .gahez-header { width: 100%; background: var(--bde-background-color); border-bottom: 1px solid rgba(0, 0, 0, 0.08); direction: rtl; }
 .gahez-header-row { display: flex; align-items: center; gap: 28px; width: 100%; max-width: 1200px; margin-inline: auto; padding: 14px 20px; }
 .gahez-logo-slot { display: flex; align-items: center; flex-shrink: 0; min-width: 0; max-width: 260px; }
-.gahez-logo-slot .glogo-img { max-height: 52px; object-fit: contain; }
+.gahez-logo-slot .glogo-img { max-height: 52px; object-fit: contain; object-position: right center; }
 .gahez-logo-slot .glogo-fallback { display: block; color: var(--bde-palette-text); font-size: 22px; line-height: 1.4; font-weight: 700; overflow-wrap: anywhere; }
+.gahez-logo-slot .gahez-brand-link { display: none; }
+.gahez-logo-slot:has(img[src*="assets/default-logo"]) .gahez-brand-link { display: block; }
+.gahez-logo-slot:has(img[src*="assets/default-logo"]) .bde-glowply-site-logo { display: none; }
+.gahez-brand-link { min-width: 0; max-width: 100%; text-decoration: none; }
+.gahez-brand-link:hover .gahez-brand-name { color: var(--bde-palette-button); }
+.gahez-brand-name { margin: 0; overflow: hidden; color: var(--bde-palette-text); font-size: 22px; line-height: 1.5; font-weight: 700; white-space: nowrap; text-overflow: ellipsis; }
 .gahez-nav { display: flex; align-items: center; gap: 24px; }
 .gahez-nav-link { color: var(--bde-palette-text); font-size: 15px; font-weight: 600; line-height: 1.5; text-decoration: none; white-space: nowrap; }
 .gahez-nav-link:hover { color: var(--bde-palette-button); }
@@ -322,9 +332,12 @@ $html($hid, <<<'HTML'
 .gahez-search .bde-search-form-v2__form .bde-search-form-v2__button:hover { background: var(--bde-palette-footer); color: #FFFFFF; }
 .gahez-cart { flex-shrink: 0; }
 .gahez-cart img[src*="woocommerce-placeholder"] { opacity: 0; }
+.gahez-cart .bde-mini-cart-toggle { padding-left: 0; padding-right: 0; }
+.gahez-cart .bde-mini-cart-toggle__counter { margin: 0; }
 @media (max-width: 767px) {
 .gahez-header-row { flex-wrap: wrap; gap: 10px 12px; padding: 10px 16px 12px; }
-.gahez-logo-slot { order: 1; max-width: 110px; }
+.gahez-logo-slot { order: 1; max-width: 120px; }
+.gahez-brand-name { font-size: 17px; }
 .gahez-logo-slot .bde-glowply-site-logo { min-width: 0; max-width: 100%; }
 .gahez-logo-slot .glogo-img { max-height: 40px; }
 .gahez-logo-slot .glogo-fallback { font-size: 17px; }
@@ -343,6 +356,11 @@ $searches = []; $find($htree['root'], 'EssentialElements\\SearchFormV2', $search
 $run('breakdance/edit-post', ['post_id' => $hid, 'operations' => [
     ['op' => 'insert', 'payload' => ['element_type' => 'GlowplyElements\\SiteLogo', 'parent_id' => $slot]],
     ['op' => 'update', 'payload' => ['element_id' => $searches[0], 'properties' => ['content' => ['content' => ['placeholder' => $demo['text']['search_placeholder']]]]]],
+]]);
+// The store name beside the logo, in the same slot, read live from the site title.
+$html($hid, '<a class="gahez-brand-link" href="/"><h2 class="gahez-brand-name">اسم المتجر</h2></a>', $slot);
+$run('breakdance/edit-post', ['post_id' => $hid, 'operations' => [
+    ['op' => 'update', 'payload' => ['element_id' => $byClass($hid, 'gahez-brand-name'), 'properties' => $siteTitle]],
 ]]);
 $out['header'] = $hid;
 

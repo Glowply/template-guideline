@@ -20,7 +20,7 @@ The merchant still adds products, because a store with nothing in it can't sell,
 
 | Block | What it shows | Where it comes from |
 | --- | --- | --- |
-| Header logo | The logo. With no logo uploaded, the store name as text | `GlowplyElements\SiteLogo`. Today it shows Glowply's own default logo when none is uploaded, and the store name only if that file is missing, so it needs a change (see "Work outside template-guideline") |
+| Header logo | The logo. With no logo uploaded, the store name as text | `GlowplyElements\SiteLogo`, plus the store name (`site_title` dynamic data) beside it. With no logo uploaded the element shows Glowply's default logo, so «جاهز»'s CSS hides that and shows the name instead. Once a logo is uploaded, the logo shows and the name hides. This applies only to «جاهز»; other stores keep today's logo behaviour (owner's call, 2026-11-15) |
 | Header links, search, cart | الرئيسية and المنتجات, the search box, the mini cart | Fixed. Pages every store has (BUILD-PROMPT rule 4) |
 | Hero | «أهلاً بيك في» over the store name as the headline, one line, and a button to `/shop/` | The store name is Breakdance's `site_title` dynamic data, so it fills itself in on import and no store name is typed. The rest is fixed |
 | Category chips | The merchant's categories, as text chips | Terms loop with `bd-hide-empty`. Hidden while the store has no categories |
@@ -82,7 +82,8 @@ These blocks are left out:
 ## What it must survive
 
 - **Any store name:** 3 to 40 or more characters, Arabic or Latin, one word or six. The hero headline wraps to two or three lines at most and never overflows at 390px.
-- **No logo:** the header shows the store name as text, once the logo element falls back to it. Any uploaded logo works too.
+- **No logo:** the header shows the store name as text, cut with an ellipsis when it's long (120px wide on phones, 260px on desktop). Any uploaded logo works too, drawn from the start edge.
+- **Header alignment:** the logo or name and the cart line up with the page content's edges (the search bar on phones).
 - **Any number of products:** none (visitors see the message, the owner gets the add-product button), 1, 3, or many. A sparse grid must still look deliberate.
 - **Products without photos:** they show a clean Surface tile, not WooCommerce's grey placeholder.
 - **No categories:** the chips are hidden. WooCommerce's default category (Uncategorized, غير مصنف) never shows as a chip.
@@ -112,7 +113,6 @@ This work goes in other repos, each with its own approval:
 - **glowply-builder-patch, the onboarding picker:** the path card. The feed entry shows there instead of in the grid, through a flag on the entry or a category key the pills skip.
 - **glowply-dashboard, Store Setup:** the two-step flow for this template, and its done screen.
 - **glowply-main, provisioning:** check that the store name from signup becomes the site title, since the header, hero and footer depend on it. Optionally, copy the signup phone into the WhatsApp button.
-- **glowply-elements, the logo element:** with no logo uploaded, show the store name instead of Glowply's default logo (`elements/SiteLogo/ssr.php`). «جاهز» already styles the store-name fallback (`.glogo-fallback`). This would change every store without a logo, so decide whether it applies to all stores or only to «جاهز».
 - **template-guideline tools:**
   - `build-demo.js` needs every category to point at a photo. A theme with no photo slots works, using the demo's product photos.
   - `empty-states.php` puts its "newest products" fallback on the first row. «جاهز»'s first row already shows the newest products, so an owner with no products also sees the hint about the «مميز» star. Skip the fallback when the row already shows all products.
