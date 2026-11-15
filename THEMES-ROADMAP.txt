@@ -310,4 +310,5 @@ SHOULD
 Basel's idea: one path at signup for merchants who want to change nothing. A design
 called «جاهز», with no photo slots and copy true for every store, plus a first card in
 the template picker and a two-step Store Setup (first product, delivery). The
-proposal, its decisions and its build order: ZERO-EFFORT-PATH.md. Nothing is built.
+proposal, its decisions and its build order: ZERO-EFFORT-PATH.md. The design is built on the
+library for review (gahez-store, blog 119, inactive); the picker card and the short setup aren't.

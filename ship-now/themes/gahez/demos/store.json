@@ -1,0 +1,53 @@
+{
+  "theme": "gahez",
+  "slug": "gahez-store",
+  "title": "اسم متجرك",
+  "picker": { "name": "جاهز · أي متجر", "categories": ["ecommerce"] },
+  "palettes": [
+    { "text": "#14161B", "button": "#2A49D8", "footer": "#0F1524", "accent": "#FFD66E", "surface": "#F1F0EB" },
+    { "name": "Green / أخضر", "text": "#121A16", "button": "#17804F", "footer": "#0D1A14", "accent": "#B8E986", "surface": "#EDF3EC" },
+    { "name": "Terracotta / طوبي", "text": "#1D1512", "button": "#B5462A", "footer": "#22140F", "accent": "#FFC9A8", "surface": "#F6EEE8" },
+    { "name": "Charcoal / فحمي", "text": "#161616", "button": "#262626", "footer": "#0E0E0E", "accent": "#E3CFA3", "surface": "#F1F0EC" }
+  ],
+  "photos": {
+    "p_mug": { "pixabay": 5063295, "alt": "كوباية سيراميك بيضا بيد مربعة على خلفية بيضا", "credit": "Evgeniadakar" },
+    "p_teapot": { "pixabay": 5096383, "alt": "براد شاي إزاز شفاف بغطا على خلفية بيضا", "credit": "ds_30" },
+    "p_plant": { "pixabay": 6971173, "alt": "نبتة خضرا صغيرة في أصيص أبيض مربع", "credit": "Anilsharma26" },
+    "p_basket": { "pixabay": 6947094, "alt": "سبت خوص مضفور بلونين على خلفية بيضا", "credit": "ds_30" },
+    "p_towels": { "pixabay": 4945972, "alt": "أربع فوط وش قطن متطبّقة فوق بعض بشريط ملوّن", "credit": "cnyizhao" },
+    "p_tote": { "pixabay": 4364558, "alt": "شنطة قماش كانفاس سادة متعلّقة على حيطة بيضا", "credit": "BRRT" }
+  },
+  "categories": [
+    { "slug": "kitchen", "name": "المطبخ", "photo": "p_teapot" },
+    { "slug": "decor", "name": "ديكور", "photo": "p_plant" },
+    { "slug": "cotton", "name": "قطنيات", "photo": "p_towels" }
+  ],
+  "products": [
+    { "name": "كوباية سيراميك بيضا", "price": 150, "sale": null, "category": "kitchen", "photo": "p_mug", "featured": true, "description": "كوباية سيراميك سادة بيد مربعة، للشاي والقهوة كل يوم." },
+    { "name": "براد شاي إزاز", "price": 380, "sale": 320, "category": "kitchen", "photo": "p_teapot", "featured": true, "description": "براد إزاز شفاف بغطا، تشوف لون الشاي وهو بيتعمل." },
+    { "name": "نبتة صغيرة في أصيص أبيض", "price": 220, "sale": null, "category": "decor", "photo": "p_plant", "featured": true, "description": "نبتة خضرا صغيرة في أصيص أبيض، تحطها على المكتب أو على رف في البيت." },
+    { "name": "سبت خوص", "price": 260, "sale": null, "category": "decor", "photo": "p_basket", "featured": false, "description": "سبت خوص مضفور بلونين، للفاكهة أو للحاجات الصغيرة." },
+    { "name": "طقم فوط وش قطن", "price": 300, "sale": 250, "category": "cotton", "photo": "p_towels", "featured": true, "description": "أربع فوط وش قطن بألوان فاتحة وشريط ملوّن على الطرف." },
+    { "name": "شنطة قماش كانفاس", "price": 180, "sale": null, "category": "cotton", "photo": "p_tote", "featured": true, "description": "شنطة قماش سادة بيدين طوال، للمشاوير والسوق." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على منتج…",
+    "hero_eyebrow": "أهلاً بيك في",
+    "hero_lead": "اختار اللي يعجبك واطلبه أونلاين في خطوات بسيطة.",
+    "hero_button": "تسوّق دلوقتي",
+    "products_title": "منتجاتنا",
+    "see_all": "شوف الكل",
+    "sale_title": "عليها خصم",
+    "how_title": "تطلب إزاي؟",
+    "step_1_title": "اختار المنتج",
+    "step_1_text": "شوف المنتجات أو دوّر على اللي في بالك.",
+    "step_2_title": "ضيفه للسلة",
+    "step_2_text": "ضيف اللي عايزه، وتقدر تغيّر الكمية من السلة.",
+    "step_3_title": "أكّد طلبك",
+    "step_3_text": "اكتب بياناتك وأكّد الطلب.",
+    "related_title": "ممكن يعجبك كمان",
+    "footer_line": "شكراً إنك بتتسوق معانا.",
+    "empty_title": "لسه بنجهّز منتجاتنا",
+    "empty_state": "ارجع لنا تاني قريب."
+  }
+}

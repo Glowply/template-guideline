@@ -1,6 +1,8 @@
 # Zero-effort path: «جاهز»
 
-A proposal written on 2026-11-15, for the owner and Basel to review before anything is built.
+A proposal written on 2026-11-15, for the owner and Basel to review.
+
+**Status (2026-11-15):** the design is built on the library so it can be seen: glowplylibrary.com/gahez-store/ (blog 119), files in `ship-now/themes/gahez/`. It uses this brief's proposed defaults for the open decisions, and its feed entry «جاهز · أي متجر» is inactive. The picker card and the two-step Store Setup aren't built.
 
 Basel's idea is one path in signup that gives the merchant a store needing no customisation at all: no photos to replace and no text to rewrite.
 
@@ -18,7 +20,7 @@ The merchant still adds products, because a store with nothing in it can't sell,
 
 | Block | What it shows | Where it comes from |
 | --- | --- | --- |
-| Header logo | The logo. With no logo uploaded, the store name as text | `GlowplyElements\SiteLogo`, which already falls back to the site name |
+| Header logo | The logo. With no logo uploaded, the store name as text | `GlowplyElements\SiteLogo`. Today it shows Glowply's own default logo when none is uploaded, and the store name only if that file is missing, so it needs a change (see "Work outside template-guideline") |
 | Header links, search, cart | الرئيسية and المنتجات, the search box, the mini cart | Fixed. Pages every store has (BUILD-PROMPT rule 4) |
 | Hero | «أهلاً بيك في» over the store name as the headline, one line, and a button to `/shop/` | The store name is Breakdance's `site_title` dynamic data, so it fills itself in on import and no store name is typed. The rest is fixed |
 | Category chips | The merchant's categories, as text chips | Terms loop with `bd-hide-empty`. Hidden while the store has no categories |
@@ -80,7 +82,7 @@ These blocks are left out:
 ## What it must survive
 
 - **Any store name:** 3 to 40 or more characters, Arabic or Latin, one word or six. The hero headline wraps to two or three lines at most and never overflows at 390px.
-- **No logo:** the header shows the store name as text. Any uploaded logo works too.
+- **No logo:** the header shows the store name as text, once the logo element falls back to it. Any uploaded logo works too.
 - **Any number of products:** none (visitors see the message, the owner gets the add-product button), 1, 3, or many. A sparse grid must still look deliberate.
 - **Products without photos:** they show a clean Surface tile, not WooCommerce's grey placeholder.
 - **No categories:** the chips are hidden. WooCommerce's default category (Uncategorized, غير مصنف) never shows as a chip.
@@ -110,7 +112,10 @@ This work goes in other repos, each with its own approval:
 - **glowply-builder-patch, the onboarding picker:** the path card. The feed entry shows there instead of in the grid, through a flag on the entry or a category key the pills skip.
 - **glowply-dashboard, Store Setup:** the two-step flow for this template, and its done screen.
 - **glowply-main, provisioning:** check that the store name from signup becomes the site title, since the header, hero and footer depend on it. Optionally, copy the signup phone into the WhatsApp button.
-- **template-guideline tools:** `build-demo.js` and `check-file` may assume photo slots. Allow a theme with none.
+- **glowply-elements, the logo element:** with no logo uploaded, show the store name instead of Glowply's default logo (`elements/SiteLogo/ssr.php`). «جاهز» already styles the store-name fallback (`.glogo-fallback`). This would change every store without a logo, so decide whether it applies to all stores or only to «جاهز».
+- **template-guideline tools:**
+  - `build-demo.js` needs every category to point at a photo. A theme with no photo slots works, using the demo's product photos.
+  - `empty-states.php` puts its "newest products" fallback on the first row. «جاهز»'s first row already shows the newest products, so an owner with no products also sees the hint about the «مميز» star. Skip the fallback when the row already shows all products.
 
 ## Decisions for the owner and Basel
 
@@ -133,7 +138,7 @@ glowply.com already logs template choices.
 
 ## Build order, once approved
 
-1. **Design.** Build «جاهز» as a theme on its own library subsite, with BUILD-PROMPT and this brief. Set the subsite's title to «اسم متجرك», so the preview reads naturally. Place the `site_title` tokens with `edit-post` after `html-to-page`, and check that they resolve on the library and after a test import. The owner reviews the design in full with Basel (OWNER-RULES rule 6).
+1. **Design** (built 2026-11-15 for review, see Status). Build «جاهز» as a theme on its own library subsite, with BUILD-PROMPT and this brief. Set the subsite's title to «اسم متجرك», so the preview reads naturally. Place the `site_title` tokens with `edit-post` after `html-to-page`, and check that they resolve on the library and after a test import. The owner reviews the design in full with Basel (OWNER-RULES rule 6).
 2. **Test import** into a store, including a later switch to another design.
 3. **Path.** The picker card and the short Store Setup flow.
 4. **Measure.**

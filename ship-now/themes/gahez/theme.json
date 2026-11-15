@@ -1,0 +1,38 @@
+{
+  "name": "جاهز",
+  "name_en": "Gahez",
+  "mood": "The zero-effort store: nothing the merchant has to replace. No photo slots at all; type, colour and spacing carry it. A Surface hero made only of type (a small eyebrow over the store name, read live from the site title, as the largest text on the page) with a CSS-only Accent disc and ring; the merchant's categories as text pills; the newest products in 1:1 cards on Surface tiles (4 / 3 / 2); a sale row with an Accent sticker heading; three numbered how-to-order cards on a Surface band; the store name again in the Footer band. One 12px radius, pills for chips, sections 1200px wide. Every line of copy is true for any store.",
+  "fonts": {
+    "heading": "gfont-readexpro",
+    "body": "gfont-tajawal"
+  },
+  "photos": {},
+  "text": {
+    "search_placeholder": "Placeholder of the header search, a short prompt true for any store.",
+    "hero_eyebrow": "Small line above the store name in the hero (the store name itself is the site title, never typed).",
+    "hero_lead": "One sentence under the store name, true for any store.",
+    "hero_button": "Hero button to /shop/.",
+    "products_title": "Heading of the newest-products row.",
+    "see_all": "Link to /shop/ beside the products heading.",
+    "sale_title": "Heading of the sale row (an Accent sticker), two or three words.",
+    "how_title": "Heading of the three how-to-order cards.",
+    "step_1_title": "How to order, step 1 title (choosing a product).",
+    "step_1_text": "Step 1, one short line true for any store.",
+    "step_2_title": "How to order, step 2 title (adding to the cart).",
+    "step_2_text": "Step 2, one short line true for any store.",
+    "step_3_title": "How to order, step 3 title (confirming the order).",
+    "step_3_text": "Step 3, one short line true for any store.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "The one fixed line under the store name in the footer.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "gahez",
+    "radius": "12px",
+    "title_size": "20px",
+    "title_weight": 700,
+    "first_row": [4, 3, 2],
+    "bands": { "cats": [20, 14], "sale": [40, 28] }
+  }
+}
