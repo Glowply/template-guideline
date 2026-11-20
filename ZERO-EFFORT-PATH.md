@@ -8,7 +8,14 @@ A proposal written on 2026-11-15, for the owner and Basel to review.
 - The feed entry «جاهز · أي متجر» was activated outside this work, so «جاهز» also shows as an ordinary picker card.
 - Instead of a picker card, the path is a start screen before the picker: «تحب تبدأ إزاي؟». It's in glowply-builder-patch 1.4.0 (Youssef, 2026-11-17). Path 1, «ابدأ بيع دلوقتي», imports the general template and ends on Store Setup's done view. Path 2, «ظبّط الشكل», opens the picker.
 - Path 1 imported souq-general until builder-patch 1.4.2, which points it at «جاهز».
-- Not done yet: a test import of «جاهز» into a store.
+- The start screen no longer says the template's title ("Glowply Website"). It shows the signup store name once the store has applied it, otherwise the store's address (builder-patch 1.4.2).
+- Signup asks for «اسم متجرك» (the name, which becomes the site title on the store's first login) and «عنوان متجرك» (the subdomain) separately (glowply-core 2.43.0, glowply-dashboard 1.118.1).
+- Test import into the sandbox store, a store with no products, on 2026-11-20:
+  - What survives the import: the `site_title` tokens, the category chips query, the header's name-or-logo switch, and the empty sale row and category tiles.
+  - One problem it found: the first product row showed nothing. The empty-states tool points that row at a fallback block that holds the message in a nested block, and the import drops nested blocks.
+  - The fix: «جاهز»'s first row now points straight at the message block. On re-import, visitors see «لسه بنجهّز منتجاتنا» and the owner sees «أضف أول منتج».
+  - Rebuilding «جاهز» with `empty-states.php` would undo that fix until the shared tool is fixed; `layout.php` says so.
+- Latin store names in the header are cut at their end on phones («Glowply We…»), not their start.
 
 Basel's idea is one path in signup that gives the merchant a store needing no customisation at all: no photos to replace and no text to rewrite.
 

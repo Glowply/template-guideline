@@ -284,7 +284,14 @@ $row = function ($show, $count) use ($blockId) {
 $termQuery = "return [\n    'taxonomy' => 'product_cat',\n    'hide_empty' => true,\n    'exclude' => [(int) get_option('default_product_cat')],\n    'number' => 12,\n    'orderby' => 'name',\n    'order' => 'ASC',\n];";
 $run('breakdance/edit-post', ['post_id' => $pid, 'operations' => [
     ['op' => 'update', 'payload' => ['element_id' => $heroTitle, 'properties' => $siteTitle]],
-    // The newest products, whatever is featured.
+    // The newest products, whatever is featured. Its when_empty must point STRAIGHT at the message block
+    // (visitor message + owner add-product button), never at the empty step's "featured fallback" block:
+    // a store import keeps only the Global Blocks the page references directly, so a message block reached
+    // through the fallback block is dropped and an empty store showed nothing (found on a real import,
+    // 2026-11-20). The row already shows the newest products, so the fallback adds nothing here.
+    // tools/empty-states.php still repoints this row at its fallback; on blog 119 the row was pointed
+    // back at the message block by hand, so after any rebuild set row 1's when_empty to
+    // glowply_empty_states['empty'] again until the shared tool handles it.
     ['op' => 'update', 'payload' => ['element_id' => $rows[0], 'properties' => $row('all', 8)]],
     ['op' => 'update', 'payload' => ['element_id' => $rows[1], 'properties' => $row('sale', 4)]],
     ['op' => 'update', 'payload' => ['element_id' => $loops[0], 'properties' => ['content' => ['query' => ['load_terms_by_query' => true, 'term_query' => $termQuery]]]]],
@@ -321,7 +328,7 @@ $html($hid, <<<'HTML'
 .gahez-logo-slot:has(img[src*="assets/default-logo"]) .bde-glowply-site-logo { display: none; }
 .gahez-brand-link { min-width: 0; max-width: 100%; text-decoration: none; }
 .gahez-brand-link:hover .gahez-brand-name { color: var(--bde-palette-button); }
-.gahez-brand-name { margin: 0; overflow: hidden; color: var(--bde-palette-text); font-size: 22px; line-height: 1.5; font-weight: 700; white-space: nowrap; text-overflow: ellipsis; }
+.gahez-brand-name { margin: 0; overflow: hidden; color: var(--bde-palette-text); font-size: 22px; line-height: 1.5; font-weight: 700; white-space: nowrap; text-overflow: ellipsis; unicode-bidi: plaintext; }
 .gahez-nav { display: flex; align-items: center; gap: 24px; }
 .gahez-nav-link { color: var(--bde-palette-text); font-size: 15px; font-weight: 600; line-height: 1.5; text-decoration: none; white-space: nowrap; }
 .gahez-nav-link:hover { color: var(--bde-palette-button); }
