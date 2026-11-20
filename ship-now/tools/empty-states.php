@@ -11,13 +11,23 @@
  *     bands.cats / bands.sale [base, phone]  those sections' top/bottom padding
  *
  * Wires the home page's first product row, sale row and category tiles:
- * - first row empty: the newest products instead (store owner gets a hint
- *   about the «مميز» star); no products at all: a message for visitors,
- *   an add-product button for the owner;
+ * - no products at all: a message for visitors, an add-product button for
+ *   the owner;
+ * - a featured first row with nothing featured: the newest products instead
+ *   (the owner gets a hint about the «مميز» star). A first row that already
+ *   shows the newest products only empties when there are no products, so
+ *   it points straight at the message;
  * - sale row or category tiles empty: hidden for visitors (the whole band
  *   collapses), a short how-to card or ghost tiles for the owner.
  * "Owner" is the administrator / shop_manager role, through Breakdance's
  * display conditions. The blocks travel with the template on import.
+ *
+ * Every block here is referenced from the home page itself, never from
+ * another block. A store imports Global Blocks newest first and remaps only
+ * the ids of blocks it has already imported, so a block pointing at an older
+ * block keeps the library's id and shows nothing on the store (found
+ * 2026-11-20: the fallback's "no products" message vanished after import).
+ * That's why the fallback block carries its own copy of the message.
  */
 
 $out = [];
@@ -152,7 +162,7 @@ foreach ($nodes($emptyId) as $x) {
     if (count($x['chain']) === 1) { $ops[] = ['op' => 'delete', 'payload' => ['element_id' => $x['node']['id']]]; }
 }
 if ($ops) { $run('breakdance/edit-post', ['post_id' => $emptyId, 'operations' => $ops]); }
-$html($emptyId, <<<HTML
+$card = <<<HTML
 <div class="{{p}}-es">
   <div class="{{p}}-es-icon">$icon</div>
   <div class="{{p}}-es-visitor">
@@ -166,32 +176,44 @@ $html($emptyId, <<<HTML
     <p class="{{p}}-es-note">إنت بس اللي شايف الزرار ده.</p>
   </div>
 </div>
-$cardCss
-HTML);
+HTML;
+$html($emptyId, $card . "\n" . $cardCss);
 $cond($emptyId, $p . '-es-visitor', $visitor);
 $cond($emptyId, $p . '-es-owner', $owner);
 
-// 3b. First row has nothing featured: the newest products, with a hint for the owner.
-$fallbackId = $block(ucfirst($p) . ' — بديل المنتجات المميزة');
-$html($fallbackId, <<<'HTML'
+// 3b. A featured first row with nothing featured: the newest products, with a hint for the owner.
+//     With no products at all, the block's own copy of the card shows instead (see the header);
+//     the :has() rules switch between the two, since the inner list has no empty block.
+$featured = ($rows[0]['node']['data']['properties']['content']['content']['show_products'] ?? '') === 'featured';
+$fallbackId = 0;
+if ($featured) {
+    $fallbackId = $block(ucfirst($p) . ' — بديل المنتجات المميزة');
+    $html($fallbackId, <<<HTML
 <div class="{{p}}-fb">
   <p class="{{p}}-es-hint">دي أحدث منتجاتك. علّم على المنتجات اللي عايزها هنا بنجمة «مميز» من صفحة المنتجات.</p>
   <div bd-woo="products" class="{{p}}-products"></div>
+$card
 </div>
 <style>
 .{{p}}-fb { display: flex; flex-direction: column; gap: 16px; width: 100%; }
+.{{p}}-fb:has(li.product) .{{p}}-es { display: none; }
+.{{p}}-fb:not(:has(li.product)) .{{p}}-es-hint { display: none; }
+.{{p}}-fb:not(:has(li.product)) .{{p}}-products { display: none; }
 </style>
 HTML);
-$cond($fallbackId, $p . '-es-hint', $owner);
-$inner = null;
-foreach ($nodes($fallbackId) as $x) {
-    if (($x['node']['data']['type'] ?? '') === 'EssentialElements\\Wooproductslist') { $inner = $x['node']['id']; }
+    $cond($fallbackId, $p . '-es-hint', $owner);
+    $cond($fallbackId, $p . '-es-visitor', $visitor);
+    $cond($fallbackId, $p . '-es-owner', $owner);
+    $inner = null;
+    foreach ($nodes($fallbackId) as $x) {
+        if (($x['node']['data']['type'] ?? '') === 'EssentialElements\\Wooproductslist') { $inner = $x['node']['id']; }
+    }
+    [$b, $t, $ph] = $o['first_row'];
+    $run('breakdance/edit-post', ['post_id' => $fallbackId, 'operations' => [['op' => 'update', 'payload' => ['element_id' => $inner, 'properties' => [
+        'content' => ['content' => ['show_products' => 'all', 'product_count' => 4, 'order_by' => 'date']],
+        'design' => ['layout' => ['products_per_row' => ['breakpoint_base' => $b, 'breakpoint_tablet_portrait' => $t, 'breakpoint_phone_landscape' => $ph]]],
+    ]]]]]);
 }
-[$b, $t, $ph] = $o['first_row'];
-$run('breakdance/edit-post', ['post_id' => $fallbackId, 'operations' => [['op' => 'update', 'payload' => ['element_id' => $inner, 'properties' => [
-    'content' => ['content' => ['show_products' => 'all', 'product_count' => 4, 'order_by' => 'date', 'advanced' => ['when_empty' => $emptyId]]],
-    'design' => ['layout' => ['products_per_row' => ['breakpoint_base' => $b, 'breakpoint_tablet_portrait' => $t, 'breakpoint_phone_landscape' => $ph]]],
-]]]]]);
 
 // 3c. Sale row empty: hidden for visitors, a how-to card for the owner.
 $saleId = $block(ucfirst($p) . ' — صف العروض فاضي');
@@ -253,12 +275,12 @@ foreach ([['cats', $loop], ['sale', $rows[1]]] as [$name, $x]) {
         'breakpoint_phone_landscape' => ['top' => $px(0), 'bottom' => $px(0)],
     ]]]]]];
 }
-$ops[] = ['op' => 'update', 'payload' => ['element_id' => $rows[0]['node']['id'], 'properties' => ['content' => ['content' => ['advanced' => ['when_empty' => $fallbackId]]]]]];
+$ops[] = ['op' => 'update', 'payload' => ['element_id' => $rows[0]['node']['id'], 'properties' => ['content' => ['content' => ['advanced' => ['when_empty' => $featured ? $fallbackId : $emptyId]]]]]];
 $ops[] = ['op' => 'update', 'payload' => ['element_id' => $rows[1]['node']['id'], 'properties' => ['content' => ['content' => ['advanced' => ['when_empty' => $saleId]]]]]];
 $ops[] = ['op' => 'update', 'payload' => ['element_id' => $loop['node']['id'], 'properties' => ['content' => ['repeated_block' => ['advanced' => ['when_empty' => $catsId]]]]]];
 $run('breakdance/edit-post', ['post_id' => $home, 'operations' => $ops]);
 
-$out['blocks'] = ['empty' => $emptyId, 'featured_fallback' => $fallbackId, 'sale' => $saleId, 'cats' => $catsId];
+$out['blocks'] = ['empty' => $emptyId, 'featured_fallback' => $fallbackId ?: null, 'sale' => $saleId, 'cats' => $catsId, 'direct' => 1];
 update_option('glowply_empty_states', $out['blocks'], false);
 $out['warnings'] = $warnings;
 echo wp_json_encode($out, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
