@@ -2,7 +2,13 @@
 
 A proposal written on 2026-11-15, for the owner and Basel to review.
 
-**Status (2026-11-15):** the design is built on the library so it can be seen: glowplylibrary.com/gahez-store/ (blog 119), files in `ship-now/themes/gahez/`. It uses this brief's proposed defaults for the open decisions, and its feed entry «جاهز · أي متجر» is inactive. The picker card and the two-step Store Setup aren't built.
+**Status (2026-11-15):** the design is built on the library so it can be seen: glowplylibrary.com/gahez-store/ (blog 119), files in `ship-now/themes/gahez/`. It uses this brief's proposed defaults for the open decisions.
+
+**Status (2026-11-20):**
+- The feed entry «جاهز · أي متجر» was activated outside this work, so «جاهز» also shows as an ordinary picker card.
+- Instead of a picker card, the path is a start screen before the picker: «تحب تبدأ إزاي؟». It's in glowply-builder-patch 1.4.0 (Youssef, 2026-11-17). Path 1, «ابدأ بيع دلوقتي», imports the general template and ends on Store Setup's done view. Path 2, «ظبّط الشكل», opens the picker.
+- Path 1 imported souq-general until builder-patch 1.4.2, which points it at «جاهز».
+- Not done yet: a test import of «جاهز» into a store.
 
 Basel's idea is one path in signup that gives the merchant a store needing no customisation at all: no photos to replace and no text to rewrite.
 
