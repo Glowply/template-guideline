@@ -1,0 +1,68 @@
+{
+  "theme": "forn",
+  "slug": "forn-coffee",
+  "title": "Forn",
+  "picker": { "name": "فرن · قهوة", "categories": ["ecommerce", "dessert"] },
+  "palettes": [
+    { "text": "#241A15", "button": "#6F4128", "footer": "#1E1510", "accent": "#E2C6A3", "surface": "#F4ECE2" },
+    { "name": "Cardamom / حبهان", "text": "#1B211A", "button": "#4F6B3A", "footer": "#18201A", "accent": "#D3DFB8", "surface": "#EEF2E6" },
+    { "name": "Ink / أزرق", "text": "#161C26", "button": "#2F5A7A", "footer": "#121A24", "accent": "#C9DCEB", "surface": "#EDF2F6" }
+  ],
+  "photos": {
+    "hero": { "pexels": 30146001, "width": 1920, "alt": "فنجان قهوة تركي بوش كثيف في فنجان أبيض على ترابيزة خشب", "credit": "Ahmed" },
+    "occasion": { "pexels": 31951455, "width": 1600, "alt": "أربع فناجين قهوة تركي على صينية فضة فوق مفرش دانتيل", "credit": "AHMET H. ONGAN" },
+    "cat_turkish": { "pexels": 11289689, "width": 1200, "alt": "بن مطحون في سلطانية صغيرة جنب كنكة فيها قهوة وحبوب بن متفرقة", "credit": "hello aesthe" },
+    "cat_beans": { "pexels": 20708717, "width": 1200, "alt": "سلطانية خشب مليانة حبوب بن محمّصة على مفرش كتان", "credit": "K" },
+    "cat_tools": { "pexels": 11283553, "width": 1200, "alt": "كنكة نحاس ومعالق بن وفناجين بيضا على ترابيزة خشب فاتحة", "credit": "hello aesthe" },
+    "p_turkish": { "pexels": 6621337, "width": 1200, "alt": "بن مطحون في سلطانية فخار رمادي فيها معلقة خشب", "credit": "Monstera Production" },
+    "p_mahwag": { "ai": "google/nano-banana-2.1", "prompt": "Square food product photo: a small heap of finely ground Turkish coffee in a shallow plain white ceramic bowl, with a small plain brass measuring scoop resting against the side of the bowl, and about eight whole green cardamom pods scattered on the surface next to the bowl. Three-quarter view from slightly above, the bowl centred with even margins on all sides. Light grey-white marble tabletop, soft diffused window daylight from the left, gentle natural shadows, warm neutral tones, shallow depth of field, sharp focus on the coffee. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab33be5/uFhdJcP6oJ4o0bXGkezwi_vU30AFpS.jpg", "alt": "بن مطحون في طبق أبيض جنبه حبهان أخضر", "credit": "fal.ai" },
+    "p_espresso": { "pexels": 36719062, "width": 1200, "alt": "حبوب بن غامقة وبن مطحون في طبق أبيض", "credit": "Nataliia Filipova" },
+    "p_single": { "pexels": 7937408, "width": 1200, "alt": "حبوب بن محمّصة في سلطانية إزاز شفافة", "credit": "Nicola Barts" },
+    "p_cezve": { "pexels": 20122594, "width": 1200, "alt": "كنكة نحاس مطروق بإيد طويلة جنب فنجان نحاس", "credit": "Boris Hamer" },
+    "p_cups": { "ai": "google/nano-banana-2.1", "prompt": "Square product photo of a set of six small plain white porcelain Turkish coffee cups, each standing on its own matching plain white saucer, with a thin gold rim on the cups and saucers and no other pattern or decoration, arranged in two neat rows of three on a light grey-white marble tabletop. The cups are empty and clean. Three-quarter view from slightly above, the set centred with even margins on all sides. Soft diffused window daylight from the left, gentle natural shadows, warm neutral tones, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab33be5/Zk2FGVa9gs8DK2q7oQbW1_n0Q4coDS.jpg", "alt": "ست فناجين بور أبيض بأطباقهم على رخامة فاتحة", "credit": "fal.ai" }
+  },
+  "categories": [
+    { "slug": "turkish-coffee", "name": "قهوة تركي", "photo": "cat_turkish" },
+    { "slug": "coffee-beans", "name": "حبوب القهوة", "photo": "cat_beans" },
+    { "slug": "coffee-tools", "name": "أدوات القهوة", "photo": "cat_tools" }
+  ],
+  "products": [
+    { "name": "بن تركي سادة - ربع كيلو", "price": 220, "sale": null, "category": "turkish-coffee", "photo": "p_turkish", "featured": true, "description": "بن محمّص وسط ومطحون ناعم للكنكة، من غير أي إضافات." },
+    { "name": "بن تركي محوّج - ربع كيلو", "price": 240, "sale": 210, "category": "turkish-coffee", "photo": "p_mahwag", "featured": false, "description": "بن مطحون ناعم ومتحوّج بالحبهان، لفنجان ريحته مميزة." },
+    { "name": "خلطة إسبريسو - ربع كيلو", "price": 380, "sale": null, "category": "coffee-beans", "photo": "p_espresso", "featured": true, "description": "حبوب بتحميص غامق، مناسبة للإسبريسو واللاتيه والكابتشينو." },
+    { "name": "بن محصول واحد - ربع كيلو", "price": 520, "sale": 460, "category": "coffee-beans", "photo": "p_single", "featured": false, "description": "حبوب من محصول واحد بتحميص أفتح، للقهوة المقطّرة والفرنش بريس." },
+    { "name": "كنكة نحاس مطروق", "price": 450, "sale": null, "category": "coffee-tools", "photo": "p_cezve", "featured": true, "description": "كنكة نحاس مطروق بإيد طويلة، لعمل القهوة التركي على النار." },
+    { "name": "طقم ست فناجين قهوة", "price": 600, "sale": null, "category": "coffee-tools", "photo": "p_cups", "featured": true, "description": "ست فناجين بور أبيض بأطباقهم وحرف دهبي، لقهوة الضيوف." }
+  ],
+  "text": {
+    "strip": "بن تركي وإسبريسو وأدوات القهوة، كله في منيو واحد",
+    "search_placeholder": "بتدوّر على أي بن؟",
+    "hero_eyebrow": "بن وأدوات قهوة",
+    "hero_title": "قهوتك على مزاجك",
+    "hero_lead": "بن تركي سادة ومحوّج، حبوب للإسبريسو، وكنك وفناجين. اختار من المنيو اللي يناسب طريقتك في القهوة.",
+    "hero_button": "افتح المنيو",
+    "menu_eyebrow": "أصنافنا",
+    "menu_title": "منيو البن والأدوات",
+    "menu_more": "افتح القسم",
+    "see_all": "المنيو كامل",
+    "featured_title": "ترشيحاتنا ليك",
+    "occasion_eyebrow": "قهوة المناسبات",
+    "occasion_title": "عندك ضيوف أو هدية؟",
+    "occasion_text": "عزومة في البيت أو اجتماع في الشغل أو هدية لحد بيحب القهوة؟ اختار البن والأدوات اللي تناسبك من المنيو، ولو محتاج كمية أكبر ابعتلنا على واتساب ونشوف سوا.",
+    "occasion_1": "عزومات البيت",
+    "occasion_2": "قهوة المكتب",
+    "occasion_3": "هدايا لعشاق القهوة",
+    "occasion_button": "اختار من الأصناف",
+    "sale_title": "عروض المنيو",
+    "note_title": "معلومات الطلب",
+    "note_hours_title": "مواعيدنا",
+    "note_hours": "مواعيد تحضير الطلبات واستلامها هتكون مكتوبة هنا، ولو عندك سؤال كلّمنا.",
+    "note_areas_title": "أماكن التوصيل",
+    "note_areas": "قولّنا عنوانك على واتساب ونأكّدلك لو منطقتك من ضمن أماكن التوصيل.",
+    "note_help_title": "طلبات الكميات",
+    "note_help": "محتاج بن لمكتب أو كمية كبيرة؟ ابعتلنا على واتساب وقولّنا محتاج إيه.",
+    "footer_line": "بن تركي وإسبريسو وأدوات القهوة في مكان واحد، اطلب اللي على مزاجك.",
+    "empty_title": "القهوة على النار",
+    "empty_state": "لسه بنرصّ الأصناف في المنيو، ارجعلنا تاني."
+  }
+}
