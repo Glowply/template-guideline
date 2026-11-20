@@ -33,10 +33,12 @@ Then do BUILD-PROMPT's "Before you report" browser checks:
 
 Every library website must be live, not in maintenance mode: WooCommerce's coming-soon mode and Breakdance's maintenance mode both off. A new subsite starts in coming-soon mode; the data step turns it off. Check every page logged out.
 
-The `empty` step (`tools/empty-states.php`, options under `empty_states` in theme.json) handles the home page while a store has no products:
-- the first product row falls back to the newest products;
-- with no products at all, visitors see `empty_title` / `empty_state` and the store owner gets an add-product button;
-- the sale row and category tiles hide for visitors while empty, and show the owner a short how-to.
+The `empty` step (`tools/empty-states.php`, options under `empty_states` in theme.json) handles the home page while a store has no products. Stores start with none: no template brings sample products (decided 2026-11-20).
+- With no products at all, visitors see `empty_title` / `empty_state` and the store owner gets an add-product button.
+- A first row of featured products falls back to the newest products while nothing is featured, with a hint for the owner about the «مميز» star. A first row that already shows the newest products points straight at the message.
+- The sale row and category tiles hide for visitors while empty, and show the owner a short how-to.
+
+Every empty-state block is referenced from the home page itself, never from inside another block. A store imports Global Blocks newest first and remaps only the ids of blocks it has already imported. So a block that points at an older block keeps the library's id, and shows nothing on the store. That's why the fallback block carries its own copy of the message, switched by `:has(li.product)` rules. Demos built before 2026-11-20 were brought to the same state in place by `tools/empty-states-direct.php`, a one-off run on each subsite.
 
 The shop, category and search pages' empty state is store-wide, in glowply-dashboard (`storefront-empty-states.php`).
 

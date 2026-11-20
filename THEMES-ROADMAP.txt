@@ -263,10 +263,9 @@ MUST
 SHOULD
 [ ] Copy template images into the store's media library on import, so the library
     stops being every store's image host.
-[ ] Decide sample products. Two options:
-    - Ship each demo's 6 products to stores as a CSV. The store importer looks for
-      a CSV named after the template's first URL segment.
-    - Start stores empty, with the Arabic empty states.
+[x] Decide sample products. Decided 2026-11-20: start stores empty, with the Arabic
+    empty states. No template brings products, and WooCommerce's "Load sample
+    products" brings none either (glowply-dashboard 1.120.0, not pushed yet).
 
 ============================================================
 9. PER-DEMO CHECKLIST (on top of BUILD-PROMPT's self-check)
@@ -301,7 +300,8 @@ SHOULD
 1. Switch when all 22 Phase 1 demos are in, or as soon as there are enough to cover
    your current signups?
 2. A live store importing a new template loses its pages: warn, block, or allow?
-3. Sample products: ship them to stores, or start stores empty?
+3. Sample products: ship them to stores, or start stores empty? Decided 2026-11-20:
+   start stores empty.
 4. Copy images into stores on import (section 8): now, or after the switch?
 5. The sections library and glowply-academy: keep them in the store picker?
 

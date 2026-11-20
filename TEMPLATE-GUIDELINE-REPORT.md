@@ -93,7 +93,8 @@ Read the top-level files first, then `ship-now/`, which is what building uses to
 | `themes/lamaa/` | «لمعة»: the same, with `demos/jewelry.json` |
 | `tools/build-demo.js` | Checks a demo file and prints the commands that create the subsite, load data and layout, add empty states, check the export and add it to the feed (deactivated). Looks up Pixabay photo links on this computer, where the API key stays |
 | `tools/demo-data.php` | Loads settings, colours, fonts, photos (Pixabay, Pexels or AI files from fal.ai), EGP, 3 categories and 6 products on a subsite |
-| `tools/empty-states.php` | Makes the home page work with no products: the first row falls back to the newest products, empty rows hide for visitors, and the owner sees how to fill them |
+| `tools/empty-states.php` | Makes the home page work with no products: visitors get a message and the owner an add-product button, a featured first row falls back to the newest products, empty rows hide for visitors, and the owner sees how to fill them. Every block is referenced from the home page, so it survives a store import |
+| `tools/empty-states-direct.php` | One-off, 2026-11-20: brought the 22 live demos to the same state as `empty-states.php`, in place (nothing deleted) |
 | `tools/run-ability.js` | Turns one Breakdance ability call into a WP-CLI command for a library subsite |
 
 **`colors/`: chapter 1, the full colour system (later)**
@@ -188,6 +189,8 @@ The build path works and two designs exist. What stands between us and the switc
 - Feed tools in glowply-websites-manager 1.10.0: list, add and activate entries (2026-11-10).
 - Breakdance 3.0.1.2 on main and deployed (2026-11-08); the glowply-builder-patch repo exists.
 - «نسمة» built; «لمعة» split into theme and demo files, with perfume and jewelry demos.
+- Empty states survive a store import (2026-11-20). On a store with no products, the first product row showed its heading over an empty row: no message for visitors, no add-product button for the owner. Cause: the row pointed at a fallback block, which pointed at the older message block. A store imports Global Blocks newest first and remaps only ids it has already imported, so that inner reference kept the library's id. Now every block is referenced from the home page, and the fallback block carries its own copy of the message. All 22 live demos were fixed in place.
+- No template brings sample products into a store any more (decided 2026-11-20): every new store starts empty and shows the empty states. glowply-dashboard 1.120.0, not pushed yet.
 
 **Must fix before the switch-over** (from `THEMES-ROADMAP.txt` and `TO-GO-OVER.txt`)
 
@@ -209,7 +212,7 @@ The build path works and two designs exist. What stands between us and the switc
 
 1. Switch when all 22 Phase 1 demos are in, or as soon as there are enough to cover current signups?
 2. A live store importing a new template loses its pages: warn, block or allow?
-3. Sample products: ship each demo's 6 products to stores, or start stores empty with Arabic empty states?
+3. Sample products: decided 2026-11-20, start stores empty. No template brings products, and the "Load sample products" button brings none either.
 4. Copy template images into stores on import: now, or after the switch?
 5. Keep the sections library and glowply-academy in the picker?
 6. Delivery of colour and type files for the full system: keep fetching from the template site, or ship them in glowply-dashboard?
