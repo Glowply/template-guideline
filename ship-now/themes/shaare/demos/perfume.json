@@ -1,0 +1,217 @@
+{
+  "theme": "shaare",
+  "slug": "shaare-perfume",
+  "title": "Shaare",
+  "picker": {
+    "name": "شارع · عطور رجالي",
+    "categories": [
+      "ecommerce",
+      "perfumes"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#14120F",
+      "button": "#1B1915",
+      "footer": "#0E0C0A",
+      "accent": "#EBC88F",
+      "surface": "#F1EDE6"
+    },
+    {
+      "name": "Burgundy / نبيتي",
+      "text": "#1C1214",
+      "button": "#8C1D3A",
+      "footer": "#170D10",
+      "accent": "#F3B3B8",
+      "surface": "#F6ECEC"
+    },
+    {
+      "name": "Olive / زيتي",
+      "text": "#151A12",
+      "button": "#4E6B2E",
+      "footer": "#10140D",
+      "accent": "#D4E79E",
+      "surface": "#EEF1E6"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Vertical e-commerce product photo of one unbranded men's eau de parfum bottle: a squat round flask shaped like a smooth flattened river stone, in matte black-coated glass, with a short brushed-steel cylindrical cap. The glass is completely plain: no label, no engraving, no emblem, no metal plate. The bottle stands upright in the exact centre of the frame with generous empty space around it, seen from a slight three-quarter angle. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting one crisp clean shadow to the lower left, sharp focus, bold modern street-style catalogue look. The bottle must not resemble any famous perfume bottle. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/CeNcEC9VsXykT2T-LtFBG_ZMQ7XGBj.jpg",
+      "alt": "زجاجة برفان سودا مطفية مدوّرة زي الزلطة بغطا معدن على خلفية رمادي فاتح",
+      "credit": "fal.ai"
+    },
+    "story": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape lifestyle photo against a plain raw concrete wall in bright hard afternoon sunlight with crisp diagonal shadows, no signs, no posters, no graffiti. A young man with light-medium skin in a plain black cotton t-shirt, framed from the chest down to the waist so no part of his face is visible, holds a small unbranded perfume bottle (a squat round flask like a smooth flattened river stone, matte black glass, short brushed-steel cap, no label) in his right hand and sprays it once onto the inside of his left wrist, a fine mist visible in the sunlight. The hands and bottle sit in the centre of the frame. No watch with a visible brand, no rings, no tattoos. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/vn6MOio107y7sQwuwgY9L_0KeabR4m.jpg",
+      "alt": "شاب بتيشيرت أسود بيرش برفان على معصمه قدام حيطة خرسانة في الشمس",
+      "credit": "fal.ai"
+    },
+    "cat_edp": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of two unbranded men's perfume bottles side by side: on the left a squat round flask like a smooth flattened river stone in matte black glass with a short brushed-steel cap; on the right a heavy rectangular bottle in thick clear glass with softly rounded edges, filled with pale yellow-green liquid, with a short matte black cylindrical cap. Both completely plain: no labels, no engraving, no emblems. The pair sits in the centre of the frame with even margins, slight three-quarter view. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. The bottles must not resemble any famous perfume bottle. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/ZHhrOWU0rG3ooCBBxe4X2_mlliLg57.jpg",
+      "alt": "زجاجتين برفان رجالي، واحدة سودا مدوّرة وواحدة شفافة مستطيلة",
+      "credit": "fal.ai"
+    },
+    "cat_oils": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of three small unbranded roll-on perfume oil bottles in amber-brown glass with matte black screw caps, two standing and one lying on its side with its cap off beside it, showing the steel roller ball. The glass is completely plain: no labels, no stickers, no engraving. The group sits in the centre of the frame with even margins, seen slightly from above. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/DsMLaTNU31BWdtVcJ1-0s_37bVcwgL.jpg",
+      "alt": "تلات زجاجات زيت عطري رول أون عسلي بأغطية سودا، واحدة مفتوحة",
+      "credit": "fal.ai"
+    },
+    "cat_sprays": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one plain matte black aluminium body spray can with a matte black cap standing upright, and beside it a small open rigid gift box in plain matte black card holding three slim 10 ml glass spray vials with black caps, filled with pale gold, light amber and deep amber liquids. No print on the can, no labels on the vials, nothing printed on the box. The group sits in the centre of the frame with even margins, slight three-quarter view from above. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/bC-Nm6qp74jJnmeQ-xGzK_eSqyayC0.jpg",
+      "alt": "علبة بودي سبراي سودا وجنبها علبة فيها تلات زجاجات سبراي صغيرة",
+      "credit": "fal.ai"
+    },
+    "p_body_spray": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one plain matte black aluminium body spray can, 200 ml size, standing upright with its matte black cap taken off and lying on its side in front of it, showing the small black spray nozzle. The can is completely plain: no print, no label, no stripes. The can sits in the centre of the frame with even margins, slight three-quarter view. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting a crisp clean shadow to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/thQ4-r3_1EcBpGX2bYKSR_B9j2gcLl.jpg",
+      "alt": "علبة بودي سبراي ألومنيوم سودا مطفية وغطاها قدامها",
+      "credit": "fal.ai"
+    },
+    "p_musk_oil": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one small unbranded roll-on perfume oil bottle in clear glass filled with pale golden oil, standing upright, with its matte black screw cap lying beside it so the steel roller ball shows. Completely plain glass: no label, no sticker, no engraving. The bottle sits in the centre of the frame with even margins, three-quarter view from slightly above. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting a crisp clean shadow to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/BHVUwWWi5NplIb-Xjv8SP_26wNKC43.jpg",
+      "alt": "زجاجة زيت مسك رول أون صغيرة شفافة وغطاها الأسود جنبها",
+      "credit": "fal.ai"
+    },
+    "p_travel_set": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo seen from slightly above of one open rigid gift box in plain matte black card with its lid leaning behind it, holding three slim 10 ml glass travel spray vials with matte black caps lying in a black foam insert, filled with pale gold, light amber and deep amber liquids. No labels on the vials, nothing printed on the box. The box sits in the centre of the frame with even margins. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/O6KvQBiZq6cTXtaj_kMGQ_OEm7EUgC.jpg",
+      "alt": "علبة سودا مفتوحة فيها تلات زجاجات برفان سفر صغيرة",
+      "credit": "fal.ai"
+    },
+    "p_oud_oil": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one small unbranded 10 ml roll-on perfume oil bottle in amber-brown glass with dark oil inside, standing upright with a matte black screw cap, and a few small dark agarwood chips scattered in front of it. Completely plain glass: no label, no sticker, no engraving. The bottle sits in the centre of the frame with even margins, three-quarter view from slightly above. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting a crisp clean shadow to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/myiRU4TbN-IHJi3QZQzaU_lRptWDOH.jpg",
+      "alt": "زجاجة زيت عود رول أون عسلي وقدامها حتت خشب عود صغيرة",
+      "credit": "fal.ai"
+    },
+    "p_citrus": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one unbranded 100 ml men's eau de parfum bottle: a heavy rectangular bottle in thick clear glass with softly rounded edges, filled with pale yellow-green liquid, with a short matte black cylindrical cap, and half a fresh lime lying beside it. Completely plain glass: no label, no engraving, no emblem. The bottle sits in the centre of the frame with even margins, slight three-quarter view. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting a crisp clean shadow to the lower left, sharp focus. The bottle must not resemble any famous perfume bottle. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cad/SOc-DrOdp4C2u1nln-Tvm_lJj5FCms.jpg",
+      "alt": "زجاجة برفان شفافة مستطيلة فيها سايل أصفر مخضر وجنبها نص ليمونة",
+      "credit": "fal.ai"
+    },
+    "p_leather": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one unbranded 100 ml men's eau de parfum bottle lying at a slight angle on its side: a squat round flask like a smooth flattened river stone in matte black-coated glass, with a short brushed-steel cylindrical cap. Completely plain: no label, no engraving, no emblem, no metal plate. The bottle sits in the centre of the frame with even margins, seen from slightly above. Seamless plain very light warm-grey studio background, bright hard daylight from the upper right casting a crisp clean shadow to the lower left, sharp focus. The bottle must not resemble any famous perfume bottle. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cab/mHkrPn0AjfA-JnlNrb2Wc_UBFJQ6Fr.jpg",
+      "alt": "زجاجة برفان سودا مطفية مدوّرة بغطا معدن نايمة على جنبها",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    {
+      "slug": "eau-de-parfum",
+      "name": "برفانات",
+      "photo": "cat_edp"
+    },
+    {
+      "slug": "oud-musk-oils",
+      "name": "زيوت عود ومسك",
+      "photo": "cat_oils"
+    },
+    {
+      "slug": "body-sprays-sets",
+      "name": "بودي سبراي وأطقم",
+      "photo": "cat_sprays"
+    }
+  ],
+  "products": [
+    {
+      "name": "بودي سبراي توابل وخشب 200 مل",
+      "price": 240,
+      "sale": 195,
+      "category": "body-sprays-sets",
+      "photo": "p_body_spray",
+      "featured": false,
+      "description": "سبراي للجسم بريحة خشبية فيها توابل دافية، تبخّه بعد الشاور أو قبل ما تنزل. علبة ألومنيوم سودا مطفية."
+    },
+    {
+      "name": "زيت مسك وصندل 10 مل",
+      "price": 220,
+      "sale": 180,
+      "category": "oud-musk-oils",
+      "photo": "p_musk_oil",
+      "featured": false,
+      "description": "زيت عطري ناعم فيه مسك وصندل، في زجاجة رول أون صغيرة تمرّرها على المعصم أو ورا الودن."
+    },
+    {
+      "name": "طقم سفر: 3 برفانات 10 مل",
+      "price": 450,
+      "sale": null,
+      "category": "body-sprays-sets",
+      "photo": "p_travel_set",
+      "featured": true,
+      "description": "تلات زجاجات سبراي صغيرة في علبة واحدة: ريحة فريش، وريحة خشبية، وريحة دافية. تجرّب الروايح التلاتة وتشيلهم في جيبك أو شنطة الجيم."
+    },
+    {
+      "name": "زيت عود رول أون 10 مل",
+      "price": 350,
+      "sale": null,
+      "category": "oud-musk-oils",
+      "photo": "p_oud_oil",
+      "featured": true,
+      "description": "زيت عود بريحة دخانية تقيلة في زجاجة رول أون عسلي، نقطة صغيرة منه على المعصم كفاية."
+    },
+    {
+      "name": "برفان فريش حمضيات 100 مل",
+      "price": 890,
+      "sale": null,
+      "category": "eau-de-parfum",
+      "photo": "p_citrus",
+      "featured": true,
+      "description": "برفان بريحة فريش فيها ليمون وجريب فروت ولمسة نعناع، للنهار والجامعة والشغل. زجاجة إزاز تقيلة بغطا أسود."
+    },
+    {
+      "name": "برفان جلد ودخان 100 مل",
+      "price": 1050,
+      "sale": null,
+      "category": "eau-de-parfum",
+      "photo": "p_leather",
+      "featured": true,
+      "description": "ريحة غامقة فيها جلد وخشب محروق ولمسة فانيليا، للخروجات والمناسبات. زجاجة سودا مطفية بغطا معدن."
+    }
+  ],
+  "text": {
+    "strip": "برفانات رجالي وزيوت عود ومسك وأطقم سفر",
+    "search_placeholder": "دوّر على برفان، زيت عود، بودي سبراي…",
+    "hero_tag": "عطور رجالي",
+    "hero_title": "ريحتك توقيعك",
+    "hero_lead": "برفانات وزيوت عود ومسك وبودي سبراي بروايح جريئة، اختار منها اللي شبهك للشغل والخروج.",
+    "hero_button": "تسوّق الروايح",
+    "cats_title": "برفان ولا زيت؟",
+    "see_all": "كل الروايح",
+    "new_title": "روايح جديدة",
+    "story_eyebrow": "بنشمّ قبل ما نعرض",
+    "story_title": "ريحة تتعرف بيها",
+    "story_body": "بنختار روايح ليها شخصية: فريش للنهار، وخشبية ودخانية للخروجات، وزيوت عود ومسك للي بيحب الريحة التقيلة. وفي صفحة كل ريحة بنكتب نوتاتها الأساسية، عشان تعرف تختار من غير ما تشمّها.",
+    "story_button": "اختار ريحتك",
+    "sale_tag": "فرصة",
+    "sale_title": "روايح نزل سعرها",
+    "sale_text": "شوية بودي سبراي وزيوت بقوا بسعر أقل من الأول، والسعرين مكتوبين على كل منتج.",
+    "sale_button": "شوف الروايح كلها",
+    "trust_1_title": "اطلب من غير مشوار",
+    "trust_1_text": "اختار الريحة والحجم، حطّها في السلة، وكمّل بيانات التوصيل.",
+    "trust_2_title": "محتار في الريحة؟",
+    "trust_2_text": "قولنا على واتساب بتحب الريحة فريش ولا تقيلة، ونرشّحلك تبدأ بإيه.",
+    "trust_3_title": "لو عايز ترجّع",
+    "trust_3_text": "شروط الاستبدال والاسترجاع للزجاجات المفتوحة والمقفولة موجودة في سياسة المتجر.",
+    "footer_line": "محل عطور رجالي: برفانات وزيوت عود ومسك وبودي سبراي وأطقم سفر، بروايح تختارها على مزاجك.",
+    "empty_title": "الزجاجات لسه بتترصّ",
+    "empty_state": "بنجهّز روايح جديدة للرف، ابقى عدّي علينا."
+  }
+}

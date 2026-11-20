@@ -1,0 +1,65 @@
+{
+  "theme": "shaare",
+  "slug": "shaare-sunglasses",
+  "title": "Shaare",
+  "picker": { "name": "شارع · نظارات شمس", "categories": ["ecommerce", "watches"] },
+  "palettes": [
+    { "text": "#131313", "button": "#191919", "footer": "#0D0D0D", "accent": "#FF6B57", "surface": "#F2EEEC" },
+    { "name": "Teal / تركواز", "text": "#0E1A1B", "button": "#127C7A", "footer": "#0A1516", "accent": "#7FE0D6", "surface": "#E5F2F0" },
+    { "name": "Burgundy / نبيتي", "text": "#1C1214", "button": "#8E1F3A", "footer": "#170C0F", "accent": "#F7B267", "surface": "#F5ECEC" }
+  ],
+  "photos": {
+    "hero": { "pexels": 8360292, "width": 1200, "alt": "نظارة شمس سودا لامعة بفريم مستطيل رفيع على سطح رمادي فاتح", "credit": "Viany J. Jimenez" },
+    "story": { "pexels": 11890902, "width": 1200, "alt": "إيد لابسة خواتم فضة وماسكة نظارة شمس سودا ملفوفة قدام حيطة رمادي", "credit": "Dasha Horoshaya" },
+    "cat_round": { "pexels": 1624952, "width": 1200, "alt": "إيد ماسكة نظارة شمس مدوّرة بفريم معدن أسود رفيع", "credit": "Diana" },
+    "cat_square": { "pexels": 13982236, "width": 1200, "alt": "نظارة معدن سودا مربعة بعدسات حمرا وجوانب مقفولة", "credit": "Berkan Can" },
+    "cat_aviator": { "pixabay": 2592111, "alt": "نظارة أفياتور بفريم معدن أسود وعدسات غامقة", "credit": "SandeepHanda" },
+    "p_square_black": { "pexels": 32942848, "width": 1200, "alt": "نظارة شمس مربعة سودا مطفية مقفولة على سطح أبيض", "credit": "Lucent Designs Media International" },
+    "p_aviator_mirror": { "pixabay": 6562835, "alt": "نظارة أفياتور بفريم دهبي وعدسات مراية برتقالي على خلفية بيضا", "credit": "janangel7" },
+    "p_round_black": { "pixabay": 190971, "alt": "نظارة مدوّرة بفريم معدن أسود رفيع وعدسات رمادي", "credit": "qiye" },
+    "p_round_chain": { "pexels": 10220086, "width": 1200, "alt": "نظارة مدوّرة فضي بعدسات مراية فاتحة وسلسلة متشبكة في دراعاتها", "credit": "Archifashiondesign" },
+    "p_pilot_mint": { "pexels": 5752246, "width": 1200, "alt": "نظارة معدن فضي بكوبري فوق العدسات وعدسات لونها نعناعي فاتح", "credit": "Ksenia Chernaya" },
+    "p_round_teal": { "pexels": 701877, "width": 1200, "alt": "نظارة مدوّرة بحرف أسود وكوبري دهبي وعدسات مراية تركواز", "credit": "Felipe Ferreira" }
+  },
+  "categories": [
+    { "slug": "round", "name": "مدوّرة", "photo": "cat_round" },
+    { "slug": "square-rectangle", "name": "مربعة ومستطيلة", "photo": "cat_square" },
+    { "slug": "aviator", "name": "أفياتور", "photo": "cat_aviator" }
+  ],
+  "products": [
+    { "name": "نظارة بايلوت فضي بعدسة نعناعي", "price": 600, "sale": 480, "category": "aviator", "photo": "p_pilot_mint", "featured": false, "description": "فريم معدن فضي رفيع بكوبري فوق العدسات، وعدسات فاتحة لونها نعناعي. لون العدسة الفاتح بيخلّي عينك باينة من ورا النظارة." },
+    { "name": "نظارة مدوّرة بعدسة مراية تركواز", "price": 550, "sale": 450, "category": "round", "photo": "p_round_teal", "featured": false, "description": "فريم مدوّر بحرف أسود وكوبري دهبي رفيع، وعدسات مراية لونها تركواز بتلفت النظر من بعيد." },
+    { "name": "نظارة مربعة سودا مطفية", "price": 650, "sale": null, "category": "square-rectangle", "photo": "p_square_black", "featured": true, "description": "فريم بلاستيك أسود مطفي بشكل مربع ودراعات عريضة، وعدسات رمادي غامق. شكلها تقيل ويمشي مع الجينز والتيشيرت." },
+    { "name": "نظارة أفياتور دهبي بعدسة مراية", "price": 750, "sale": null, "category": "aviator", "photo": "p_aviator_mirror", "featured": true, "description": "فريم معدن دهبي رفيع بكوبري مزدوج، وعدسات مراية لونها برتقالي على بمبي، وأطراف الدراعات نبيتي." },
+    { "name": "نظارة مدوّرة معدن سودا", "price": 450, "sale": null, "category": "round", "photo": "p_round_black", "featured": true, "description": "فريم معدن أسود رفيع بعدسات مدوّرة رمادي غامق، شكل بسيط يتلبس مع القميص زي ما يتلبس مع الهودي." },
+    { "name": "نظارة مدوّرة فضي بسلسلة", "price": 690, "sale": null, "category": "round", "photo": "p_round_chain", "featured": true, "description": "فريم معدن فضي عليه نقشة محفورة وعدسات مراية فضي فاتحة، ومعاها سلسلة بتتشبك في الدراعات فتعلّق النظارة على رقبتك لما تقلعها." }
+  ],
+  "text": {
+    "strip": "نظارات شمس بأشكال جريئة: مدوّرة ومربعة وأفياتور",
+    "search_placeholder": "شكل الفريم أو لونه…",
+    "hero_tag": "نظارات شمس",
+    "hero_title": "فريم يلفت النظر",
+    "hero_lead": "فريمات مدوّرة ومربعة وأفياتور بألوان وعدسات مختلفة، شوف أنهي واحد لايق على وشّك ولبسك.",
+    "hero_button": "اختار فريمك",
+    "cats_title": "على حسب الشكل",
+    "see_all": "كل الفريمات",
+    "new_title": "فريمات جديدة",
+    "story_eyebrow": "نصيحة صغيرة",
+    "story_title": "الفريم على قد وشّك",
+    "story_body": "بنختار فريمات بأشكال واضحة وألوان صريحة، معدن وبلاستيك، عشان كل نظارة يبقى ليها شخصية. ولو محتار، الوش المدوّر بيحلو عليه الفريم المربع، والوش اللي فيه زوايا بيحلو عليه المدوّر.",
+    "story_button": "شوف كل الأشكال",
+    "sale_tag": "خصم",
+    "sale_title": "فريمات نزل سعرها",
+    "sale_text": "كام موديل مدوّر وأفياتور سعره نزل، والسعر الجديد مكتوب على كل نظارة.",
+    "sale_button": "تصفّح النظارات",
+    "trust_1_title": "فريمك في السلة",
+    "trust_1_text": "اختار الشكل ولون العدسة، وكمّل بيانات التوصيل من موبايلك.",
+    "trust_2_title": "مش عارف إيه يليق عليك؟",
+    "trust_2_text": "على واتساب، وصفلنا شكل وشّك والفريم اللي متعوّد تلبسه، ونرشّحلك أشكال تناسبك.",
+    "trust_3_title": "لو الفريم ماعجبكش",
+    "trust_3_text": "سياسة المتجر فيها الحالات اللي ينفع فيها تبدّل أو ترجّع.",
+    "footer_line": "محل نظارات شمس: فريمات مدوّرة ومربعة وأفياتور بألوان جريئة لكل يوم.",
+    "empty_title": "لسه بنلمّع العدسات",
+    "empty_state": "بنجهّز أول تشكيلة فريمات، زورنا كمان شوية."
+  }
+}

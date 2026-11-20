@@ -1,0 +1,63 @@
+{
+  "theme": "lamaa",
+  "slug": "lamaa-makeup",
+  "title": "Lamaa",
+  "picker": { "name": "لمعة · ميكاب", "categories": ["ecommerce", "skincare"] },
+  "palettes": [
+    { "text": "#221519", "button": "#8A2846", "footer": "#1F1216", "accent": "#EFD3DA", "surface": "#F7ECEF" },
+    { "name": "Plum / برقوقي", "text": "#1D1520", "button": "#5B2E5E", "footer": "#1A1220", "accent": "#E3D3E6", "surface": "#F2EBF3" },
+    { "name": "Mocha / موكا", "text": "#1F1915", "button": "#6B4A3A", "footer": "#1C1512", "accent": "#E6D3C4", "surface": "#F3EBE4" }
+  ],
+  "photos": {
+    "hero": { "pexels": 29175402, "width": 1920, "alt": "أصبع روج مقفول بحلقة حمرا وحواليه نقط سايلة سودا على خلفية رمادي غامق", "credit": "Vural Yavas" },
+    "collection": { "pexels": 14442035, "width": 1600, "alt": "باليت ظلال بدرجات البنفسجي والأزرق والنحاسي في إضاءة خافتة", "credit": "Julia Berdo" },
+    "cat_lips": { "pixabay": 1367773, "alt": "ست أصابع روج بدرجات الأحمر والوردي في علب فضي على سطح أسود لامع", "credit": "anncapictures" },
+    "cat_eyes": { "pexels": 4702570, "width": 1200, "alt": "باليت ظلال بدرجات الرمادي والموف والدهبي وفرشة صغيرة عليها", "credit": "Akash Singh" },
+    "cat_face": { "pexels": 40874834, "width": 1200, "alt": "علبة بودرة مدوّرة مفتوحة بمراية على خلفية بني", "credit": "Ahimsa - OM" },
+    "p_red": { "pixabay": 6698881, "alt": "روج أحمر في علبة سودا مربعة وجنبه الغطا", "credit": "8618939" },
+    "p_wine": { "pexels": 7090361, "width": 1200, "alt": "روج نبيتي غامق في علبة سودا على خلفية سودا", "credit": "Jacob Yavin" },
+    "p_glow": { "pexels": 29611438, "width": 1200, "alt": "باليت بمراية فيها ظلال نود وبلاشر بينك وبرونزر وهايلايتر", "credit": "Madalina Enache" },
+    "p_mauve": { "pixabay": 2948088, "alt": "علبة ظلال موف بمراية وفرشة وصدفة على خلفية سودا", "credit": "an_photos" },
+    "p_foundation": { "pixabay": 1142094, "alt": "تلات درجات فاونديشن مفرودة على خلفية سودا", "credit": "Elen_gil" },
+    "p_brushes": { "pexels": 6144292, "width": 1200, "alt": "فرش مكياج بإيد خشب على سطح أسود", "credit": "cottonbro studio" }
+  },
+  "categories": [
+    { "slug": "lips", "name": "روج وشفايف", "photo": "cat_lips" },
+    { "slug": "eyes", "name": "ظلال عيون", "photo": "cat_eyes" },
+    { "slug": "face-brushes", "name": "مكياج الوش والفرش", "photo": "cat_face" }
+  ],
+  "products": [
+    { "name": "روج أحمر كلاسيك", "price": 380, "sale": null, "category": "lips", "photo": "p_red", "featured": true, "description": "روج بلون أحمر صريح في علبة سودا مربعة بغطا. درجة كلاسيك تمشي مع لبس السهرة ومع اللبس البسيط." },
+    { "name": "روج نبيتي غامق", "price": 380, "sale": 320, "category": "lips", "photo": "p_wine", "featured": false, "description": "روج بدرجة نبيتي غامقة في علبة سودا لامعة، للي بتحب الألوان العميقة في خروجات بالليل." },
+    { "name": "باليت ظلال وخدود 6 درجات", "price": 450, "sale": null, "category": "eyes", "photo": "p_glow", "featured": true, "description": "باليت بمراية فيها تلات ظلال مربعة بدرجات النود والبني، وتلات دواير: بينك للخدود، وبرونزي، وهايلايتر فاتح." },
+    { "name": "علبة ظلال موف 4 درجات", "price": 290, "sale": 240, "category": "eyes", "photo": "p_mauve", "featured": false, "description": "علبة صغيرة بمراية فيها أربع درجات ظلال من الموف والليلكي، من الفاتح للغامق. حجمها يتشال في الشنطة." },
+    { "name": "فاونديشن سائل", "price": 520, "sale": null, "category": "face-brushes", "photo": "p_foundation", "featured": true, "description": "فاونديشن سائل بقوام كريمي، بدرجات من الفاتح للقمحي. الصورة بتوضّح الدرجات مفرودة جنب بعض عشان تقارني بينهم." },
+    { "name": "طقم فرش مكياج بإيد خشب", "price": 650, "sale": null, "category": "face-brushes", "photo": "p_brushes", "featured": true, "description": "طقم فرش بإيد خشب فاتح: فرشة مروحة، وفرش للبودرة والبلاشر، وفرش رفيعة للظلال والتحديد، وفرشة حواجب بمشط." }
+  ],
+  "text": {
+    "strip": "روج وظلال وفاونديشن وفرش مكياج، بألوان غامقة وجريئة",
+    "hero_eyebrow": "ألوان بجرأة",
+    "hero_title": "درجة تشبهك",
+    "hero_lead": "روج بدرجات الأحمر والنبيتي، وباليتات ظلال وفاونديشن وفرش، عشان تعملي اللوك اللي في دماغك.",
+    "hero_button": "اكتشفي الألوان",
+    "cats_eyebrow": "للشفايف والعيون والوش",
+    "cats_title": "من الروج للفرشة",
+    "collection_eyebrow": "اختياراتنا من الألوان",
+    "collection_title": "درجات عميقة وجريئة",
+    "see_all": "كل الألوان",
+    "quote": "اللون الصح بيغيّر المزاج كله.",
+    "quote_sub": "ابدئي بدرجة واحدة جديدة، وكمّلي اللوك على مهلك.",
+    "quote_button": "اختاري درجتك",
+    "sale_eyebrow": "تخفيضات",
+    "sale_title": "فرصة تجرّبي لون جديد",
+    "trust_1_title": "اطلبي من موبايلك",
+    "trust_1_text": "اختاري الدرجة وضيفيها للسلة، وكمّلي بياناتك في خطوات قليلة.",
+    "trust_2_title": "اسألي عن الدرجة",
+    "trust_2_text": "كلّمينا على واتساب واسألي عن أي لون أو درجة فاونديشن قبل ما تطلبي.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "لو حبيتي تبدّلي أو ترجّعي، سياسة المتجر هي المرجع.",
+    "footer_line": "روج وظلال وفاونديشن وفرش مكياج، لكل لوك من الهادي للجريء.",
+    "empty_title": "الباليت لسه مقفولة",
+    "empty_state": "أول ما نفتحها هتلاقي الروج والظلال هنا."
+  }
+}

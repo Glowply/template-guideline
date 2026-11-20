@@ -179,20 +179,22 @@ PHASE 1 (22): what has to exist before the old library is switched off.
   Per design: نسمة 3 · لمعة 3 · شارع 3 · سوق 5 · بيت 2 · طاقة 2 · شطّور 3 · فرن 1.
 
 PHASE 2 (+19, 41 in total)
-  Fashion & Clothing      «لمعة · أزياء نسائية» · «طاقة · ملابس رياضية» · «سوق · ملابس»
-  Shoes & Bags            «لمعة · شنط ومحافظ جلد» · «طاقة · أحذية رياضية»
-  Electronics             «شارع · موبايل وسماعات» · «بيت · أجهزة منزلية»
-  Baby & Kids             «نسمة · ملابس أطفال» · «سوق · مستلزمات بيبي»
-  Furniture & Decor       «لمعة · ديكور وتحف»
-  Health & Fitness        «سوق · أدوات رياضية»
-  Toys & Hobbies          «شارع · ألعاب وهوايات»
-  Accessories & Jewelry   «نسمة · إكسسوارات»
-  Cosmetics               «لمعة · ميكاب»
-  Watches & Eyewear       «شارع · نظارات شمس»
-  Gifts & Handmade        «بيت · شموع وديكور يدوي»
-  Garden & Outdoor        «نسمة · ورد»
-  Perfumes                «شارع · عطور رجالي»
-  Food & Beverages        «فرن · قهوة»
+  All 19 built 2026-11-20 (blogs 120-138). 16 were found active in the picker the same day,
+  activated outside the build; beit-candles, souq-sports and lamaa-makeup are inactive.
+  Fashion & Clothing      «لمعة · أزياء نسائية» (blog 126) · «طاقة · ملابس رياضية» (blog 121) · «سوق · ملابس» (blog 122)
+  Shoes & Bags            «لمعة · شنط ومحافظ جلد» (blog 131) · «طاقة · أحذية رياضية» (blog 136)
+  Electronics             «شارع · موبايل وسماعات» (blog 123) · «بيت · أجهزة منزلية» (blog 125)
+  Baby & Kids             «نسمة · ملابس أطفال» (blog 127) · «سوق · مستلزمات بيبي» (blog 130)
+  Furniture & Decor       «لمعة · ديكور وتحف» (blog 124)
+  Health & Fitness        «سوق · أدوات رياضية» (blog 137)
+  Toys & Hobbies          «شارع · ألعاب وهوايات» (blog 128)
+  Accessories & Jewelry   «نسمة · إكسسوارات» (blog 132)
+  Cosmetics               «لمعة · ميكاب» (blog 133)
+  Watches & Eyewear       «شارع · نظارات شمس» (blog 134)
+  Gifts & Handmade        «بيت · شموع وديكور يدوي» (blog 138)
+  Garden & Outdoor        «نسمة · ورد» (blog 120)
+  Perfumes                «شارع · عطور رجالي» (blog 135)
+  Food & Beverages        «فرن · قهوة» (blog 129)
 
 Order of work:
 1. «لمعة · عطور», the second full design.

@@ -1,0 +1,63 @@
+{
+  "theme": "lamaa",
+  "slug": "lamaa-leather",
+  "title": "Lamaa",
+  "picker": { "name": "لمعة · شنط ومحافظ جلد", "categories": ["ecommerce", "shoes"] },
+  "palettes": [
+    { "text": "#1E1814", "button": "#84462A", "footer": "#1B130F", "accent": "#E6CBB3", "surface": "#F3EBE3" },
+    { "name": "Navy / كحلي", "text": "#151A22", "button": "#263852", "footer": "#10151D", "accent": "#D3DCE8", "surface": "#ECF0F4" },
+    { "name": "Bottle green / أخضر زجاجي", "text": "#151C18", "button": "#2E4A3B", "footer": "#101813", "accent": "#D2E0D6", "surface": "#EAF1EC" }
+  ],
+  "photos": {
+    "hero": { "pexels": 13195204, "width": 1920, "alt": "محفظة جلد بني بنقشة كروكو جنب موبايل على خشب غامق", "credit": "Adesina Adeagbo" },
+    "collection": { "pexels": 12105084, "width": 1600, "alt": "خياطة فاتحة وحلقة معدن على شنطة جلد غامقة", "credit": "Nishant Aneja" },
+    "cat_bags": { "pexels": 6650020, "width": 1200, "alt": "قلاب شنطة جلد غامق بتوكة فضي", "credit": "cottonbro studio" },
+    "cat_wallets": { "pexels": 33242820, "width": 1200, "alt": "محفظتين جلد بني وميدالية على علبة سودا", "credit": "Atelier Kommpass" },
+    "cat_belts": { "pexels": 31959216, "width": 1200, "alt": "أربع أحزمة جلد بألوان مختلفة على قماش أسود", "credit": "Shivam Patil" },
+    "p_clutch": { "pexels": 35324419, "width": 1200, "alt": "شنطة كلاتش بني بشريط معدن على قماش فاتح", "credit": "Yashdheer Srivastava" },
+    "p_crossbody": { "pexels": 10858053, "width": 1200, "alt": "شنطة كروس بقلاب جلد بني غامق وجسم جلد بالوبر", "credit": "Grace Rao" },
+    "p_bifold": { "pexels": 33277784, "width": 1600, "alt": "محفظة رجالي بني محروق بخياطة عسلي على جلد أسود", "credit": "Atelier Kommpass" },
+    "p_cardholder": { "pexels": 6127090, "width": 1200, "alt": "حافظة كروت كونياك على قماش أسود مكرمش", "credit": "Pratik Prasad" },
+    "p_belt_dark": { "pexels": 31367058, "width": 1200, "alt": "حزام جلد بني غامق ملفوف بتوكة فضي", "credit": "Shivam Patil" },
+    "p_belt_pair": { "pexels": 33879839, "width": 1600, "alt": "حزامين جلد بني وأسود على قطعة خشب", "credit": "Shivam Patil" }
+  },
+  "categories": [
+    { "slug": "bags", "name": "شنط", "photo": "cat_bags" },
+    { "slug": "wallets", "name": "محافظ وحافظات كروت", "photo": "cat_wallets" },
+    { "slug": "belts", "name": "أحزمة", "photo": "cat_belts" }
+  ],
+  "products": [
+    { "name": "شنطة كلاتش بني بشريط معدن", "price": 1450, "sale": null, "category": "bags", "photo": "p_clutch", "featured": true, "description": "كلاتش بني بشكل هندسي وقلاب بخياطة على الحرف، وعليه شريط معدن رفيع. حجمها صغير، تشيل الموبايل والمفاتيح وتتمسك في الإيد." },
+    { "name": "شنطة كروس بقلاب وتوكة نحاسي", "price": 1850, "sale": null, "category": "bags", "photo": "p_crossbody", "featured": true, "description": "شنطة كروس نص دايرة، قلابها جلد بني غامق بتوكة نحاسي، وجسمها جلد بالوبر بنقشة بني في أبيض. الحزام طويل وبيتظبط على طولك." },
+    { "name": "محفظة رجالي بني محروق", "price": 750, "sale": null, "category": "wallets", "photo": "p_bifold", "featured": true, "description": "محفظة بتتقفل نصين، لونها بني محروق وخياطتها عسلي ظاهرة على الحروف. شكلها بسيط ورفيع." },
+    { "name": "حافظة كروت كونياك", "price": 420, "sale": 350, "category": "wallets", "photo": "p_cardholder", "featured": false, "description": "حافظة صغيرة بتتقفل نصين، جلد محبب بلون الكونياك، تشيل الكروت وكام ورقة من غير محفظة كبيرة." },
+    { "name": "حزام بني غامق بخياطة مزدوجة", "price": 650, "sale": null, "category": "belts", "photo": "p_belt_dark", "featured": true, "description": "حزام بني غامق عليه خطين خياطة على الطول، وتوكة مستطيلة لونها فضي غامق. يمشي مع البدلة ومع الجينز." },
+    { "name": "حزام سادة بتوكة فضي، بني أو أسود", "price": 550, "sale": 460, "category": "belts", "photo": "p_belt_pair", "featured": false, "description": "حزام سادة بحرف ناعم وتوكة معدن مستطيلة، موجود بلونين: بني فاتح وأسود." }
+  ],
+  "text": {
+    "strip": "شنط ومحافظ وأحزمة جلد، بنختار كل قطعة بلونها وتشطيبها",
+    "hero_eyebrow": "شنط ومحافظ جلد",
+    "hero_title": "جلد بألوان عميقة",
+    "hero_lead": "شنط حريمي ومحافظ وأحزمة رجالي، بنختار كل واحدة فيهم على حسب لون الجلد وخياطته وتشطيب حروفه.",
+    "hero_button": "اختار قطعتك",
+    "cats_eyebrow": "من الشنطة للحزام",
+    "cats_title": "شنط ومحافظ وأحزمة",
+    "collection_eyebrow": "اختياراتنا من الجلد",
+    "collection_title": "لون غامق وخياطة ظاهرة",
+    "see_all": "المتجر كله",
+    "quote": "الجلد الحلو بيبان في الحرف والخياطة قبل أي حاجة.",
+    "quote_sub": "بص على التفاصيل قبل ما تختار.",
+    "quote_button": "ادخل المتجر",
+    "sale_eyebrow": "تخفيضات الجلد",
+    "sale_title": "قطع جلد بسعر أقل",
+    "trust_1_title": "الطلب من غير تعقيد",
+    "trust_1_text": "اختار القطعة، حطها في السلة، واكتب اسمك وعنوانك وتليفونك.",
+    "trust_2_title": "اسأل قبل ما تطلب",
+    "trust_2_text": "عايز تعرف مقاس الشنطة أو طول الحزام؟ كلّمنا على واتساب وإحنا نوضّحلك.",
+    "trust_3_title": "لو حبيت ترجّع",
+    "trust_3_text": "سياسة الاسترجاع بتاعة المتجر هي اللي بتحدد إزاي ترجّع أو تبدّل القطعة.",
+    "footer_line": "شنط ومحافظ وأحزمة جلد بألوان غامقة وتشطيب نضيف، للي بيهتم بالتفاصيل.",
+    "empty_title": "بنلمّع الجلد للعرض",
+    "empty_state": "ارجعلنا تاني تلاقي الشنط والمحافظ متعلّقة هنا."
+  }
+}

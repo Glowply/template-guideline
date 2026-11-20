@@ -151,7 +151,7 @@ We build with ship-now now because it works with code that is already on stores.
 
 The target is 22 demos across 21 categories, built from 8 designs, before the old library is switched off. After that, 41 demos, then more only where merchants' picks show demand.
 
-The full plan, with what's left and in what order, is in the [Template Library Expansion Plan](https://claude.ai/artifact/XzeJe5F88pYnibebrytpB8). As of 2026-11-13, all 22 Phase 1 demos are built and live in the picker, and the old library is inactive.
+The full plan, with what's left and in what order, is in the [Template Library Expansion Plan](https://claude.ai/artifact/XzeJe5F88pYnibebrytpB8). As of 2026-11-13, all 22 Phase 1 demos are built and live in the picker, and the old library is inactive. As of 2026-11-20, all 41 Phase 1 and Phase 2 demos are built (Phase 2: blogs 120-138, 16 of them active in the picker, 3 waiting for sign-off).
 
 **Phases** (from `THEMES-ROADMAP.txt`):
 

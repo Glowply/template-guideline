@@ -1,0 +1,61 @@
+{
+  "theme": "nesma",
+  "slug": "nesma-accessories",
+  "title": "Nesma",
+  "picker": { "name": "نسمة · إكسسوارات", "categories": ["ecommerce", "jewelry"] },
+  "palettes": [
+    { "text": "#2B2422", "button": "#A06A5C", "footer": "#362A27", "accent": "#EEDAD2", "surface": "#F7EFEB" },
+    { "name": "Slate / رمادي أزرق", "text": "#22262B", "button": "#5E6B78", "footer": "#262C33", "accent": "#DCE2E8", "surface": "#EFF2F5" },
+    { "name": "Teal / تركواز هادي", "text": "#1F2727", "button": "#4F7F80", "footer": "#233031", "accent": "#D6E9E8", "surface": "#EDF5F5" }
+  ],
+  "photos": {
+    "hero": { "pexels": 8250051, "width": 1600, "alt": "بنت لابسة طرحة شيفون لونها وردي ترابي وواقفة جنب الشباك", "credit": "PNW Production" },
+    "story": { "pexels": 7052157, "width": 1600, "alt": "تلات طرح ملفوفة ومربوطة بدوبارة على قماش أبيض", "credit": "Tresia Hoban" },
+    "cat_scarves": { "pexels": 8250033, "width": 1200, "alt": "بنت من ضهرها لابسة طرحة وردي طويلة وفستان رمادي", "credit": "PNW Production" },
+    "cat_hair": { "pexels": 31854724, "width": 1200, "alt": "توك شعر وتوكة متزيّنة بحبات لولي في طبق على شكل صدفة", "credit": "Aljona Ovtšinnikova" },
+    "cat_bags": { "pexels": 16724364, "width": 1200, "alt": "شنطة قش بإيد مدوّرة وجواها ورد أبيض على ملاية بيضا", "credit": "Elena Skoblova" },
+    "p_chiffon": { "pexels": 7946635, "width": 1200, "alt": "طرحة شيفون بمبي فاتح نازلة على مكعب أبيض", "credit": "Hanna Pad" },
+    "p_scarf_set": { "pexels": 7526998, "width": 1200, "alt": "طرحتين ملفوفين بمبي وموف على قاعدة خشب", "credit": "Tresia Hoban" },
+    "p_scrunchies": { "pexels": 6044135, "width": 1200, "alt": "أربع سكرانشي ستان موف وبني وأوف وايت وخوخي فوق علبة", "credit": "Skylar Kang" },
+    "p_claw_clips": { "pexels": 18421514, "width": 1200, "alt": "كلبسين شعر صغيرين أسود وبيج منقّط على ملاية بيضا", "credit": "Aljona Ovtšinnikova" },
+    "p_handbag": { "pexels": 22434782, "width": 1200, "alt": "شنطة يد بيج بإيد من فوق وقفل لونه دهبي", "credit": "Muneeb Malhotra" },
+    "p_pouch": { "pexels": 4856502, "width": 1200, "alt": "جراب قماش أوف وايت برباط وجنبه وردة صفرا على قماش بيج", "credit": "Vie Studio" }
+  },
+  "categories": [
+    { "slug": "scarves", "name": "طرح", "photo": "cat_scarves" },
+    { "slug": "hair-accessories", "name": "إكسسوارات شعر", "photo": "cat_hair" },
+    { "slug": "bags-pouches", "name": "شنط وجرابات", "photo": "cat_bags" }
+  ],
+  "products": [
+    { "name": "طرحة شيفون سادة", "price": 180, "sale": null, "category": "scarves", "photo": "p_chiffon", "featured": true, "description": "طرحة شيفون خفيفة لونها بمبي فاتح، قماشها شفاف شوية وبينزل ناعم، تنفع للبس كل يوم وللخروجات." },
+    { "name": "طقم طرحتين بمبي وموف", "price": 320, "sale": 270, "category": "scarves", "photo": "p_scarf_set", "featured": false, "description": "طرحتين بقماش ملمسه محبّب خفيف، واحدة بمبي وواحدة موف هادي، بييجوا ملفوفين ومربوطين بدوبارة، فينفعوا هدية." },
+    { "name": "طقم سكرانشي ستان 4 ألوان", "price": 160, "sale": null, "category": "hair-accessories", "photo": "p_scrunchies", "featured": true, "description": "أربع سكرانشي ستان كبار بألوان موف وبني وأوف وايت وخوخي، لمعتهم هادية وتلبسيهم في الشعر أو على الإيد." },
+    { "name": "طقم كلبسين شعر صغيرين", "price": 120, "sale": null, "category": "hair-accessories", "photo": "p_claw_clips", "featured": true, "description": "كلبسين صغيرين، واحد أسود وواحد بيج منقّط بني، يمسكوا كحكة صغيرة أو نص الشعر. الجراب اللي في الصورة مش ضمن الطقم." },
+    { "name": "شنطة يد بيج بقفل دهبي", "price": 650, "sale": null, "category": "bags-pouches", "photo": "p_handbag", "featured": true, "description": "شنطة يد صغيرة لونها بيج بملمس جلد مطبوع، بإيد من فوق وقفل لونه دهبي، تساع الموبايل والمحفظة والمفاتيح." },
+    { "name": "جراب قماش برباط", "price": 90, "sale": 75, "category": "bags-pouches", "photo": "p_pouch", "featured": false, "description": "جراب قماش صغير لونه أوف وايت ويتقفل برباط، تشيلي فيه التوك والسكرانشي في شنطتك. الوردة اللي في الصورة للتزيين بس." }
+  ],
+  "text": {
+    "strip": "طرح وتوك شعر وشنط صغيرة بألوان هادية",
+    "hero_eyebrow": "إكسسوارات كل يوم",
+    "hero_title": "لمسة ناعمة لكل يوم",
+    "hero_lead": "طرح شيفون وسكرانشي وكلبسات وشنط صغيرة، بنختارهم بلونهم وملمسهم عشان يمشوا مع لبسك اليومي.",
+    "hero_button": "تسوّقي الإكسسوارات",
+    "cats_title": "بتدوّري على إيه النهارده؟",
+    "featured_title": "قطع بنحبها",
+    "see_all": "شوفي كل القطع",
+    "story_eyebrow": "ورا كل قطعة",
+    "story_title": "اللون والملمس الأول",
+    "story_body": "بنمسك كل طرحة وكل توكة وكل شنطة في إيدينا قبل ما نضيفها للمتجر، ونشوف لونها في نور النهار. وبنكتب لون كل قطعة وخامتها في الوصف، عشان تعرفيها كويس قبل ما تطلبيها.",
+    "story_button": "اتعرّفي على التشكيلة",
+    "sale_title": "إكسسوارات بسعر مخفّض",
+    "trust_1_title": "خطوات الطلب بسيطة",
+    "trust_1_text": "اختاري الإكسسوار، ضيفيه للسلة، وكمّلي بياناتك.",
+    "trust_2_title": "محتارة في اللون؟",
+    "trust_2_text": "ابعتيلنا على واتساب لون لبسك، ونقولك إيه اللي يليق عليه.",
+    "trust_3_title": "تبديل أو استرجاع؟",
+    "trust_3_text": "بنمشي فيهم على سياسة المتجر، اقريها قبل ما تطلبي.",
+    "footer_line": "طرح وإكسسوارات شعر وشنط صغيرة، بنختارها بلونها وملمسها لإطلالتك اليومية.",
+    "empty_title": "الإكسسوارات بتتجهّز",
+    "empty_state": "بنرتّب القطع ونصوّرها، وهتلاقيها هنا أول ما تنزل."
+  }
+}

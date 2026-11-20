@@ -1,0 +1,92 @@
+{
+  "theme": "souq",
+  "slug": "souq-sports",
+  "title": "Souq",
+  "picker": { "name": "سوق · أدوات رياضية", "categories": ["ecommerce", "health"] },
+  "palettes": [
+    { "text": "#1C1A17", "button": "#C2410C", "footer": "#1B1714", "accent": "#FDDCB5", "surface": "#F4F2EF" },
+    { "name": "Navy / كحلي", "text": "#121A2A", "button": "#1F4E8C", "footer": "#0F1828", "accent": "#BFD8F5", "surface": "#E9EEF5" },
+    { "name": "Field green / أخضر ملعب", "text": "#16201A", "button": "#2F6B2F", "footer": "#122016", "accent": "#E3F0A6", "surface": "#EEF3EA" }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Wide e-commerce hero photo for a sports equipment store: a calm home workout corner with a plain white wall and a light grey-brown wood laminate floor. Grouped together on the floor in the LEFT third of the frame: a matte black cast-iron kettlebell with no markings, a pair of plain orange vinyl hexagonal dumbbells, a rolled-up grey-blue exercise mat lying on its side, a coiled black skipping rope with plain black foam handles, and a classic white football with black pentagon panels. The right two-thirds of the frame is a calm, empty stretch of white wall and wood floor with nothing on it. No people. Bright soft natural daylight from the left, light airy neutral tones. No logos, no text, no numbers, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cae/gcNWMsAiHemgfliMyzxzC_THGXAXlx.jpg",
+      "alt": "كيتل بيل ودمبل برتقالي ومات رمادي وكورة وحبل نط على أرضية خشب جنب حيطة بيضا",
+      "credit": "fal.ai"
+    },
+    "side_1": { "pixabay": 4353214, "alt": "كورة قدم أبيض وأسود على نجيلة خضرا", "credit": "Pavellllllll" },
+    "side_2": { "pexels": 6739948, "width": 1200, "alt": "جوز دمبل برتقالي على أرضية جيم رمادي", "credit": "Mikhail Nilov" },
+    "cat_home_gym": { "pixabay": 6676903, "alt": "أربع مراتب تمرين ملفوفة على أرضية خشب جنب حيطة بيضا", "credit": "Katya_Ershova" },
+    "cat_balls": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square photo: an orange basketball with plain black seam lines and a classic white football with black pentagon panels resting side by side in the centre of the frame on a light grey-brown wood laminate floor against a plain white wall. No people. Bright soft natural daylight, light airy neutral tones, gentle shadows. Both balls are completely plain with no printing. No logos, no text, no numbers, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cae/I2XmboHaso-DjKktN_1wl_gkkS6cZk.jpg",
+      "alt": "كورة سلة برتقالي وكورة قدم أبيض وأسود جنب حيطة بيضا",
+      "credit": "fal.ai"
+    },
+    "cat_accessories": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square photo of sports accessories centred on a light grey wood laminate floor against a plain white wall: a dark charcoal-grey canvas gym duffel bag with black webbing handles lying on its side, and in front of it a single matte grey-blue stainless steel sports water bottle with a wide black screw-on spout lid and a black side carry loop, and a rolled light grey towel. No people. Bright soft natural daylight, light airy neutral tones, gentle shadows. No logos, no text, no labels, no patches, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cbb/eGyYaKbetX5a3kGGWQ-Bf_xwddX0Y2.jpg",
+      "alt": "شنطة جيم رمادي غامق وزمزمية ستانلس وفوطة ملفوفة على أرضية خشب",
+      "credit": "fal.ai"
+    },
+    "p_dumbbell": { "pexels": 38721839, "width": 1200, "alt": "دمبل حديد بطارات سودا ومسكة معدن على خلفية بيضا", "credit": "Zacharias Korsalka" },
+    "p_rope": { "pixabay": 1283791, "alt": "حبل نط بمقابض إسفنج سودا مقلّمة برتقالي", "credit": "Pexels" },
+    "p_grip": { "pixabay": 1283793, "alt": "جوز مقوي إيد بسوستة حديد ومقابض إسفنج سودا", "credit": "Pexels" },
+    "p_football": { "pixabay": 2710537, "alt": "كورة قدم أبيض وأسود على خلفية بيضا", "credit": "matitadigitale" },
+    "p_basketball": { "pixabay": 2710540, "alt": "كورة سلة برتقالي بخطوط سودا على خلفية بيضا", "credit": "matitadigitale" },
+    "p_bottle": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a single matte grey-blue stainless steel sports water bottle of about 750 ml with a black screw-top lid with a small rigid carry loop, standing upright, slight three-quarter view from above, centred on a pale cool-grey seamless background, soft diffused daylight, gentle shadow, shallow depth of field, e-commerce catalogue style. The bottle is completely plain with no printing. No logos, no text, no labels, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33cae/9kUPSoAiwjISdXVJZ2yb-_LvzS5gi1.jpg",
+      "alt": "زمزمية ستانلس رمادي مزرق بغطا أسود ومسكة",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    { "slug": "home-gym", "name": "تمرين في البيت", "photo": "cat_home_gym" },
+    { "slug": "balls", "name": "كورة قدم وسلة", "photo": "cat_balls" },
+    { "slug": "sports-accessories", "name": "إكسسوارات رياضية", "photo": "cat_accessories" }
+  ],
+  "products": [
+    { "name": "دمبل حديد بطارات بتتفك", "price": 1250, "sale": null, "category": "home-gym", "photo": "p_dumbbell", "featured": true, "description": "بار حديد بمسكة مخرّشة وطارات بتتركب وتتفك بصامولة، فتزوّد الوزن أو تقلّله على حسب تمرينك." },
+    { "name": "حبل نط بمقابض إسفنج", "price": 180, "sale": 150, "category": "home-gym", "photo": "p_rope", "featured": true, "description": "حبل نط بسلك أسود ومقابض إسفنج مقلّمة برتقالي، خفيف ويتلف ويدخل في أي شنطة." },
+    { "name": "مقوي إيد بسوستة، جوز", "price": 220, "sale": null, "category": "home-gym", "photo": "p_grip", "featured": true, "description": "اتنين مقوي إيد بسوستة حديد ومقابض إسفنج، تتمرّن بيهم وانت قاعد في البيت أو في المكتب." },
+    { "name": "كورة قدم مقاس 5", "price": 650, "sale": null, "category": "balls", "photo": "p_football", "featured": true, "description": "كورة قدم أبيض وأسود مقاس 5، للعب في الملعب أو الساحة مع صحابك." },
+    { "name": "كورة سلة مقاس 7", "price": 750, "sale": 640, "category": "balls", "photo": "p_basketball", "featured": true, "description": "كورة سلة برتقالي بخطوط سودا وسطح محبّب يمسك في الإيد، مقاس 7 للكبار." },
+    { "name": "زمزمية ستانلس للجيم", "price": 450, "sale": 390, "category": "sports-accessories", "photo": "p_bottle", "featured": false, "description": "زمزمية ستانلس ستيل لونها رمادي مزرق، بغطا قلاووظ ومسكة صغيرة تعلّقها منها في شنطة الجيم." }
+  ],
+  "text": {
+    "strip": "أدوات تمرين للبيت، وكور للملعب، وإكسسوارات للجيم",
+    "search_placeholder": "بتدوّر على دمبل ولا كورة؟",
+    "hero_eyebrow": "أدوات رياضية",
+    "hero_title": "جهّز ركن التمرين في بيتك",
+    "hero_lead": "دمبل وحبال نط ومقويات إيد، وكمان كور قدم وسلة وزمزميات، اختار منها اللي يناسب تمرينك.",
+    "hero_button": "تسوّق الأدوات",
+    "side_1_title": "كورة قدم وسلة",
+    "side_1_text": "كور للعب في الملعب والنادي",
+    "side_2_title": "تمرين في البيت",
+    "side_2_text": "دمبل وحبال نط ومقويات إيد",
+    "cats_title": "أقسام الأدوات الرياضية",
+    "see_all": "كل الأدوات",
+    "featured_title": "اختيارات للتمرين واللعب",
+    "sale_tag": "سعر مخفّض",
+    "sale_title": "تخفيضات على أدوات التمرين",
+    "sale_text": "قطع مختارة من حبال النط والكور والزمزميات بسعر أقل من سعرها العادي.",
+    "sale_button": "تسوّق التخفيضات",
+    "trust_1_title": "اطلب من غير لف",
+    "trust_1_text": "ضيف الأدوات للسلة، واكتب عنوانك، وأكّد طلبك من الموبايل.",
+    "trust_2_title": "مش عارف تختار الوزن؟",
+    "trust_2_text": "ابعتلنا على واتساب وقولّنا بتتمرّن إزاي، ونساعدك تختار.",
+    "trust_3_title": "لو حبيت تبدّل أو ترجّع",
+    "trust_3_text": "الشروط كلها مكتوبة في سياسة المتجر، اقراها قبل ما تطلب.",
+    "trust_4_title": "لاقي أداتك بسرعة",
+    "trust_4_text": "دوّر بالاسم زي «حبل نط» أو «كورة سلة»، أو افتح القسم من فوق.",
+    "footer_line": "متجر أدوات رياضية: أدوات تمرين للبيت، وكور قدم وسلة، وإكسسوارات للجيم.",
+    "empty_title": "الأدوات بتتجهّز",
+    "empty_state": "بنضيف أدوات التمرين والكور دلوقتي، وهتظهر هنا أول ما تتنزّل."
+  }
+}

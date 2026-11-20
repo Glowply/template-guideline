@@ -1,0 +1,140 @@
+{
+  "theme": "souq",
+  "slug": "souq-baby",
+  "title": "Souq",
+  "picker": { "name": "سوق · مستلزمات بيبي", "categories": ["ecommerce", "kids"] },
+  "palettes": [
+    { "text": "#1F1B2B", "button": "#6B5B95", "footer": "#1C1729", "accent": "#FFD9A8", "surface": "#EFEBF5" },
+    { "name": "Sage / مريمي", "text": "#1B231E", "button": "#4F7A5F", "footer": "#17221B", "accent": "#F6D58E", "surface": "#ECF2EE" },
+    { "name": "Dusty blue / أزرق هادي", "text": "#17202B", "button": "#45698E", "footer": "#131C28", "accent": "#F6C9B3", "surface": "#E9EFF5" }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Wide e-commerce banner photo for a baby supplies shop: a calm, bright nursery corner with a plain soft greige plaster wall and a pale linen-coloured floor. On the LEFT third of the frame stands a low open light birch wood shelf unit with two shelves, neatly arranged with baby supplies: a stack of folded muslin blankets in oat, sage green and dusty blue; two simple clear glass feeding bottles with plain white caps; a stack of matte silicone baby bowls in sage and sand with small silicone spoons; a rolled white cotton hooded towel; and a woven seagrass basket holding folded cloths. A plain sage green canvas changing backpack leans against the shelf on the floor. The right two-thirds of the frame is a calm, empty stretch of soft greige wall and floor with nothing on it. No people, no babies, no children, no toys with faces. Bright soft natural daylight from the left, light airy muted tones. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/FG-PLNAoRx6xb4Mn7Bet3_YXhTqqhr.jpg",
+      "alt": "رف خشب عليه بطاطين موسلين وببرونات وأطباق سيليكون وفوطة، وجنبه شنطة ظهر خضرا",
+      "credit": "fal.ai"
+    },
+    "side_1": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Wide photo for a baby bath and care banner: a simple oval one-piece plain white baby bath tub resting on a low light birch wood bench against a soft greige plaster wall, a soft white cotton hooded towel draped over one end of its rim, and a round natural sea sponge and a small stack of folded oat washcloths on the bench beside it. The items are grouped in the upper middle of the frame; the lower part of the frame is plain light wood and wall. No people, no babies, no children, no water. Bright soft natural daylight, calm airy muted tones of white, oat and sage. No logos, no text, no labels, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/84HLRG5fuR0_kUBG9dWZT_zHSQYnJD.jpg",
+      "alt": "بانيو بيبي أبيض على دكة خشب، عليه فوطة قطن وجنبه سفنجة وفوط صغيرة",
+      "credit": "fal.ai"
+    },
+    "side_2": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Wide photo for a baby on-the-go banner: a plain sage green canvas baby changing backpack hanging by its top loop from a simple light birch wood wall peg against a soft greige plaster wall; on a light birch wood bench just below it lie a folded oat muslin blanket and a small rolled dusty blue changing mat. The items are grouped in the upper middle of the frame; the lower part of the frame is plain light wood. No people, no babies, no children. Bright soft natural daylight, calm airy muted tones. No logos, no text, no labels, no tags, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/2XJOOuFYm1BdGHzp0sQ_K_7fCJIPi9.jpg",
+      "alt": "شنطة ظهر خضرا متعلّقة على شمّاعة حيطة، وتحتها بطانية بيج ومفرش غيار أزرق ملفوف",
+      "credit": "fal.ai"
+    },
+    "cat_feeding": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square flat lay photo of baby feeding supplies on a light birch wood table, seen from above: a matte sage green silicone suction bowl, a sand-coloured silicone plate with three sections, two small soft-tip silicone spoons, a soft dusty blue silicone bib with a catch pocket, and a simple clear glass feeding bottle with a plain white cap, grouped in the centre of the frame. Bright soft natural daylight, gentle shadows, calm muted tones. No food, no people, no babies, no children. No logos, no text, no numbers, no measurement markings, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/JQO1sVar9OfobDkvtJJSp_McPFMMcK.jpg",
+      "alt": "طبق وصحن سيليكون ومريلة ومعالق وببرونة زجاج على ترابيزة خشب",
+      "credit": "fal.ai"
+    },
+    "cat_bath": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square photo of baby bath supplies on a light birch wood shelf against a soft greige plaster wall: a neat stack of three folded cotton hooded baby towels in white, oat and soft sage, with the triangular hood of the top towel visible, beside a small woven seagrass basket holding rolled white washcloths, grouped in the centre of the frame. Bright soft natural daylight, gentle shadows, calm muted tones. No people, no babies, no children, no animal ears. No logos, no text, no labels, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/ZqXfc5YMl5eL5EmFLf2Rn_H2VlUsah.jpg",
+      "alt": "فوط بيبي بكابيشون مطبّقة جنب سلة فيها فوط صغيرة ملفوفة",
+      "credit": "fal.ai"
+    },
+    "cat_onthego": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square photo of baby on-the-go supplies on a light birch wood bench against a soft greige plaster wall: a plain oat-coloured quilted cotton tote bag standing upright with a folded dusty blue muslin blanket peeking out of the top, and a small rolled sage green fabric changing mat lying beside it, grouped in the centre of the frame. Bright soft natural daylight, gentle shadows, calm muted tones. No people, no babies, no children. No logos, no text, no labels, no tags, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/lCa0H92-6Qx7HmppcXwZL_sSG5ZJhi.jpg",
+      "alt": "شنطة قماش مبطّنة طالعة منها بطانية زرقا، وجنبها مفرش غيار أخضر ملفوف",
+      "credit": "fal.ai"
+    },
+    "p_bottle": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a single simple baby feeding bottle made of clear glass, a straight cylindrical shape, empty, with a plain white screw ring and a soft clear silicone teat, its clear dome cap placed beside it, standing upright on a plain soft oat-beige seamless background, soft diffused daylight, gentle soft shadow, centred, e-commerce catalogue style. The glass is completely plain, with no printed or embossed markings. No people, no babies. No logos, no text, no numbers, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/HFMu5CAqibHukF7uXlJty_SACxtyWN.jpg",
+      "alt": "ببرونة زجاج شفافة بحلمة سيليكون وجنبها غطاها",
+      "credit": "fal.ai"
+    },
+    "p_feeding_set": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a baby silicone feeding set in matte sage green: a round bowl with a suction base, a small soft-tip spoon and a small open cup with two handles, arranged together, seen from slightly above, on a plain soft oat-beige seamless background, soft diffused daylight, gentle soft shadow, centred, e-commerce catalogue style. Empty, no food. No people, no babies. No logos, no text, no numbers, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/hXriNuVyHNVbSw54OVTUi_qWdTqk9U.jpg",
+      "alt": "طبق سيليكون أخضر بقاعدة شفّاط ومعلقة وكوباية بإيدين",
+      "credit": "fal.ai"
+    },
+    "p_towel": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a single soft white cotton hooded baby towel with a thin oat-coloured trim along its edge, neatly folded into a square with the plain triangular hood laid on top, seen from slightly above, on a plain soft oat-beige seamless background, soft diffused daylight, gentle soft shadow, centred, e-commerce catalogue style. No animal ears, no embroidery. No people, no babies. No logos, no text, no labels, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/aRKFQ7VLNpGqmjeHbFuxL_wCecx5RH.jpg",
+      "alt": "فوطة بيبي بيضا بكابيشون وحواف بيج مطبّقة",
+      "credit": "fal.ai"
+    },
+    "p_brush": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a baby hair care set: a small light beech wood hairbrush with soft pale natural bristles and a small matching wooden wide-tooth comb, lying side by side at a slight angle, on a plain soft oat-beige seamless background, soft diffused daylight, gentle soft shadow, centred, e-commerce catalogue style. No people, no babies. No logos, no text, no engraving, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2c/oMGJSsiHv8RUulSFgHSsn_815WqTd4.jpg",
+      "alt": "فرشاة شعر خشب بشعر ناعم ومشط خشب جنبها",
+      "credit": "fal.ai"
+    },
+    "p_bag": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a plain sage green canvas baby changing backpack with a simple front zip pocket, two open side pockets and padded fabric shoulder straps, standing upright, front view slightly angled, on a plain soft oat-beige seamless background, soft diffused daylight, gentle soft shadow, centred, e-commerce catalogue style. Plain fabric zip pulls. No people, no babies. No logos, no text, no labels, no tags, no patches, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2e/_twDM_yrcpxYcikfE9EmB_GenWkhu1.jpg",
+      "alt": "شنطة ظهر كانفاس خضرا بجيب أمامي وجيوب جانبية",
+      "credit": "fal.ai"
+    },
+    "p_blanket": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of two soft cotton muslin baby blankets, one oat and one dusty blue, each neatly folded into a square and stacked slightly offset so both colours show, the gentle crinkled muslin texture visible, seen from slightly above, on a plain soft oat-beige seamless background, soft diffused daylight, gentle soft shadow, centred, e-commerce catalogue style. Plain solid colours, no prints. No people, no babies. No logos, no text, no labels, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33c2e/iud8nZsiBlGMKQpGuRp3B_DoR7EDBg.jpg",
+      "alt": "بطانيتين موسلين أزرق وبيج مطبّقين فوق بعض",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    { "slug": "feeding", "name": "رضاعة وأكل", "photo": "cat_feeding" },
+    { "slug": "bath-care", "name": "استحمام وعناية", "photo": "cat_bath" },
+    { "slug": "on-the-go", "name": "خروج ومشاوير", "photo": "cat_onthego" }
+  ],
+  "products": [
+    { "name": "ببرونة زجاج 240 مللي", "price": 230, "sale": null, "category": "feeding", "photo": "p_bottle", "featured": true, "description": "ببرونة زجاج شفافة بحلمة سيليكون وطوق أبيض، ومعاها غطا شفاف يحمي الحلمة في الشنطة." },
+    { "name": "طقم أكل سيليكون 3 قطع", "price": 390, "sale": 330, "category": "feeding", "photo": "p_feeding_set", "featured": true, "description": "طبق بقاعدة شفّاط بتثبت على الترابيزة، ومعلقة طرية وكوباية بإيدين، باللون الأخضر الهادي." },
+    { "name": "فوطة بيبي قطن بكابيشون", "price": 280, "sale": null, "category": "bath-care", "photo": "p_towel", "featured": true, "description": "فوطة قطن بيضا بكابيشون وحواف بيج، تلفّ بيها البيبي بعد الحمّام." },
+    { "name": "طقم فرشاة ومشط خشب", "price": 140, "sale": 115, "category": "bath-care", "photo": "p_brush", "featured": false, "description": "فرشاة شعر بشعر طبيعي ناعم ومشط بسنان عريضة، الاتنين من خشب الزان." },
+    { "name": "شنطة ظهر لمستلزمات البيبي", "price": 950, "sale": 820, "category": "on-the-go", "photo": "p_bag", "featured": true, "description": "شنطة ظهر كانفاس بجيب أمامي بسوستة وجيبين على الجنب للببرونات، تشيل فيها حاجات البيبي في المشاوير." },
+    { "name": "طقم بطانيتين موسلين قطن", "price": 420, "sale": null, "category": "on-the-go", "photo": "p_blanket", "featured": true, "description": "بطانيتين موسلين بالبيج والأزرق الهادي، خفاف للعربية والخروج ولفّة البيبي." }
+  ],
+  "text": {
+    "strip": "مستلزمات البيبي اليومية: رضاعة وأكل، استحمام، وخروج",
+    "search_placeholder": "إيه اللي ناقص في شنطة البيبي؟",
+    "hero_eyebrow": "لكل يوم مع البيبي",
+    "hero_title": "من أول ببرونة لأول خروجة",
+    "hero_lead": "ببرونات وأطباق سيليكون وفوط بكابيشون وشنط للمشاوير، كل نوع في قسمه علشان تقارن بسهولة.",
+    "hero_button": "تصفّح المستلزمات",
+    "side_1_title": "استحمام وعناية",
+    "side_1_text": "بانيوهات وفوط وفُرش ناعمة",
+    "side_2_title": "خروج ومشاوير",
+    "side_2_text": "شنط وبطاطين خفيفة للمشوار",
+    "cats_title": "اختار حسب الاستخدام",
+    "see_all": "كل مستلزمات البيبي",
+    "featured_title": "ترشيحات لروتين البيبي",
+    "sale_tag": "سعر أقل",
+    "sale_title": "مستلزمات بيبي بسعر مخفّض",
+    "sale_text": "قطع مختارة من أقسام الرضاعة والاستحمام والخروج نزل سعرها.",
+    "sale_button": "شوف المخفّض",
+    "trust_1_title": "سلة واحدة لكل الأقسام",
+    "trust_1_text": "ضيف الببرونة والفوطة والشنطة في نفس الطلب وكمّل من موبايلك.",
+    "trust_2_title": "واتساب لأي سؤال",
+    "trust_2_text": "ابعتلنا واسأل عن الخامة أو الحجم قبل ما تختار.",
+    "trust_3_title": "سياسة الإرجاع",
+    "trust_3_text": "اعرف إيه اللي ينفع يترجّع وإزاي من سياسة المتجر.",
+    "trust_4_title": "كل حاجة في قسمها",
+    "trust_4_text": "الرضاعة والاستحمام والخروج ليهم أقسام في القايمة، والبحث يوصلك للمنتج بالاسم.",
+    "footer_line": "متجر لمستلزمات البيبي اليومية: رضاعة وأكل، استحمام وعناية، وشنط وبطاطين للخروج.",
+    "empty_title": "بنرتّب ركن البيبي",
+    "empty_state": "بنحط الببرونات والفوط والشنط في أقسامها، زورنا تاني."
+  }
+}
