@@ -70,6 +70,10 @@ update_option('woocommerce_price_num_decimals', 0);
 update_option('woocommerce_currency_pos', 'right_space');
 // Library demos are live, never in coming-soon mode (a new subsite starts in it).
 update_option('woocommerce_coming_soon', 'no');
+// Library demos show the storefront in Arabic, as stores do: WooCommerce's own
+// text (add to cart, sale, cart and shop wording) comes from the site language.
+// Admin users keep an English dashboard through their own profile language.
+update_option('WPLANG', 'ar');
 
 $cat = [];
 foreach ($demo['categories'] as $c) {

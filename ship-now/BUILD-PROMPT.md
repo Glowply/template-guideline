@@ -103,7 +103,8 @@ Only these, from [global-settings.json](global-settings.json):
 
 ### 7. Arabic, right to left, phones
 
-- Every content wrapper gets `text-align: start` (Breakdance's Section CSS forces left), and `direction: rtl` while the authoring subsite's language is English.
+- Every content wrapper gets `text-align: start` (Breakdance's Section CSS forces left), and `direction: rtl`.
+- Library subsites run in Arabic: the site language is `ar` (since 2026-11-20; the demo data step sets it), so pages are right to left and WooCommerce's own text is Arabic, as on stores. Admin users keep an English dashboard through their own profile language (`en_US`).
 - Don't use `inset-inline-start/end`: the converter rewrites them to left/right. Use `margin-inline`, `padding-inline` and `gap`. For anything positioned absolutely, choose `right` or `left` on purpose (in Arabic, start is the right).
 - Copy every `@media` query exactly from `get-breakpoints`.
 - Nothing may scroll sideways at 390px.

@@ -33,6 +33,8 @@ Then do BUILD-PROMPT's "Before you report" browser checks:
 
 Every library website must be live, not in maintenance mode: WooCommerce's coming-soon mode and Breakdance's maintenance mode both off. A new subsite starts in coming-soon mode; the data step turns it off. Check every page logged out.
 
+Every library website runs in Arabic: the data step sets the site language to `ar`, so WooCommerce's own text (add to cart, sale, cart and shop wording) is Arabic and pages are right to left, as on stores. The 42 new-design subsites (blogs 97-138) were switched on 2026-11-20; the old, retired templates stay in English. Admin users keep an English dashboard through their own profile language.
+
 The `empty` step (`tools/empty-states.php`, options under `empty_states` in theme.json) handles the home page while a store has no products. Stores start with none: no template brings sample products (decided 2026-11-20).
 - With no products at all, visitors see `empty_title` / `empty_state` and the store owner gets an add-product button.
 - A first row of featured products falls back to the newest products while nothing is featured, with a hint for the owner about the «مميز» star. A first row that already shows the newest products points straight at the message.
