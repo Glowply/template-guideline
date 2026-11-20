@@ -1,0 +1,61 @@
+{
+  "theme": "nesma",
+  "slug": "nesma-flowers",
+  "title": "Nesma",
+  "picker": { "name": "نسمة · ورد", "categories": ["ecommerce", "garden"] },
+  "palettes": [
+    { "text": "#1F2621", "button": "#5E7F66", "footer": "#223027", "accent": "#F2D5D9", "surface": "#EEF3EE" },
+    { "name": "Rose / وردي", "text": "#2B2024", "button": "#A85A72", "footer": "#36242C", "accent": "#F4D9DF", "surface": "#F7EBEE" },
+    { "name": "Plum / برقوقي", "text": "#261F27", "button": "#7D4E6F", "footer": "#2E2230", "accent": "#EBD7E6", "surface": "#F5EDF3" }
+  ],
+  "photos": {
+    "hero": { "pexels": 3392982, "width": 1600, "alt": "باقة فاوانيا بمبي ملفوفة في ورق أبيض على ترابيزة بيضا", "credit": "Valeriia Miller" },
+    "story": { "pexels": 4499858, "width": 1600, "alt": "إيدين بتقصّ ساق وردة بمقص على ترابيزة خشب وقدّامها ورد فاوانيا", "credit": "cottonbro studio" },
+    "cat_bouquets": { "pixabay": 7653751, "alt": "باقة ورد جوري خوخي وأقحوان بنفسجي ملفوفة في ورق أبيض", "credit": "MarinaSitner" },
+    "cat_boxes": { "pexels": 931158, "width": 1200, "alt": "بوكس بمبي فاتح فيه ورد خوخي ورانونكولس أبيض وورق أوكاليبتوس على كنبة رمادي", "credit": "Secret Garden" },
+    "cat_dried": { "pexels": 12552849, "width": 1200, "alt": "ورد مجفف بدرجات الأصفر والأحمر قدّام حيطة فاتحة", "credit": "Esther Höfling" },
+    "p_kraft_bouquet": { "pixabay": 2048398, "alt": "باقة جوري أبيض وأقحوان أبيض ملفوفة في ورق كرافت قدّام حيطة بيضا", "credit": "Anestiev" },
+    "p_single_rose": { "pixabay": 2302216, "alt": "وردة جوري بمبي فاتح بساقها وورقها على خلفية بيضا", "credit": "RobVanDerMeijden" },
+    "p_hat_box": { "pixabay": 4826968, "alt": "بوكس أبيض مدوّر بشريطة فيه ورد بمبي وأبيض وورق أوكاليبتوس", "credit": "MiVargof" },
+    "p_rose_box": { "pixabay": 3998929, "alt": "بوكس أبيض طويل بشريطة فضي مليان ورد جوري فوشيا", "credit": "MiVargof" },
+    "p_dried_bouquet": { "pixabay": 7134089, "alt": "باقة ورد مجفف فيها كرات صفرا وسنابل بيضا ملفوفة في ورق رمادي بشريطة بمبي", "credit": "u_yz9ki0si40" },
+    "p_lavender": { "pixabay": 7377671, "alt": "حزمة لافندر مجفف ملفوفة في ورق كرافت ومربوطة بخيط دوبارة", "credit": "FurkanDokuzlar" }
+  },
+  "categories": [
+    { "slug": "bouquets", "name": "باقات ورد", "photo": "cat_bouquets" },
+    { "slug": "flower-boxes", "name": "بوكسات ورد", "photo": "cat_boxes" },
+    { "slug": "dried-flowers", "name": "ورد مجفف", "photo": "cat_dried" }
+  ],
+  "products": [
+    { "name": "باقة جوري أبيض وأقحوان بورق كرافت", "price": 850, "sale": null, "category": "bouquets", "photo": "p_kraft_bouquet", "featured": true, "description": "ورد جوري لونه أبيض مخضرّ مع أقحوان أبيض وجبسوفيلا، ملفوفين في ورق كرافت ومربوطين بخيط. تنفع لتهنئة بنجاح أو بمولود أو لزيارة." },
+    { "name": "وردة جوري بمبي بالواحدة", "price": 60, "sale": null, "category": "bouquets", "photo": "p_single_rose", "featured": true, "description": "وردة جوري واحدة لونها بمبي فاتح، بساق طويل وورقها. لو عايز تهادي بحاجة بسيطة، أو تحطها جنب هدية تانية." },
+    { "name": "بوكس ورد مدوّر بالأوكاليبتوس", "price": 1450, "sale": null, "category": "flower-boxes", "photo": "p_hat_box", "featured": true, "description": "بوكس أبيض مدوّر بشريطة، فيه ورد جوري وليزيانثوس بمبي وقرنفل أبيض، وحواليهم ورق أوكاليبتوس. يتحط على ترابيزة أو رف من غير فازة." },
+    { "name": "بوكس ورد جوري فوشيا", "price": 1200, "sale": 990, "category": "flower-boxes", "photo": "p_rose_box", "featured": false, "description": "بوكس أبيض طويل بشريطة فضي، مليان ورد جوري لونه فوشيا ومقصوص على طول واحد. شكله بسيط ويليق على عيد ميلاد أو خطوبة." },
+    { "name": "باقة مجفف بالكرات الصفرا وذيل الأرنب", "price": 650, "sale": null, "category": "dried-flowers", "photo": "p_dried_bouquet", "featured": true, "description": "ورد مجفف فيه كرات صفرا وسنابل ذيل الأرنب البيضا وليمونيوم وورق أخضر، ملفوف في ورق رمادي فاتح بشريطة بمبي. مش محتاج ميّه." },
+    { "name": "حزمة لافندر مجفف بورق كرافت", "price": 380, "sale": 320, "category": "dried-flowers", "photo": "p_lavender", "featured": false, "description": "حزمة لافندر مجفف ملفوفة في ورق كرافت ومربوطة بخيط دوبارة. تتحط في فازة أو تتعلّق في ركن من البيت." }
+  ],
+  "text": {
+    "strip": "باقات ورد وبوكسات وورد مجفف في مكان واحد",
+    "hero_eyebrow": "ورد لكل مناسبة",
+    "hero_title": "باقة تقول اللي في قلبك",
+    "hero_lead": "باقات وبوكسات وورد مجفف متنسّقة بألوان هادية، تنفع لعيد ميلاد أو خطوبة أو نجاح أو زيارة حلوة.",
+    "hero_button": "اختار باقتك",
+    "cats_title": "باقة ولا بوكس ولا مجفف؟",
+    "featured_title": "اخترنالك من الورد",
+    "see_all": "شوف كل الورد",
+    "story_eyebrow": "إزاي بنجهّز الورد",
+    "story_title": "كل باقة بتتنسّق بالإيد",
+    "story_body": "بنقصّ السيقان ونختار الألوان اللي بتليق على بعض، وبعدين نلفّ الباقة في ورق وشريطة. ولأن الورد طبيعي، ممكن الباقة اللي توصلك تختلف شوية في الدرجات والأحجام عن الصورة.",
+    "story_button": "شوف التشكيلة",
+    "sale_title": "عروض على الورد",
+    "trust_1_title": "الطلب أونلاين",
+    "trust_1_text": "اختار الورد اللي عاجبك وكمّل الطلب من صفحة السلة.",
+    "trust_2_title": "نساعدك تختار",
+    "trust_2_text": "قولّنا على واتساب المناسبة والألوان اللي بتحبها، ونرشّحلك باقة تناسبها.",
+    "trust_3_title": "سياسة واضحة",
+    "trust_3_text": "راجع سياسة الاستبدال والاسترجاع في صفحة المتجر.",
+    "footer_line": "محل ورد أونلاين: باقات وبوكسات وورد مجفف لكل مناسبة.",
+    "empty_title": "الورد لسه بيتنسّق",
+    "empty_state": "هنا هتلاقي باقاتنا وبوكساتنا لما نضيفها."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "theme": "lamaa",
+  "slug": "lamaa-womens",
+  "title": "Lamaa",
+  "picker": { "name": "لمعة · أزياء نسائية", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#211A1D", "button": "#6E2A3C", "footer": "#24151B", "accent": "#EAD8DC", "surface": "#F5EDEF" },
+    { "name": "Emerald / زمردي", "text": "#16201C", "button": "#24584A", "footer": "#10201A", "accent": "#D3E5DC", "surface": "#EBF3EF" },
+    { "name": "Graphite / فحمي", "text": "#18181B", "button": "#3D3D45", "footer": "#141417", "accent": "#E3E1DD", "surface": "#F2F1EE" }
+  ],
+  "photos": {
+    "hero": { "ai": "google/nano-banana-2.1", "prompt": "Wide editorial fashion photograph, 3:2 landscape, for a modest evening-wear boutique. A woman in a modest floor-length evening gown of deep wine-burgundy velvet with long sleeves and delicate silver embroidery along the sleeves, wearing a matching burgundy hijab that covers her hair and neck. She stands in profile in the RIGHT third of the frame, looking away towards the right edge so her face is turned away and hidden by the hijab, the long skirt pooling softly on a dark marble floor. Behind her, a dark plaster wall in warm shadow with a heavy deep-red curtain at the far right. Soft warm light from the right lights the velvet and embroidery; the LEFT half of the frame is deep shadow, calm and empty. Rich deep tones, quiet luxury. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.", "url": "https://v3b.fal.media/files/b/0ab33bb8/bgitGp67Kfm63d7Fmsr9A_TOj1RzaB.jpg", "alt": "ست بطرحة وفستان قطيفة نبيتي طويل واقفة في أوضة إضاءتها خافتة", "credit": "fal.ai" },
+    "collection": { "pexels": 12991912, "width": 1600, "alt": "تطريز بالترتر والخرز على قماش تل دهبي", "credit": "Annari du Plessis" },
+    "cat_soiree": { "pexels": 15752063, "width": 1200, "alt": "ست بطرحة لابسة فستان سواريه موف طويل قدام بيت بشبابيك زرقا", "credit": "worod Fashion" },
+    "cat_engagement": { "pexels": 15751089, "width": 1200, "alt": "ست بطرحة لابسة فستان كشكش بينك قدام حيطة حمرا", "credit": "worod Fashion" },
+    "cat_henna": { "pexels": 15751048, "width": 1200, "alt": "ست بطرحة بتلف بفستان تل فوشيا في جنينة", "credit": "worod Fashion" },
+    "p_black": { "pexels": 15752029, "width": 1200, "alt": "فستان سواريه أسود بكسرات وتطريز فضي على الياقة والوسط", "credit": "worod Fashion" },
+    "p_purple": { "pexels": 15752065, "width": 1200, "alt": "فستان موف بأكمام دانتيل مطرزة ودرابيه على الجنب", "credit": "worod Fashion" },
+    "p_pink": { "pexels": 15751094, "width": 1200, "alt": "فستان بينك بجيبة تل كشكش طبقات وصدر مطرز", "credit": "worod Fashion" },
+    "p_champagne": { "pexels": 15751104, "width": 1200, "alt": "فستان شامبين متطرز كله بخيوط فضي مع طرحة بيج", "credit": "worod Fashion" },
+    "p_olive": { "pexels": 15751054, "width": 1200, "alt": "فستان ساتان زيتوني بحزام مشغول بفصوص ملونة ولولي", "credit": "worod Fashion" },
+    "p_fuchsia": { "pexels": 15751051, "width": 1200, "alt": "ضهر فستان فوشيا بترتر فضي نازل على جيبة تل", "credit": "worod Fashion" }
+  },
+  "categories": [
+    { "slug": "soiree", "name": "سواريه", "photo": "cat_soiree" },
+    { "slug": "engagement", "name": "خطوبة وكتب كتاب", "photo": "cat_engagement" },
+    { "slug": "henna", "name": "حنّة", "photo": "cat_henna" }
+  ],
+  "products": [
+    { "name": "فستان سواريه أسود بتطريز فضي", "price": 4200, "sale": null, "category": "soiree", "photo": "p_black", "featured": true, "description": "كسرات ناعمة على الصدر، وتطريز فضي لامع على الياقة العالية والوسط، وأكمام واسعة طويلة." },
+    { "name": "فستان سواريه موف بدرابيه جانبي", "price": 3900, "sale": 3400, "category": "soiree", "photo": "p_purple", "featured": false, "description": "صدر وأكمام دانتيل موف متطرزين بخيوط فضي، ودرابيه على الجنب نازل لحد الأرض." },
+    { "name": "فستان خطوبة بينك بجيبة كشكش", "price": 4600, "sale": null, "category": "engagement", "photo": "p_pink", "featured": true, "description": "جيبة تل بطبقات كشكش، وصدر مطرز بفصوص فضي على شكل ورق شجر، وأكمام طويلة خفيفة بأستك عند الرسغ." },
+    { "name": "فستان خطوبة شامبين مطرز", "price": 5200, "sale": null, "category": "engagement", "photo": "p_champagne", "featured": true, "description": "فستان منفوش لونه شامبين، متطرز كله بخيوط فضي، بأكمام طويلة ووسط محدد." },
+    { "name": "فستان حنّة ساتان زيتوني بحزام فصوص", "price": 3600, "sale": null, "category": "henna", "photo": "p_olive", "featured": true, "description": "ساتان زيتوني بأكمام منفوخة، وحزام عريض مشغول بفصوص ملونة ولولي." },
+    { "name": "فستان حنّة فوشيا بترتر", "price": 4400, "sale": 3850, "category": "henna", "photo": "p_fuchsia", "featured": false, "description": "جيبة تل فوشيا واسعة، وترتر فضي وبرونزي نازل على الضهر والأكمام." }
+  ],
+  "text": {
+    "strip": "فساتين سواريه وخطوبة وحنّة، بقَصّات محتشمة وتطريز مختار",
+    "hero_eyebrow": "فساتين المناسبات",
+    "hero_title": "فستان يليق بليلتك",
+    "hero_lead": "فساتين بأكمام طويلة وقَصّات محتشمة، بتطريز وتفاصيل تخلّي حضورك في المناسبة مختلف.",
+    "hero_button": "اختاري فستانك",
+    "cats_eyebrow": "تسوّقي حسب المناسبة",
+    "cats_title": "كل مناسبة ولها فستان",
+    "collection_eyebrow": "فساتين مختارة",
+    "collection_title": "تفاصيل بتتشاف من بعيد",
+    "see_all": "كل الفساتين",
+    "quote": "فستان المناسبة بيفضل في الصور وفي الذكريات.",
+    "quote_sub": "اختاريه على مهلك، واسألينا عن أي تفصيلة.",
+    "quote_button": "شوفي التشكيلة",
+    "sale_eyebrow": "عروض المتجر",
+    "sale_title": "تخفيضات على فساتين مختارة",
+    "trust_1_title": "اطلبي بسهولة",
+    "trust_1_text": "ضيفي الفستان للسلة واكتبي بياناتك، وطلبك يوصلنا.",
+    "trust_2_title": "استشيرينا على واتساب",
+    "trust_2_text": "مش متأكدة من المقاس أو اللون؟ ابعتيلنا ونساعدك تختاري.",
+    "trust_3_title": "سياسة الاسترجاع",
+    "trust_3_text": "الاستبدال والاسترجاع بيمشوا حسب السياسة المكتوبة في المتجر.",
+    "footer_line": "فساتين مناسبات محتشمة بتطريز وتفاصيل، للخطوبة والحنّة والسهرة.",
+    "empty_title": "لسه بنعلّق الفساتين",
+    "empty_state": "التشكيلة هتنزل هنا، ابقي زورينا تاني."
+  }
+}

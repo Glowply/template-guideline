@@ -1,0 +1,224 @@
+{
+  "theme": "beit",
+  "slug": "beit-appliances",
+  "title": "Beit",
+  "picker": {
+    "name": "بيت · أجهزة منزلية",
+    "categories": [
+      "ecommerce",
+      "technology"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#1F2527",
+      "button": "#2F6F73",
+      "footer": "#1C2628",
+      "accent": "#F2C9A0",
+      "surface": "#EAF1F0"
+    },
+    {
+      "name": "Graphite / رصاصي",
+      "text": "#202022",
+      "button": "#4A4E57",
+      "footer": "#1D1E21",
+      "accent": "#E3D3B8",
+      "surface": "#F1EFEA"
+    },
+    {
+      "name": "Brick / طوبي",
+      "text": "#2A1F1C",
+      "button": "#B4492F",
+      "footer": "#2B1D19",
+      "accent": "#F5D58C",
+      "surface": "#F7EDE8"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Wide lifestyle photo for a small home appliances store: a bright, calm kitchen in a modern Egyptian apartment. A long light oak countertop runs across the lower part of the frame, with plain cream flat-front cabinets below it and a plain warm off-white wall above. Grouped in the CENTRE of the frame, standing on the countertop in the lower two thirds of the image: an unbranded electric kettle with a brushed stainless steel body and a plain black handle on its round power base, an unbranded countertop blender with a clear plain jug and a matte white base, and an unbranded compact air fryer with a matte cream rounded body and a pull-out drawer. A small bowl of oranges and a folded linen tea towel beside them. The upper third of the frame is calm empty wall with soft daylight. Bright natural daylight from a window on the left, warm neutral tones of cream, white and light oak, soft shadows, airy and uncluttered, no people. Plain appliance surfaces with no screens, no printed numbers and no markings. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (16:9, 2K, JPEG)",
+      "url": "https://v3b.fal.media/files/b/0ab33b92/eDXm7cKW13LtrqaYHBrjd_FZPXPlaM.jpg",
+      "alt": "كاتل ستانلس وخلاط أبيض وقلاية هوائية كريمي على رخامة خشب في مطبخ منوّر",
+      "credit": "fal.ai"
+    },
+    "care": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Portrait close-up photo about caring for small kitchen appliances: a hand with a light skin tone gently wiping the brushed stainless steel body of an unplugged electric kettle with a soft light grey microfiber cloth. The kettle body and the fine brushed-steel grain fill most of the frame; the kettle stands on a light oak countertop, its round power base set aside with the cord loosely coiled and unplugged. Only the hand and part of the wrist, in a plain cream long sleeve, are visible, no face. Bright natural daylight from the left, warm neutral tones of cream, steel and light oak, soft shadows, shallow depth of field. Plain steel with no engraving, no printed scale and no markings. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (4:5, 2K, JPEG; resized to 1200 wide to stay under 500 KB)",
+      "url": "https://v3b.fal.media/files/b/0ab33bb2/fmNC6WnNIFzHzffZ-Um9Y_beit-appliances-care-1200.jpg",
+      "alt": "إيد بتمسح جسم كاتل ستانلس بفوطة رمادي وقاعدته مفصولة من الكهربا جنبه",
+      "credit": "fal.ai"
+    },
+    "cat_kitchen": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape lifestyle photo for a kitchen appliances category tile: an unbranded countertop blender with a matte white base and a plain clear jug filled with a fresh orange mango smoothie, standing in the centre of a light oak countertop, two whole ripe mangoes and a glass of the smoothie beside it, a plain warm off-white wall behind. The blender and fruit sit in the middle of the frame with calm space on both sides. Bright natural daylight from a window on the left, warm neutral tones of cream, white and light oak, soft shadows, no people. The jug is plain clear with no printed measurement marks; the base has one plain round dial with no numbers. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG)",
+      "url": "https://v3b.fal.media/files/b/0ab33b92/pvQyHsjSgENr5ZiMQ7gY5_Rh7ATR4f.jpg",
+      "alt": "خلاط أبيض فيه عصير مانجا وجنبه كوباية ومانجتين على رخامة خشب",
+      "credit": "fal.ai"
+    },
+    "cat_ironing": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape lifestyle photo for an ironing and clothes care category tile: an unbranded white steam iron with soft grey accents standing upright on its heel on an ironing board with a plain light grey cover, next to a neatly folded white cotton shirt and a folded beige linen shirt. The iron and the folded clothes sit in the middle of the frame. Behind, a bright bedroom corner with a sheer white curtain and a plain warm off-white wall, softly out of focus. Bright natural daylight from a window on the left, warm neutral tones of cream, white and light oak, soft shadows, no people. Plain iron with no printed numbers, no markings on the dial. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG)",
+      "url": "https://v3b.fal.media/files/b/0ab33b92/xHvBKuCMud-nrpsxsTHol_uplD0uEw.jpg",
+      "alt": "مكوة بيضا واقفة على ترابيزة الكي جنب قميصين متطبّقين",
+      "credit": "fal.ai"
+    },
+    "cat_cleaning": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape lifestyle photo for a home cleaning appliances category tile: an unbranded bagless canister vacuum cleaner with a rounded matte light grey and white body on small wheels, its flexible grey hose and slim steel wand leading to a floor head resting on a light beige woven rug, in a bright, tidy Egyptian apartment living room with light porcelain floor tiles, the corner of a beige fabric sofa and a light oak side table. The vacuum and floor head sit in the middle of the frame. Bright natural daylight from a window on the left, warm neutral tones of cream, beige, white and light oak, soft shadows, no people. Not a Dyson-style design, no coloured parts, no face design on the vacuum. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG; resized to 1600 wide to stay under 500 KB)",
+      "url": "https://v3b.fal.media/files/b/0ab33bb2/Ho9r0i6Nu5lZCZyGDsgfW_beit-appliances-cat-cleaning-1600.jpg",
+      "alt": "مكنسة كهربا رمادي في أبيض على سجادة بيج في صالة منوّرة",
+      "credit": "fal.ai"
+    },
+    "p_kettle": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape e-commerce product photo of one unbranded electric kettle: a simple brushed stainless steel body with gently rounded shoulders, a narrow vertical water window with no printed scale, a plain black handle and a black lid button, sitting on a round black power base. The kettle stands in the exact centre of a light oak countertop, against a plain warm off-white wall, with generous empty space on both sides; the kettle takes up about a third of the frame width. Bright natural daylight from the left, soft natural shadow, warm neutral tones, sharp focus. Not a retro design. Plain steel with no engraving, no markings, no numbers. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG)",
+      "url": "https://v3b.fal.media/files/b/0ab33b92/zisKNr5_NFBFqTsf7sHjg_4uDOSBX7.jpg",
+      "alt": "كاتل كهربا ستانلس بإيد سودا وشبّاك مية على رخامة خشب",
+      "credit": "fal.ai"
+    },
+    "p_blender": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape e-commerce product photo of one unbranded countertop blender: a matte white square-shouldered base with one plain silver round dial with no numbers, and an empty clear plain jug with a black lid and no printed measurement marks. The blender stands in the exact centre of a light oak countertop, against a plain warm off-white wall, with generous empty space on both sides; the blender takes up about a third of the frame width. Bright natural daylight from the left, soft natural shadow, warm neutral tones, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG)",
+      "url": "https://v3b.fal.media/files/b/0ab33b92/k15t0svXd7kmO4PbPnDdN_mfQkdIV3.jpg",
+      "alt": "خلاط بقاعدة بيضا وإبريق شفاف بغطا أسود على رخامة خشب",
+      "credit": "fal.ai"
+    },
+    "p_airfryer": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape e-commerce product photo of one unbranded compact air fryer: a matte cream rounded-square body, a pull-out basket drawer at the front with a plain cream handle, and one plain round dial on top with no numbers and no screen. The air fryer stands in the exact centre of a light oak countertop, against a plain warm off-white wall, with generous empty space on both sides; it takes up about a third of the frame width. Bright natural daylight from the left, soft natural shadow, warm neutral tones, sharp focus. No display, no icons, no printed labels. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG)",
+      "url": "https://v3b.fal.media/files/b/0ab33b92/bYVwdwiwlQTxJoBAA49HP_jXFekwUZ.jpg",
+      "alt": "قلاية هوائية كريمي بدرج بإيد من قدّام وزرار ضبط فوق",
+      "credit": "fal.ai"
+    },
+    "p_iron": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape e-commerce product photo of one unbranded steam iron: a white body with soft light grey accents, a clear water tank window with no printed marks, a plain grey temperature dial marked only with small dots, and a polished steel soleplate. The iron stands upright on its heel in the exact centre of a light oak countertop, its cord loosely coiled beside it, against a plain warm off-white wall, with generous empty space on both sides; the iron takes up about a third of the frame width. Bright natural daylight from the left, soft natural shadow, warm neutral tones, sharp focus. No numbers, no labels. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG) Then edited with google/nano-banana-2.1/edit: \"Remove the small round emblem from the top of the iron's handle so that area is plain smooth white plastic, and make the small symbols on the two grey buttons and the dial plain and blank. Keep everything else exactly the same: same iron, same angle, same light, same countertop, same wall, same cord. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.\"",
+      "url": "https://v3b.fal.media/files/b/0ab33ba4/80eAzJQnq73cIVyNigNfz_7GkOhLo3.jpg",
+      "alt": "مكوة بخار بيضا برمادي واقفة على ضهرها وسلكها ملفوف جنبها",
+      "credit": "fal.ai"
+    },
+    "p_steamer": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape e-commerce product photo of one unbranded handheld garment steamer: a compact upright white body with a light grey handle, a small clear water tank at the bottom with no printed marks, and a flat steel steam plate on top, standing upright in the exact centre of a light oak countertop beside a neatly folded beige linen shirt, against a plain warm off-white wall, with generous empty space on both sides; the steamer takes up about a third of the frame width. Bright natural daylight from the left, soft natural shadow, warm neutral tones, sharp focus. No numbers, no labels, no buttons with icons. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG)",
+      "url": "https://v3b.fal.media/files/b/0ab33b94/lFUZwnFfgx22Cdv-ONzuH_ysMliGUP.jpg",
+      "alt": "مكوة بخار يدوية بيضا برمادي واقفة جنب قميص كتان متطبّق",
+      "credit": "fal.ai"
+    },
+    "p_vacuum": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape e-commerce product photo of one unbranded bagless canister vacuum cleaner: a rounded oval body in matte light grey and white on small wheels, a clear plain dust container with no printed marks, a flexible grey hose coiled neatly beside it, and a slim steel wand with a plain grey floor head lying in front. The vacuum sits in the exact centre of a light oak floor, against a plain warm off-white wall, with generous empty space on both sides; the whole set takes up about half of the frame width. Bright natural daylight from the left, soft natural shadow, warm neutral tones, sharp focus. Not a Dyson-style design, no cyclone cones, no coloured parts, no face design. No numbers, no labels. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG) Then edited with google/nano-banana-2.1/edit: \"Remove the small round symbol from the grey button on top of the vacuum cleaner so the button is plain smooth grey, and remove any small marks on the hose grip. Keep everything else exactly the same: same vacuum, same hose, same wand, same angle, same light, same floor, same wall. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.\"",
+      "url": "https://v3b.fal.media/files/b/0ab33ba4/LLX5_QOPu9TxZuHTZo1zu_syyX2WTy.jpg",
+      "alt": "مكنسة كهربا رمادي في أبيض بعلبة تراب شفافة وخرطوم وماسورة على أرضية خشب",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    {
+      "slug": "kitchen-appliances",
+      "name": "المطبخ",
+      "photo": "cat_kitchen"
+    },
+    {
+      "slug": "ironing",
+      "name": "الكي والهدوم",
+      "photo": "cat_ironing"
+    },
+    {
+      "slug": "home-cleaning",
+      "name": "التنضيف",
+      "photo": "cat_cleaning"
+    }
+  ],
+  "products": [
+    {
+      "name": "كاتل ستانلس بشبّاك مية",
+      "price": 1650,
+      "sale": null,
+      "category": "kitchen-appliances",
+      "photo": "p_kettle",
+      "featured": true,
+      "description": "كاتل كهربا بجسم ستانلس مطفي وإيد سودا، وفي جنبه شبّاك طولي تشوف منه مستوى المية. بيترفع من على قاعدته الكهربا علشان تصبّ براحتك."
+    },
+    {
+      "name": "خلاط بإبريق شفاف",
+      "price": 2900,
+      "sale": 2550,
+      "category": "kitchen-appliances",
+      "photo": "p_blender",
+      "featured": false,
+      "description": "خلاط بقاعدة بيضا مطفية وزرار دوّار لضبط السرعة، وإبريق شفاف بإيد وغطا أسود. للعصاير والشوربة والصوصات."
+    },
+    {
+      "name": "قلاية هوائية بدرج",
+      "price": 5400,
+      "sale": null,
+      "category": "kitchen-appliances",
+      "photo": "p_airfryer",
+      "featured": true,
+      "description": "قلاية هوائية لونها كريمي بجسم مربّع وحروف مدوّرة، ليها درج بيتسحب لقدّام من إيده، وزرار واحد فوق للضبط."
+    },
+    {
+      "name": "مكوة بخار",
+      "price": 1950,
+      "sale": null,
+      "category": "ironing",
+      "photo": "p_iron",
+      "featured": true,
+      "description": "مكوة بخار بيضا برمادي فاتح، بخزان مية شفاف وقرص لضبط الحرارة، وبتقف على ضهرها بين الهدوم وبعضها."
+    },
+    {
+      "name": "جهاز بخار يدوي للهدوم",
+      "price": 3200,
+      "sale": 2750,
+      "category": "ironing",
+      "photo": "p_steamer",
+      "featured": false,
+      "description": "جهاز بخار صغير تمسكه في إيدك وتعدّيه على القميص أو العباية وهي متعلّقة، من غير ترابيزة كي. خزان المية الشفاف في القاعدة."
+    },
+    {
+      "name": "مكنسة كهربا بعلبة تراب",
+      "price": 7800,
+      "sale": null,
+      "category": "home-cleaning",
+      "photo": "p_vacuum",
+      "featured": true,
+      "description": "مكنسة كهربا رمادي في أبيض على عجل، بعلبة تراب شفافة تتفضّى من غير أكياس، ومعاها خرطوم وماسورة ستانلس وفرشة للأرضيات."
+    }
+  ],
+  "text": {
+    "strip": "أجهزة صغيرة للمطبخ والكي والتنضيف، تختارها حسب استخدامك",
+    "search_placeholder": "محتاج جهاز لإيه؟",
+    "hero_eyebrow": "أجهزة منزلية صغيرة",
+    "hero_title": "جهاز لكل شغلانة في البيت",
+    "hero_lead": "كاتل وخلاط وقلاية هوائية للمطبخ، ومكوة للهدوم ومكنسة للتنضيف، تختار منهم اللي محتاجه في يومك.",
+    "hero_button": "اختار جهازك",
+    "rooms_eyebrow": "حسب الاستخدام",
+    "rooms_title": "هتستخدم الجهاز في إيه؟",
+    "see_all": "كل الأجهزة",
+    "featured_eyebrow": "مميّزة عندنا",
+    "featured_title": "أجهزة تسهّل شغل البيت",
+    "care_eyebrow": "الاستخدام والعناية",
+    "care_title": "إزاي تنضّف أجهزتك وتحافظ عليها",
+    "care_lead": "نصايح عامة تنفع مع أغلب الأجهزة الصغيرة، وكتالوج كل جهاز هو المرجع الأول.",
+    "care_1_title": "الجسم من بره",
+    "care_1_text": "افصل الفيشة واستنى الجهاز لما يبرد، وبعدين امسحه بقماشة مبلولة ومعصورة كويس. متغطّسش قاعدة الكاتل أو موتور الخلاط في المية.",
+    "care_2_title": "الجير والترسيبات",
+    "care_2_text": "لو مية الحنفية عندك فيها جير، نضّف الكاتل وخزان المكوة من الترسيبات كل فترة بالطريقة المكتوبة في الكتالوج.",
+    "care_3_title": "المكان والفيشة",
+    "care_3_text": "قبل ما تطلب، قيس المكان اللي هيتحط فيه الجهاز على الرخامة، وشوف في فيشة قريبة منه من غير وصلات كتير.",
+    "sale_eyebrow": "أسعار أقل",
+    "sale_title": "أجهزة نزل سعرها",
+    "sale_text": "أجهزة مختارة سعرها اتخفّض، وهتلاقي السعر القديم مشطوب جنب السعر الجديد.",
+    "sale_button": "شوف باقي الأجهزة",
+    "trust_1_title": "طلبك من الموبايل",
+    "trust_1_text": "اختار الجهاز وضيفه للسلة، وكمّل بياناتك في خطوات بسيطة.",
+    "trust_2_title": "اسألنا قبل ما تشتري",
+    "trust_2_text": "محتار بين جهازين؟ ابعتلنا على واتساب هتستخدمه في إيه ونساعدك تقارن بينهم.",
+    "trust_3_title": "الإرجاع حسب السياسة",
+    "trust_3_text": "شروط إرجاع الأجهزة واستبدالها موجودة بالتفصيل في صفحة سياسة المتجر.",
+    "footer_line": "أجهزة منزلية صغيرة للمطبخ والكي والتنضيف، علشان شغل البيت يبقى أسهل.",
+    "empty_title": "بنجهّز الرفوف",
+    "empty_state": "لسه بنضيف الأجهزة، ارجعلنا تاني وهتلاقيها هنا."
+  }
+}

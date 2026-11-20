@@ -1,0 +1,107 @@
+{
+  "theme": "shaare",
+  "slug": "shaare-hobbies",
+  "title": "Shaare",
+  "picker": { "name": "شارع · ألعاب وهوايات", "categories": ["ecommerce", "toys"] },
+  "palettes": [
+    { "text": "#12151C", "button": "#1A1E27", "footer": "#0D1017", "accent": "#6FD6F0", "surface": "#ECF0F3" },
+    { "name": "Pink / وردي", "text": "#1F1418", "button": "#D1336B", "footer": "#1B0F14", "accent": "#FFB0CF", "surface": "#F6ECF0" },
+    { "name": "Violet / بنفسجي", "text": "#17132A", "button": "#5A3ED0", "footer": "#120E25", "accent": "#CDBDFF", "surface": "#EEEAF8" }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Vertical e-commerce product photo of one generic hobby-grade remote control off-road buggy, about 1:10 scale: a plain glossy red one-colour body shell with no decals, no numbers and no stickers, an open black tubular roll cage, four big black knobby tyres on plain black spoked wheels, visible black coil-over shocks and long suspension arms. Seen from the front three-quarter angle, slightly from above. The buggy is exactly vertically centred in the frame, with equal empty space above and below it, and it spans about 85% of the frame width. Plain seamless light grey-white paper backdrop, soft even studio light, a soft contact shadow under the tyres, crisp focus. The design must not resemble any real car model. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33bb9/i5awSFudv3TX3wJ_8eif7_e8405TMj.jpg",
+      "alt": "عربية ريموت أوف رود حمرا بقفص أسود وكاوتش عريض على خلفية رمادي فاتح",
+      "credit": "fal.ai"
+    },
+    "story": { "pixabay": 592798, "alt": "إيدين بيقلّبوا في كومة قطع بازل زرقا على ترابيزة بيضا", "credit": "Hans" },
+    "cat_puzzles": { "pixabay": 592781, "alt": "كومة قطع بازل زرقا وبنفسجي", "credit": "Hans" },
+    "cat_games": { "pixabay": 6580492, "alt": "رقعة شطرنج خشب بتتقفل وعليها القطع، على خلفية بيضا", "credit": "sureshlomada" },
+    "cat_rc": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one generic remote control monster truck toy for teens and adults: oversized black knobby tyres, tall visible suspension, and a plain matte cobalt-blue one-colour body shell with a stylised rounded cab that does not resemble any real vehicle, no decals, no numbers, no stickers. Seen from the front three-quarter angle, slightly from above, centred in the frame with even margins on all sides. Plain seamless light grey-white paper backdrop, soft even studio light, a soft contact shadow, crisp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33bae/eILFBxJsCIpITLqOildT7_5a56SOZQ.jpg",
+      "alt": "عربية ريموت مونستر تراك زرقا بكاوتش كبير",
+      "credit": "fal.ai"
+    },
+    "p_puzzle": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square overhead photo of a 1000-piece jigsaw puzzle about two thirds assembled on a plain light grey table. The puzzle picture shows colourful traditional wooden sailboats with tall white triangular sails on a calm wide river at golden sunset, palm trees and low sand-coloured houses on the far bank. The unfinished part shows the bare grey table, and loose pieces lie scattered near the edges of the puzzle. The puzzle sits in the centre of the frame with an even margin of table around it. Soft diffused daylight from above, crisp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33bbf/xkwPfj9ukQ4WgGYYsU4oM_shaare-hobbies-p-puzzle.jpg",
+      "alt": "بازل متجمّع أغلبه، صورته مراكب شراعية على النيل وقت المغرب، وحواليه قطع لسه ما اتركّبتش",
+      "credit": "fal.ai"
+    },
+    "p_tower": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of a generic wooden block stacking tower game: a tall tower of plain smooth light beechwood rectangular blocks stacked in alternating crosswise layers of three, with several blocks already pushed out from the middle leaving gaps, and two loose blocks lying flat beside the base. No engraving, letters, numbers or stamped marks on any block. The tower stands upright in the centre of the frame, seen from a slight three-quarter angle, with even margins on all sides. Plain seamless light grey-white paper backdrop, soft even studio light, a soft contact shadow, crisp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33bae/osWzwgMTRsv-kqudywYf4_N5I2rUn7.jpg",
+      "alt": "برج من قطع خشب فاتحة متقاطعة، وكام قطعة متسحبة منه ومحطوطة جنبه",
+      "credit": "fal.ai"
+    },
+    "p_cube": { "pixabay": 1800843, "alt": "مكعب 3×3 بألوان أزرق وأحمر وأصفر على خلفية بيضا", "credit": "wreco" },
+    "p_chess": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of a folding wooden chess set: a wooden board with walnut and maple squares, a small brass hinge and two small brass clasps on the side, and all 32 classic turned wooden chess pieces in light maple and dark walnut set up in the starting position. Seen from a three-quarter angle slightly from above, the whole board and every piece fit inside the frame with even margins on all sides. Plain seamless light grey-white paper backdrop, soft even studio light, a soft contact shadow, crisp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33bae/3hiCGWuje5boCnC06A3CT_3meATPRM.jpg",
+      "alt": "رقعة شطرنج خشب غامق وفاتح بتتقفل، والقطع مترصّصة عليها",
+      "credit": "fal.ai"
+    },
+    "p_rc": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one generic hobby-grade remote control off-road buggy with a plain glossy red one-colour body shell (no decals, no numbers, no stickers), an open black tubular roll cage and four big black knobby tyres, seen from the side in a three-quarter view. In front of it lies a plain matte black pistol-grip radio transmitter with a small steering wheel, a trigger and a short antenna, with no screen and no lettering. The car and the transmitter are grouped in the centre of the frame with even margins on all sides. Plain seamless light grey-white paper backdrop, soft even studio light, soft contact shadows, crisp focus. The design must not resemble any real car model. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33bae/4RTQiiZQUqwCl7JPrB6Wk_KcyEVEYe.jpg",
+      "alt": "عربية ريموت أوف رود حمرا بقفص أسود، وقدّامها ريموت مسدس أسود",
+      "credit": "fal.ai"
+    },
+    "p_model": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of an assembled 3D wooden model kit of a three-masted sailing ship, about 30 cm long, made entirely of light natural laser-cut plywood pieces slotted together, with flat plywood sails and thin wooden masts, standing upright on a simple plywood stand. In front of it lies one flat plywood sheet with a few remaining cut-out parts still held in their frame. No engraved text, numbers or markings on any part. The ship is seen in a three-quarter view, centred in the frame with even margins on all sides. Plain seamless light grey-white paper backdrop, soft even studio light, soft contact shadows, crisp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33bae/cIzRcEZjy9X6wvpWHM3kF_02zbg3Sm.jpg",
+      "alt": "مجسم مركب شراعي من خشب الأبلكاش متركّب على حامل، وقدّامه لوح فيه قطع لسه ما اتفكّتش",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    { "slug": "puzzles-cubes", "name": "بازل ومكعبات", "photo": "cat_puzzles" },
+    { "slug": "board-games", "name": "ألعاب جماعية", "photo": "cat_games" },
+    { "slug": "rc-models", "name": "ريموت ومجسمات", "photo": "cat_rc" }
+  ],
+  "products": [
+    { "name": "بازل 1000 قطعة: مراكب على النيل", "price": 650, "sale": 540, "category": "puzzles-cubes", "photo": "p_puzzle", "featured": false, "description": "بازل 1000 قطعة صورته مراكب شراعية على النيل وقت المغرب. اشتغل عليه لوحدك أو مع صحابك، ولما يكمل تقدر تلزقه وتحطه في برواز." },
+    { "name": "لعبة برج الخشب", "price": 420, "sale": 350, "category": "board-games", "photo": "p_tower", "featured": false, "description": "قطع خشب ناعمة بتتبني برج، وكل واحد بدوره يسحب قطعة من تحت ويحطها فوق من غير ما البرج يقع. لعبة سريعة لقعدة الصحاب والعيلة." },
+    { "name": "مكعب 3×3 كلاسيك", "price": 180, "sale": null, "category": "puzzles-cubes", "photo": "p_cube", "featured": true, "description": "مكعب 3×3 بستة ألوان بيلف بسهولة، تتعلّم حلّه خطوة بخطوة وبعدين تحاول تخلّصه أسرع كل مرة." },
+    { "name": "شطرنج خشب بيتقفل", "price": 850, "sale": null, "category": "board-games", "photo": "p_chess", "featured": true, "description": "رقعة شطرنج خشب غامق وفاتح بتتقفل زي الشنطة بمفصلة وقفلين نحاس، وقطعها خشب مخروط. خفيفة وتتشال معاك لأي قعدة." },
+    { "name": "عربية ريموت أوف رود", "price": 2400, "sale": null, "category": "rc-models", "photo": "p_rc", "featured": true, "description": "عربية ريموت بقفص حماية وعفشة عالية وكاوتش عريض بنقشة تقيلة، تمشي على التراب والأسفلت. معاها ريموت مسدس بدركسيون وزناد." },
+    { "name": "مجسم مركب شراعي خشب", "price": 480, "sale": null, "category": "rc-models", "photo": "p_model", "featured": true, "description": "ألواح أبلكاش مقطوعة جاهزة، بتفك القطع منها وتركّبها في بعض لحد ما يطلع مركب بتلات صواري واقف على حامل. شكله حلو على المكتب أو الرف." }
+  ],
+  "text": {
+    "strip": "هوايات للشباب والكبار: بازل ومكعبات وشطرنج وعربيات ريموت",
+    "search_placeholder": "دوّر على بازل، شطرنج، عربية ريموت…",
+    "hero_tag": "ألعاب وهوايات",
+    "hero_title": "جرّب هواية جديدة",
+    "hero_lead": "بازل ومكعبات وألعاب جماعية وعربيات ريموت ومجسمات للتركيب، لوقتك الفاضي لوحدك أو مع صحابك.",
+    "hero_button": "شوف الجديد عندنا",
+    "cats_title": "اختار هوايتك",
+    "see_all": "كل الهوايات",
+    "new_title": "جديد على الرف",
+    "story_eyebrow": "قبل ما نعرض أي لعبة",
+    "story_title": "لعبة تستاهل وقتك",
+    "story_body": "بنختار ألعاب ومجسمات تقعد معاك: بازل تتجمّع على الترابيزة، ومكعب في جيبك، وعربية ريموت للخروجة. وفي وصف كل منتج بنكتب فيه إيه بالظبط، عشان تعرف هتستلم إيه قبل ما تطلب.",
+    "story_button": "تصفّح الهوايات",
+    "sale_tag": "لقطة",
+    "sale_title": "وفّر على هوايتك",
+    "sale_text": "نزّلنا سعر كام لعبة ومجسم، وهتلاقي السعرين مكتوبين على كل منتج.",
+    "sale_button": "كل الخصومات",
+    "trust_1_title": "اطلب وإنت مكانك",
+    "trust_1_text": "من الموبايل أو اللابتوب: ضيف اللي عاجبك للسلة وكمّل بياناتك.",
+    "trust_2_title": "مش عارف تبدأ بإيه؟",
+    "trust_2_text": "قولنا على واتساب بتحب إيه وهتلعب مع مين، ونرشّحلك اللي يناسبك.",
+    "trust_3_title": "لو غيّرت رأيك",
+    "trust_3_text": "لو اللعبة طلعت مش زي ما توقعت، شروط الاستبدال والاسترجاع موجودة في سياسة المتجر.",
+    "footer_line": "محل ألعاب وهوايات للشباب والكبار: بازل ومكعبات وشطرنج وعربيات ريموت ومجسمات خشب للتركيب.",
+    "empty_title": "الرف مستني اللعب",
+    "empty_state": "بنطلّع الألعاب الجديدة ونرصّها على الرف، ارجعلنا كمان مرة."
+  }
+}

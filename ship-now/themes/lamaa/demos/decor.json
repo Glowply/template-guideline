@@ -1,0 +1,63 @@
+{
+  "theme": "lamaa",
+  "slug": "lamaa-decor",
+  "title": "Lamaa",
+  "picker": { "name": "لمعة · ديكور وتحف", "categories": ["ecommerce", "homedecor"] },
+  "palettes": [
+    { "text": "#1A1F1E", "button": "#2A5552", "footer": "#132321", "accent": "#E7D2BA", "surface": "#EFEAE3" },
+    { "name": "Oxblood / عنابي", "text": "#221A1A", "button": "#6E2E2A", "footer": "#241516", "accent": "#EBD3CC", "surface": "#F5ECE9" },
+    { "name": "Charcoal / فحمي", "text": "#1C1B1A", "button": "#4A4642", "footer": "#171615", "accent": "#DEDAD3", "surface": "#F0EEEA" }
+  ],
+  "photos": {
+    "hero": { "pixabay": 4775867, "alt": "فانوس معدن مخرّم منوّر وظل نقشته على الحيطة", "credit": "KRiemer" },
+    "collection": { "pexels": 33294116, "width": 1600, "alt": "إبريق نحاس فيه سنابل ناشفة قدام صينية معدن على رف خشب غامق", "credit": "Yeşim Çolak" },
+    "cat_vases": { "pexels": 10995878, "width": 1200, "alt": "فازة طويلة مخططة بلون العسل وجنبها فازة بيضا على خلفية غامقة", "credit": "Ahmad Jumaa Khamis" },
+    "cat_lanterns": { "pexels": 36168883, "width": 1200, "alt": "فانوس معدن دهبي مخرّم منوّر من جوّه بشمعتين صغيرين", "credit": "Nabil Atiche" },
+    "cat_brass": { "pexels": 35503978, "width": 1200, "alt": "قطعة نحاس مضلّعة لامعة على رف خشب غامق", "credit": "Alisa Skripina" },
+    "p_crackle_vase": { "pexels": 8479191, "width": 1200, "alt": "فازة سيراميك رمادي بتشقيقات ناعمة في إضاءة جانبية على خلفية سودا", "credit": "曾小米" },
+    "p_brown_vase": { "pexels": 40205116, "width": 1200, "alt": "فازة بني مطفي برقبة طويلة فيها فروع بكور بيضا على خلفية سودا", "credit": "Valentin Ivantsov" },
+    "p_engraved_brass": { "pexels": 19836032, "width": 1200, "alt": "فازة نحاس محفورة بحافة متموّجة على أرضية خشب غامقة", "credit": "Lesandu Alokabandara" },
+    "p_brass_urn": { "pexels": 31738797, "width": 1200, "alt": "زهرية نحاس بإيدين فيها ورد ناشف أبيض في ضوء جانبي", "credit": "Luk Sauvage" },
+    "p_glass_lantern": { "pixabay": 6949956, "alt": "فانوس معدن كبير بإزاز منقوش منوّر على ترابيزة قدام حيطة غامقة", "credit": "alokshrivastwa" },
+    "p_small_lantern": { "pexels": 33689648, "width": 1200, "alt": "فانوس صغير بإطار دهبي وإزاز شفاف على سطح لامع", "credit": "koko photography" }
+  },
+  "categories": [
+    { "slug": "vases", "name": "فازات", "photo": "cat_vases" },
+    { "slug": "lanterns", "name": "فوانيس", "photo": "cat_lanterns" },
+    { "slug": "brass", "name": "نحاسيات", "photo": "cat_brass" }
+  ],
+  "products": [
+    { "name": "فازة سيراميك بتشقيقات ناعمة", "price": 950, "sale": null, "category": "vases", "photo": "p_crackle_vase", "featured": true, "description": "فازة سيراميك رمادي مايل للأخضر بلمعة خفيفة وتشقيقات ناعمة في الطلاء، رقبتها رفيعة وبطنها مدوّرة. شكلها هادي ويبان أحلى لوحدها على رف أو ترابيزة جانبية." },
+    { "name": "فازة بني مطفي برقبة طويلة", "price": 780, "sale": null, "category": "vases", "photo": "p_brown_vase", "featured": true, "description": "فازة بلون بني مطفي بقاعدة مدوّرة ورقبة طويلة، تتحط فيها فروع ناشفة أو تفضل فاضية. الفروع اللي في الصورة للعرض بس." },
+    { "name": "فانوس معدن بإزاز منقوش", "price": 2200, "sale": null, "category": "lanterns", "photo": "p_glass_lantern", "featured": true, "description": "فانوس كبير بإطار معدن مخرّم وألواح إزاز مطفي عليها نقشة ورد، تحط جوّاه شمعة ليد وينوّر الركن بضوء هادي. القطع اللي حواليه في الصورة للعرض بس." },
+    { "name": "فانوس صغير بإطار دهبي", "price": 450, "sale": 380, "category": "lanterns", "photo": "p_small_lantern", "featured": false, "description": "فانوس صغير بإطار معدن بلون دهبي وإزاز شفاف وإيد للتعليق، يتحط على رف أو مكتب ويتحط جوّاه شمعة ليد صغيرة." },
+    { "name": "فازة نحاس محفورة بحافة متموّجة", "price": 1350, "sale": null, "category": "brass", "photo": "p_engraved_brass", "featured": true, "description": "فازة نحاس على قاعدة رفيعة، جسمها محفور بنقوش ورق شجر وحافتها متموّجة. لونها نحاسي غامق، ودرجة اللمعة ممكن تختلف شوية من قطعة للتانية." },
+    { "name": "زهرية نحاس بإيدين", "price": 1600, "sale": 1350, "category": "brass", "photo": "p_brass_urn", "featured": false, "description": "زهرية نحاس بلون غامق على قاعدة عالية وليها إيدين على الجناب، تنفع للورد الناشف أو تتحط لوحدها على كونسول. الورد اللي في الصورة للعرض بس." }
+  ],
+  "text": {
+    "strip": "فازات وفوانيس ونحاسيات، مختارة قطعة قطعة",
+    "hero_eyebrow": "ديكور وتحف",
+    "hero_title": "قطعة تخطف العين",
+    "hero_lead": "فوانيس ونحاس وفازات بنختارها بالواحدة، عشان ركن واحد في بيتك يبقى أول حاجة تتشاف.",
+    "hero_button": "تسوّق القطع",
+    "cats_eyebrow": "تسوّق على حسب القطعة",
+    "cats_title": "فازات وفوانيس ونحاس",
+    "collection_eyebrow": "القطع اللي بنحبها",
+    "collection_title": "قطعة واحدة تكفي الركن",
+    "see_all": "كل القطع",
+    "quote": "البيت مش محتاج حاجات كتير، محتاج قطعة واحدة صح.",
+    "quote_sub": "اختارها بعينك، وهي تعمل الباقي.",
+    "quote_button": "دوّر على قطعتك",
+    "sale_eyebrow": "عروض الديكور",
+    "sale_title": "قطع نزل سعرها",
+    "trust_1_title": "قطعتك في خطوات",
+    "trust_1_text": "حط القطعة في السلة وكمّل بيانات الطلب في خطوات بسيطة.",
+    "trust_2_title": "نساعدك على واتساب",
+    "trust_2_text": "محتار في مقاس الفازة أو لون النحاس؟ اسألنا على واتساب قبل ما تطلب.",
+    "trust_3_title": "شروط الاسترجاع",
+    "trust_3_text": "شروط الاستبدال والاسترجاع مكتوبة في سياسة المتجر، شوفها قبل ما تأكد طلبك.",
+    "footer_line": "فازات وفوانيس ونحاسيات مختارة بالواحدة، لكل ركن عايز يلفت النظر.",
+    "empty_title": "بنرتّب القطع للعرض",
+    "empty_state": "القطع هتظهر هنا أول ما نعرضها."
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "theme": "shaare",
+  "slug": "shaare-mobile",
+  "title": "Shaare",
+  "picker": {
+    "name": "شارع · موبايل وسماعات",
+    "categories": [
+      "ecommerce",
+      "technology"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#121417",
+      "button": "#16181C",
+      "footer": "#0D0F12",
+      "accent": "#62E3EC",
+      "surface": "#EAF1F2"
+    },
+    {
+      "name": "Violet / بنفسجي",
+      "text": "#16122A",
+      "button": "#5B3FD9",
+      "footer": "#120E24",
+      "accent": "#C8B6FF",
+      "surface": "#EEEAF8"
+    },
+    {
+      "name": "Pink / فوشيا",
+      "text": "#1E1218",
+      "button": "#D21F68",
+      "footer": "#1A0E14",
+      "accent": "#FFB0CE",
+      "surface": "#F7EBF0"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Vertical e-commerce product photo of one pair of unbranded wireless headphones in matte bright orange, standing upright with the headband on top, seen from a slight three-quarter angle. Perfectly round ear cups whose outer faces are flat plain circular discs, soft black leatherette cushions, a smooth wide one-piece matte orange plastic headband that folds at small hinges just above the cups. No metal arms, no exposed sliders, no mesh, no square or rectangular cups, no buttons or emblems. The headphones sit in the exact centre of the frame with generous empty space around them. Seamless plain very light grey studio background, bright hard daylight from the upper right casting one crisp clean shadow to the lower left, sharp focus, bold modern street-style catalogue look. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b95/_9iiO58i9hpb0tNJUN5mo_rAneEoTO.jpg",
+      "alt": "هيدفون برتقالي بكوبايات مدوّرة ووسادات سودا واقف على خلفية رمادي فاتح",
+      "credit": "fal.ai"
+    },
+    "story": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape lifestyle photo on a sunny street in Cairo with sand-coloured apartment buildings and balconies softly out of focus behind, no shop signs in view. A young man with light-medium skin wearing a loose plain white cotton t-shirt, framed from the shoulders down to the waist so no part of his face is visible, wears matte bright orange wireless headphones resting around his neck: perfectly round ear cups with flat plain circular disc faces and black cushions, a smooth wide orange headband. With both hands he holds a small matte mint green earbuds charging case, a flat oval pebble, at chest height. No phone in view. Bright hard daylight, crisp shadows, the headphones and hands in the centre of the frame. No readable signs, no number plates. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b95/j0LojXcwLrgvT0O36S4kQ_dYsOrECz.jpg",
+      "alt": "شاب بتيشيرت أبيض حاطط هيدفون برتقالي على رقبته وماسك علبة سماعة نعناعي في شارع مشمس",
+      "credit": "fal.ai"
+    },
+    "cat_cases": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of three empty unbranded silicone phone cases with no phone inside, in matte black, bright orange and mint green, fanned out and overlapping like playing cards, seen from the back, slightly from above. Each case has only one plain tall narrow rounded-rectangle hole in the top-left corner where the plain grey background shows through; no camera lenses, no square camera island. The group sits in the centre of the frame with even margins. Seamless plain very light grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b7d/zPzORWQjO8Yozwk_g19-6_bv82Hw7n.jpg",
+      "alt": "تلات جرابات سيليكون أسود وبرتقالي ونعناعي فوق بعض",
+      "credit": "fal.ai"
+    },
+    "cat_charging": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo seen from above: one mint green braided USB-C charging cable with exactly two ends, loosely coiled into a neat loop, one USB-C plug at each end, lying beside a small matte black rounded wall charger that lies on its side showing two round European plug pins (Europlug, as used in Egypt) and one USB-C port. No flat pins, no extra cables. The charger and cable sit in the centre of the frame with even margins. Seamless plain very light grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b95/ElaZ0KT29XuaBy9qVC_rG_5nXcCugv.jpg",
+      "alt": "كابل تايب سي مضفّر نعناعي ملفوف جنب شاحن حيطة أسود بفيشة سنّين",
+      "credit": "fal.ai"
+    },
+    "cat_audio": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce flat-lay product photo seen straight from above: a pair of unbranded wireless headphones in matte bright orange lying flat and open, the headband forming a simple U shape at the top and both round ear cups at the bottom facing up so their soft black leatherette cushions are visible; the headband ends on each side in a short straight block with a small fold hinge holding the cup. To the right, a small open flat oval pebble-shaped charging case in matte mint green holding two round stemless mint earbuds. Realistic proportions, no buttons or emblems, no stems on the earbuds. The two products sit together in the centre of the frame with even margins. Seamless plain very light grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33baa/BgZXbvdqrS_xtun5tj0wq_0y1OBG9u.jpg",
+      "alt": "هيدفون برتقالي مفرود وجنبه علبة سماعة بلوتوث نعناعي مفتوحة",
+      "credit": "fal.ai"
+    },
+    "p_crossbody": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one empty unbranded matte black silicone phone case with no phone inside, seen from the back and lying flat, with a thick bright orange and black braided crossbody strap clipped to two small metal rings at its bottom corners, the strap curving loosely around the case. The case has only one plain tall narrow rounded-rectangle hole in the top-left corner where the plain grey background shows through; no camera lenses, no square camera island. The case and strap sit in the centre of the frame with even margins, seen from above. Seamless plain very light grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b7d/D7a0kM_taeqPmLulcGlq-_8eDTnSwm.jpg",
+      "alt": "جراب سيليكون أسود وحواليه حبل كروس مضفّر برتقالي وأسود",
+      "credit": "fal.ai"
+    },
+    "p_powerbank": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one unbranded slim power bank in matte bright orange, a flat rounded rectangle about the size of a phone, lying at a slight angle, with one USB-C port on its short end and a short black cable coiled beside it. No display, no lights, no buttons on the face, plain smooth surface. The power bank sits in the centre of the frame with even margins, three-quarter view from slightly above. Seamless plain very light grey studio background, bright hard daylight from the upper right casting a crisp clean shadow to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b7e/47T_tsGhLh_IvtYe9aMGb_mDoMxCjW.jpg",
+      "alt": "باور بانك برتقالي رفيع وجنبه كابل أسود قصير ملفوف",
+      "credit": "fal.ai"
+    },
+    "p_stand": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one unbranded foldable desk phone stand in matte black aluminium with an adjustable hinged arm, holding a plain smartphone upright seen from the front. The phone shows an edge-to-edge dark switched-off screen with very thin even bezels, no notch, no visible camera hole, no visible buttons. The stand and phone sit in the centre of the frame with even margins, a slight three-quarter view. Seamless plain very light grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b7e/qKOg8Vu1jX-fUK0rpYcdW_gc5XfjDc.jpg",
+      "alt": "حامل موبايل ألومنيوم أسود بمفصلتين شايل موبايل شاشته مطفية",
+      "credit": "fal.ai"
+    },
+    "p_charger": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one unbranded compact wall charger in matte black, a small rounded block lying on its side so its two round European plug pins (Europlug, as used in Egypt) point to the left, with one USB-C port on its other end and a mint green braided USB-C cable plugged in and curving loosely in front of it. No flat pins, no lights. The charger and cable sit in the centre of the frame with even margins, three-quarter view from slightly above. Seamless plain very light grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b7f/hn0dLuKwt1Lkc2TbYbTUo_KexpisUo.jpg",
+      "alt": "شاحن حيطة أسود بفيشة سنّين مدوّرين وفيه كابل مضفّر نعناعي",
+      "credit": "fal.ai"
+    },
+    "p_earbuds": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of unbranded true wireless earbuds in matte mint green: a small flat oval pebble-shaped charging case with its lid open, and the two round stemless earbuds placed in front of it, each a small smooth rounded bud with a soft grey silicone tip. No stems, no lights, no buttons. The case and earbuds sit in the centre of the frame with even margins, three-quarter view from slightly above. Seamless plain very light grey studio background, bright hard daylight from the upper right casting crisp clean shadows to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b7d/eoqprNoeYm2gVq_VkTs8q_fwXk0GTl.jpg",
+      "alt": "سماعتين بلوتوث مدوّرين لونهم نعناعي قدام علبة الشحن المفتوحة",
+      "credit": "fal.ai"
+    },
+    "p_headphones": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square e-commerce product photo of one pair of unbranded folding wireless headphones in matte bright orange, lying flat on their back with the headband curving away from the camera and both ear cups facing up towards the camera, seen from slightly above. The headband is a wide flat matte orange band that ends on each side in a short straight block with a visible small fold hinge, and each block holds a round ear cup from above. Each cup has a flat plain circular disc face and a soft black leatherette cushion. No metal arms, no exposed sliders, no mesh, no square or rectangular cups, no buttons or emblems. The headphones sit in the centre of the frame with even margins. Seamless plain very light grey studio background, bright hard daylight from the upper right casting one crisp clean shadow to the lower left, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33ba2/SbHGmIGI7GFtxPA81KBMy_joepGGGa.jpg",
+      "alt": "هيدفون لاسلكي برتقالي مفرود ووساداته السودا لفوق",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    {
+      "slug": "cases-holders",
+      "name": "جرابات وحوامل",
+      "photo": "cat_cases"
+    },
+    {
+      "slug": "chargers-power-banks",
+      "name": "شواحن وباور بانك",
+      "photo": "cat_charging"
+    },
+    {
+      "slug": "headphones-earbuds",
+      "name": "سماعات",
+      "photo": "cat_audio"
+    }
+  ],
+  "products": [
+    {
+      "name": "جراب سيليكون بحبل كروس",
+      "price": 280,
+      "sale": 230,
+      "category": "cases-holders",
+      "photo": "p_crossbody",
+      "featured": false,
+      "description": "جراب سيليكون أسود مطفي وحبل مضفّر برتقالي بيتشبك في حلقتين تحت، فتعلّق الموبايل على كتفك وإيديك فاضية. اكتب موديل موبايلك مع الطلب."
+    },
+    {
+      "name": "باور بانك رفيع برتقالي",
+      "price": 750,
+      "sale": 640,
+      "category": "chargers-power-banks",
+      "photo": "p_powerbank",
+      "featured": false,
+      "description": "باور بانك مسطّح قد الموبايل بمدخل USB-C، يدخل جيب الجاكيت أو الشنطة الصغيرة، ومعاه كابل قصير."
+    },
+    {
+      "name": "حامل موبايل للمكتب",
+      "price": 320,
+      "sale": null,
+      "category": "cases-holders",
+      "photo": "p_stand",
+      "featured": true,
+      "description": "حامل ألومنيوم أسود بيتطبق، بيرفع الموبايل قدام عينك وإنت بتتفرّج أو بتكلّم فيديو، وزاويته بتتظبط من مفصلتين."
+    },
+    {
+      "name": "شاحن حيطة بكابل مضفّر",
+      "price": 450,
+      "sale": null,
+      "category": "chargers-power-banks",
+      "photo": "p_charger",
+      "featured": true,
+      "description": "شاحن أسود صغير بفيشة سنّين مدوّرين ومخرج USB-C، ومعاه كابل تايب سي مضفّر بلون نعناعي."
+    },
+    {
+      "name": "سماعة بلوتوث بعلبة شحن",
+      "price": 690,
+      "sale": null,
+      "category": "headphones-earbuds",
+      "photo": "p_earbuds",
+      "featured": true,
+      "description": "سماعتين مدوّرين من غير ديل بلون نعناعي، وعلبة شحن بيضاوية على قد كف الإيد."
+    },
+    {
+      "name": "هيدفون لاسلكي برتقالي",
+      "price": 1150,
+      "sale": null,
+      "category": "headphones-earbuds",
+      "photo": "p_headphones",
+      "featured": true,
+      "description": "هيدفون بلوتوث بكوبايات مدوّرة ووسادات سودا طرية، وطوقه بيتطبق عشان يدخل الشنطة. لونه البرتقالي باين من بعيد."
+    }
+  ],
+  "text": {
+    "strip": "إكسسوارات موبايل وسماعات بألوان جريئة",
+    "search_placeholder": "اكتب موديل موبايلك أو اسم المنتج…",
+    "hero_tag": "موبايل وسماعات",
+    "hero_title": "اسمع بستايلك",
+    "hero_lead": "سماعات وجرابات وشواحن بألوان صريحة، تمشي مع لبسك وتخدم موبايلك كل يوم.",
+    "hero_button": "شوف الجديد",
+    "cats_title": "اختار اللي ناقصك",
+    "see_all": "كل الإكسسوارات",
+    "new_title": "آخر ما نزل",
+    "story_eyebrow": "مش مجرد إكسسوار",
+    "story_title": "حاجات بتتشاف معاك",
+    "story_body": "بنختار السماعات والجرابات والشواحن على أساس حاجتين: شكل يمشي مع لبسك، واستعمال مريح كل يوم. وفي صفحة كل جراب هتلاقي موديلات الموبايل اللي بيركب عليها.",
+    "story_button": "اختار لونك",
+    "sale_tag": "أسعار نازلة",
+    "sale_title": "نفس الستايل بسعر أخف",
+    "sale_text": "قطع مختارة من الجرابات والشواحن بقت بسعر أقل من الأول.",
+    "sale_button": "اتفرّج على المحل كله",
+    "trust_1_title": "سلّة وعنوان وخلاص",
+    "trust_1_text": "حط اللي عجبك في السلة وكمّل بياناتك، وطلبك يوصلنا على طول.",
+    "trust_2_title": "موبايلك موديل إيه؟",
+    "trust_2_text": "ابعتلنا اسم الموديل على واتساب ونقولك أنهي جراب وشاحن يناسبوه.",
+    "trust_3_title": "لو حبيت تبدّل",
+    "trust_3_text": "شروط التبديل والإرجاع موجودة في صفحة سياسة المتجر.",
+    "footer_line": "جرابات وسماعات وشواحن لموبايلك، مختارة على الشكل والاستعمال.",
+    "empty_title": "الجديد لسه في الكرتونة",
+    "empty_state": "بنفتح الكراتين ونجهّز الألوان، ابقى ارجعلنا."
+  }
+}

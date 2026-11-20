@@ -1,0 +1,122 @@
+{
+  "theme": "souq",
+  "slug": "souq-clothes",
+  "title": "Souq",
+  "picker": { "name": "سوق · ملابس", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#171A2C", "button": "#3B4BA0", "footer": "#141832", "accent": "#F6C9A0", "surface": "#EBECF5" },
+    { "name": "Raspberry / توتي", "text": "#24151B", "button": "#A3294F", "footer": "#25121A", "accent": "#F4C3CF", "surface": "#F6ECEE" },
+    { "name": "Caramel / كراميل", "text": "#241C15", "button": "#8A5A2B", "footer": "#22180F", "accent": "#F2D08A", "surface": "#F4EEE4" }
+  ],
+  "photos": {
+    "hero": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Wide e-commerce hero photo for a family clothing store: a bright, calm room with a plain warm white wall and a light oak floor. On the LEFT third of the frame stands a simple light oak clothing rail holding everyday family clothes on light wooden hangers: two men's button-up shirts in light blue and white, a long plain black abaya with long sleeves, a long sand-beige modest dress with long sleeves, two small children's t-shirts in sage green and soft yellow, and a small light blue striped children's pyjama top. On a low light oak bench beside the rail sit neat folded stacks of jeans and plain t-shirts in navy, grey and white. The right two-thirds of the frame is a calm, empty stretch of warm white wall and light floor with nothing on it. No people. Bright soft natural daylight from the left, light airy neutral tones. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b9c/kDTqygqx3tjsGhFcwrrFt_CZeAbh1k.jpg",
+      "alt": "راك خشب عليه قمصان وعباية وفستان طويل وتيشيرتات أطفال، وجنبه دكة عليها جينز وتيشيرتات مطبّقة",
+      "credit": "fal.ai"
+    },
+    "side_1": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Photo for a children's clothing banner: small children's clothes on small light wooden hangers on a slim light oak rail against a plain warm white wall: a sage green t-shirt, a soft yellow t-shirt, a light blue and white striped long-sleeved pyjama top, a pair of small light-wash jeans and a dusty pink cotton dress with short sleeves. The clothes are grouped in the upper middle of the frame; the lower part of the frame is plain empty warm white wall. No people, no children. Bright soft natural daylight, calm airy tones. No logos, no text, no labels, no prints, no brand marks, no recognisable characters, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b9c/DNLjJ1SNyWEV3YNN9Qq_N_IqKUndXJ.jpg",
+      "alt": "تيشيرتات وجينز وفستان أطفال متعلّقين على شماعات خشب",
+      "credit": "fal.ai"
+    },
+    "side_2": { "pixabay": 2583113, "alt": "بلوزات بألوان هادية متعلّقة على شماعات خشب قدام حيطة بيضا", "credit": "StockSnap" },
+    "cat_men": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square photo of men's everyday clothes: a neat stack of folded plain men's crew-neck t-shirts in navy, heather grey and white, beside a folded pair of dark blue jeans, on a light oak table against a plain warm white wall, grouped in the centre of the frame, bright soft natural daylight, gentle shadows, calm neutral tones. No people. No logos, no text, no labels, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b9c/q3vG4B49fFPQGWxnYuPqh_Wp9V1nJ3.jpg",
+      "alt": "تيشيرتات رجالي مطبّقة جنب بنطلون جينز على ترابيزة خشب",
+      "credit": "fal.ai"
+    },
+    "cat_women": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square photo of three long plain modest abayas hanging side by side on light wooden hangers on a slim light oak rail against a plain warm white wall: one black, one deep navy and one sand beige, each with long wide sleeves, falling straight down, centred in the frame, bright soft natural daylight, calm neutral tones. No people, no mannequin. No logos, no text, no labels, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b9c/oQTZHNvBQ44FwkY-_c6bQ_Xq0Fhrqc.jpg",
+      "alt": "تلات عبايات أسود وكحلي وبيج متعلّقين على شماعات خشب",
+      "credit": "fal.ai"
+    },
+    "cat_kids": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square flat lay photo of children's everyday clothes neatly folded on a light oak table, seen from above: small plain cotton t-shirts in light blue, coral and white, a folded pair of small light-wash jeans and a small plain grey zip-up hoodie, grouped in the centre of the frame, bright soft natural daylight, gentle shadows, calm airy tones. No people, no children. No logos, no text, no labels, no prints, no brand marks, no recognisable characters, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b9c/_oHSXhFBLtFIxylqMViZQ_h5e6etST.jpg",
+      "alt": "تيشيرتات أطفال وجينز وجاكت رمادي بسوستة مطبّقين على ترابيزة خشب",
+      "credit": "fal.ai"
+    },
+    "p_shirt": { "pixabay": 1868990, "alt": "قمصان رجالي مطبّقة فوق بعض، أولهم أبيض بنقشة زرقا صغيرة", "credit": "sobilove4" },
+    "p_jeans": { "pixabay": 4907233, "alt": "بناطيل جينز بغسلات مختلفة مطبّقة فوق بعض", "credit": "ds_30" },
+    "p_abaya": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a single long plain black abaya with long wide sleeves and a simple round neckline, hanging on a light wooden hanger against a plain white seamless background, the whole garment visible and centred in the frame, soft diffused daylight, gentle soft shadow, e-commerce catalogue style. No people, no mannequin. No logos, no text, no labels, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b9c/dgfQ0OGtiT4M12-bElI1O_hcoYPkwG.jpg",
+      "alt": "عباية سودا سادة متعلّقة على شماعة خشب",
+      "credit": "fal.ai"
+    },
+    "p_women_pyjama": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a neatly folded women's long-sleeved cotton pyjama set in dusty rose pink with thin white piping on the collar and cuffs: the folded top lying on the folded long trousers, seen from slightly above, on a plain white seamless background, soft diffused daylight, gentle soft shadow, centred, e-commerce catalogue style. No people. No logos, no text, no labels, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b9c/bhD8lTHrWcSQQ7f50EQ_6_sGGvrFfl.jpg",
+      "alt": "بيجامة حريمي بمبي بحواف بيضا مطبّقة",
+      "credit": "fal.ai"
+    },
+    "p_kids_pyjama": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a small children's long-sleeved cotton pyjama set with light blue and white stripes: the top and the long trousers laid flat side by side as a flat lay, seen from above, on a plain white seamless background, soft diffused daylight, gentle soft shadow, centred, e-commerce catalogue style. No people, no children. No logos, no text, no labels, no prints, no brand marks, no recognisable characters, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b9c/qpC6fPaXuHVIzAiLNPKT0_UZt17yHe.jpg",
+      "alt": "بيجامة أطفال مقلّمة أزرق فاتح في أبيض",
+      "credit": "fal.ai"
+    },
+    "p_kids_tees": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Studio product photo of a set of three small plain children's crew-neck cotton t-shirts in sage green, soft yellow and white, neatly folded and stacked, slightly fanned so each colour shows, seen from slightly above, on a plain white seamless background, soft diffused daylight, gentle soft shadow, centred, e-commerce catalogue style. No people, no children. No logos, no text, no labels, no prints, no brand marks, no recognisable characters, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33b9d/KQKqwX_y-xUdtQVHWb911_uLcU36uE.jpg",
+      "alt": "تلات تيشيرتات أطفال أخضر فاتح وأصفر وأبيض مطبّقين فوق بعض",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    { "slug": "men", "name": "رجالي", "photo": "cat_men" },
+    { "slug": "women", "name": "حريمي", "photo": "cat_women" },
+    { "slug": "kids", "name": "أطفال", "photo": "cat_kids" }
+  ],
+  "products": [
+    { "name": "قميص رجالي قطن بكم طويل", "price": 520, "sale": null, "category": "men", "photo": "p_shirt", "featured": true, "description": "قميص قطن بياقة كلاسيك وكم طويل، ينفع للشغل والخروج، وموجود سادة ومنقوش." },
+    { "name": "بنطلون جينز رجالي قصّة مستقيمة", "price": 650, "sale": 560, "category": "men", "photo": "p_jeans", "featured": true, "description": "جينز بخمس جيوب وقصّة مستقيمة مريحة، بغسلة غامقة وفاتحة ورمادي." },
+    { "name": "عباية سادة سودا بكم واسع", "price": 890, "sale": null, "category": "women", "photo": "p_abaya", "featured": true, "description": "عباية سادة طويلة برقبة مدوّرة وكم واسع، تتلبس في الخروجات والمشاوير اليومية." },
+    { "name": "بيجامة حريمي قطن بكم طويل", "price": 480, "sale": 420, "category": "women", "photo": "p_women_pyjama", "featured": true, "description": "قميص بياقة وزراير وبنطلون طويل، من القطن وبحواف بيضا رفيعة، للبيت والنوم." },
+    { "name": "بيجامة أطفال قطن مقلّمة", "price": 320, "sale": 270, "category": "kids", "photo": "p_kids_pyjama", "featured": false, "description": "بلوزة وبنطلون قطن بأساور عند الإيد والرجل، للنوم واللعب في البيت." },
+    { "name": "طقم 3 تيشيرتات أطفال سادة", "price": 360, "sale": null, "category": "kids", "photo": "p_kids_tees", "featured": true, "description": "تلات تيشيرتات قطن برقبة مدوّرة، بالأخضر الفاتح والأصفر والأبيض، للبيت والنادي والخروج." }
+  ],
+  "text": {
+    "strip": "هدوم كل يوم لكل البيت: رجالي وحريمي وأطفال",
+    "search_placeholder": "محتاج لبس لمين النهارده؟",
+    "hero_eyebrow": "رجالي · حريمي · أطفال",
+    "hero_title": "هدوم كل يوم للعيلة كلها",
+    "hero_lead": "قمصان وجينز وعبايات وبيجامات وتيشيرتات أطفال، تقارن بين الموديلات والأسعار وتختار على راحتك.",
+    "hero_button": "شوف كل الهدوم",
+    "side_1_title": "لبس الأطفال",
+    "side_1_text": "تيشيرتات وجينز وفساتين للصغيرين",
+    "side_2_title": "حريمي",
+    "side_2_text": "بلوزات وعبايات وبيجامات",
+    "cats_title": "لبس لكل واحد في البيت",
+    "see_all": "كل الهدوم",
+    "featured_title": "قطع أساسية لكل يوم",
+    "sale_tag": "أسعار مخفّضة",
+    "sale_title": "وفّر في لبس العيلة",
+    "sale_text": "قطع مختارة من الرجالي والحريمي والأطفال، والسعر القديم والجديد قدامك على كل منتج.",
+    "sale_button": "تسوّق من المتجر",
+    "trust_1_title": "طلب واحد للعيلة كلها",
+    "trust_1_text": "حط لبسك ولبس الأولاد في نفس السلة وكمّل الطلب مرة واحدة.",
+    "trust_2_title": "اسألنا عن المقاسات",
+    "trust_2_text": "ابعتلنا على واتساب سن الطفل أو مقاسك المعتاد ونساعدك تختار.",
+    "trust_3_title": "لو المقاس مش مظبوط",
+    "trust_3_text": "شروط الاستبدال والاسترجاع مكتوبة في سياسة المتجر.",
+    "trust_4_title": "كل قسم لوحده",
+    "trust_4_text": "ادخل على رجالي أو حريمي أو أطفال من القايمة، أو اكتب اسم القطعة في البحث.",
+    "footer_line": "متجر هدوم يومية للرجالي والحريمي والأطفال: قمصان وجينز وعبايات وبيجامات.",
+    "empty_title": "الدولاب بيتملي",
+    "empty_state": "بنرتّب الموديلات على الشماعات، زورنا تاني."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "theme": "nesma",
+  "slug": "nesma-kidswear",
+  "title": "Nesma",
+  "picker": { "name": "نسمة · ملابس أطفال", "categories": ["ecommerce", "kids"] },
+  "palettes": [
+    { "text": "#2A2724", "button": "#7F6A58", "footer": "#34302B", "accent": "#E6DDD0", "surface": "#F4F0EA" },
+    { "name": "Rose / وردي هادي", "text": "#2E2426", "button": "#A0646E", "footer": "#3A2A2E", "accent": "#EFD8D6", "surface": "#F6EBEA" },
+    { "name": "Sage / أخضر مريمية", "text": "#1F2622", "button": "#5F7A66", "footer": "#26302A", "accent": "#DCE6DC", "surface": "#EEF3EE" }
+  ],
+  "photos": {
+    "hero": { "pexels": 28259750, "width": 1400, "alt": "هدوم أطفال بدرجات البيج والبني متعلقة على شماعات خشب في راك", "credit": "Ruxanda Scutelnic" },
+    "story": { "pexels": 28259751, "width": 1400, "alt": "قرب على كم أوفرول قطن مطبوع جنب كم بلوفر تريكو", "credit": "Ruxanda Scutelnic" },
+    "cat_baby": { "pexels": 28259746, "width": 1200, "alt": "هدوم بيبي على شماعات خشب جنب أسد قطيفة", "credit": "Ruxanda Scutelnic" },
+    "cat_girls": { "ai": "google/nano-banana-2.1", "prompt": "Photo for a small children's clothing shop. Four little girls' cotton dresses in soft pink, cream, pale sage and dusty lilac, with small prints and ruffled short sleeves, each on a small natural wooden hanger, hanging close together on a light pine wooden clothes rail, seen slightly from the side so the dresses overlap. The inside of every neckline is plain fabric with no labels or tags. Plain warm off-white wall behind, soft diffused window daylight from the left, muted warm neutral colour grading, subtle film grain, shallow depth of field. No people, no mannequin. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:4, 2K, JPEG; resized to 1200 wide to stay under 500 KB)", "url": "https://v3b.fal.media/files/b/0ab33bbc/BYxJJ_OkcjjyZioVM0yw8_nesma-kidswear-cat-girls-1200.jpg", "alt": "أربع فساتين بنات بألوان هادية متعلقة على شماعات خشب", "credit": "fal.ai" },
+    "cat_boys": { "pexels": 28259744, "width": 1200, "alt": "بلوفر بولو مقلّم متعلق على شماعة خشب في راك", "credit": "Ruxanda Scutelnic" },
+    "p_knit_romper": { "pexels": 28259754, "width": 1200, "alt": "أوفرول تريكو بيج بزراير متعلق على شماعة خشب", "credit": "Ruxanda Scutelnic" },
+    "p_bodysuits": { "ai": "google/nano-banana-2.1", "prompt": "Product photo for a small children's clothing shop. Three short-sleeved plain cotton baby bodysuits in cream, oatmeal beige and soft light grey, each on its own small natural wooden hanger, hanging side by side from a light pine wooden clothes rail. Plain warm off-white wall behind, soft diffused window daylight from the left, muted warm neutral colour grading, subtle film grain, shallow depth of field, eye-level view, the bodysuits centred with calm empty space around them. No people, no mannequin. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:4, 2K, JPEG; resized to 1200 wide to stay under 500 KB)", "url": "https://v3b.fal.media/files/b/0ab33bbc/4ymu_DGNrIoyYyq1UXE4N_nesma-kidswear-bodysuits-1200.jpg", "alt": "تلات بوديهات بيبي قطن أوف وايت وبيج ورمادي على شماعات خشب", "credit": "fal.ai" },
+    "p_dress": { "ai": "google/nano-banana-2.1", "prompt": "Product photo for a small children's clothing shop. A little girl's short-sleeved cotton dress in soft dusty rose with a tiny cream floral print, a rounded collar and a gathered knee-length skirt, hanging alone on a small natural wooden hanger from a light pine wooden clothes rail. Plain warm off-white wall behind, soft diffused window daylight from the left, muted warm neutral colour grading, subtle film grain, shallow depth of field, eye-level view, the dress centred with calm empty space around it. No people, no mannequin. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:4, 2K, JPEG; resized to 1200 wide to stay under 500 KB)", "url": "https://v3b.fal.media/files/b/0ab33bbc/vNcyA1RG6HRC6slzntQLT_nesma-kidswear-dress-1200.jpg", "alt": "فستان بنات قطن وردي بورد صغير متعلق على شماعة خشب", "credit": "fal.ai" },
+    "p_pyjama": { "ai": "google/nano-banana-2.1", "prompt": "Product photo for a small children's clothing shop. A child's two-piece long-sleeved cotton pyjama set in pale sage green with thin cream vertical stripes and cream piping on the collar and cuffs, the top and the trousers hanging together on one small natural wooden hanger from a light pine wooden clothes rail. Plain warm off-white wall behind, soft diffused window daylight from the left, muted warm neutral colour grading, subtle film grain, shallow depth of field, eye-level view, the set centred with calm empty space around it. No people, no mannequin. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:4, 2K, JPEG; resized to 1200 wide to stay under 500 KB)", "url": "https://v3b.fal.media/files/b/0ab33bbc/Osv_2cX319iMpdXTeDrmP_nesma-kidswear-pyjama-1200.jpg", "alt": "بيجامة أطفال أخضر فاتح بخطوط أوف وايت على شماعة خشب", "credit": "fal.ai" },
+    "p_polo": { "pexels": 28259757, "width": 1200, "alt": "بلوفر بولو تريكو بني بخطوط أوف وايت على شماعة خشب", "credit": "Ruxanda Scutelnic" },
+    "p_boy_set": { "ai": "google/nano-banana-2.1", "prompt": "Product photo for a small children's clothing shop. A toddler boy's two-piece summer set: a short-sleeved button-up shirt in light sand-beige cotton with a small chest pocket and natural buttons, and matching shorts with an elastic waist, hanging together on one small natural wooden hanger from a light pine wooden clothes rail. Plain warm off-white wall behind, soft diffused window daylight from the left, muted warm neutral colour grading, subtle film grain, shallow depth of field, eye-level view, the set centred with calm empty space around it. No people, no mannequin. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:4, 2K, JPEG; resized to 1200 wide to stay under 500 KB)", "url": "https://v3b.fal.media/files/b/0ab33bbc/YPzekeblp9MXiE7wHwqh5_nesma-kidswear-boyset-1200.jpg", "alt": "طقم قميص وشورت بيج متعلق على شماعة خشب", "credit": "fal.ai" }
+  },
+  "categories": [
+    { "slug": "baby", "name": "بيبي", "photo": "cat_baby" },
+    { "slug": "girls", "name": "بناتي", "photo": "cat_girls" },
+    { "slug": "boys", "name": "ولادي", "photo": "cat_boys" }
+  ],
+  "products": [
+    { "name": "أوفرول تريكو بزراير", "price": 650, "sale": null, "category": "baby", "photo": "p_knit_romper", "featured": true, "description": "أوفرول تريكو بكم طويل لونه بيج فاتح، بزراير من قدام بتسهّل اللبس والقلع، للبيبي في الأيام الساقعة." },
+    { "name": "طقم بادي قطن 3 قطع", "price": 420, "sale": 360, "category": "baby", "photo": "p_bodysuits", "featured": false, "description": "تلات بوديهات قطن بنص كم، أوف وايت وبيج ورمادي فاتح، بكباسين من تحت للبس اليومي في البيت." },
+    { "name": "فستان قطن مشجّر", "price": 520, "sale": null, "category": "girls", "photo": "p_dress", "featured": true, "description": "فستان قطن بنص كم وياقة مدوّرة، لونه وردي هادي بورد صغير أوف وايت، وجيبته مكشكشة لحد الركبة." },
+    { "name": "بيجامة قطن مقلّمة", "price": 480, "sale": 410, "category": "girls", "photo": "p_pyjama", "featured": false, "description": "بيجامة قطعتين بكم طويل، أخضر فاتح بخطوط رفيعة أوف وايت وحواف بيج، للنوم والقعدة في البيت." },
+    { "name": "بلوفر بولو تريكو مقلّم", "price": 550, "sale": null, "category": "boys", "photo": "p_polo", "featured": true, "description": "بلوفر تريكو بياقة بولو وزرارين، بني بخطوط عريضة أوف وايت، يتلبس على بنطلون أو شورت." },
+    { "name": "طقم قميص وشورت قطن", "price": 590, "sale": null, "category": "boys", "photo": "p_boy_set", "featured": true, "description": "قميص بنص كم وجيب صغير وشورت بأستك في الوسط، الاتنين بلون بيج رملي، للخروجات في الأيام الحر." }
+  ],
+  "text": {
+    "strip": "هدوم قطن وتريكو ناعمة للبيبي والبنات والولاد",
+    "hero_eyebrow": "لبس أطفال ناعم",
+    "hero_title": "هدوم ناعمة على جلدهم",
+    "hero_lead": "أوفرولات وفساتين وبيجامات وأطقم بألوان هادية، اختاري منها اللي يريّح طفلك ويعجبك شكله.",
+    "hero_button": "اختاري لطفلك",
+    "cats_title": "بتشتري لمين؟",
+    "featured_title": "قطع مختارة لأطفالك",
+    "see_all": "شوفي كل الهدوم",
+    "story_eyebrow": "عن اختيارنا",
+    "story_title": "القماش أول حاجة بنبص عليها",
+    "story_body": "بنختار كل قطعة على حسب ملمس قماشها وشكلها، عشان تبقى مريحة في اللبس اليومي. وبنكتب خامة كل قطعة وتفاصيلها في الوصف، عشان تختاري على أساس واضح.",
+    "story_button": "اتفرّجي على الهدوم",
+    "sale_title": "قطع عليها خصم",
+    "trust_1_title": "اطلبي من بيتك",
+    "trust_1_text": "ضيفي القطعة للسلة وكمّلي طلبك في خطوات بسيطة.",
+    "trust_2_title": "اسألينا عن المقاس",
+    "trust_2_text": "مش متأكدة المقاس هيظبط؟ ابعتيلنا سن طفلك على واتساب.",
+    "trust_3_title": "المقاس مش مظبوط؟",
+    "trust_3_text": "الاستبدال والاسترجاع حسب سياسة المتجر.",
+    "footer_line": "هدوم أطفال قطن وتريكو، بنختارها بشكلها وملمس قماشها.",
+    "empty_title": "هدوم جديدة في السكة",
+    "empty_state": "بنجهّز القطع وصورها، ابقي اطّلي علينا تاني."
+  }
+}
