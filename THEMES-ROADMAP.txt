@@ -265,7 +265,8 @@ SHOULD
     stops being every store's image host.
 [x] Decide sample products. Decided 2026-11-20: start stores empty, with the Arabic
     empty states. No template brings products, and WooCommerce's "Load sample
-    products" brings none either (glowply-dashboard 1.120.0, not pushed yet).
+    products" brings none either (glowply-dashboard 1.120.0, pushed 2026-11-20,
+    not deployed yet).
 
 ============================================================
 9. PER-DEMO CHECKLIST (on top of BUILD-PROMPT's self-check)

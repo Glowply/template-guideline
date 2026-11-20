@@ -190,7 +190,7 @@ The build path works and two designs exist. What stands between us and the switc
 - Breakdance 3.0.1.2 on main and deployed (2026-11-08); the glowply-builder-patch repo exists.
 - «نسمة» built; «لمعة» split into theme and demo files, with perfume and jewelry demos.
 - Empty states survive a store import (2026-11-20). On a store with no products, the first product row showed its heading over an empty row: no message for visitors, no add-product button for the owner. Cause: the row pointed at a fallback block, which pointed at the older message block. A store imports Global Blocks newest first and remaps only ids it has already imported, so that inner reference kept the library's id. Now every block is referenced from the home page, and the fallback block carries its own copy of the message. All 22 live demos were fixed in place.
-- No template brings sample products into a store any more (decided 2026-11-20): every new store starts empty and shows the empty states. glowply-dashboard 1.120.0, not pushed yet.
+- No template brings sample products into a store any more (decided 2026-11-20): every new store starts empty and shows the empty states. glowply-dashboard 1.120.0, pushed to main 2026-11-20 (e4edfdb); not deployed to the fleet yet.
 
 **Must fix before the switch-over** (from `THEMES-ROADMAP.txt` and `TO-GO-OVER.txt`)
 
