@@ -254,8 +254,9 @@ MUST
 [ ] Decide what happens when a live store imports a new template. Today the
     pre-import cleanup permanently deletes its home, cart, checkout, my-account and
     shop pages.
-[ ] Picker categories: the 21 above, in Arabic, as feed categories, so a merchant can
-    filter by category.
+[x] Picker categories: the 21 above, in Arabic, as feed categories, so a merchant can
+    filter by category. Done 2026-11-20 (glowply-builder-patch 1.4.3): signup-form wording and order;
+    lamaa-watches re-tagged watches, souq-general and gahez-store tagged general.
 [ ] Thumbnails: one screenshot recipe (desktop home page, same size) for every entry.
 [ ] Review rule: you review every design in full; for demos, photos and copy only.
     Nothing is activated in the picker before your sign-off.

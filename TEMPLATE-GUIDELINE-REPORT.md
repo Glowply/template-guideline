@@ -195,7 +195,7 @@ The build path works and two designs exist. What stands between us and the switc
 - [ ] Clear a saved font choice when a different template is imported (seen on a test store 2026-11-10).
 - [ ] Decide what happens when a live store imports a new template: today its home, cart, checkout, account and shop pages are permanently deleted.
 - [ ] Current library templates leave stores with no My account page.
-- [ ] Picker categories: the 21 categories, in Arabic, so merchants can filter.
+- [x] Picker categories: the 21 categories, in Arabic, so merchants can filter. Done 2026-11-20 in glowply-builder-patch 1.4.3. Every category is labelled in the signup form's wording and order, in a card under «اختار نوع نشاطك». The generic "ecommerce" pill is gone, and lamaa-watches and souq-general are re-tagged watches and general.
 - [ ] One thumbnail recipe for every entry.
 - [ ] Remove "test template 3" from the live feed.
 - [ ] Block public access to the onboarding log.
