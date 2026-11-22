@@ -103,8 +103,8 @@ Only these, from [global-settings.json](global-settings.json):
 
 ### 7. Arabic, right to left, phones
 
-- Every content wrapper gets `text-align: start` (Breakdance's Section CSS forces left), and `direction: rtl`.
-- Library subsites run in Arabic: the site language is `ar` (since 2026-11-20; the demo data step sets it), so pages are right to left and WooCommerce's own text is Arabic, as on stores. Admin users keep an English dashboard through their own profile language (`en_US`), and every library site has `glowply_admin_lang` = `en`, so the builder stays English. In the right-to-left canvas Breakdance's alignment buttons mean start and end: "left" lands on the right, as on stores.
+- Every content wrapper gets `text-align: start` (Breakdance's Section CSS forces left), and `direction: rtl` while the authoring subsite's language is English.
+- Library subsites keep the English site language, so the builder canvas is left to right and its alignment buttons do what they say (owner's call, 2026-11-22, after two days in Arabic). WooCommerce's own text is therefore English in library previews; stores show it in Arabic. Every library site has `glowply_admin_lang` = `en`, so the builder stays English.
 - Don't use `inset-inline-start/end`: the converter rewrites them to left/right. Use `margin-inline`, `padding-inline` and `gap`. For anything positioned absolutely, choose `right` or `left` on purpose (in Arabic, start is the right).
 - Copy every `@media` query exactly from `get-breakpoints`.
 - Nothing may scroll sideways at 390px.

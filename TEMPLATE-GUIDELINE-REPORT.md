@@ -53,7 +53,7 @@ The lesson: building with the MCP works, but only inside a written contract that
 | Area | Decision | Date |
 | --- | --- | --- |
 | Storefront language | Arabic RTL default; set by hand on pilot stores for now | 2026-11-01 |
-| Library site language | The new-design library subsites run in Arabic, so previews show WooCommerce's own text in Arabic as stores do; admin users keep an English dashboard through their profile language. The demo data step sets it for new demos | 2026-11-20 |
+| Library site language | The library subsites keep the English site language, so the builder canvas is left to right and its alignment buttons do what they say. WooCommerce's own text is English in previews and Arabic on stores. They ran in Arabic from 2026-11-20 and were switched back | 2026-11-22 |
 | Colours (ship-now) | Five labelled palette colours (Text, Button, Footer, Accent, Surface) plus the page background; alternatives stored as numbered palette sets | 2026-11-08 |
 | Per-template palettes | Store Setup shows the template's own palettes instead of the 8 shared ones; shipped in glowply-dashboard 1.113.0 | 2026-11-08 |
 | Fonts | 6 approved Arabic pairs; fonts stay on Breakdance's Google link | 2026-11-01 |
