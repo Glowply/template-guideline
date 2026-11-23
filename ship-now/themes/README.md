@@ -33,7 +33,7 @@ Then do BUILD-PROMPT's "Before you report" browser checks:
 
 Every library website must be live, not in maintenance mode: WooCommerce's coming-soon mode and Breakdance's maintenance mode both off. A new subsite starts in coming-soon mode; the data step turns it off. Check every page logged out.
 
-Library websites keep the English site language, so the builder canvas is left to right and Breakdance's alignment buttons do what they say; each page reads right to left through `direction: rtl` on its content wrappers. The 42 new-design subsites (blogs 97-138) ran in Arabic from 2026-11-20 and were switched back on 2026-11-22 (owner's call), because the right-to-left canvas made "left" land on the right. So WooCommerce's own text (add to cart, sale, cart and shop wording) is English in library previews and Arabic on stores. The main library site (blog 1) was set to Arabic as well and went back to English the same day. The builder stays English because every library site has `glowply_admin_lang` set to `en` (glowply-builder-patch shows the builder in Arabic when that option is missing; on stores glowply-dashboard sets it per user).
+Library websites keep the English site language, so the builder canvas is left to right and Breakdance's alignment buttons do what they say; each page reads right to left through `direction: rtl` on its content wrappers. The 42 new-design subsites (blogs 97-138) ran in Arabic from 2026-11-20 and were switched back on 2026-11-22 (owner's call), because the right-to-left canvas made "left" land on the right. Since 2026-11-23 the library's public pages are Arabic anyway, like stores: the must-use plugin `glowply-library-front-arabic.php` (source in `tools/library-mu/`) switches the locale to `ar` for public page views on every subsite except the main site (blog 1), so WooCommerce's own text (add to cart, sale badge, cart and shop wording) and the document direction match what a store shows, and the template thumbnails are captured that way. wp-admin, the builder app (`?breakdance=…`), its canvas iframe (`?breakdance_iframe=1`), AJAX, REST, cron and WP-CLI stay English. The currency still reads `EGP` because WooCommerce has no Arabic symbol for it; stores show `EGP` too. The builder stays English because every library site has `glowply_admin_lang` set to `en` (glowply-builder-patch shows the builder in Arabic when that option is missing; on stores glowply-dashboard sets it per user).
 
 The `empty` step (`tools/empty-states.php`, options under `empty_states` in theme.json) handles the home page while a store has no products. Stores start with none: no template brings sample products (decided 2026-11-20).
 - With no products at all, visitors see `empty_title` / `empty_state` and the store owner gets an add-product button.
@@ -45,6 +45,41 @@ Every empty-state block is referenced from the home page itself, never from insi
 The shop, category and search pages' empty state is store-wide, in glowply-dashboard (`storefront-empty-states.php`).
 
 `check-file` refuses a demo file that breaks a rule: a slug without the theme prefix, colours outside the lightness rules, a missing text slot, or a product pointing at a missing photo or category.
+
+## The real-store check
+
+[OWNER-RULES.txt](../../OWNER-RULES.txt) rule 7: a theme is judged on a store, not on its demo. Before a new theme or a layout change goes to the owner, run it once per theme (its demos share the layout), from `ship-now/`:
+
+```
+node tools/real-store-check.js run themes/attar/demos/beauty.json https://donotremovetest.myglowply.com/ --ssh donotrem1@209.112.89.220
+```
+
+The test store is donotremovetest.myglowply.com (owner's SSH key, added 2026-11-23; WordPress in `public_html`). With `--ssh`, the run signs itself in with a one-time WP-CLI magic link (`wp login create`, the store's wp-cli-login-server plugin), so no password is involved. On a store without SSH access, run `node tools/real-store-check.js login <store-url>` once instead, sign in yourself in the window it opens, close it, and leave out `--ssh`.
+
+`run` does three things:
+1. **Import.** It imports the theme into the store with the picker's own importer (`GlowplyOnboarding.importer.run()`, glowply-builder-patch's onboarding module). That's the exact code a merchant's pick runs, and it works for inactive feed entries.
+2. **Rough content.** It fills the store with [real-store/rough-store.json](../real-store/rough-store.json), in two passes:
+   - `bare`: a long Latin name, no logo, three products, one of them with no photo;
+   - `busy`: a short Arabic name and twelve products, two featured and one on sale.
+3. **Look.** Logged out, it captures home, shop, a product, the cart and my-account at 1440 and 390, and writes `real-store/runs/<slug>-<date>/report.md` with full-page screenshots. That folder isn't committed.
+
+The report flags what a script can see:
+- sideways scroll, and the element causing it;
+- text cut off, and the store's name shortened in the page's text;
+- broken images and placeholder photos;
+- English on the page;
+- empty-looking sections;
+- Store Setup's saved-font override, which an import doesn't clear;
+- non-200 pages.
+
+Whether the store still looks cared for is your call, from the screenshots.
+
+- **Only on a test store.** It deletes only products and categories it made (SKU and slug `rough-…`), and refuses to run on a store that has products of its own. It leaves the last pass's store name, brand name and products in place, and records the old name in the report.
+- **Pick options:**
+  - `--pass bare` or `--pass busy` runs one pass;
+  - `--no-import` reloads the content on the template the store already has;
+  - `shoot <url> …` runs only the logged-out checks, on any page, without signing in or changing anything.
+- **The signed-in profile** lives in `~/.glowply/real-store-chrome`. Close any Chrome window using it before a run.
 
 ## Rules for demo files
 
@@ -67,4 +102,6 @@ The shop, category and search pages' empty state is store-wide, in glowply-dashb
 | `taqa`, «طاقة» | supplements: `demos/supplements.json`, glowplylibrary.com/taqa-supplements/ (blog 106)<br>gaming: `demos/gaming.json`, glowplylibrary.com/taqa-gaming/ (blog 112), AI photos<br>sportswear: `demos/sportswear.json`, glowplylibrary.com/taqa-sportswear/ (blog 121), AI photos<br>sneakers: `demos/sneakers.json`, glowplylibrary.com/taqa-sneakers/ (blog 136), AI photos |
 | `shattour`, «شطّور» | baby: `demos/baby.json`, glowplylibrary.com/shattour-baby/ (blog 107)<br>toys: `demos/toys.json`, glowplylibrary.com/shattour-toys/ (blog 114)<br>pets: `demos/pets.json`, glowplylibrary.com/shattour-pets/ (blog 115) |
 | `beit`, «بيت» | furniture: `demos/furniture.json`, glowplylibrary.com/beit-furniture/ (blog 108)<br>garden: `demos/garden.json`, glowplylibrary.com/beit-garden/ (blog 116)<br>appliances: `demos/appliances.json`, glowplylibrary.com/beit-appliances/ (blog 125), AI photos<br>candles: `demos/candles.json`, glowplylibrary.com/beit-candles/ (blog 138) |
+| `attar`, «عطّار» | beauty: `demos/beauty.json`, glowplylibrary.com/attar-beauty/ (blog 140), inactive in the feed until sign-off. Designed with the Impeccable skill (2026-11-22): paper-toned page set in theme.json/layout.php (`#F7F2E9`), shop-sign hero with an arched photo on a shelf line, arched category niches, framed-label headings, mounted product cards with the short description, one framed trust notice, no eyebrows.<br>Real-store check, 2026-11-23, on donotremovetest:<br>· the import passed every step;<br>· both rough passes loaded, with no sideways scroll, cut-off text or broken images;<br>· the featured-row fallback, the sale row, the hero product tag and the no-photo product cards hold up;<br>· the header store name was cut to 40 characters by Store Setup, and photo-less category tiles become grey arches (both in [TO-GO-OVER.txt](../../TO-GO-OVER.txt));<br>· the hero, the story panel, the strip and the footer line stay beauty copy until the merchant replaces them. |
+| `masaa`, «مسا» | candles: `demos/candles.json`, glowplylibrary.com/masaa-candles/ (blog 142), inactive in the feed until sign-off. From the 2026-11-23 skill-combo test (combo C, unslop then Impeccable's commands, built with the design limits lifted), brought back inside the five palette colours: first-screen hero with the handwritten headline on the photo's quiet side and a one-time "lights up" entrance, portrait room tiles with handwritten names, the care tips on a dark Footer-colour band with Accent numerals, decks instead of eyebrows. **Two rule exceptions for the owner to decide:** the heading font is Aref Ruqaa (not one of the six pairs), and product, tip and trust titles use `font-family: var(--bde-body-font-family)` so they stay in the body font (Breakdance's own variable, so Store Setup's font switch still reaches them). Also open: the reduced-motion fallback for the hero entrance was dropped by the converter (it only imports breakpoint media queries) |
 | `gahez`, «جاهز» | store: `demos/store.json`, glowplylibrary.com/gahez-store/ (blog 119). The zero-effort design: no photo slots, copy true for every store, the store name from Breakdance's `site_title` dynamic data, and the site title «اسم متجرك» as the sample name. See [ZERO-EFFORT-PATH.md](../../ZERO-EFFORT-PATH.md) |

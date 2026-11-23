@@ -82,6 +82,10 @@ Only these, from [global-settings.json](global-settings.json):
 - The logo is `GlowplyElements\SiteLogo`, inserted with `edit-post`. Put it on a light background only: merchants upload one logo, usually dark.
 - Social links use `GlowplyElements\SocialIcons`. The library's glowply-elements (0.3.0 on 2026-11-08) doesn't have it yet; until it is updated, leave social links out and say so in the report.
 - Never type a store name, phone number, email, address or social link. The merchant's own settings provide them.
+- **The header fits any store name, in full.**
+  - Most stores have no logo, so the header shows the store's name, Latin or Arabic.
+  - At 390px, a 40-character Latin name (Store Setup's limit, for example «Maison Lumière Handmade Candles & Home S») wraps onto at most two lines. The cart and menu stay on the first screen beside or below it, and nothing is cut off or hidden.
+  - A two-letter name («نور») must not leave the header looking empty.
 - Links go only to pages every store has: `/`, `/shop/`, `/cart/`, `/checkout/`, `/my-account/`.
 
 ### 5. Photos
@@ -95,6 +99,15 @@ Only these, from [global-settings.json](global-settings.json):
 - **Product rows on pages:** `<div bd-woo="products"></div>`, then set `content.content.product_count`, `content.content.show_products` (featured / sale / all) and `design.layout.products_per_row` with `edit-post`.
 - **Every product row needs an empty state.** New stores start with no products, and WooCommerce then prints English text. Set `content.content.advanced.when_empty` to a small Global Block holding one Arabic line.
 - **Category tiles:** a `bd-loop="terms"` loop on `product_cat` with `bd-hide-empty`. Never use category or product ids.
+- **Category tiles look finished without a photo.**
+  - Merchants rarely give a category a picture, so a photo-less tile is a new store's normal look, not an edge case.
+  - Design that state on purpose: for example, the category name set large on a palette surface, in the tile's shape. Never show a grey box with an image icon.
+  - The tiles must also hold up with one category on its own and with a long name («حاجات تانية للبيت والهدايا والمناسبات»).
+  - The real-store check found the grey-arch version on «عطّار».
+- **Product cards take whatever photos the merchant uploads.**
+  - Fix the photo frame's ratio and crop with `object-fit: cover`, so wide, tall and square photos sit in one even row.
+  - A product with no photo gets a tidy frame on a palette surface.
+  - Long names (two lines and more) and Latin names don't push the price or the button out of line with the cards beside them.
 - **Product page:** a `breakdance_template` with `template_type: "product"`, built from one `bd-woo="product"` wrapper and the part markers. One main button. Follow the gallery sizing rules in Breakdance's guide. The wrapper puts its children inside WooCommerce's `div.product`, so put a two-column grid on `.<prefix>pdp > .product`, not on the wrapper.
 - **Shop page:** a template with `template_type: "all-product-archives"`, built around `bd-woo="shop"`. Its heading is `bd-bind="archive_title"` with `bd-params='{"disable_prefix":"true"}'`; without that it reads "Archives: …" or "Category: …".
 - **Cart, checkout and account pages:** a store permanently deletes its own copies before an import and keeps the template's, but the library only exports builder pages. So turn the subsite's `cart`, `checkout` and `my-account` pages into builder pages. Empty their WordPress content, which holds WooCommerce's block markup. Then add a heading and one `EssentialElements\Woopageshoppingcart`, `Woopagecheckout` or `Woopageaccount` element. Keep the slugs. Glowply owns the checkout fields; don't rebuild them.
@@ -104,7 +117,7 @@ Only these, from [global-settings.json](global-settings.json):
 ### 7. Arabic, right to left, phones
 
 - Every content wrapper gets `text-align: start` (Breakdance's Section CSS forces left), and `direction: rtl` while the authoring subsite's language is English.
-- Library subsites keep the English site language, so the builder canvas is left to right and its alignment buttons do what they say (owner's call, 2026-11-22, after two days in Arabic). WooCommerce's own text is therefore English in library previews; stores show it in Arabic. Every library site has `glowply_admin_lang` = `en`, so the builder stays English.
+- Library subsites keep the English site language, so the builder canvas is left to right and its alignment buttons do what they say (owner's call, 2026-11-22, after two days in Arabic). Public pages still load in Arabic, like stores, through the library's must-use plugin `glowply-library-front-arabic.php` (since 2026-11-23; source in `tools/library-mu/`), so WooCommerce's own text is Arabic in previews and thumbnails while wp-admin and the builder stay English. Every library site has `glowply_admin_lang` = `en`, so the builder stays English.
 - Don't use `inset-inline-start/end`: the converter rewrites them to left/right. Use `margin-inline`, `padding-inline` and `gap`. For anything positioned absolutely, choose `right` or `left` on purpose (in Arabic, start is the right).
 - Copy every `@media` query exactly from `get-breakpoints`.
 - Nothing may scroll sideways at 390px.
@@ -160,6 +173,7 @@ Default home page, top to bottom. Where the brief's Structure section sets eleme
 - [ ] Every image is from the media library, and every product row has an Arabic empty state.
 - [ ] Desktop and 390px both checked in the browser: nothing scrolls sideways, and products show on the first phone screen.
 - [ ] Each alternative palette, applied by overriding the five `--bde-palette-*` values on `:root` in the browser, still reads well everywhere. Turn transitions off first (`*{transition:none!important}`), or buttons read as their old colour.
+- [ ] For a new theme or a layout change: the real-store check ([OWNER-RULES.txt](../OWNER-RULES.txt), rule 7). The theme imported into a test store with rough sample content still works and looks cared for at 1440 and 390, including the header with the long name, the photo-less category tile and the product cards (rules 4 and 6) (`node tools/real-store-check.js run …`).
 
 ## Report format
 

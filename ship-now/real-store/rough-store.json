@@ -1,0 +1,58 @@
+{
+  "_about": "Sample content for the real-store check (OWNER-RULES.txt rule 7, tools/real-store-check.js). It stands in for what merchants really put in a store, not for a demo: wide and tall photos on mixed backgrounds, products with no photo, long and Latin names, no logo. Photos are the library's own licensed copies (Beit candles), so the check costs nothing and sends nothing new. SKUs start with rough- so the tool only ever deletes what it made.",
+  "photo_base": "https://glowplylibrary.com/beit-candles/wp-content/uploads/sites/138/2026/11/",
+  "passes": {
+    "bare": {
+      "about": "A store on its first day: a long Latin name, no logo, one category without a photo, three products, nothing featured, nothing on sale.",
+      "store_name": "Maison Lumière Handmade Candles & Home Studio",
+      "categories": [
+        { "key": "all", "name": "منتجات" }
+      ],
+      "products": [
+        {
+          "name": "طقم شموع معطّرة يدوي الصنع بريحة الفانيليا والقرفة مع علبة هدية كرتون مقوّى",
+          "price": 1250,
+          "category": "all",
+          "photo": "pexels-photo-7303976.jpg",
+          "short_description": "طقم من شمعتين معمولين باليد في البيت، ريحتهم فانيليا وقرفة، وجايين في علبة هدية كرتون مقوّى تنفع تتقدّم على طول من غير تغليف. الشمعة الكبيرة بتقعد حوالي ٣٠ ساعة والصغيرة حوالي ١٥ ساعة لو اتولّعت صح."
+        },
+        {
+          "name": "Soy Candle - Vanilla 200g",
+          "price": 75,
+          "category": "all",
+          "photo": "pexels-photo-7303176.jpg",
+          "short_description": ""
+        },
+        {
+          "name": "شمعة",
+          "price": 180,
+          "category": "all",
+          "photo": null,
+          "short_description": ""
+        }
+      ]
+    },
+    "busy": {
+      "about": "A store a month in: a short Arabic name, no logo, two uneven categories, twelve products (two without photos), two featured, one on sale.",
+      "store_name": "نور",
+      "categories": [
+        { "key": "candles", "name": "شموع" },
+        { "key": "other", "name": "حاجات تانية للبيت والهدايا والمناسبات" }
+      ],
+      "products": [
+        { "name": "طقم شمعتين مكعّب ببلّي", "price": 420, "category": "candles", "photo": "pexels-photo-7303969.jpg", "featured": true, "short_description": "شمعتين على شكل مكعّب." },
+        { "name": "شمعدانين خشب بشمعتين رفيعين طوال بلون أوف وايت وقاعدة خشب فاتح", "price": 680, "category": "candles", "photo": "pexels-photo-6962856.jpg", "featured": true, "short_description": "" },
+        { "name": "شمعة صدفة", "price": 260, "category": "candles", "photo": "pexels-photo-7303975.jpg", "short_description": "" },
+        { "name": "Incense holder", "price": 390, "sale_price": 330, "category": "other", "photo": "pexels-photo-7303272.jpg", "short_description": "" },
+        { "name": "شمعتين رفيعين لون خوخي", "price": 180, "category": "candles", "photo": "pexels-photo-7303176.jpg", "short_description": "" },
+        { "name": "طقم شموع عايمة بطبق خشب", "price": 450, "category": "candles", "photo": "pexels-photo-7303283.jpg", "short_description": "" },
+        { "name": "شمعة الصالة الكبيرة", "price": 1250, "category": "candles", "photo": "pexels-photo-36944325.jpg", "short_description": "" },
+        { "name": "شمعة كوباية إزاز", "price": 95, "category": "candles", "photo": "pexels-photo-7445033.jpg", "short_description": "" },
+        { "name": "علبة هدية", "price": 2400, "category": "other", "photo": "niuuur3-nygori0w9rclx-beit-candles-cat-gifts-1600.jpg", "short_description": "" },
+        { "name": "حلقات فخار", "price": 150, "category": "candles", "photo": "pexels-photo-7302675.jpg", "short_description": "" },
+        { "name": "شمعة من غير صورة", "price": 120, "category": "candles", "photo": null, "short_description": "" },
+        { "name": "طقم ٣ شموع رفيعة", "price": 210, "category": "candles", "photo": null, "short_description": "" }
+      ]
+    }
+  }
+}

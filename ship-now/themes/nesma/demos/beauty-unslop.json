@@ -1,0 +1,202 @@
+{
+  "theme": "nesma",
+  "slug": "nesma-beauty-unslop",
+  "title": "Nesma unslop",
+  "picker": {
+    "name": "نسمة · عناية بالبشرة ومكياج (unslop)",
+    "categories": [
+      "ecommerce",
+      "skincare"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#2B2124",
+      "button": "#8E5A63",
+      "footer": "#3A2A2F",
+      "accent": "#F1DCDC",
+      "surface": "#F7ECEB"
+    },
+    {
+      "name": "Peach / خوخي",
+      "text": "#2A211D",
+      "button": "#B0664A",
+      "footer": "#3A2A22",
+      "accent": "#F6DCCB",
+      "surface": "#FBF0E8"
+    },
+    {
+      "name": "Mint / نعناعي",
+      "text": "#1E2724",
+      "button": "#3E7A68",
+      "footer": "#22312C",
+      "accent": "#D5EDE4",
+      "surface": "#EEF6F2"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "pexels": 17891763,
+      "width": 1600,
+      "alt": "بنت بتحط سيروم بقطارة قدام المراية",
+      "credit": "Anna Keibalo"
+    },
+    "story": {
+      "pexels": 8101531,
+      "width": 1600,
+      "alt": "زجاجات سيروم وعلب كريم وصابونة على قماش أبيض",
+      "credit": "Polina"
+    },
+    "cat_skincare": {
+      "pexels": 8101150,
+      "width": 1200,
+      "alt": "زجاجات سيروم وعلب كريم على قماش وردي",
+      "credit": "Polina"
+    },
+    "cat_makeup": {
+      "pexels": 7256117,
+      "width": 1200,
+      "alt": "ظلال عيون بدرجات نود وفرشة",
+      "credit": "DS stories"
+    },
+    "cat_body": {
+      "pexels": 6621471,
+      "width": 1200,
+      "alt": "تلات قطع صابون فوق بعض على رخام",
+      "credit": "Monstera Production"
+    },
+    "p_serum": {
+      "pexels": 8054400,
+      "width": 1200,
+      "alt": "زجاجة سيروم بقطارة في ضوء الشمس",
+      "credit": "Ksenia Chernaya"
+    },
+    "p_cream": {
+      "pexels": 18350286,
+      "width": 1200,
+      "alt": "علبة كريم فوق قاعدة رخام",
+      "credit": "Carlos Diaz"
+    },
+    "p_lipsticks": {
+      "pexels": 7256093,
+      "width": 1200,
+      "alt": "تلات أصابع روج بدرجات وردي ونود",
+      "credit": "DS stories"
+    },
+    "p_brushes": {
+      "pexels": 7256067,
+      "width": 1200,
+      "alt": "تلات فرش مكياج بيضا",
+      "credit": "DS stories"
+    },
+    "p_lotion": {
+      "pexels": 8054407,
+      "width": 1200,
+      "alt": "عبوة لوشن بيضا بضاغط",
+      "credit": "Ksenia Chernaya"
+    },
+    "p_soap": {
+      "pexels": 6621470,
+      "width": 1200,
+      "alt": "خمس قطع صابون يدوي جنب بعض",
+      "credit": "Monstera Production"
+    }
+  },
+  "categories": [
+    {
+      "slug": "skincare",
+      "name": "عناية بالبشرة",
+      "photo": "cat_skincare"
+    },
+    {
+      "slug": "makeup",
+      "name": "مكياج",
+      "photo": "cat_makeup"
+    },
+    {
+      "slug": "body-care",
+      "name": "عناية بالجسم",
+      "photo": "cat_body"
+    }
+  ],
+  "products": [
+    {
+      "name": "سيروم مرطب للوش",
+      "price": 450,
+      "sale": null,
+      "category": "skincare",
+      "photo": "p_serum",
+      "featured": true,
+      "description": "سيروم خفيف في زجاجة بقطارة، بيتحط بعد غسيل الوش وقبل الكريم."
+    },
+    {
+      "name": "كريم مرطب للوش",
+      "price": 380,
+      "sale": null,
+      "category": "skincare",
+      "photo": "p_cream",
+      "featured": true,
+      "description": "كريم بقوام ناعم في علبة عملية، للاستخدام الصبح وبالليل."
+    },
+    {
+      "name": "طقم روج مات 3 درجات",
+      "price": 520,
+      "sale": null,
+      "category": "makeup",
+      "photo": "p_lipsticks",
+      "featured": true,
+      "description": "تلات درجات روج بين النود والوردي، تنفع للبس اليومي والمناسبات."
+    },
+    {
+      "name": "طقم فرش مكياج 3 قطع",
+      "price": 350,
+      "sale": 290,
+      "category": "makeup",
+      "photo": "p_brushes",
+      "featured": false,
+      "description": "فرشة بودرة وفرشة بلاشر وفرشة صغيرة للتفاصيل، بشعر ناعم."
+    },
+    {
+      "name": "لوشن مرطب للجسم",
+      "price": 320,
+      "sale": null,
+      "category": "body-care",
+      "photo": "p_lotion",
+      "featured": true,
+      "description": "لوشن للجسم في عبوة بضاغط، سهل الاستخدام بعد الشاور."
+    },
+    {
+      "name": "تشكيلة صابون يدوي 5 قطع",
+      "price": 260,
+      "sale": 220,
+      "category": "body-care",
+      "photo": "p_soap",
+      "featured": false,
+      "description": "خمس قطع صابون يدوي بروايح مختلفة، للاستخدام اليومي أو كهدية."
+    }
+  ],
+  "text": {
+    "strip": "تشكيلة عناية بالبشرة ومكياج لروتينك اليومي",
+    "hero_eyebrow": "روتينك اليومي",
+    "hero_title": "عناية هادية لبشرتك",
+    "hero_lead": "سيرومات وكريمات ومكياج بدرجات ناعمة، اختاري منهم اللي يناسب بشرتك وروتينك.",
+    "hero_button": "تسوّقي دلوقتي",
+    "cats_title": "تسوّقي حسب القسم",
+    "featured_title": "اختيارات مميزة",
+    "see_all": "شوفي الكل",
+    "story_eyebrow": "عن المتجر",
+    "story_title": "منتجات مختارة بعناية",
+    "story_body": "بنختار كل منتج عشان يكون سهل يدخل روتينك اليومي، وبنكتب تفاصيله وطريقة استخدامه بوضوح. هدفنا إنك تلاقي اللي يناسبك من غير حيرة.",
+    "story_button": "اكتشفي المنتجات",
+    "sale_title": "عروض مختارة",
+    "trust_1_title": "اطلبي في دقايق",
+    "trust_1_text": "اختاري المنتج وكمّلي طلبك بخطوات بسيطة.",
+    "trust_2_title": "مساعدة على واتساب",
+    "trust_2_text": "عندك سؤال عن منتج أو طريقة استخدامه؟ كلّمينا.",
+    "trust_3_title": "استرجاع واضح",
+    "trust_3_text": "حسب سياسة الاسترجاع بتاعة المتجر.",
+    "footer_line": "منتجات عناية بالبشرة ومكياج مختارة لروتينك اليومي.",
+    "empty_title": "منتجات جديدة في الطريق",
+    "empty_state": "التشكيلة بتتجهّز دلوقتي."
+  }
+}

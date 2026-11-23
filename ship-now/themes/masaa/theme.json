@@ -1,0 +1,55 @@
+{
+  "name": "مسا",
+  "name_en": "Masaa",
+  "mood": "An evening room lit by one candle. Built from the skill-combo test of 2026-11-23 (combo C with the design limits lifted: unslop's polish, then Impeccable's typeset, layout, colorize, bolder, animate, adapt and harden), brought back inside the palette contract. A first-screen hero with a big handwritten headline on the photo's quiet side, portrait room tiles with handwritten names under the photos, products on a Surface band, the care tips on a dark Footer-colour 'evening' band with Accent numerals, a sale band led by an Accent panel, a divided trust row. Radii 8 (buttons, fields) / 12 (cards, tiles) / 16 (panels, hero). Headings in Aref Ruqaa (Egyptian everyday handwriting); every small heading (product, tip and trust titles) is set in the body font through var(--bde-body-font-family), so a merchant's font switch still reaches them. Aref Ruqaa is not one of the six approved pairs: the theme stays inactive until the owner decides.",
+  "fonts": {
+    "heading": "gfont-arefruqaa",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Wide room photo (3:2), light and calm, with an empty wall or plain area in its upper left: the headline and button sit there on desktop. Shown full width at the height of the first screen (cropped around 50% 70%), and square on phones with the text under it. Import at 1920.",
+    "care": "Portrait (4:5) close-up of a material or a making step. Shown 600px tall beside the tips on the dark evening band, 4:3 on phones. Import at 1200."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search, a short question.",
+    "hero_title": "The handwritten headline on the photo, three to five words (it breaks onto two lines).",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "rooms_title": "Category tiles' heading.",
+    "rooms_dek": "A short line under the tiles' heading, e.g. shop by room / by use.",
+    "see_all": "Link to /shop/ beside the tiles' and products' headings.",
+    "featured_title": "Featured products' heading.",
+    "featured_dek": "A short line under the featured heading.",
+    "care_title": "Care heading on the evening band.",
+    "care_label": "Two or three words, printed bold at the start of the care line (the topic).",
+    "care_lead": "One sentence introducing the advice.",
+    "care_1_title": "Advice 1 title: a material or a part of the product type.",
+    "care_1_text": "Advice 1: general care advice that is true for this product type in any store. No claims about this store's products (materials, origin, quality, warranty, delivery) that the merchant hasn't written.",
+    "care_2_title": "Advice 2 title.",
+    "care_2_text": "Advice 2: general care advice, same rule as advice 1.",
+    "care_3_title": "Advice 3 title, e.g. sizes or choosing.",
+    "care_3_text": "Advice 3: a general tip before ordering, same rule as advice 1.",
+    "sale_title": "Sale panel heading, a short line.",
+    "sale_label": "Two or three words, printed bold at the start of the sale line.",
+    "sale_text": "Sale panel line: honest, no percentages, dates or stock claims.",
+    "sale_button": "Sale panel link to /shop/.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "masaa",
+    "radius": "12px",
+    "title_size": "26px",
+    "title_weight": 700,
+    "first_row": [4, 2, 2],
+    "bands": { "cats": [96, 64], "sale": [96, 64] }
+  }
+}

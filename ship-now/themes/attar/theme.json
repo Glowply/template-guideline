@@ -1,0 +1,44 @@
+{
+  "name": "عطّار",
+  "name_en": "Attar",
+  "mood": "The attar's apothecary, redesigned with Impeccable (2026-11-22). A paper-toned page, ink text, an amber action colour. The hero is a shop sign: an oversized headline with an arched photo standing on a dark shelf line. Category tiles are arched niches, every section heading is a framed label (a double rule), products are mounted like specimens with their short description under the name, and the trust lines sit in one framed shop notice, not three cards. No eyebrows above headings.",
+  "fonts": {
+    "heading": "gfont-markazitext",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "background": "#F7F2E9",
+  "photos": {
+    "hero": "Portrait, one product or still life standing upright with room above it, so it reads inside an arch (3:4.3). Crops tall on desktop and to a 128px-wide arch on phones, so keep the subject centred. Import at 1600.",
+    "story": "Wide, shown as a 21:8 strip on desktop and 4:3 on phones: products laid out together, the subject in the lower middle. Import at 1600."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "hero_title": "The shop-sign headline, three to five words. Shown very large, so short.",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category niches' heading (framed label).",
+    "featured_title": "Featured products' heading (framed label).",
+    "see_all": "Link to /shop/ beside product rows.",
+    "story_title": "Story heading, centred.",
+    "story_body": "Two sentences on how the store picks its products, no claims that need proof.",
+    "story_button": "Outline button to /shop/ under the story.",
+    "sale_title": "Sale row's heading (framed label).",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "attar",
+    "radius": "2px",
+    "title_size": "22px",
+    "title_weight": 700,
+    "first_row": [4, 3, 2],
+    "bands": { "cats": [88, 56], "sale": [88, 56] }
+  }
+}

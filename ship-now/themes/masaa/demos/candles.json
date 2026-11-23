@@ -1,0 +1,213 @@
+{
+  "theme": "masaa",
+  "slug": "masaa-candles",
+  "title": "Masaa",
+  "picker": {
+    "name": "مسا · شموع وديكور يدوي",
+    "categories": [
+      "ecommerce",
+      "handmade"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#2A2320",
+      "button": "#94604A",
+      "footer": "#2A201C",
+      "accent": "#EBCDB8",
+      "surface": "#F6EEE8"
+    },
+    {
+      "name": "Sage / أخضر هادي",
+      "text": "#222620",
+      "button": "#66745A",
+      "footer": "#1F241C",
+      "accent": "#D9DEC6",
+      "surface": "#EFF1E8"
+    },
+    {
+      "name": "Plum / برقوقي",
+      "text": "#261F24",
+      "button": "#7A4E66",
+      "footer": "#241A21",
+      "accent": "#E7CBD8",
+      "surface": "#F4ECF0"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "pexels": 7303976,
+      "width": 1920,
+      "alt": "شمعتين مكعّب ببلّي على أطباق خشب فوق ترابيزة مدوّرة بيضا جنب أباجورة وطرف كنبة",
+      "credit": "Cup of Couple"
+    },
+    "care": {
+      "pexels": 7302675,
+      "width": 1200,
+      "alt": "حلقات فخار طري معمولة باليد على لوح أبيض وجنبها فرشاية صغيرة",
+      "credit": "Cup of Couple"
+    },
+    "cat_living": {
+      "pexels": 36944325,
+      "width": 1200,
+      "alt": "شمعتين بيض على شمعدانات دهبي فوق صينية خشب على ترابيزة قدام كنبة بيج",
+      "credit": "Ismail Salčinović"
+    },
+    "cat_bedside": {
+      "pexels": 7445033,
+      "width": 1200,
+      "alt": "شمعة والعة في كوباية إزاز على كومودينو خشب جنب سرير بملايات لبني",
+      "credit": "Ekaterina Bolovtsova"
+    },
+    "cat_gifts": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Landscape lifestyle photo for the gifts category tile of a small handmade candle shop: a small handmade candle gift set being given, seen close: a plain white gift box without its lid, filled with cream crinkle paper, holding a cream ribbed pillar candle, a small round cream candle in a plain matte stone-grey ceramic cup, and two slim peach taper candles tied together with a natural linen ribbon bow. The box sits in the centre of the frame on a light oak table against a plain warm off-white wall, a folded cream linen napkin beside it, calm empty space on both sides. Soft natural daylight from the left, muted warm neutral tones of cream, peach, stone grey and light oak, soft shadows, shallow depth of field, no people, no hands. Not a Christmas or holiday scene: no pine, no ornaments, no lights, no red. Plain box and cup with no printing, no tags, no labels. No logos, no text, no brand marks, no recognisable brand design. Photorealistic. (3:2, 2K, JPEG; resized to 1600 wide)",
+      "url": "https://v3b.fal.media/files/b/0ab33cc7/niuUur3-nYGORi0W9rclx_beit-candles-cat-gifts-1600.jpg",
+      "alt": "علبة هدية بيضا فيها شمعة عمود مضلّعة وشمعة في كوباية رمادي وشمعتين رفيعين متربطين بشريطة",
+      "credit": "fal.ai"
+    },
+    "p_bubble": {
+      "pexels": 7303969,
+      "width": 1200,
+      "alt": "شمعتين مكعّب ببلّي بيض على طبق خشب برجول وطبق صغير جنب فازة فيها فرع ورق أحمر",
+      "credit": "Cup of Couple"
+    },
+    "p_candlesticks": {
+      "pexels": 6962856,
+      "width": 1200,
+      "alt": "شمعدانين خشب غامق بشمعتين بيض والعين على رف جنب إبريق فخار وطبق كمترى",
+      "credit": "Cup of Couple"
+    },
+    "p_shell": {
+      "pexels": 7303975,
+      "width": 1200,
+      "alt": "شمعة على شكل صدفة والعة على ترابيزة خشب فاتح جنب فوطة بيضا",
+      "credit": "Cup of Couple"
+    },
+    "p_incense": {
+      "pexels": 7303272,
+      "width": 1200,
+      "alt": "طبق سيراميك صغير فيه عود بخور فوق قاعدة أسمنت على قماش كريمي",
+      "credit": "Cup of Couple"
+    },
+    "p_tapers": {
+      "pexels": 7303176,
+      "width": 1200,
+      "alt": "شمعتين رفيعين لون خوخي ملفوفين في ورق على خلفية بيضا",
+      "credit": "Cup of Couple"
+    },
+    "p_floating": {
+      "pexels": 7303283,
+      "width": 1200,
+      "alt": "تلات شموع صغيرة والعة في طبق خشب وحواليها ورق ورد على قماش كريمي",
+      "credit": "Cup of Couple"
+    }
+  },
+  "categories": [
+    {
+      "slug": "living-room",
+      "name": "الصالة",
+      "photo": "cat_living"
+    },
+    {
+      "slug": "bedside",
+      "name": "جنب السرير",
+      "photo": "cat_bedside"
+    },
+    {
+      "slug": "gifts",
+      "name": "هدايا",
+      "photo": "cat_gifts"
+    }
+  ],
+  "products": [
+    {
+      "name": "طقم شمعتين مكعّب ببلّي",
+      "price": 420,
+      "sale": null,
+      "category": "living-room",
+      "photo": "p_bubble",
+      "featured": true,
+      "description": "شمعتين على شكل مكعّب من كور صغيرة لازقة في بعض، واحدة كبيرة وواحدة صغيرة، بلون أوف وايت. الأطباق الخشب والفازة اللي في الصورة للعرض بس."
+    },
+    {
+      "name": "شمعدانين خشب بشمعتين رفيعين",
+      "price": 680,
+      "sale": null,
+      "category": "living-room",
+      "photo": "p_candlesticks",
+      "featured": true,
+      "description": "شمعدانين طوال من الخشب الغامق على قاعدة خشب فاتح، فوق كل واحد كاسة سيراميك صغيرة بتمسك الشمعة، ومعاهم شمعتين رفيعين بيض. الإبريق والأطباق اللي جنبهم للعرض بس."
+    },
+    {
+      "name": "شمعة صدفة",
+      "price": 260,
+      "sale": null,
+      "category": "bedside",
+      "photo": "p_shell",
+      "featured": true,
+      "description": "شمعة صغيرة على شكل صدفة بخطوط بارزة ولون أوف وايت، حجمها يناسب كومودينو أو رف جنب السرير."
+    },
+    {
+      "name": "حامل بخور أسمنت بطبق سيراميك",
+      "price": 390,
+      "sale": 330,
+      "category": "bedside",
+      "photo": "p_incense",
+      "featured": false,
+      "description": "قاعدة أسمنت مربّعة عليها طبق سيراميك صغير بلون رمادي مخضّر، وفي نصه حتة بتمسك عود البخور واقف. عود البخور مش ضمن المنتج."
+    },
+    {
+      "name": "شمعتين رفيعين لون خوخي",
+      "price": 180,
+      "sale": 150,
+      "category": "gifts",
+      "photo": "p_tapers",
+      "featured": false,
+      "description": "شمعتين طوال رفيعين بلون خوخي هادي، ملفوفين في ورق. تتحط في أي شمعدان فتحته على مقاسها."
+    },
+    {
+      "name": "طقم شموع عايمة بطبق خشب",
+      "price": 450,
+      "sale": null,
+      "category": "gifts",
+      "photo": "p_floating",
+      "featured": true,
+      "description": "تلات شموع صغيرة مدوّرة بتعوم على وش المية، ومعاهم طبق خشب واسع تحط فيه المية والشموع. ورق الورد اللي في الصورة للعرض بس."
+    }
+  ],
+  "text": {
+    "strip": "شموع وشمعدانات وديكور يدوي، تختارها حسب الأوضة أو المناسبة",
+    "search_placeholder": "بتدوّر على شمعة لأنهي أوضة؟",
+    "hero_title": "نور هادي لكل ركن",
+    "hero_lead": "شموع بأشكال مختلفة وشمعدانات وحوامل بخور، تختار منها اللي يليق بالصالة أو جنب السرير، أو تجهّز بيها هدية لحد بتحبه.",
+    "hero_button": "اختار شمعتك",
+    "rooms_dek": "للبيت ولّا للهدية؟",
+    "rooms_title": "الشمعة دي هتنوّر فين؟",
+    "see_all": "كل الشموع والحوامل",
+    "featured_dek": "من الورشة",
+    "featured_title": "شموع مختارة للبيت والهدية",
+    "care_label": "الشمع والعناية",
+    "care_title": "إزاي تولّع شمعتك صح",
+    "care_lead": "نصايح عامة للشمع والفتيل والحوامل، تنفع مع أغلب الشموع.",
+    "care_1_title": "أول ولعة",
+    "care_1_text": "أول مرة تولّع الشمعة، سيبها لحد ما سطحها كله يسيح لحد الحرف، علشان الشمع ما يعملش حفرة في النص.",
+    "care_2_title": "الفتيل والأمان",
+    "care_2_text": "قصّ الفتيل لحوالي نص سنتي قبل كل ولعة، ومتسيبش الشمعة والعة وانت خارج الأوضة أو جنب ستارة.",
+    "care_3_title": "الحامل والمقاس",
+    "care_3_text": "قبل ما تطلب شمعة رفيعة قيس فتحة الشمعدان اللي عندك، وحط أي شمعة على حامل أو طبق مش على الخشب على طول.",
+    "sale_label": "عروض الشموع",
+    "sale_title": "شموع وحوامل سعرها اتخفّض",
+    "sale_text": "قطع مختارة عليها خصم، تنفع لبيتك أو تجهّز بيها هدية.",
+    "sale_button": "كمّل تسوّق",
+    "trust_1_title": "من السلة للطلب",
+    "trust_1_text": "اختار الشمعة وضيفها للسلة، واكتب عنوانك ورقمك وأكّد.",
+    "trust_2_title": "محتار تختار؟",
+    "trust_2_text": "ابعتلنا على واتساب المكان اللي هتحط فيه الشمعة أو الهدية لمين، ونرشّحلك.",
+    "trust_3_title": "لو هترجّع قطعة",
+    "trust_3_text": "شروط ترجيع الشموع والحوامل أو تبديلها مكتوبة في صفحة سياسة المتجر.",
+    "footer_line": "شموع وشمعدانات وديكور يدوي للصالة وجنب السرير وللهدايا.",
+    "empty_title": "لسه بنرصّ الشموع",
+    "empty_state": "لما نضيف أول شمعة هتلاقيها هنا."
+  }
+}

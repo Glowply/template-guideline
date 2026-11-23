@@ -3,6 +3,28 @@ Set by the owner. They apply to every session that works in template-guideline o
 glowplylibrary.com. Newest first.
 
 ------------------------------------------------------------
+2026-11-23
+------------------------------------------------------------
+7. JUDGE EVERY THEME ON A REAL STORE, NOT ON ITS DEMO.
+   A demo shows curated stock photos and copy written for it. A store gets the
+   layout and then the merchant's own things: phone photos on mixed backgrounds,
+   three products, one category, often no logo, sometimes a long Latin name.
+   That's where a template wins or loses, and it's where real problems showed up
+   (the cut-off Latin name in the header, the empty first product row) that no
+   demo check caught.
+   - Before a theme goes to the owner for sign-off (rule 6), import it into a test
+     store, fill it with a deliberately rough sample store, and check the home,
+     shop, product and cart pages at 1440 and 390 logged out.
+   - It passes when nothing breaks, nothing overflows or is cut off, and the
+     store still looks cared for with the merchant's things in it. Report what
+     you saw with screenshots, next to the demo screenshots.
+   - The tool: ship-now/tools/real-store-check.js, with the rough sample store in
+     ship-now/real-store/rough-store.json (how to run it: themes/README.md,
+     "The real-store check"). The test store is donotremovetest.myglowply.com.
+     Look at its screenshots, not only its findings: the script catches
+     breakage, not whether the store still looks cared for.
+
+------------------------------------------------------------
 2026-11-12
 ------------------------------------------------------------
 1. NEVER PUSH TEMPLATE-GUIDELINE TO GITHUB.

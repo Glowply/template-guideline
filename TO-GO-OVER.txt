@@ -32,6 +32,31 @@ Written 2026-11-08. Nothing here blocks SHIP-NOW.md. Tick or strike items as we 
     templates ship none (checked blogs 15, 44, 66, 87: home, cart, checkout
     only). The save step recreates only Shop. Either ship a builder my-account
     page in each template or have the save step recreate it like Shop.
+    2026-11-23: the new-design templates bring their own. «عطّار», imported
+    into donotremovetest by the real-store check, has a working My account
+    page with the login form.
+[ ] Store Setup cuts the brand name to 40 characters without saying so. Found by
+    the real-store check (2026-11-23, «عطّار» on donotremovetest): the header
+    showed «Maison Lumière Handmade Candles & Home S» while the footer, which
+    prints the site title, showed the whole name.
+    - glowply-dashboard store-setup.php: GLOWPLY_STORE_SETUP_BRAND_NAME_MAX = 40,
+      mb_substr in the save, and maxlength="40" on the field.
+    - Typing in Store Setup stops at 40, so the merchant sees the limit there.
+      The REST route cuts silently.
+    - Not checked: whether a signup name longer than 40 is copied into that
+      field, which would cut a real store's name on its first save.
+    - Fix: raise the limit (the header wraps long names), or keep it and say so
+      under the field.
+[ ] Categories without a photo show a large grey placeholder. Found by the
+    real-store check (2026-11-23, «عطّار»): with one photo-less category the
+    home page's category row is a single grey arch with an image icon, and an
+    empty row beside it on desktop. Merchants rarely add category photos, so
+    this is a new store's normal look.
+    - Fix for every theme: a designed no-photo tile (the name on a palette
+      surface), or the category's newest product photo as its picture.
+    - Run the check on each theme to see how its tiles handle it.
+    - New themes: BUILD-PROMPT.md rule 6 asks for it since 2026-11-23. Existing
+      themes need a pass.
 [ ] The first global-settings.json filled the outline secondary buttons dark with
     dark text (fixed 2026-11-08). nxndbdndndtest and tesadasdtest still carry the
     old values: re-send the two secondary blocks with "background" and
