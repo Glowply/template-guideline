@@ -15,6 +15,22 @@ Written 2026-11-08. Nothing here blocks SHIP-NOW.md. Tick or strike items as we 
     Arabic-Indic digits in phone fields; WhatsApp button over the mini cart and the
     place-order button; .gwa-left under the language floater; SiteLogo printing
     the store name, not the Glowply mark, until a logo is uploaded.
+[ ] Prices still print "EGP" on stores. Seen 2026-11-26 on sadasdtest.myglowply.com
+    (glowply-dashboard 1.133.4): BASE-KIT decision 21's storefront filter («ج.م»
+    after the number on Arabic pages) isn't shipped. Every template shows "EGP"
+    until it is.
+[ ] Store speed floor, measured 2026-11-26 on sadasdtest.myglowply.com: slow 4G,
+    custom-sites/tools/speed.mjs, the same profile as Lighthouse mobile.
+    - Every page waits 0.9-1.6 s for the server: there's no page cache
+      (cf-cache-status DYNAMIC).
+    - jQuery, Glowply Translate, AnalyticsWP and WooCommerce order attribution
+      block rendering.
+    - A plain product page lands at 2.4-2.8 s LCP, so no template can meet a
+      2.5 s budget by design work alone. A page cache, or deferring those
+      scripts store-wide, is the fix.
+    - Blocking the fonts, the plugins' CSS/JS, or SVG filters and textures one
+      at a time each moved LCP by 0.2 s or less.
+    - Details: custom-sites BUILD-NOTES.md, "Speed".
 [ ] glowplylibrary.com runs glowply-elements 0.3.0 (network-active); stores run
     0.7.0. On the library there is no Social Icons element (so «نسمة» ships
     without social links) and the logo placeholder draws at 150px. Update the

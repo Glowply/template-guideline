@@ -204,6 +204,8 @@ The build path works and two designs exist. What stands between us and the switc
 - [ ] Remove "test template 3" from the live feed.
 - [ ] Block public access to the onboarding log.
 - [ ] Ship the platform bug fixes: gallery order, Purchase pixel on unpaid orders, Arabic digits in phone fields, overlapping floating buttons.
+- [ ] Show prices with «ج.م», not "EGP". Stores still printed "EGP" on 2026-11-26 (sadasdtest, glowply-dashboard 1.133.4): BASE-KIT decision 21's storefront filter isn't shipped.
+- [ ] Store speed floor (measured 2026-11-26, slow 4G). Every page waits 0.9–1.6 s for the server with no page cache, and jQuery plus the translate, analytics and order-attribution scripts block rendering. A plain product page already lands at 2.4–2.8 s LCP, so no template can meet a 2.5 s budget alone. The fix is a page cache, or deferring those scripts store-wide. Details in `TO-GO-OVER.txt` and custom-sites `BUILD-NOTES.md`.
 
 **Writing still missing** (all short): a README, homepage section menu, layout numbers, copy voice, icon/motion/SEO/accessibility basics, a content pack format, and a template update policy. Plus the small fixes to `BRIEF.md` and `BUILD-PROMPT.md`: use the brief's form of address, product-page delivery and cash-on-delivery info, empty states for category tiles, and the social-icons conflict.
 
