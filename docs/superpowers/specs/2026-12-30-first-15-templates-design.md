@@ -55,3 +55,28 @@
 
 ## Left to the builder
 Exact spacing, palette alternatives, photo picks and Arabic copy, within the rules above.
+
+## Addition, 2026-12-31: a layout file for each December original
+
+**Owner's request:** a layout for each of the new layouts, and use them if they're good after our checks. The 17 templates added between 10 and 17 December use 12 layouts, and none had a source here. Exact copies of all 17 are in `ship-now/library-copies/`.
+
+The nine drafts rebuilt above keep an original's idea but are different pages. These 12 keep the original's look (section order, hero, tiles, bands, spacing) and fix what stops it working on a store: colours a store can't change, photos with no recorded source, promises, missing store pages. The originals stay as they are.
+
+To avoid near-duplicates in the picker, each layout gets its own name and a store type merchants asked for.
+
+| Layout file | From the December template | First template | Store type |
+| --- | --- | --- | --- |
+| `abeer` | abeer-perfumes, atheer-perfumes, dar-aloud, sakina-home | `abeer-oud`, `abeer-gifts` | oud and incense; gifts |
+| `hala` | rawnaq-beauty, nada-skincare, luneva-beauty | `hala-haircare` | hair care |
+| `asas` | asas-essentials | `asas-basics` | everyday basics |
+| `talla` | talla-fashion | `talla-abaya` | abayas and scarves |
+| `toota` | toota-kids | `toota-newborn` | newborn clothes and gifts |
+| `madina` | raseen | `madina-streetwear` | streetwear |
+| `yasmin` | layan-womens | `yasmin-dresses` | dresses |
+| `dafa` | khazana-fashion | `dafa-bedding` | bedding and home textiles |
+| `mashya` | khotwa-shoes | `mashya-heels` | women's shoes |
+| `sada` | louz-bags | `sada-travel` | backpacks and travel bags |
+| `harka` | nabd-sportswear | `harka-casual` | men's casual wear |
+| `kharaz` | naqsh-jewelry | `kharaz-beads` | handmade beaded jewellery |
+
+Same checks as the 15: `check-file`, `check`, the live pages at both sizes and in every palette, and the real-store check. Good ones go in the picker inactive; nothing is activated without the owner's sign-off.
