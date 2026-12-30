@@ -1,0 +1,54 @@
+{
+  "theme": "sada",
+  "slug": "sada-travel",
+  "title": "Sada",
+  "picker": { "name": "صدى · شنط سفر", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#211A17", "button": "#2E2420", "footer": "#1F1A18", "accent": "#E9CBA6", "surface": "#E9E6E3" },
+    { "name": "Wine / نبيتي", "text": "#24171A", "button": "#6B1F2E", "footer": "#26131A", "accent": "#EFD0CC", "surface": "#F1E8E6" },
+    { "name": "Navy / كحلي", "text": "#151B26", "button": "#1F3A5F", "footer": "#131C2B", "accent": "#CFDCEB", "surface": "#E7ECF1" },
+    { "name": "Olive / زيتوني", "text": "#1C1F17", "button": "#4A5430", "footer": "#1B2016", "accent": "#DDE0B8", "surface": "#EBECE2" }
+  ],
+  "photos": {
+    "hero": { "pexels": 15113035, "width": 1920, "alt": "راجل واقف في الشارع وماسك شنطة جلد عسلي", "credit": "Matreding" },
+    "cat_travel": { "pixabay": 601562, "alt": "راجل قاعد وقدامه شنطة سفر جلد بني", "credit": "stokpic" },
+    "cat_back": { "pexels": 9088788, "width": 1200, "alt": "شنطة ظهر قماش بني بأحزمة جلد متعلقة على شجرة", "credit": "Feelalivenow" },
+    "cat_laptop": { "pexels": 6649418, "width": 1200, "alt": "إيدين بتقفل شنطة شغل جلد بني", "credit": "cottonbro studio" },
+    "p_back_black": { "pexels": 3731256, "width": 1600, "alt": "إيد رافعة شنطة ظهر سودا سادة على خلفية فاتحة", "credit": "Jibarofoto" },
+    "p_duffel": { "pexels": 7821327, "width": 1600, "alt": "شنطة سفر بني غامق بإيدين في إيد راجل ماشي", "credit": "Mikhail Nilov" },
+    "p_laptop": { "pexels": 13801776, "width": 1600, "alt": "شنطة لابتوب سودا بإيدين في إيد راجل لابس بدلة", "credit": "Mizunokozuki" },
+    "p_back_canvas": { "pexels": 15059375, "width": 1600, "alt": "إيد بتدخّل لابتوب في شنطة ظهر قماش بني", "credit": "Collab Media" },
+    "p_trolley": { "pexels": 7368312, "width": 1600, "alt": "شنطتين سفر أوف وايت بعجل جنب كنبة", "credit": "Vlada Karpovich" },
+    "p_lock": { "pexels": 6538433, "width": 1600, "alt": "شنطة شغل سودا بقفل دهبي على مكتب أبيض", "credit": "cottonbro studio" }
+  },
+  "categories": [
+    { "slug": "travel-bags", "name": "شنط سفر", "photo": "cat_travel" },
+    { "slug": "backpacks", "name": "شنط ظهر", "photo": "cat_back" },
+    { "slug": "laptop-bags", "name": "شنط لابتوب وشغل", "photo": "cat_laptop" }
+  ],
+  "products": [
+    { "name": "شنطة ظهر سادة، أسود", "price": 890, "sale": null, "category": "backpacks", "photo": "p_back_black", "featured": true, "description": "شنطة ظهر سادة من غير رسومات، بجيب كبير من قدام بسوستة، وإيد من فوق لما تحب تشيلها في إيدك." },
+    { "name": "شنطة سفر بإيدين، بني غامق", "price": 2200, "sale": null, "category": "travel-bags", "photo": "p_duffel", "featured": true, "description": "شنطة واسعة لسفرية يومين تلاتة، بإيدين طويلة وقاعدة عريضة. امسحها بقماشة ناشفة بعد الرجوع." },
+    { "name": "شنطة لابتوب بإيدين، أسود", "price": 1150, "sale": 960, "category": "laptop-bags", "photo": "p_laptop", "featured": true, "description": "بإيدين وجيب مفتوح من قدام للورق والشاحن. قيس اللابتوب بتاعك وابعتلنا المقاس لو مش متأكد." },
+    { "name": "شنطة ظهر قماش بجيب، بني", "price": 1250, "sale": 1050, "category": "backpacks", "photo": "p_back_canvas", "featured": false, "description": "قماش بني وجيب من قدام بغطا غامق بكباسين. بتفتح من فوق واللابتوب بينزل فيها على طول." },
+    { "name": "طقم شنطتين سفر بعجل، أوف وايت", "price": 4900, "sale": 4250, "category": "travel-bags", "photo": "p_trolley", "featured": true, "description": "شنطتين بمقاسين مختلفين بنفس اللون، الصغيرة لسفرية قصيرة والكبيرة للإجازة. كل شنطة بتمشي على عجل." },
+    { "name": "شنطة شغل بقفل، أسود", "price": 1950, "sale": 1650, "category": "laptop-bags", "photo": "p_lock", "featured": false, "description": "شنطة شغل بغطا وحزامين وقفل لونه دهبي، وإيد قصيرة من فوق." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على شنطة",
+    "hero_title": "شنطة لكل مشوار",
+    "hero_lead": "شنط سفر وشنط ظهر وشنط لابتوب. اختار الشكل والحجم اللي يشيل حاجتك.",
+    "hero_button": "شوف الشنط",
+    "cats_title": "اختار نوع الشنطة",
+    "see_all": "كل الشنط",
+    "featured_title": "ترشيحاتنا ليك",
+    "sale_title": "شنط سعرها نزل",
+    "help_title": "محتار في الحجم؟",
+    "help_whatsapp": "ابعتلنا على واتساب هتشيل إيه، ونختار معاك الشنطة.",
+    "help_returns": "ولو غيّرت رأيك، كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "شنط قريبة منها",
+    "footer_line": "شنط للسفر والشغل وكل يوم، نساعدك تختار الحجم قبل ما تطلب.",
+    "empty_title": "الشنط لسه بتتجهّز",
+    "empty_state": "بنجهّز أول مجموعة. ارجع شوفنا قريب."
+  }
+}

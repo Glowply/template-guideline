@@ -1,0 +1,38 @@
+{
+  "name": "صدى",
+  "name_en": "Sada",
+  "kit": true,
+  "mood": "From the library's December template louz-bags: a wide photo with a light, centred headline on its right side, tall category tiles with a white name and a round arrow, a row of three large outlined-button cards, a row of four, and a dark three-column footer. Square corners, a lot of white, near-black ink with one warm tan.",
+  "fonts": {
+    "heading": "gfont-notokufiarabic",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero": "Wide (3:2): one bag held or worn, in the left half, no face needed; the right half plain, the headline sits there. Import at 1920."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline, two to four short words, set large and light.",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading.",
+    "see_all": "Link to /shop/ beside the headings.",
+    "featured_title": "Featured products' heading, underlined, one to three words.",
+    "sale_title": "Sale row's heading.",
+    "help_title": "Footer: title above the two help lines.",
+    "help_whatsapp": "Footer: help on WhatsApp, one honest line.",
+    "help_returns": "Footer: returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "sada",
+    "radius": "0px",
+    "title_size": "26px",
+    "title_weight": 400,
+    "first_row": [3, 3, 2],
+    "bands": { "cats": [88, 48], "sale": [0, 0] }
+  }
+}
