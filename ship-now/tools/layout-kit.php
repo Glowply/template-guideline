@@ -204,6 +204,7 @@ $css = <<<'CSS'
 {{card}} .price { margin-bottom: 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: #START; gap: 2px 8px; color: {{T}}; font-size: 17px; line-height: 1.5; font-weight: 700; }
 {{card}} .price del { opacity: 0.6; font-size: 14px; font-weight: 400; }
 {{card}} .price ins { margin: 0; text-decoration: none; }
+{{card}} .price bdi { font-size: 1em; font-weight: inherit; line-height: inherit; }
 {{card}} .bde-woo-product-footer { margin-top: auto; padding-top: 14px; }
 {{card}} .button { width: 100%; justify-content: center; padding: 11px 12px; border: 1px solid {{B}}; border-radius: {{r}}; background: #FILL; color: #LABEL; font-size: 15px; font-weight: 700; }
 {{card}} .button:hover { border-color: {{F}}; background: {{F}}; color: #FFFFFF; }

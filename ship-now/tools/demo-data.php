@@ -100,7 +100,7 @@ foreach ($demo['categories'] as $c) {
 $out['categories'] = $cat;
 
 $out['products'] = [];
-foreach ($demo['products'] as $d) {
+foreach (array_values($demo['products']) as $i => $d) {
     $existing = get_posts(['post_type' => 'product', 'title' => $d['name'], 'post_status' => 'any', 'numberposts' => 1]);
     $p = $existing ? wc_get_product($existing[0]->ID) : new WC_Product_Simple();
     $p->set_name($d['name']);
@@ -114,6 +114,8 @@ foreach ($demo['products'] as $d) {
     $p->set_description($d['description']);
     $p->set_manage_stock(false);
     $p->set_stock_status('instock');
+    // One minute apart, first product newest: rows sorted by date then keep the demo file's order.
+    $p->set_date_created(time() - 60 * $i);
     $out['products'][] = $p->save();
 }
 
