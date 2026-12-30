@@ -145,7 +145,8 @@ HTML],
 .layan-trust-item .layan-trust-title { font-size: 23px; line-height: 1.35; }
 .layan-products.breakdance-woocommerce { --bde-woo-products-list-gap: 40px 24px; --bde-button-border-radius: {{r}}; }
 {{card}} .woocommerce-LoopProduct-link .woocommerce-loop-product__title { font-size: 22px; line-height: 1.35; font-weight: 500; }
-{{card}} .woocommerce-LoopProduct-link .price { font-size: 16px; font-weight: 600; }
+{{card}} .woocommerce-LoopProduct-link .price { font-size: 21px; font-weight: 600; }
+{{card}} .woocommerce-LoopProduct-link .price del { font-size: 17px; }
 {{card}} .bde-woo-product-footer { display: flex; justify-content: flex-start; margin-top: auto; padding-top: 8px; }
 {{card}} .bde-woo-product-footer .button { justify-content: flex-start; width: auto; padding: 4px 0; border: 0; border-bottom: 1.5px solid {{B}}; border-radius: 0; background: transparent; color: {{B}}; font-size: 15px; font-weight: 600; }
 {{card}} .bde-woo-product-footer .button:hover { border-bottom: 1.5px solid {{T}}; background: transparent; color: {{T}}; }
@@ -162,6 +163,8 @@ HTML],
 .layan-header .layan-logo-slot .glogo-name { font-size: 24px !important; }
 .layan-products.breakdance-woocommerce { --bde-woo-products-list-gap: 28px 12px; }
 {{card}} .woocommerce-LoopProduct-link .woocommerce-loop-product__title { font-size: 19px; }
+{{card}} .woocommerce-LoopProduct-link .price { font-size: 19px; }
+{{card}} .woocommerce-LoopProduct-link .price del { font-size: 16px; }
 .layan-less {{card}}:last-child:nth-child(odd) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 12px; }
 .layan-less {{card}}:last-child:nth-child(odd) .woocommerce-LoopProduct-link { grid-column: 1 / -1; grid-row: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 1fr auto auto 1fr; column-gap: 12px; }
 .layan-less {{card}}:last-child:nth-child(odd) .bde-woo-product-image { grid-column: 1; grid-row: 1 / -1; }

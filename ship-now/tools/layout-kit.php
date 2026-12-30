@@ -212,12 +212,13 @@ $css = <<<'CSS'
 .{{p}}-titlebar { display: flex; flex-direction: column; gap: 6px; width: 100%; }
 .{{p}}-titlebar-title { margin: 0; color: {{T}}; font-size: 40px; line-height: 1.4; font-weight: #W; overflow-wrap: anywhere; }
 .{{p}}-crumbs { color: {{T}}; font-size: 14px; }
-.{{p}}-page { display: flex; flex-direction: column; gap: 28px; width: 100%; max-width: {{w}}; min-height: 58vh; margin-inline: auto; padding: 28px 24px 72px; direction: rtl; text-align: start; }
+.{{p}}-page { display: flex; flex-direction: column; gap: 28px; width: 100%; max-width: {{w}}; min-height: 58vh; margin-inline: auto; padding: 28px 20px 72px; direction: rtl; text-align: start; }
 .{{p}}-page-slot { width: 100%; --bde-button-border-radius: {{r}}; }
 .{{p}}-page-slot .button { border-radius: {{r}}; }
 .{{p}}-page-slot .return-to-shop { margin-top: 20px; text-align: right; }
 .{{p}}-page-slot .breakdance-woocommerce .cart-empty { padding: 20px 52px 20px 20px; text-align: right; }
 .{{p}}-page-slot .breakdance-woocommerce .cart-empty::before { left: auto; right: 20px; }
+.{{p}}-page-slot .shop_table th { overflow-wrap: normal; word-break: normal; }
 .{{p}}-page-slot .product-thumbnail img { border-radius: {{r}}; background: {{S}}; }
 .{{p}}-page-slot img[src*="placeholder"] { opacity: 0; }
 {{tablet}} {
@@ -239,7 +240,7 @@ $css = <<<'CSS'
 {{card}} .button { padding: 10px 8px; font-size: 14px; }
 .{{p}}-shop-grid.breakdance-woocommerce { --bde-woo-products-list-products-per-row: #3; }
 .{{p}}-titlebar-title { font-size: 28px; }
-.{{p}}-page { gap: 18px; padding: 18px 16px 48px; }
+.{{p}}-page { gap: 18px; padding: 18px 20px 48px; }
 }
 CSS;
 $css = strtr($css, ['#H' => $h, '#PH' => $hp, '#W' => $hw, '#CARD' => $k['card_ratio'], '#ALIGN' => $k['card_align'], '#START' => $start,
@@ -279,7 +280,7 @@ $headerHtml = strtr(<<<'HTML'
 </header>
 <style>
 .{{p}}-header { width: 100%; background: {{P}}; border-bottom: 1px solid rgba(0, 0, 0, 0.08); direction: rtl; }
-.{{p}}-header-row { display: flex; align-items: center; gap: 36px; width: 100%; max-width: {{w}}; min-height: 84px; margin-inline: auto; padding: 12px 24px; }
+.{{p}}-header-row { display: flex; align-items: center; gap: 36px; width: 100%; max-width: {{w}}; min-height: 84px; margin-inline: auto; padding: 12px 20px; }
 .{{p}}-logo-slot { display: flex; align-items: center; min-width: 0; max-width: 320px; }
 .{{p}}-logo-slot .glogo-img { max-height: 56px; object-fit: contain; }
 .{{p}}-logo-slot .glogo-fallback { display: block; color: {{T}}; font-size: 24px; line-height: 1.3; font-weight: {{hw}}; }
@@ -309,7 +310,7 @@ $headerHtml = strtr(<<<'HTML'
 .{{p}}-logo-slot { max-width: 220px; }
 }
 {{phone}} {
-.{{p}}-header-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px 16px; min-height: 0; padding: 12px 16px; }
+.{{p}}-header-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px 16px; min-height: 0; padding: 12px 20px; }
 .{{p}}-logo-slot { grid-column: 1 / 3; grid-row: 1; max-width: 100%; justify-self: start; text-align: start; }
 .{{p}}-logo-slot .glogo-img { max-height: 44px; }
 .{{p}}-brand-name { font-size: 20px; }
@@ -338,7 +339,7 @@ $footerHtml = ($k['footer'] ?: <<<'HTML'
 HTML) . <<<'HTML'
 <style>
 .{{p}}-footer { width: 100%; background: {{F}}; direction: rtl; }
-.{{p}}-footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px 56px; width: 100%; max-width: {{w}}; margin-inline: auto; padding: 56px 24px; text-align: start; }
+.{{p}}-footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px 56px; width: 100%; max-width: {{w}}; margin-inline: auto; padding: 56px 20px; text-align: start; }
 .{{p}}-footer-brand { display: flex; flex-direction: column; gap: 10px; min-width: 0; max-width: 520px; }
 .{{p}}-footer-name { margin: 0; color: #FFFFFF; font-size: 30px; line-height: 1.35; font-weight: {{hw}}; overflow-wrap: anywhere; unicode-bidi: plaintext; text-align: right; }
 .{{p}}-footer-text { margin: 0; color: #FFFFFF; opacity: 0.8; font-size: 16px; line-height: 1.8; }
@@ -346,7 +347,7 @@ HTML) . <<<'HTML'
 .{{p}}-footer-link { padding-block: 6px; color: #FFFFFF; opacity: 0.9; font-size: 15px; line-height: 1.6; text-decoration: none; }
 .{{p}}-footer-link:hover { color: #FFFFFF; opacity: 1; text-decoration: underline; text-underline-offset: 5px; }
 {{phone}} {
-.{{p}}-footer-inner { flex-direction: column; align-items: flex-start; gap: 22px; padding: 40px 16px; }
+.{{p}}-footer-inner { flex-direction: column; align-items: flex-start; gap: 22px; padding: 40px 20px; }
 .{{p}}-footer-name { font-size: 24px; }
 .{{p}}-footer-links { gap: 4px 22px; }
 }

@@ -26,7 +26,7 @@ $kit = [
 .khotwa-hero { position: relative; display: flex; align-items: flex-end; width: 100%; min-height: min(760px, 82vh); overflow: hidden; direction: rtl; text-align: start; }
 .khotwa-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 88%; }
 .khotwa-hero-shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.55) 26%, rgba(0, 0, 0, 0) 52%); }
-.khotwa-hero-inner { position: relative; display: flex; flex-direction: column; gap: 28px; width: 100%; max-width: {{w}}; margin-inline: auto; padding: 0 24px 40px; }
+.khotwa-hero-inner { position: relative; display: flex; flex-direction: column; gap: 28px; width: 100%; max-width: {{w}}; margin-inline: auto; padding: 0 20px 40px; }
 .khotwa-hero-title { margin: 0; color: #FFFFFF; font-size: clamp(56px, 6.5vw, 96px); line-height: 1.45; font-weight: 800; text-wrap: balance; }
 .khotwa-hero-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px; }
 .khotwa-hero-lead { margin: 0; max-width: 640px; text-wrap: balance; color: #FFFFFF; opacity: 0.88; font-size: 19px; line-height: 1.8; }
@@ -34,7 +34,7 @@ $kit = [
 .khotwa-hero { flex-direction: column; align-items: stretch; min-height: 0; }
 .khotwa-hero-img { position: relative; inset: auto; height: auto; aspect-ratio: 4 / 3; object-position: 64% 70%; }
 .khotwa-hero-shade { display: none; }
-.khotwa-hero-inner { gap: 18px; padding: 18px 16px 28px; }
+.khotwa-hero-inner { gap: 18px; padding: 18px 20px 28px; }
 .khotwa-hero-title { font-size: 42px; line-height: 1.35; }
 .khotwa-hero-row { gap: 16px; }
 .khotwa-hero-lead { font-size: 16px; }

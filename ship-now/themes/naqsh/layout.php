@@ -148,7 +148,8 @@ HTML],
 .naqsh-trust-item .naqsh-trust-title { font-size: 23px; line-height: 1.35; font-weight: 600; }
 .naqsh-products.breakdance-woocommerce { --bde-woo-products-list-gap: 44px 24px; --bde-button-border-radius: {{r}}; }
 {{card}} .woocommerce-LoopProduct-link .woocommerce-loop-product__title { font-size: 22px; line-height: 1.35; }
-{{card}} .woocommerce-LoopProduct-link .price { font-size: 16px; font-weight: 600; }
+{{card}} .woocommerce-LoopProduct-link .price { font-size: 21px; font-weight: 600; }
+{{card}} .woocommerce-LoopProduct-link .price del { font-size: 17px; }
 {{card}} .bde-woo-product-footer { display: flex; justify-content: center; margin-top: auto; padding-top: 14px; }
 {{card}} .bde-woo-product-footer .button { width: auto; padding: 7px 22px; font-size: 14px; font-weight: 600; }
 .naqsh-deal.naqsh-band { margin-top: 84px; margin-bottom: 84px; padding-top: 0; padding-bottom: 44px; }
@@ -158,6 +159,8 @@ HTML],
 .naqsh-header .naqsh-logo-slot .glogo-name { font-size: 24px !important; }
 .naqsh-products.breakdance-woocommerce { --bde-woo-products-list-gap: 28px 12px; }
 {{card}} .woocommerce-LoopProduct-link .woocommerce-loop-product__title { font-size: 19px; }
+{{card}} .woocommerce-LoopProduct-link .price { font-size: 19px; }
+{{card}} .woocommerce-LoopProduct-link .price del { font-size: 16px; }
 {{card}} .bde-woo-product-footer .button { padding: 7px 16px; font-size: 13px; }
 .naqsh-deal.naqsh-band { margin-top: 48px; margin-bottom: 48px; padding-top: 0; padding-bottom: 24px; }
 .naqsh-deal {{card}}:last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 6px); margin-inline: auto; }
