@@ -1,0 +1,66 @@
+{
+  "theme": "hala",
+  "slug": "hala-haircare",
+  "title": "Hala",
+  "picker": { "name": "هالة · عناية بالشعر", "categories": ["ecommerce", "skincare"] },
+  "palettes": [
+    { "text": "#041415", "button": "#0E4F53", "footer": "#0E4F53", "accent": "#FDEBDF", "surface": "#F1F2F2" },
+    { "name": "Aubergine / باذنجاني", "text": "#1C1220", "button": "#5E2F5B", "footer": "#3C1D3B", "accent": "#F6DDE6", "surface": "#F1EDF1" },
+    { "name": "Copper / نحاسي", "text": "#211510", "button": "#9A4A24", "footer": "#4A2414", "accent": "#F8DFC8", "surface": "#F4EFEA" },
+    { "name": "Olive / زيتوني", "text": "#171B12", "button": "#4C5B2C", "footer": "#2E381B", "accent": "#EFE3C0", "surface": "#EFF1EA" }
+  ],
+  "photos": {
+    "hero": { "pexels": 9475715, "width": 1000, "alt": "إيد بتسرّح شعر طويل غامق بفرشة خشب", "credit": "Greta Hoffman" },
+    "banner_1": { "pexels": 7428093, "width": 1000, "alt": "مشط خشب ومشط أسود على حجر أملس", "credit": "cottonbro studio" },
+    "banner_2": { "pexels": 19572634, "width": 1200, "alt": "زجاجة بمضخة ومشط خشب على فوطة بيضا", "credit": "Tuğba Öztürk" },
+    "cat_shampoo": { "pexels": 8467963, "width": 1200, "alt": "زجاجتين شامبو وبلسم على خصل شعر وورد موف", "credit": "Nataliya Vaitkevich" },
+    "cat_oils": { "pexels": 10819538, "width": 1200, "alt": "زجاجة زيت بني والقطارة فوقيها في ضوء دافي", "credit": "Olga Volkovitskaia" },
+    "cat_brushes": { "pexels": 9096593, "width": 1200, "alt": "فرشة شعر خشب بيضاوي وجنبها وردة", "credit": "Jue" },
+    "p_shampoo": { "pexels": 8167172, "width": 900, "alt": "زجاجة بني بمضخة سودا قدام قوس أبيض", "credit": "Daria Liudnaya" },
+    "p_set": { "pexels": 4154194, "width": 900, "alt": "زجاجتين بني بمضخات سودا على بلاط أبيض", "credit": "cottonbro studio" },
+    "p_oil": { "pexels": 40557484, "width": 1200, "alt": "زجاجة زيت بني مفتوحة وعليها القطارة", "credit": "Nati" },
+    "p_comb_wood": { "pexels": 28994386, "width": 900, "alt": "مشط خشب واسع في شعر أحمر", "credit": "thefullonmonet" },
+    "p_brush": { "pexels": 30696697, "width": 900, "alt": "فرشة شعر خشب في سبت خوص", "credit": "Roselene de Koning" },
+    "p_comb_black": { "pexels": 8468152, "width": 1200, "alt": "مشط أسود واسع على خلفية بيضا", "credit": "Nataliya Vaitkevich" }
+  },
+  "categories": [
+    { "slug": "shampoo", "name": "شامبو وبلسم", "photo": "cat_shampoo" },
+    { "slug": "hair-oils", "name": "زيوت شعر", "photo": "cat_oils" },
+    { "slug": "brushes-combs", "name": "فرش وأمشاط", "photo": "cat_brushes" }
+  ],
+  "products": [
+    { "name": "شامبو يومي بمضخة", "price": 190, "sale": null, "category": "shampoo", "photo": "p_shampoo", "featured": true, "description": "زجاجة بمضخة سهلة في الحمّام. ضغطة أو اتنين كفاية للشعر المتوسط." },
+    { "name": "طقم شامبو وبلسم", "price": 340, "sale": 280, "category": "shampoo", "photo": "p_set", "featured": true, "description": "زجاجتين بمضخات سودا. الشامبو على الفروة، والبلسم على الأطراف، واشطف كويس." },
+    { "name": "زيت شعر بقطّارة", "price": 210, "sale": null, "category": "hair-oils", "photo": "p_oil", "featured": true, "description": "كام نقطة على الأطراف قبل التسريح. القطّارة بتساعدك تتحكم في الكمية." },
+    { "name": "فرشة خشب بيد مريحة", "price": 160, "sale": 130, "category": "brushes-combs", "photo": "p_brush", "featured": true, "description": "فرشة خشب خفيفة للتسريح كل يوم. نضّفها من الشعر بعد كل استخدام." },
+    { "name": "مشط خشب واسع", "price": 95, "sale": 75, "category": "brushes-combs", "photo": "p_comb_wood", "featured": false, "description": "سنان واسعة تفك التشابك على مهل. ابدأ من الأطراف واطلع لفوق." },
+    { "name": "مشط أسود للشعر المبلول", "price": 70, "sale": 55, "category": "brushes-combs", "photo": "p_comb_black", "featured": false, "description": "سنان متباعدة تنفع بعد الحمّام، وسهل يتغسل بالمية والصابون." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على شامبو أو فرشة",
+    "hero_pill": "عناية بالشعر",
+    "hero_title": "شعرك يستاهل دلع كل يوم",
+    "hero_lead": "شامبو وزيوت وفرش وأمشاط، تختار منهم اللي يناسب شعرك.",
+    "hero_button": "تسوّق دلوقتي",
+    "banner_1_kick": "للتسريح",
+    "banner_1_title": "فرش وأمشاط خشب",
+    "banner_1_link": "شوف الأدوات",
+    "banner_2_kick": "للغسيل",
+    "banner_2_title": "شامبو وبلسم",
+    "banner_2_link": "تسوّق دلوقتي",
+    "cats_title": "تسوّق حسب القسم",
+    "see_all": "عرض الكل",
+    "featured_title": "مختارات من المتجر",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار المنتج، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألنا عن المكونات أو نوع الفرشة قبل ما تشتري.",
+    "trust_3_title": "عايز تستبدل أو ترجّع؟",
+    "trust_3_text": "كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "ممكن يعجبك كمان",
+    "footer_line": "شامبو وزيوت وفرش للشعر، ونساعدك تختار اللي يناسبك قبل ما تطلب.",
+    "empty_title": "المنتجات في الطريق",
+    "empty_state": "بنجهّز أول مجموعة. ارجع شوفنا قريب."
+  }
+}

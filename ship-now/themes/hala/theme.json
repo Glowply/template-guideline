@@ -1,0 +1,47 @@
+{
+  "name": "هالة",
+  "name_en": "Hala",
+  "kit": true,
+  "mood": "From the library's December template rawnaq-beauty (the layout nada-skincare and luneva-beauty also use): a pale rounded panel with a white pill label, a very large heavy Cairo headline, a pill-shaped button and a tall photo, two dark photo banners stacked beside it, a row of small rounded category tiles with the name under them, then product rows of four, the second on a pale band. White page, 20px corners on panels, 14px on photos.",
+  "fonts": { "heading": "gfont-cairo", "body": "gfont-almarai" },
+  "photos": {
+    "hero": "Tall portrait (1:2 on desktop, a wide 2:1 strip from its middle on phones): one hand or product in the middle. Import at 1000.",
+    "banner_1": "Square crop from the centre, any light: it is darkened to under half and white text sits on its lower half. Import at 1000.",
+    "banner_2": "Same as banner_1, a different subject. Import at 1000."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_pill": "Small white pill above the headline, two or three words.",
+    "hero_title": "Headline, four to six short words: three lines on desktop, two on phones.",
+    "hero_lead": "One short sentence, two lines.",
+    "hero_button": "Button to /shop/.",
+    "banner_1_kick": "First dark banner: one or two words above its title.",
+    "banner_1_title": "First dark banner's title, two to four words.",
+    "banner_1_link": "First dark banner's link text; the arrow is added.",
+    "banner_2_kick": "Second dark banner: one or two words above its title.",
+    "banner_2_title": "Second dark banner's title, two to four words.",
+    "banner_2_link": "Second dark banner's link text; the arrow is added.",
+    "cats_title": "Category tiles' heading.",
+    "see_all": "Link to /shop/ beside each heading; the arrow is added.",
+    "featured_title": "Featured products' heading.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "hala",
+    "radius": "14px",
+    "title_size": "22px",
+    "title_weight": 700,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [72, 40], "sale": [72, 40] }
+  }
+}
