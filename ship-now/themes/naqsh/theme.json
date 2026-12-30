@@ -1,0 +1,51 @@
+{
+  "name": "نقش",
+  "name_en": "Naqsh",
+  "kit": true,
+  "mood": "A jewellery box on an ivory page. A deep emerald frame, inset in the page and drawn round with one thin champagne line, holds a dark photo and a very large Markazi headline; category photos sit in emerald mounts with the name under them; a care band led by one big maxim; small calm square cards; the sale inside a thin line box with its title set on the line. Square corners softened by 3px, quiet outline buttons.",
+  "fonts": {
+    "heading": "gfont-markazitext",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Portrait (2:3), dark and even in tone, the piece worn (hand, neck or ear) and right of the middle, no face. It fades into the Footer colour on its right edge on a desktop and at the bottom on a phone. Import at 1600.",
+    "care": "Portrait or square, one piece lying on light fabric, near the middle. Import at 1400."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline, three to five words, set very large on two lines.",
+    "hero_lead": "One or two short sentences under the headline.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading.",
+    "care_title": "The care maxim, set very large: put jewellery on last, take it off first.",
+    "care_lead": "One line under it: why.",
+    "care_1_title": "Care tip 1, short.",
+    "care_1_text": "Care tip 1, one line.",
+    "care_2_title": "Care tip 2, short.",
+    "care_2_text": "Care tip 2, one line.",
+    "care_3_title": "Care tip 3, short.",
+    "care_3_text": "Care tip 3, one line.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ under the featured row.",
+    "sale_title": "Sale heading, set on the box's top line: two to four words.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "naqsh",
+    "radius": "3px",
+    "title_size": "30px",
+    "title_weight": 500,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [72, 40], "sale": [84, 48] }
+  }
+}

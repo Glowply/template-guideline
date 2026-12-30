@@ -1,0 +1,67 @@
+{
+  "theme": "naqsh",
+  "slug": "naqsh-accessories",
+  "title": "Naqsh",
+  "picker": { "name": "نقش · إكسسوارات ومجوهرات", "categories": ["ecommerce", "jewelry"] },
+  "palettes": [
+    { "text": "#1E2622", "button": "#1F4D3F", "footer": "#12352B", "accent": "#EBDCB6", "surface": "#F1EADB" },
+    { "name": "Onyx / أسود", "text": "#1C1A17", "button": "#33302B", "footer": "#171512", "accent": "#E0CDA8", "surface": "#F0EBE2" },
+    { "name": "Sapphire / أزرق ياقوتي", "text": "#18202E", "button": "#22406B", "footer": "#13233F", "accent": "#D8DDE8", "surface": "#EDECE6" },
+    { "name": "Ruby / عنابي", "text": "#2A181B", "button": "#7A2438", "footer": "#3E121B", "accent": "#EBCFB4", "surface": "#F4E9E0" }
+  ],
+  "photos": {
+    "hero": { "pexels": 16084642, "width": 1600, "alt": "إيد ست لابسة خاتم رفيع وساعة لونها دهبي على فستان ستان أخضر", "credit": "Badri Rai" },
+    "care": { "pexels": 12194360, "width": 1400, "alt": "حلق لونه دهبي بشكل صدفة على قماش أبيض خفيف", "credit": "Melike B" },
+    "cat_earrings": { "pexels": 19869443, "width": 1400, "alt": "حلق نقطة لونه دهبي متعلق على ستاند أبيض", "credit": "Atul Mohan" },
+    "cat_rings": { "pexels": 32382467, "width": 1400, "alt": "سبع خواتم بفصوص ملونة مرصوصة على خلفية بيج", "credit": "kjewelry accessories" },
+    "cat_chains": { "pixabay": 2900136, "alt": "عقد حبات بيضا بلمعة اللولي على ستان كريمي", "credit": "masintos" },
+    "p_shell": { "pexels": 12194365, "width": 1600, "alt": "حلق لونه دهبي بشكل صدفة محززة على قاعدة بيضا", "credit": "Melike B" },
+    "p_oval": { "pexels": 12194353, "width": 1600, "alt": "حلق بيضاوي لونه دهبي بإطار فضي مجدول", "credit": "Melike B" },
+    "p_red": { "pexels": 34444063, "width": 1600, "alt": "سلسلة لونها دهبي بحلقات عريضة ودلاية بحجر أحمر", "credit": "Laura Oliveira" },
+    "p_ring": { "pexels": 15945449, "width": 1600, "alt": "خاتم لونه دهبي بصف فصوص صغيرة على حصى أبيض", "credit": "O'live & Write" },
+    "p_cuff": { "pixabay": 1175533, "alt": "جوز غوايش عراض لونهم دهبي بنقوش وفصوص فيروزي على خلفية رمادي", "credit": "MianShahzadRaza" },
+    "p_pearl": { "pixabay": 4396155, "alt": "أسورة سلسلة رفيعة بحبات بيضا وبينك في علبة بيضا", "credit": "MonaaHannn" }
+  },
+  "categories": [
+    { "slug": "earrings", "name": "حلقان", "photo": "cat_earrings" },
+    { "slug": "rings", "name": "خواتم", "photo": "cat_rings" },
+    { "slug": "chains", "name": "سلاسل وأساور", "photo": "cat_chains" }
+  ],
+  "products": [
+    { "name": "حلق صدفة، لون دهبي", "price": 280, "sale": null, "category": "earrings", "photo": "p_shell", "featured": true, "description": "حلق محزز بشكل صدفة، بقفلة لورا. لونه دهبي لامع ويمشي مع الشعر المرفوع." },
+    { "name": "سلسلة بحجر أحمر", "price": 450, "sale": null, "category": "chains", "photo": "p_red", "featured": true, "description": "سلسلة حلقات عريضة لونها دهبي، ودلاية نقطة بحجر أحمر. اسألينا عن الطول قبل ما تطلبي." },
+    { "name": "خاتم رفيع بصف فصوص", "price": 350, "sale": null, "category": "rings", "photo": "p_ring", "featured": true, "description": "خاتم رفيع لونه دهبي بصف فصوص صغيرة. ابعتيلنا مقاسك على واتساب ونساعدك تختاري." },
+    { "name": "غوايش منقوشة بفصوص فيروزي", "price": 650, "sale": 520, "category": "chains", "photo": "p_cuff", "featured": true, "description": "جوز غوايش عراض بيفتحوا ويقفلوا، لونهم دهبي ومنقوشين على الوش كله بفصوص صغيرة فيروزي." },
+    { "name": "حلق بيضاوي بلونين", "price": 320, "sale": 260, "category": "earrings", "photo": "p_oval", "featured": false, "description": "حلق بيضاوي لونه دهبي، حواليه إطار مجدول لونه فضي." },
+    { "name": "أسورة حبات بيضا وبينك", "price": 380, "sale": 310, "category": "chains", "photo": "p_pearl", "featured": false, "description": "سلسلة رفيعة لونها فضي، بينها حبات بيضا وبينك بلمعة اللولي." }
+  ],
+  "text": {
+    "strip": "بتدوّري على هدية؟ ابعتيلنا على واتساب ونرشّحلك قطعة تناسبها",
+    "search_placeholder": "دوّري على قطعة",
+    "hero_title": "لمسة صغيرة تكمّل لبسك",
+    "hero_lead": "حلقان وخواتم وسلاسل بلون دهبي وفضي، لكل يوم وللمناسبات.",
+    "hero_button": "شوفي التشكيلة",
+    "cats_title": "اختاري بتلبسيها فين",
+    "care_title": "آخر حاجة تتلبس، وأول حاجة تتقلع",
+    "care_lead": "البرفان والكريم والمية بيطفّوا اللون، والترتيب ده بيبعدهم عن القطعة.",
+    "care_1_title": "بعد البرفان والكريم",
+    "care_1_text": "سيبيهم ينشفوا الأول، وبعدين البسي القطعة.",
+    "care_2_title": "بعيد عن المية",
+    "care_2_text": "اقلعيها قبل الدش والمواعين والبحر.",
+    "care_3_title": "كل قطعة لوحدها",
+    "care_3_text": "امسحيها بقماشة ناعمة وناشفة، وخليها في كيسها.",
+    "featured_title": "قطع تلبسيها كتير",
+    "see_all": "شوفي كل القطع",
+    "sale_title": "سعرها نزل",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري القطعة، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألينا عن المقاس أو الطول أو الخامة قبل ما تشتري.",
+    "trust_3_title": "غيّرتي رأيك؟",
+    "trust_3_text": "كلمينا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "قطع تليق معاها",
+    "footer_line": "إكسسوارات لكل يوم وللمناسبات، ونساعدك تختاري المقاس والهدية.",
+    "empty_title": "القطع في الطريق للرف",
+    "empty_state": "بنجهّز أول تشكيلة. ارجعي شوفينا قريب."
+  }
+}
