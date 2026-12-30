@@ -1,0 +1,59 @@
+{
+  "name": "رونق",
+  "name_en": "Rawnaq",
+  "kit": true,
+  "mood": "A bathroom shelf put in order. Everything sits in rounded blocks: a hero made of one large light card (text beside a portrait photo) next to two stacked dark photo banners; small square category tiles in a tight row beside an Accent block; product cards that are Surface blocks themselves, with solid buttons; a three-part band (before, in and after the shower) set in very large Kufi words. Noto Kufi Arabic over Tajawal, 18px corners, deep teal with warm sand.",
+  "fonts": {
+    "heading": "gfont-notokufiarabic",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero": "Portrait (2:3): bottles or jars on a shelf or tray, warm and calm, the products in the lower two thirds. Import at 1400.",
+    "side_1": "Landscape (3:2), dark or mid-tone, the subject away from the bottom third (the banner's title sits there under a shade). Import at 1200.",
+    "side_2": "Landscape (3:2), same rules as side_1, a different product. Import at 1200."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline in the large card, four or five short words.",
+    "hero_lead": "One or two sentences under it: what the store sells.",
+    "hero_button": "Button to /shop/.",
+    "side_1_title": "First photo banner, two or three words. The whole banner links to /shop/.",
+    "side_1_text": "One short line under it.",
+    "side_2_title": "Second photo banner, two or three words. The whole banner links to /shop/.",
+    "side_2_text": "One short line under it.",
+    "cats_title": "Heading of the block beside the category tiles.",
+    "cats_text": "One short line under it. Don't name the categories: the store has its own.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "shower_title": "Heading of the before / in / after band.",
+    "shower_1_word": "First part, one word set very large.",
+    "shower_1_title": "First part, what to use, a few words.",
+    "shower_1_text": "First part, how to use it, one or two sentences. No medical claims.",
+    "shower_2_word": "Second part, one word set very large.",
+    "shower_2_title": "Second part, what to use, a few words.",
+    "shower_2_text": "Second part, how to use it, one or two sentences. No medical claims.",
+    "shower_3_word": "Third part, one word set very large.",
+    "shower_3_title": "Third part, what to use, a few words.",
+    "shower_3_text": "Third part, how to use it, one or two sentences. No medical claims.",
+    "sale_title": "Sale row's heading, in the dark block beside the row.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "rawnaq",
+    "radius": "18px",
+    "title_size": "20px",
+    "title_weight": 700,
+    "first_row": [4, 3, 2],
+    "bands": { "cats": [16, 12], "sale": [56, 36] }
+  }
+}
