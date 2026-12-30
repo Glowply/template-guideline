@@ -1,0 +1,64 @@
+{
+  "theme": "toota",
+  "slug": "toota-newborn",
+  "title": "Toota",
+  "picker": { "name": "توتة · هدايا وملابس المواليد", "categories": ["ecommerce", "kids"] },
+  "palettes": [
+    { "text": "#3F302A", "button": "#666E40", "footer": "#4A352C", "accent": "#D6CBF0", "surface": "#FBF2E4" },
+    { "name": "Pink / بمبي", "text": "#40292F", "button": "#A5476A", "footer": "#4A2A34", "accent": "#C4E3D6", "surface": "#F9EBED" },
+    { "name": "Sky / لبني", "text": "#24323D", "button": "#3A6886", "footer": "#22384A", "accent": "#F5D9A0", "surface": "#EBF4F9" },
+    { "name": "Mint / نعناعي", "text": "#26352F", "button": "#38705E", "footer": "#233F36", "accent": "#F6CFC0", "surface": "#EBF5EF" }
+  ],
+  "photos": {
+    "hero": { "pexels": 16681603, "width": 1920, "alt": "هدوم مواليد بيج وأبيض متطبقة وفوقها سالوبيت بورد صغير", "credit": "Aljona Ovtšinnikova" },
+    "gift": { "pexels": 4886896, "width": 1600, "alt": "لعبة فيل تريكو جنب بطاطين أطفال متطبقة على كرسي خوص", "credit": "kaboompics" },
+    "cat_clothes": { "pexels": 34121886, "width": 1200, "alt": "تلات سالوبيتات مواليد كحلي ونبيتي ومسطردة على أرضية بيضا", "credit": "Fernanda Neitzel" },
+    "cat_blankets": { "pexels": 4964298, "width": 1200, "alt": "بطاطين أطفال متطبقة وفوقها لعبة فيل رمادي", "credit": "kaboompics" },
+    "cat_gifts": { "pexels": 7566261, "width": 1200, "alt": "طواقي وشرابات وتيتينات مواليد على خلفية رمادي", "credit": "Abel García" },
+    "p_stripes": { "pexels": 34121887, "width": 1600, "alt": "طقم مواليد مخطط أبيض وأسود بشورت وطاقية وكوتشي", "credit": "Fernanda Neitzel" },
+    "p_romper": { "pexels": 28259755, "width": 1600, "alt": "سالوبيت بني بزراير ورسومات حيوانات على شماعة", "credit": "Ruxanda Scutelnic" },
+    "p_elephant": { "pexels": 4886918, "width": 1600, "alt": "بطانية رمادي برسمة فيلة في سبت خوص", "credit": "kaboompics" },
+    "p_pink": { "pexels": 4887115, "width": 1600, "alt": "بطانية بمبي ناعمة متطبقة فوق سبت خوص", "credit": "kaboompics" },
+    "p_bunny": { "pexels": 4886897, "width": 1600, "alt": "أرنوب قماش أبيض قاعد على بطاطين متطبقة", "credit": "kaboompics" },
+    "p_slippers": { "pexels": 4858394, "width": 1600, "alt": "بيجامة مواليد بمبي ولكلوك وورد على فوطة", "credit": "Yayuk lestari" }
+  },
+  "categories": [
+    { "slug": "newborn-clothes", "name": "هدوم المواليد", "photo": "cat_clothes" },
+    { "slug": "blankets", "name": "بطاطين", "photo": "cat_blankets" },
+    { "slug": "gift-sets", "name": "أطقم هدايا", "photo": "cat_gifts" }
+  ],
+  "products": [
+    { "name": "طقم مخطط بطاقية", "price": 480, "sale": 390, "category": "newborn-clothes", "photo": "p_stripes", "featured": true, "description": "تيشيرت وشورت وطاقية، أبيض في أسود. الشورت بأستك ورباط يتظبط على البيبي." },
+    { "name": "بطانية الفيلة، رمادي", "price": 520, "sale": null, "category": "blankets", "photo": "p_elephant", "featured": true, "description": "بطانية رمادي برسمة فيلة، مقاسها ينفع للّف وللعربية." },
+    { "name": "أرنوب وبطانيتين", "price": 950, "sale": null, "category": "gift-sets", "photo": "p_bunny", "featured": true, "description": "أرنوب قماش طري وبطانيتين. هدية جاهزة لأول زيارة." },
+    { "name": "سالوبيت الحيوانات، بني", "price": 420, "sale": null, "category": "newborn-clothes", "photo": "p_romper", "featured": true, "description": "سالوبيت قطعة واحدة بزراير من فوق لتحت، سهل في اللبس والتغيير." },
+    { "name": "بطانية ناعمة، بمبي", "price": 460, "sale": 380, "category": "blankets", "photo": "p_pink", "featured": false, "description": "بمبي فاتح وملمسها ناعم على الوشين. اغسليها على برنامج الهدوم الرقيقة." },
+    { "name": "بيجامة ولكلوك، بمبي", "price": 540, "sale": 450, "category": "gift-sets", "photo": "p_slippers", "featured": false, "description": "بيجامة بكم طويل ولكلوك من نفس اللون، في طقم واحد للهدية." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على هدية",
+    "hero_title": "كل حاجة صغيرة",
+    "hero_mark": "لأول أيامه",
+    "hero_lead": "هدوم وبطاطين وأطقم هدايا للمواليد. اختار المقاس، ولو محتار ابعتلنا عمر البيبي على واتساب.",
+    "hero_button": "شوف المجموعة",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار المقاس واللون، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "قولنا عمر البيبي ونقترح عليك المقاس.",
+    "trust_3_title": "المقاس مش مظبوط؟",
+    "trust_3_text": "كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "featured_title": "اخترنالك",
+    "see_all": "كل المنتجات",
+    "gift_title": "تحط إيه في هدية المولود؟",
+    "gift_1": "طقم مقاس 3 شهور، لأن مقاس أول أسبوع بيصغر بسرعة.",
+    "gift_2": "بطانية خفيفة تنفع للّف وللعربية.",
+    "gift_3": "شراب وطاقية زيادة، لأنهم أول حاجة بتضيع.",
+    "gift_4": "كارت صغير بخط إيدك، تاريخ الولادة واسم البيبي.",
+    "gift_button": "جهّز هديتك",
+    "sale_title": "عليها خصم",
+    "related_title": "ممكن يعجبك كمان",
+    "footer_line": "هدوم وبطاطين وهدايا للمواليد، نساعدك تختار المقاس قبل ما تطلب.",
+    "empty_title": "أول مجموعة في الطريق",
+    "empty_state": "بنجهّز الهدوم والهدايا. ارجع شوفنا قريب."
+  }
+}

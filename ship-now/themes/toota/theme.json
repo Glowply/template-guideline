@@ -1,0 +1,48 @@
+{
+  "name": "توتة",
+  "name_en": "Toota",
+  "kit": true,
+  "mood": "From the library's December template toota-kids: a full-width flat-lay photo with a small headline and a wavy line under its last words, category tiles climbing over the photo's lower edge with a white name block inside each, a row of three cream fact boxes, white product cards on a cream band with the button lying across the photo's lower edge, and a lilac panel that lists what to put in a newborn gift. Readex Pro over Tajawal, olive, cream and lilac, 14px corners.",
+  "fonts": {
+    "heading": "gfont-readexpro",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero": "Flat-lay or close-up of baby clothes filling the whole frame, no child's face; a tall photo works best, because desktop shows its middle band and phones almost all of it. Import at 1920.",
+    "gift": "Wide (3:2) or square: a gift, a toy or folded blankets, the subject in the middle. Import at 1600."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "Headline, first part, three to five words.",
+    "hero_mark": "Headline, last part, one to three words: the wavy line runs under it.",
+    "hero_lead": "One or two short sentences under the headline.",
+    "hero_button": "Button to /shop/.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "featured_title": "Featured products' heading, centred.",
+    "see_all": "Outlined button to /shop/ under the product rows.",
+    "gift_title": "Lilac panel, heading.",
+    "gift_1": "What to put in the gift, item 1, one short sentence.",
+    "gift_2": "What to put in the gift, item 2, one short sentence.",
+    "gift_3": "What to put in the gift, item 3, one short sentence.",
+    "gift_4": "What to put in the gift, item 4, one short sentence.",
+    "gift_button": "Lilac panel, button to /shop/.",
+    "sale_title": "Sale row's heading, centred.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "toota",
+    "radius": "14px",
+    "title_size": "24px",
+    "title_weight": 700,
+    "first_row": [4, 2, 2],
+    "bands": { "cats": [0, 0], "sale": [76, 52] }
+  }
+}
