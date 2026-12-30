@@ -38,7 +38,7 @@
 - [ ] Commit.
 
 ## Task 2: Four gap demos
-**Files:** `themes/nesma/demos/wedding.json`, `themes/lamaa/demos/homewear.json`, `themes/shattour/demos/party.json`, `themes/souq/demos/building.json`.
+**Files:** `themes/nesma/demos/wedding.json`, `themes/lamaa/demos/homewear.json` (robes, pyjamas, slippers only: owner rule 8), `themes/shattour/demos/party.json`, `themes/souq/demos/building.json`.
 - [ ] Photos chosen from contact sheets, then viewed large. `check-file` ok. Built. `check` ok. Pages looked at. Commit.
 
 ## Task 3: Nine more themes

@@ -6,7 +6,7 @@
 - 15 templates in the picker feed, all **inactive** until the owner signs off.
 - Each one passes the BUILD-PROMPT checklist; each new theme also passes the real-store check (owner rule 7).
 
-**Non-goals.** Services (7 stores, not a product store), the other 54, `toota-kids`, activating anything, pushing to GitHub.
+**Non-goals.** Services (7 stores, not a product store), the other 54, `toota-kids`, activating anything, pushing to GitHub. Never: anything on the block list (owner rule 8: smoking products, underwear and lingerie), so requests for those among the other 54 are skipped.
 
 **What would make this a failure even if it builds:** a merchant's logo, fonts or colours don't take; a page promises something the merchant doesn't offer; a photo we can't show the source of.
 
@@ -44,7 +44,7 @@
 | لونيفا Luneva | `luneva-makeup` | Beauty | draft look: dark satin hero, round tiles, five-photo mosaic |
 | ندى Nada | `nada-routine` | Beauty | draft look: calm split hero, four-step routine band |
 | نسمة | `nesma-wedding` | Engagement & wedding | existing theme |
-| لمعة | `lamaa-homewear` | Lingerie & homewear | existing theme, products only, no one wearing them |
+| لمعة | `lamaa-homewear` | Homewear (the page files it under "Lingerie & homewear") | existing theme; robes, pyjamas and slippers only, no underwear or lingerie (owner rule 8), no one wearing them |
 | شطّور | `shattour-party` | Party supplies | existing theme |
 | سوق | `souq-building` | Building & finishing materials | existing theme |
 

@@ -21,7 +21,7 @@ Work in Arabic, right to left, phone first. Write all copy in Egyptian Arabic fo
 
 ## Steps
 
-1. **Read the brief.** Ask only questions that block the build. Pick sensible defaults for the rest and list them in your report.
+1. **Check the block list, then read the brief.** We don't build smoking or underwear/lingerie templates ([OWNER-RULES.txt](../OWNER-RULES.txt) rule 8): stop and say so. Ask only questions that block the build. Pick sensible defaults for the rest and list them in your report.
 2. **Create the subsite:** `site create --slug=<design-slug> --title="<English name>" --private --porcelain`.
 3. **Trigger Breakdance's subsite setup before anything else.** POST `action=breakdance_get_design_set` to `https://glowplylibrary.com/<slug>/wp-admin/admin-ajax.php`. Any admin request runs the one-time setup; if it runs mid-build, the first proof showed colours and classes can be lost.
 4. **Settings** (`breakdance/set-settings`): `theme.theme_disabled: true`, `advanced.modern_normalize_enabled: true`, and `design_library` with `copy_from_frontend_enabled`, `relies_on_global_settings`, `relies_on_design_presets` and `full_site_import_enabled` all `true`. Stores can't import the design without the last four. Breakdance's own note says to change no settings; that note is for stores, and this is the library.
