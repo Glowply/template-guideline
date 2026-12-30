@@ -1,0 +1,68 @@
+{
+  "theme": "layan",
+  "slug": "layan-boutique",
+  "title": "Layan",
+  "picker": { "name": "ليان · ملابس حريمي", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#231B16", "button": "#4A3428", "footer": "#2B1E17", "accent": "#E2D0BE", "surface": "#F3ECE4" },
+    { "name": "Olive / زيتي", "text": "#1F2118", "button": "#4B5130", "footer": "#2A2E1B", "accent": "#DCDDC2", "surface": "#F1F1E6" },
+    { "name": "Rosewood / خشب الورد", "text": "#2B1A1C", "button": "#7C3B45", "footer": "#3A1B20", "accent": "#EBD0CB", "surface": "#F6EDEA" },
+    { "name": "Slate / كحلي رمادي", "text": "#1B2129", "button": "#34465C", "footer": "#1D2733", "accent": "#D3DBE3", "surface": "#ECF0F3" }
+  ],
+  "photos": {
+    "hero": { "pexels": 6700360, "width": 2000, "alt": "ست محجبة لابسة جاكيت خردلي قدام ستارة بيج", "credit": "Polina Tankilevitch" },
+    "style_1": { "pexels": 31762169, "width": 1400, "alt": "ست لابسة بليزر مفتوح على توب أسود سادة وبنطلون من نفس اللون", "credit": "ART MEDIA PHOTO & FILM STUDIO" },
+    "style_2": { "pexels": 30468660, "width": 1600, "alt": "ست قاعدة لابسة بليزر أوف وايت مقفول على قميص مقلّم", "credit": "Augusto Carneiro Junior" },
+    "cat_suits": { "pexels": 27228783, "width": 1400, "alt": "ست لابسة بدلة بليزر وبنطلون لونها بيج وردي", "credit": "Marlon Schmeiski" },
+    "cat_tops": { "pexels": 5706270, "width": 1400, "alt": "ستاند هدوم عليه بلوزات وتريكو بألوان ترابية", "credit": "kaboompics" },
+    "cat_abayas": { "pexels": 8063385, "width": 1400, "alt": "بنت محجبة ماسكة طرحة بيضا كبيرة قدامها", "credit": "Thirdman" },
+    "p_suit": { "pexels": 6700361, "width": 1600, "alt": "بدلة خردلي، جاكيت بحزام وبنطلون واسع", "credit": "Polina Tankilevitch" },
+    "p_blazer": { "pexels": 30599317, "width": 1600, "alt": "ست لابسة بليزر أوف وايت بصفين زراير على بلوزة وبنطلون بيج", "credit": "Geovannna Barreto" },
+    "p_abaya": { "pexels": 40242006, "width": 1600, "alt": "ست لابسة عباية مفتوحة لونها نود على فستان من نفس اللون", "credit": "M ZASS" },
+    "p_shirt": { "pexels": 11674381, "width": 1600, "alt": "قميص كريمي بزراير على شماعة", "credit": "Marina Podrez" },
+    "p_knit": { "pixabay": 3831823, "alt": "بلوفر تريكو بيج برقبة عالية", "credit": "Engin_Akyurt" },
+    "p_sweat": { "pexels": 9594685, "width": 1600, "alt": "تلات سويت شيرتات سادة على شماعات، بني وأخضر فاتح وبيج", "credit": "Ron Lach" }
+  },
+  "categories": [
+    { "slug": "suits", "name": "بدل وبليزرات", "photo": "cat_suits" },
+    { "slug": "tops", "name": "بلوزات وتريكو", "photo": "cat_tops" },
+    { "slug": "abayas", "name": "عبايات وطرح", "photo": "cat_abayas" }
+  ],
+  "products": [
+    { "name": "بدلة بحزام، خردلي", "price": 2350, "sale": null, "category": "suits", "photo": "p_suit", "featured": true, "description": "جاكيت بحزام يتربط على الوسط، وبنطلون واسع من نفس اللون. تلبسيهم سوا أو كل قطعة لوحدها." },
+    { "name": "عباية مفتوحة، نود", "price": 1650, "sale": null, "category": "abayas", "photo": "p_abaya", "featured": true, "description": "عباية مفتوحة بكم واسع، تتلبس فوق فستان أو بنطلون. في الصورة على فستان من نفس اللون." },
+    { "name": "قميص سادة، كريمي", "price": 650, "sale": null, "category": "tops", "photo": "p_shirt", "featured": true, "description": "قميص بزراير وياقة كلاسيك وكم طويل، يمشي تحت البليزر أو لوحده." },
+    { "name": "بلوفر برقبة عالية، بيج", "price": 890, "sale": 720, "category": "tops", "photo": "p_knit", "featured": true, "description": "تريكو تخين برقبة عالية وفتحة على الجنب، طويل ويمشي على البنطلون الضيق." },
+    { "name": "بليزر بصفين زراير، أوف وايت", "price": 1450, "sale": 1190, "category": "suits", "photo": "p_blazer", "featured": false, "description": "بليزر طويل بصفين زراير غامقين وجيبين بقلابة. في الصورة مفتوح على بلوزة وبنطلون بيج." },
+    { "name": "سويت شيرت سادة، 3 ألوان", "price": 550, "sale": 450, "category": "tops", "photo": "p_sweat", "featured": false, "description": "سويت شيرت سادة برقبة مدوّرة، بني وأخضر فاتح وبيج. اكتبي اللون اللي عايزاه مع الطلب." }
+  ],
+  "text": {
+    "strip": "محتارة في المقاس؟ ابعتيلنا مقاساتك على واتساب",
+    "search_placeholder": "دوّري على قطعة",
+    "hero_title": "هدوم هادية لكل أيامك",
+    "hero_lead": "بدل وبليزرات وعبايات بألوان سهلة، تتلبس مع اللي عندك في الدولاب.",
+    "hero_button": "شوفي الملابس",
+    "featured_title": "نبدأ من القطع دي",
+    "see_all": "كل الملابس",
+    "style_title": "تلات طرق تلبسي بيها البليزر",
+    "style_1_title": "مفتوح على توب سادة",
+    "style_1_text": "توب غامق وبنطلون من لون البليزر.",
+    "style_2_title": "مقفول على قميص مقلّم",
+    "style_2_text": "سيبي الياقة والأساور باينين.",
+    "style_3_title": "والتالتة نختارها سوا",
+    "style_3_text": "ابعتيلنا على واتساب صورة قطعة من دولابك، ونقولك تمشي مع إيه من عندنا.",
+    "style_button": "شوفي البليزرات",
+    "cats_title": "اختاري بالنوع",
+    "sale_title": "قطع سعرها نزل",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري القطعة والمقاس، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألينا عن المقاس أو الخامة أو اللون قبل ما تشتري.",
+    "trust_3_title": "غيّرتي رأيك؟",
+    "trust_3_text": "كلمينا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "قطع تكمّل اللبسة",
+    "footer_line": "ملابس حريمي بألوان سهلة التنسيق، ونساعدك تختاري مقاسك.",
+    "empty_title": "المجموعة بتتعلّق على الستاند",
+    "empty_state": "بنجهّز أول قطع. ارجعي شوفينا قريب."
+  }
+}

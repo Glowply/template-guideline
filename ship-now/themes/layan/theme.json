@@ -1,0 +1,52 @@
+{
+  "name": "ليان",
+  "name_en": "Layan",
+  "kit": true,
+  "mood": "A quiet womenswear boutique in espresso and taupe. A wide portrait hero melts into a pale Surface ground, with the headline sitting beside the person; four product cards with underlined text buttons; a styling band that shows a blazer worn two ways and offers help with the third; tall rounded category tiles carrying a white label plate; three square sale cards in a rounded accent panel. Soft 16px corners.",
+  "fonts": {
+    "heading": "gfont-markazitext",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Landscape (3:2), one person right of the middle, a calm wall or curtain on the left where the headline goes. Import at 2000.",
+    "style_1": "The styling band's piece worn one way. Shown square from the top of the photo: head at the top, room on both sides. Import at 1400.",
+    "style_2": "The same kind of piece worn another way. Shown square: keep the person inside the photo's middle square, or a little left of it. Import at 1400."
+  },
+  "text": {
+    "strip": "Announcement strip under the hero, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline, three to five words, on two lines beside the person.",
+    "hero_lead": "One or two short sentences under the headline.",
+    "hero_button": "Button to /shop/.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "style_title": "Styling band's heading: one piece, several outfits.",
+    "style_1_title": "Caption of photo 1: how the piece is worn.",
+    "style_1_text": "Caption of photo 1, one line of advice.",
+    "style_2_title": "Caption of photo 2: how the piece is worn.",
+    "style_2_text": "Caption of photo 2, one line of advice.",
+    "style_3_title": "The third look, a short line inside the accent panel.",
+    "style_3_text": "Styling help on WhatsApp, one or two lines.",
+    "style_button": "Link to /shop/ in the accent panel.",
+    "cats_title": "Category tiles' heading.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "layan",
+    "radius": "16px",
+    "title_size": "28px",
+    "title_weight": 600,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [64, 40], "sale": [24, 0] }
+  }
+}
