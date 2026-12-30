@@ -1,0 +1,58 @@
+{
+  "theme": "asas",
+  "slug": "asas-basics",
+  "title": "Asas",
+  "picker": { "name": "أساس · أساسيات يومية", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#121314", "button": "#121314", "footer": "#121314", "accent": "#E3E6E6", "surface": "#F0F1F1" },
+    { "name": "Navy / كحلي", "text": "#141A26", "button": "#22365C", "footer": "#141F36", "accent": "#DCE4F0", "surface": "#EEF0F4" },
+    { "name": "Forest / أخضر غامق", "text": "#141A16", "button": "#2B4A3A", "footer": "#17281F", "accent": "#DDE7DC", "surface": "#EEF1ED" },
+    { "name": "Clay / طوبي", "text": "#1E1613", "button": "#8A4632", "footer": "#2C1A14", "accent": "#F0DCD0", "surface": "#F3EEEA" }
+  ],
+  "photos": {
+    "hero": { "pexels": 6347888, "width": 1920, "alt": "شماعة هدوم بقطع سادة على الشمال وحيطة بيضا فاضية", "credit": "Liza Summer" },
+    "cat_tees": { "pexels": 9558716, "width": 1000, "alt": "تيشيرت أبيض واسع سادة على بنطلون بيج", "credit": "MART PRODUCTION" },
+    "cat_hoodies": { "pexels": 6311642, "width": 1000, "alt": "هودي رمادي سادة من الضهر", "credit": "Gabby K" },
+    "cat_trousers": { "pexels": 4611657, "width": 1000, "alt": "بناطيل قطن بيج وأخضر فاتح", "credit": "Anna Shvets" },
+    "p_tee_white": { "pexels": 12025472, "width": 1200, "alt": "تيشيرت أبيض سادة مفرود", "credit": "Mr Mockup" },
+    "p_tee_black": { "pexels": 9558567, "width": 1000, "alt": "تيشيرت أسود واسع سادة", "credit": "MART PRODUCTION" },
+    "p_hoodie_grey": { "pexels": 6995868, "width": 1000, "alt": "هودي رمادي من الضهر", "credit": "Alena Shekhovtcova" },
+    "p_hoodie_beige": { "pexels": 6311327, "width": 1000, "alt": "هودي بيج من الضهر", "credit": "Gabby K" },
+    "p_jogger": { "pexels": 39457735, "width": 1000, "alt": "بنطلون رمادي مريح برباط في الوسط", "credit": "Engin Akyurt" },
+    "p_sweats": { "pexels": 31961168, "width": 1200, "alt": "تلات بناطيل قطن مطوية أسود وبني ورمادي", "credit": "Eben" }
+  },
+  "categories": [
+    { "slug": "t-shirts", "name": "تيشيرتات", "photo": "cat_tees" },
+    { "slug": "hoodies", "name": "هوديز", "photo": "cat_hoodies" },
+    { "slug": "trousers", "name": "بناطيل", "photo": "cat_trousers" }
+  ],
+  "products": [
+    { "name": "تيشيرت أبيض سادة", "price": 320, "sale": null, "category": "t-shirts", "photo": "p_tee_white", "featured": true, "description": "تيشيرت أبيض من غير رسومات ولا كتابة، برقبة مدوّرة. يتلبس لوحده أو تحت قميص." },
+    { "name": "تيشيرت أسود واسع", "price": 360, "sale": 290, "category": "t-shirts", "photo": "p_tee_black", "featured": true, "description": "قصّة واسعة وأكمام طويلة شوية. لو بتحبه مظبوط على الجسم خد مقاس أصغر." },
+    { "name": "هودي رمادي", "price": 750, "sale": null, "category": "hoodies", "photo": "p_hoodie_grey", "featured": true, "description": "هودي سادة بغطا راس ونهاية مطاط من تحت. ينفع مع الجينز أو البنطلون القطن." },
+    { "name": "بنطلون رمادي مريح", "price": 520, "sale": 430, "category": "trousers", "photo": "p_jogger", "featured": true, "description": "وسط مطاط برباط، وقصّة مريحة للبيت والمشاوير." },
+    { "name": "هودي بيج واسع", "price": 780, "sale": 640, "category": "hoodies", "photo": "p_hoodie_beige", "featured": false, "description": "لون بيج هادي وقصّة واسعة، من غير طباعة قدام ولا ورا." },
+    { "name": "بنطلون قطن 3 ألوان", "price": 480, "sale": 390, "category": "trousers", "photo": "p_sweats", "featured": false, "description": "السعر للقطعة الواحدة. اختار الأسود أو البني أو الرمادي، واكتبه في ملاحظات الطلب." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على تيشيرت أو هودي",
+    "hero_kick": "تشكيلة الأساسيات",
+    "hero_title": "قطع أساسية لكل يوم",
+    "hero_lead": "تيشيرتات وهوديز وبناطيل سادة، بألوان تركب على بعضها.",
+    "hero_button": "تسوّق دلوقتي",
+    "cats_title": "تسوّق حسب القسم",
+    "see_all": "كل المنتجات",
+    "featured_title": "اخترنالك",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار القطعة، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألنا عن المقاس أو الخامة قبل ما تشتري.",
+    "trust_3_title": "عايز تستبدل أو ترجّع؟",
+    "trust_3_text": "كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "ممكن يعجبك كمان",
+    "footer_line": "تيشيرتات وهوديز وبناطيل سادة لكل يوم، ونساعدك تختار المقاس قبل ما تطلب.",
+    "empty_title": "القطع في الطريق",
+    "empty_state": "بنجهّز أول مجموعة. ارجع شوفنا قريب."
+  }
+}

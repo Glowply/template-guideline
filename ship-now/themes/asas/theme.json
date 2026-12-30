@@ -1,0 +1,39 @@
+{
+  "name": "أساس",
+  "name_en": "Asas",
+  "kit": true,
+  "mood": "From the library's December template asas-essentials: a very light full-width photo of a clothes rail with the text on its empty side, a dark and an outlined button, tall category tiles with a small white label and arrow in the lower corner, small quiet headings in IBM Plex Sans Arabic, product rows of four with tall photos, a near-black footer. Black, greys and white, 10px corners.",
+  "fonts": { "heading": "gfont-ibmplexsansarabic", "body": "gfont-ibmplexsansarabic" },
+  "photos": {
+    "hero": "Very wide and very light (white or pale wall): the clothes on the left half, the right half empty for the text. On phones the left part shows above the text. Import at 1920."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_kick": "Small line above the headline, two or three words.",
+    "hero_title": "Headline, three or four short words, two lines on desktop.",
+    "hero_lead": "One short sentence, two lines.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading.",
+    "see_all": "Link to /shop/ beside each heading; the arrow is added.",
+    "featured_title": "Featured products' heading.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "asas",
+    "radius": "10px",
+    "title_size": "22px",
+    "title_weight": 600,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [80, 48], "sale": [80, 48] }
+  }
+}
