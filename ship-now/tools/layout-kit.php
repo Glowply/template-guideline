@@ -66,7 +66,7 @@ $vars = [
     '{{field}}' => ".$p-search .bde-search-form-v2__form .bde-search-form-v2__",
     '{{default-logo}}' => ".$p-logo-slot:has(img[src*=\"assets/default-logo\"])",
     '{{hw}}' => (string) $k['heading'][2],
-    '{{nophoto}}' => ':not(:has(img[src]:not([src=""]):not([src*="placeholder"])))',
+    '{{nophoto}}' => ':not(:has(img[src]:not([src=""]):not([src*="placeholder"]):not([src^="data:image/svg"])))',
     '{{img}}' => 'https://glowplylibrary.com/wp-includes/images/media/default.svg',
     '{{T}}' => 'var(--bde-palette-text)', '{{B}}' => 'var(--bde-palette-button)', '{{F}}' => 'var(--bde-palette-footer)',
     '{{A}}' => 'var(--bde-palette-accent)', '{{S}}' => 'var(--bde-palette-surface)', '{{P}}' => 'var(--bde-background-color)',
@@ -129,6 +129,7 @@ $css = <<<'CSS'
 .{{p}}-btn-light:hover { background: transparent; color: #FFFFFF; }
 .{{p}}-cat-img[src=""] { opacity: 0; }
 .{{p}}-cat-img[src*="placeholder"] { opacity: 0; }
+.{{p}}-cat-img[src^="data:image/svg"] { opacity: 0; }
 .{{p}}-trust { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; width: 100%; direction: rtl; text-align: start; }
 .{{p}}-trust-item { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; row-gap: 2px; align-items: start; }
 .{{p}}-trust-icon { grid-row: span 2; width: 26px; height: 26px; margin-top: 2px; color: {{B}}; }
@@ -225,6 +226,7 @@ $headerHtml = strtr(<<<'HTML'
 .{{p}}-logo-slot { display: flex; align-items: center; min-width: 0; max-width: 320px; }
 .{{p}}-logo-slot .glogo-img { max-height: 56px; object-fit: contain; }
 .{{p}}-logo-slot .glogo-fallback { display: block; color: {{T}}; font-size: 24px; line-height: 1.3; font-weight: {{hw}}; }
+.{{p}}-logo-slot .glogo-name { max-width: 100% !important; font-size: 22px !important; line-height: 1.3 !important; text-wrap: balance; }
 .{{p}}-brand-link { display: none; min-width: 0; text-decoration: none; }
 {{default-logo}} .{{p}}-brand-link { display: block; }
 {{default-logo}} .bde-glowply-site-logo { display: none; }
@@ -254,6 +256,7 @@ $headerHtml = strtr(<<<'HTML'
 .{{p}}-logo-slot { grid-column: 1 / 3; grid-row: 1; max-width: 100%; justify-self: start; text-align: start; }
 .{{p}}-logo-slot .glogo-img { max-height: 44px; }
 .{{p}}-brand-name { font-size: 20px; }
+.{{p}}-logo-slot .glogo-name { font-size: 18px !important; }
 .{{p}}-tools { display: contents; }
 .{{p}}-cart { grid-column: 3; grid-row: 1; justify-self: end; }
 .{{p}}-cart .bde-mini-cart-toggle__subtotal { display: none; }
