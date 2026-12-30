@@ -74,6 +74,61 @@ $vars = [
 ];
 foreach ($demo['text'] as $key => $v) { $vars['{{' . $key . '}}'] = esc_html($v); }
 $fill = function ($s) use ($vars) { return strtr($s, $vars); };
+// Breakdance keeps one rule per selector and breakpoint: a second one replaces the first instead of adding
+// to it. So every stylesheet goes through $whole, which sends repeated rules merged, in full. The theme's
+// own `css` wins over the kit, wherever the kit sets the same class.
+$rules = function ($css) {
+    $block = '~([^{}]++)(\{(?:[^{}]++|(?2))*+\})~';
+    $list = [];
+    preg_match_all($block, preg_replace('~/\*.*?\*/~s', '', $css), $m, PREG_SET_ORDER);
+    foreach ($m as [, $head, $body]) {
+        $head = trim(preg_replace('~\s+~', ' ', $head));
+        $body = substr($body, 1, -1);
+        if (strpos($head, '@media') === 0) {
+            preg_match_all($block, $body, $in, PREG_SET_ORDER);
+            foreach ($in as [, $sel, $b]) { $list[] = [$head, trim(preg_replace('~\s+~', ' ', $sel)), substr($b, 1, -1)]; }
+        } else {
+            $list[] = ['', $head, $body];
+        }
+    }
+    return $list;
+};
+$decls = function ($body) {
+    preg_match_all('~(?:[^;"\'()]++|"[^"]*"|\'[^\']*\'|(\((?:[^()]++|(?1))*+\)))+~', $body, $m);
+    $list = [];
+    foreach ($m[0] as $d) {
+        if (strpos($d, ':')) { $list[] = [strtolower(trim(strstr($d, ':', true))), trim($d), (bool) stripos($d, '!important')]; }
+    }
+    return $list;
+};
+$join = function ($old, $new) {
+    $first = $last = [];
+    foreach ($old as [$name, , $imp]) { $first[$name] = $imp; }
+    foreach ($new as [$name, , $imp]) { $last[$name] = $imp; }
+    $wins = function ($name) use ($first, $last) { return !isset($first[$name]) || $last[$name] || !$first[$name]; };
+    return array_merge(
+        array_values(array_filter($old, function ($d) use ($last, $wins) { return !isset($last[$d[0]]) || !$wins($d[0]); })),
+        array_values(array_filter($new, function ($d) use ($wins) { return $wins($d[0]); }))
+    );
+};
+$over = [];
+foreach ($rules($fill($k['css'])) as [$at, $sel, $body]) { $over["$at|$sel"] = $join($over["$at|$sel"] ?? [], $decls($body)); }
+$known = [];
+$whole = function ($css) use ($rules, $decls, $join, $over, &$known) {
+    $send = [];
+    foreach ($rules($css) as [$at, $sel, $body]) {
+        $key = "$at|$sel";
+        if (($sel[0] ?? '') === '@') { $send[$key] = [$at, $sel, $body]; continue; }
+        $known[$key] = $join($known[$key] ?? [], $decls($body));
+        $send[$key] = [$at, $sel, ' ' . implode('; ', array_column($join($known[$key], $over[$key] ?? []), 1)) . '; '];
+    }
+    $text = $open = '';
+    foreach ($send as [$at, $sel, $body]) {
+        if ($at !== $open) { $text .= ($open ? "}\n" : '') . ($at ? "$at {\n" : ''); $open = $at; }
+        $text .= "$sel {{$body}}\n";
+    }
+    return $text . ($open ? "}\n" : '');
+};
 $px = function ($n) { return ['number' => $n, 'unit' => 'px', 'style' => $n . 'px']; };
 $find = function ($node, $type, &$acc) use (&$find) {
     if (($node['data']['type'] ?? '') === $type) { $acc[] = $node['id']; }
@@ -96,8 +151,9 @@ $byClass = function ($pid, $class) use ($run) {
 $edit = function ($pid, $ops) use ($run) { return $run('breakdance/edit-post', ['post_id' => $pid, 'operations' => $ops]); };
 $set = function ($id, $props) { return ['op' => 'update', 'payload' => ['element_id' => $id, 'properties' => $props]]; };
 $warnings = [];
-$html = function ($pid, $markup, $parent = null) use ($run, $fill, &$warnings) {
-    $input = ['post_id' => $pid, 'html' => $fill($markup)];
+$html = function ($pid, $markup, $parent = null) use ($run, $fill, $whole, &$warnings) {
+    $markup = preg_replace_callback('~(<style>)(.*?)(</style>)~s', function ($m) use ($whole) { return $m[1] . "\n" . $whole($m[2]) . $m[3]; }, $fill($markup));
+    $input = ['post_id' => $pid, 'html' => $markup];
     if ($parent) { $input['parent_id'] = $parent; }
     $r = $run('breakdance/html-to-page', $input);
     if (!empty($r['warnings'])) { $warnings[] = [$pid, $r['warnings']]; }
@@ -190,10 +246,10 @@ $css = strtr($css, ['#H' => $h, '#PH' => $hp, '#W' => $hw, '#CARD' => $k['card_r
 if ($k['titlebar'] === 'band') {
     $css .= "\n.{{p}}-titlebar { padding: 32px; border-radius: {{r}}; background: {{S}}; }\n{{phone}} {\n.{{p}}-titlebar { padding: 20px 18px; }\n}";
 }
-$r = $run('breakdance/insert-stylesheet', ['css_prefix' => $p, 'stylesheet' => $fill($css)]);
+$r = $run('breakdance/insert-stylesheet', ['css_prefix' => $p, 'stylesheet' => $whole($fill($css))]);
 if (!empty($r['warnings'])) { $warnings[] = ['shared', $r['warnings']]; }
 if ($k['css']) {
-    $r = $run('breakdance/insert-stylesheet', ['stylesheet' => $fill($k['css'])]);
+    $r = $run('breakdance/insert-stylesheet', ['stylesheet' => $whole($fill($k['css']))]);
     if (!empty($r['warnings'])) { $warnings[] = ['theme css', $r['warnings']]; }
 }
 // The header, footer and product page. While no logo is uploaded (the SiteLogo shows its bundled default),
@@ -371,7 +427,7 @@ if ($restyle) {
     foreach (array_merge(array_column($k['home'], 6), [$headerHtml, $footerHtml, $productHtml]) as $markup) {
         if (preg_match_all('~<style>(.*?)</style>~s', $markup, $m)) { $sheet .= implode("\n", $m[1]); }
     }
-    $r = $run('breakdance/insert-stylesheet', ['stylesheet' => $fill($sheet)]);
+    $r = $run('breakdance/insert-stylesheet', ['stylesheet' => $whole($fill($sheet))]);
     $home = (int) get_option('page_on_front');
     $edit($home, $rowOps($home, 0));
     echo wp_json_encode(['restyled' => $home, 'warnings' => array_merge($warnings, $r['warnings'] ?? [])], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
