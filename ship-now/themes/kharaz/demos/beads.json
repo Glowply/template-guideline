@@ -1,0 +1,53 @@
+{
+  "theme": "kharaz",
+  "slug": "kharaz-beads",
+  "title": "Kharaz",
+  "picker": { "name": "خرز · إكسسوارات يدوية", "categories": ["ecommerce", "handmade"] },
+  "palettes": [
+    { "text": "#1E231F", "button": "#3B4636", "footer": "#1A221C", "accent": "#D2B679", "surface": "#F1EDE3" },
+    { "name": "Burgundy / عنابي", "text": "#261A1B", "button": "#7A2E35", "footer": "#2A1619", "accent": "#DDB09A", "surface": "#F3EBE6" },
+    { "name": "Teal / بترولي", "text": "#17211F", "button": "#1F5C63", "footer": "#13282C", "accent": "#D8BC80", "surface": "#E8EEEC" },
+    { "name": "Cocoa / بني", "text": "#241C16", "button": "#6F4B30", "footer": "#271C14", "accent": "#DDB884", "surface": "#F2EBE1" }
+  ],
+  "photos": {
+    "hero": { "pexels": 6634322, "width": 1920, "alt": "إيد ماسكة أسورة خرز بني بشرابة صفرا", "credit": "Cup of Couple" },
+    "cat_bracelets": { "pexels": 7585697, "width": 1200, "alt": "إيد بتلبس أسورة خرز أزرق فاتح", "credit": "Miriam Alonso" },
+    "cat_necklaces": { "pexels": 11110915, "width": 1200, "alt": "عقد خرز أبيض وبينك بشرابة", "credit": "Alexey Demidov" },
+    "cat_prayer": { "pexels": 15924019, "width": 1200, "alt": "سبح خرز نازلة من كوباية على قماش فاتح", "credit": "neslihan" },
+    "p_red": { "pexels": 19092856, "width": 1600, "alt": "أسورة خرز حمرا في إيد", "credit": "Boryslav" },
+    "p_white": { "pexels": 36823003, "width": 1600, "alt": "أسورة خرز بيضا في طبق أبيض", "credit": "Tinypearl xoxo" },
+    "p_chunky": { "pexels": 11157513, "width": 1600, "alt": "عقد خرز أبيض كبير على بلوزة مسطردة", "credit": "Alexey Demidov" },
+    "p_tassel": { "pexels": 6634244, "width": 1600, "alt": "عقد خرز بني طويل بشرابة حمرا", "credit": "Cup of Couple" },
+    "p_honey": { "pexels": 7813676, "width": 1600, "alt": "سبحة لونها عسلي في إيد", "credit": "Rahmi Aksoz" },
+    "p_orange": { "pexels": 34828955, "width": 1600, "alt": "سبحة برتقالي في أبيض على خلفية سودا", "credit": "Msaimakin" }
+  },
+  "categories": [
+    { "slug": "bracelets", "name": "أساور", "photo": "cat_bracelets" },
+    { "slug": "necklaces", "name": "عقود", "photo": "cat_necklaces" },
+    { "slug": "prayer-beads", "name": "سبح", "photo": "cat_prayer" }
+  ],
+  "products": [
+    { "name": "أسورة خرز، أحمر", "price": 180, "sale": null, "category": "bracelets", "photo": "p_red", "featured": true, "description": "صف واحد من الخرز الأحمر المدور. قيس محيط إيدك وابعتهولنا لو محتاج مقاس معين." },
+    { "name": "عقد خرز كبير، أبيض", "price": 320, "sale": null, "category": "necklaces", "photo": "p_chunky", "featured": true, "description": "حبات كبيرة لونها أبيض في صف واحد، بتبان على بلوزة سادة من غير أي حاجة تانية." },
+    { "name": "سبحة، عسلي", "price": 260, "sale": 220, "category": "prayer-beads", "photo": "p_honey", "featured": true, "description": "خرز مدور لونه عسلي. ابعتلنا لو عايز تعرف عدد الحبات والطول قبل ما تطلب." },
+    { "name": "عقد طويل بشرابة، بني", "price": 380, "sale": 310, "category": "necklaces", "photo": "p_tassel", "featured": true, "description": "عقد طويل بخرز بني صغير وشرابة حمرا في الآخر. الأسورة اللي جنبه في الصورة بتتطلب لوحدها." },
+    { "name": "أسورة خرز، أبيض", "price": 160, "sale": 130, "category": "bracelets", "photo": "p_white", "featured": false, "description": "خرز أبيض صغير في صف واحد، خفيفة وتتلبس لوحدها أو مع أسورة تانية." },
+    { "name": "سبحة، برتقالي في أبيض", "price": 240, "sale": 195, "category": "prayer-beads", "photo": "p_orange", "featured": false, "description": "خرز بيتداخل فيه البرتقالي مع الأبيض، وكل حبة شكلها مختلف شوية عن التانية." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على قطعة",
+    "strip": "عايز لون أو مقاس تاني؟ ابعتلنا على واتساب",
+    "hero_title": "خرز متجمّع حبة حبة",
+    "hero_lead": "أساور وعقود وسبح شغل إيد. اختار اللون اللي يشبهك.",
+    "hero_button": "شوف القطع",
+    "featured_title": "قطع بنحبها",
+    "sale_title": "قطع سعرها نزل",
+    "help_title": "محتاج مساعدة؟",
+    "help_whatsapp": "ابعتلنا مقاس إيدك أو طول العقد على واتساب، ونقولك المناسب.",
+    "help_returns": "ولو القطعة مش زي ما تخيلتها، كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "قطع قريبة منها",
+    "footer_line": "إكسسوارات خرز شغل إيد. لو في بالك لون أو طول معين، احكيلنا عليه.",
+    "empty_title": "القطع لسه بتتجهّز",
+    "empty_state": "بنجهّز أول مجموعة. ارجع شوفنا قريب."
+  }
+}

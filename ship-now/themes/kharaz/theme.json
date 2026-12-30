@@ -1,0 +1,37 @@
+{
+  "name": "خرز",
+  "name_en": "Kharaz",
+  "kit": true,
+  "mood": "From the library's December template naqsh-jewelry: a framed dark photo with a quiet serif headline, three tall tiles with a large name low on the left, two centred rows of square photos, and a dark footer closed by the store's name in very large letters. Warm off-white, deep green-black and a thin gold line.",
+  "fonts": {
+    "heading": "gfont-markazitext",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Wide (3:2): one piece worn or held, in the middle of the left half, plain dark background; it fills the left side on computers and the top on phones. Import at 1920."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "strip": "One honest line on the dark strip under the header.",
+    "hero_title": "The headline, four to six words, breaks over two lines.",
+    "hero_lead": "One or two sentences under the headline.",
+    "hero_button": "Button to /shop/.",
+    "featured_title": "Featured products' heading, two to four words under a short gold line.",
+    "sale_title": "Sale row's heading.",
+    "help_title": "Footer: title above the two help lines.",
+    "help_whatsapp": "Footer: help on WhatsApp, one honest line.",
+    "help_returns": "Footer: returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One or two sentences about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "kharaz",
+    "radius": "0px",
+    "title_size": "32px",
+    "title_weight": 500,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [72, 44], "sale": [0, 0] }
+  }
+}
