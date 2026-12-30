@@ -1,0 +1,56 @@
+{
+  "name": "ندى",
+  "name_en": "Nada",
+  "kit": true,
+  "mood": "Morning light on a white shelf. A calm split hero, text beside a photo shaped like a drop: three wide round corners and one tight one. The same drop shape returns on the step photos, the sale badge and the product photos. Straight after the hero comes its own band, a four-step routine whose photos step down like water. Categories are a plain list of large names with a small photo, one line each. IBM Plex Sans Arabic throughout, soft Surface buttons, sage green on near-white.",
+  "fonts": {
+    "heading": "gfont-ibmplexsansarabic",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Landscape or square: plain bottles in soft light with a little green, the products near the centre and nothing important in the corners (they are cut round). Import at 1800.",
+    "step_1": "Portrait or square, the subject in the middle: washing. Import at 1000.",
+    "step_2": "Portrait or square, the subject in the middle: a toner bottle. Import at 1000.",
+    "step_3": "Portrait or square, the subject in the middle: serum, hands with a dropper. Import at 1000.",
+    "step_4": "Portrait or square, the subject in the middle: cream or lotion on a hand. Import at 1000."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline, four to six short words.",
+    "hero_lead": "One or two sentences under it: what the store sells.",
+    "hero_button": "Button to /shop/.",
+    "routine_title": "Heading of the four-step routine.",
+    "step_1_title": "Step 1 (cleanse), one or two words.",
+    "step_1_text": "Step 1, how to do it, one short sentence. No health claims.",
+    "step_2_title": "Step 2 (toner), one or two words.",
+    "step_2_text": "Step 2, how to do it, one short sentence. No health claims.",
+    "step_3_title": "Step 3 (serum), one or two words.",
+    "step_3_text": "Step 3, how to do it, one short sentence. No health claims.",
+    "step_4_title": "Step 4 (cream), one or two words.",
+    "step_4_text": "Step 4, how to do it, one short sentence. No health claims.",
+    "routine_note": "One useful line under the steps, such as trying a new product on the arm first.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "cats_title": "Heading beside the list of categories.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "nada",
+    "radius": "24px",
+    "title_size": "20px",
+    "title_weight": 600,
+    "first_row": [4, 3, 2],
+    "bands": { "cats": [72, 40], "sale": [64, 40] }
+  }
+}

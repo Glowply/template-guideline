@@ -1,0 +1,72 @@
+{
+  "theme": "nada",
+  "slug": "nada-routine",
+  "title": "Nada",
+  "picker": { "name": "ندى · عناية بالبشرة", "categories": ["ecommerce", "skincare"] },
+  "palettes": [
+    { "text": "#1D2B24", "button": "#3F6B57", "footer": "#1E382C", "accent": "#DCE9CB", "surface": "#EFF4EE" },
+    { "name": "Sea / بحري", "text": "#17282E", "button": "#2D6675", "footer": "#153640", "accent": "#CFE6E8", "surface": "#EBF3F4" },
+    { "name": "Clay / طمي", "text": "#2C211C", "button": "#8A5A44", "footer": "#38241B", "accent": "#F0DCCB", "surface": "#F7F0EA" },
+    { "name": "Lavender / لافندر", "text": "#24222F", "button": "#5E5A8A", "footer": "#26243F", "accent": "#DEDCF0", "surface": "#EEEDF6" }
+  ],
+  "photos": {
+    "hero": { "pexels": 27544675, "width": 1800, "alt": "تلات زجاجات بيضا على رف وحواليها ورق نبات أخضر وضل خفيف", "credit": "Deepa Nishad" },
+    "step_1": { "pixabay": 4940196, "alt": "إيدين بتتغسل بالرغوة تحت الحنفية", "credit": "ivabalk" },
+    "step_2": { "pixabay": 9984909, "alt": "زجاجة بيضا بغطا خشب وجنبها فرع كافور", "credit": "Solarselle77" },
+    "step_3": { "pexels": 8148742, "width": 1000, "alt": "إيدين ماسكة قطّارة وزجاجة سيروم بليبل أبيض", "credit": "Vie Studio" },
+    "step_4": { "pixabay": 4713579, "alt": "كريم أبيض بينزل من عبوة بمضخة على صوابع الإيد", "credit": "AdoreBeautyNZ" },
+    "cat_wash": { "pexels": 7691112, "width": 1000, "alt": "برطمان وأنبوبة وعبوة بمضخة بيضا جنب فوط بيضا", "credit": "ROMAN ODINTSOV" },
+    "cat_serum": { "pexels": 8148744, "width": 1000, "alt": "إيد ماسكة زجاجة سيروم صغيرة بليبل أبيض", "credit": "Vie Studio" },
+    "cat_cream": { "pixabay": 10415343, "alt": "برطمان كريم أخضر فاتح على رخام وجنبه ورق نبات", "credit": "Arhazel" },
+    "p_wash": { "pexels": 11188236, "width": 1400, "alt": "زجاجة بيضا بمضخة على صينية سودا وحواليها ورق أخضر", "credit": "Andrzej Gdula" },
+    "p_serum": { "pixabay": 10617677, "alt": "زجاجة سيروم بقطّارة سودا وليبل فاضي على حجر", "credit": "avtar9w" },
+    "p_trio": { "pexels": 8101511, "width": 1400, "alt": "تلات زجاجات سيروم صغيرة بقطّارة بيضا على قماش رمادي", "credit": "Polina" },
+    "p_cream": { "pexels": 12035712, "width": 1400, "alt": "أنبوبة كريم لونها كريمي في نور شمس هادي", "credit": "Birgith Roosipuu" },
+    "p_jar": { "pixabay": 1327847, "alt": "برطمان كريم أبيض مفتوح والغطا جنبه", "credit": "andreas160578" },
+    "p_travel": { "pexels": 8049845, "width": 1400, "alt": "أنبوبتين بيضا صغيرين على ترابيزة خشب قدام نبات", "credit": "Cup of Couple" }
+  },
+  "categories": [
+    { "slug": "wash-toner", "name": "غسول وتونر", "photo": "cat_wash" },
+    { "slug": "serum", "name": "سيروم", "photo": "cat_serum" },
+    { "slug": "cream", "name": "كريمات", "photo": "cat_cream" }
+  ],
+  "products": [
+    { "name": "طقم سيروم، 3 زجاجات", "price": 950, "sale": 790, "category": "serum", "photo": "p_trio", "featured": false, "description": "تلات زجاجات صغيرة بقطّارة. ابدئي بواحدة بس أسبوع كامل، وبعدين جرّبي اللي بعدها." },
+    { "name": "كريم ليل في برطمان", "price": 460, "sale": 385, "category": "cream", "photo": "p_jar", "featured": false, "description": "قوام أتقل من كريم النهار. خدي منه بطرف معلقة صغيرة وهي ناشفة عشان يفضل نضيف." },
+    { "name": "كريم نهار في أنبوبة", "price": 390, "sale": 325, "category": "cream", "photo": "p_cream", "featured": true, "description": "قوام خفيف تحت الميكب. حجم حبّة فول يكفي الوش والرقبة، وحطّي بعده واقي شمس." },
+    { "name": "أنبوبتين غسول وتونر للسفر", "price": 260, "sale": null, "category": "wash-toner", "photo": "p_travel", "featured": true, "description": "أنبوبتين صغيرين بغطا بيقفل كويس، يدخلوا شنطة الإيد." },
+    { "name": "سيروم للوش بقطّارة", "price": 480, "sale": null, "category": "serum", "photo": "p_serum", "featured": true, "description": "نقطتين تلاتة على بشرة نضيفة قبل الكريم. اقفليه كويس وسيبيه بعيد عن الشمس." },
+    { "name": "غسول يومي بمضخة", "price": 340, "sale": null, "category": "wash-toner", "photo": "p_wash", "featured": true, "description": "ضغطة واحدة على وش مبلول، دلّكي بالراحة واشطفي بمية فاترة، الصبح وبالليل." }
+  ],
+  "text": {
+    "strip": "مش عارفة ترتّبي روتينك؟ ابعتيلنا على واتساب ونرتّبه سوا",
+    "search_placeholder": "دوّري على غسول أو سيروم",
+    "hero_title": "روتين بشرتك في أربع خطوات",
+    "hero_lead": "غسول وتونر وسيروم وكريم. اختاري اللي ناقصك وابدئي بيه النهارده.",
+    "hero_button": "ابدئي روتينك",
+    "routine_title": "نفس الترتيب، الصبح وبالليل",
+    "step_1_title": "نضّفي",
+    "step_1_text": "غسول على وش مبلول، دقيقة بالراحة، واشطفي بمية فاترة.",
+    "step_2_title": "حطّي التونر",
+    "step_2_text": "على قطنة أو بكفوفك، وسيبيه ينشف لوحده.",
+    "step_3_title": "نقّطي السيروم",
+    "step_3_text": "نقطتين تلاتة على الوش والرقبة، وطبطبي من غير فرك.",
+    "step_4_title": "رطّبي",
+    "step_4_text": "كريم قد حبّة الفول، والصبح زوّدي عليه واقي شمس.",
+    "routine_note": "منتج جديد عليكي؟ جرّبيه يوم على دراعك قبل وشّك.",
+    "featured_title": "ابدئي من هنا",
+    "see_all": "كل المنتجات",
+    "cats_title": "ناقصك إيه في روتينك؟",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري المنتج، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألينا عن المكوّنات أو الترتيب قبل ما تشتري.",
+    "trust_3_title": "مش مناسب ليكي؟",
+    "trust_3_text": "كلّمينا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "يكمّل روتينك",
+    "footer_line": "منتجات عناية بالبشرة، ونساعدك ترتّبي روتينك قبل ما تطلبي.",
+    "empty_title": "الرف لسه فاضي",
+    "empty_state": "بنجهّز أول منتجات. ارجعي شوفينا قريب."
+  }
+}
