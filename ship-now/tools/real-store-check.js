@@ -182,7 +182,7 @@ const SETTLE_JS = `(async () => {
   for (let y = 0; y < document.documentElement.scrollHeight; y += Math.round(innerHeight * 0.8)) { scrollTo(0, y); await s(150); }
   scrollTo(0, 0);
   await s(500);
-  await Promise.all([...document.images].filter((i) => !i.complete).map((i) => new Promise((r) => { i.addEventListener('load', r); i.addEventListener('error', r); setTimeout(r, 5000); })));
+  await Promise.all([...document.images].filter((i) => !i.complete).map((i) => new Promise((r) => { i.addEventListener('load', r); i.addEventListener('error', r); setTimeout(r, 15000); })));
   if (document.fonts && document.fonts.ready) await document.fonts.ready;
   await s(300);
   return true;
@@ -202,7 +202,7 @@ function checkJs(allowLatin, storeName) {
     url: location.href,
     status: nav && nav.responseStatus ? nav.responseStatus : 0,
     signIn: /wp-login\\.php/.test(location.href),
-    sideways: 0, sticking: [], clipped: [], clamped: [], broken: [], placeholders: 0, english: {}, srEnglish: 0, empty: [], nameCut: [],
+    sideways: 0, sticking: [], clipped: [], clamped: [], broken: [], slow: [], placeholders: 0, english: {}, srEnglish: 0, empty: [], nameCut: [],
     storeFonts: !!document.getElementById('glowply-store-fonts'),
   };
   const isVisible = (el) => {
@@ -268,6 +268,7 @@ function checkJs(allowLatin, storeName) {
     const src = img.currentSrc || img.src || '';
     if (/placeholder/i.test(src)) out.placeholders++;
     else if (!src || (img.complete && img.naturalWidth === 0)) out.broken.push(src || label(img));
+    else if (!img.complete) out.slow.push(src);
   }
 
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -479,6 +480,7 @@ function findingLines(f) {
   f.clipped.forEach((c) => lines.push(`text cut off (${c.how}): \`${c.el}\` «${c.text}»`));
   if (f.clamped.length) lines.push(`${f.clamped.length} text block(s) shortened on purpose (line clamp), e.g. «${f.clamped[0].text}»`);
   f.broken.forEach((b) => lines.push(`broken image: ${b}`));
+  f.slow.forEach((b) => lines.push(`photo still loading after 15 seconds, so it's missing from the picture: ${b}`));
   if (f.placeholders) lines.push(`${f.placeholders} placeholder photo(s)`);
   const eng = Object.entries(f.english).sort((a, b) => b[1] - a[1]);
   if (eng.length) lines.push('English on the page: ' + eng.slice(0, 15).map(([w, n]) => (n > 1 ? `${w} ×${n}` : w)).join(', '));
