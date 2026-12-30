@@ -1,0 +1,45 @@
+{
+  "name": "مشية",
+  "name_en": "Mashya",
+  "kit": true,
+  "mood": "From the library's December template khotwa-shoes: a tall dark hero with the shoes on the left and a very large bold two-line headline on the right; rounded category photos with the name and an arrow at the foot; square rounded products, four a row, with an orange tag; a stone band and a tall black footer. Cairo and Almarai, black, stone and orange, 16px corners.",
+  "fonts": {
+    "heading": "gfont-cairo",
+    "body": "gfont-almarai"
+  },
+  "photos": {
+    "hero": "Wide (3:2), one pair of shoes, dark and warm, the shoes in the middle or left; the right edge fades into the footer colour. Import at 1920."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_kicker": "Two to four words above the headline: what the store sells.",
+    "hero_title_1": "Hero headline, first line, one or two short words.",
+    "hero_title_2": "Hero headline, second line, one or two short words.",
+    "hero_lead": "One or two sentences: what the store sells and how it helps with sizes.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading.",
+    "featured_title": "Featured products' heading.",
+    "sale_title": "Sale row's heading.",
+    "see_all": "Link to /shop/ beside the headings; an arrow is added.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "footer_shop": "Footer, heading of the first list of links, one word.",
+    "footer_order": "Footer, heading of the second list of links, one word.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "mashya",
+    "radius": "16px",
+    "title_size": "24px",
+    "title_weight": 800,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [68, 40], "sale": [68, 40] }
+  }
+}

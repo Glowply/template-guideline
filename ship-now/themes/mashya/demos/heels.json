@@ -1,0 +1,61 @@
+{
+  "theme": "mashya",
+  "slug": "mashya-heels",
+  "title": "Mashya",
+  "picker": { "name": "مشية · جزم حريمي", "categories": ["ecommerce", "shoes"] },
+  "palettes": [
+    { "text": "#131211", "button": "#161514", "footer": "#141110", "accent": "#F2906B", "surface": "#EEEDE8" },
+    { "name": "Wine / نبيتي", "text": "#1E1214", "button": "#7A1F33", "footer": "#220E14", "accent": "#F0B7A6", "surface": "#F4ECEA" },
+    { "name": "Forest / أخضر غامق", "text": "#131A16", "button": "#1F4A3A", "footer": "#0F1E18", "accent": "#EFC078", "surface": "#ECF0EB" },
+    { "name": "Navy / كحلي", "text": "#141826", "button": "#243B74", "footer": "#111728", "accent": "#F4A98B", "surface": "#ECEEF3" }
+  ],
+  "photos": {
+    "hero": { "pexels": 19279700, "width": 1920, "alt": "جزمة حريمي فاتحة مفتوحة من ورا على كرسي بقماش مشجّر", "credit": "Luis Felipe Pérez" },
+    "cat_heels": { "pexels": 27113456, "width": 1200, "alt": "تلات جزم بكعب عالي بدرجات النبيتي والبني", "credit": "José Martin Segura Benites" },
+    "cat_mules": { "pexels": 27174550, "width": 1200, "alt": "سابوه بني بكعب على جلد مكرمش", "credit": "José Martin Segura Benites" },
+    "cat_sandals": { "pexels": 15792209, "width": 1200, "alt": "صندل أحمر بحزام على خشب", "credit": "Yelena from Pexels" },
+    "p_tan": { "pexels": 27565822, "width": 1600, "alt": "جزمة بكعب رفيع لون جملي على خلفية بيضا", "credit": "José Martin Segura Benites" },
+    "p_slingback": { "pexels": 36581192, "width": 1600, "alt": "جزمة بني مفتوحة من ورا بكعب واطي عريض", "credit": "Valentin Ivantsov" },
+    "p_straps": { "pexels": 31450734, "width": 1600, "alt": "صندل أسود بكعب رفيع وحزام عريض على الكاحل", "credit": "Pedro Furtado" },
+    "p_mule": { "pexels": 27174555, "width": 1600, "alt": "سابوه بني مبطّن بكعب عريض فاتح", "credit": "José Martin Segura Benites" },
+    "p_snake": { "pexels": 27018343, "width": 1600, "alt": "جزمة حمرا بنقشة جلد تعبان وكعب قصير رفيع", "credit": "José Martin Segura Benites" },
+    "p_orange": { "pexels": 16217395, "width": 1600, "alt": "صندل برتقالي بكعب عريض وحزام رفيع على الكاحل", "credit": "Margarita" }
+  },
+  "categories": [
+    { "slug": "heels", "name": "جزم بكعب", "photo": "cat_heels" },
+    { "slug": "mules", "name": "سابوه", "photo": "cat_mules" },
+    { "slug": "sandals", "name": "صنادل", "photo": "cat_sandals" }
+  ],
+  "products": [
+    { "name": "جزمة كعب رفيع، جملي", "price": 1150, "sale": null, "category": "heels", "photo": "p_tan", "featured": true, "description": "بوز مدبب وكعب رفيع عالي. اللون الجملي بيمشي مع الأسود والبيج والجينز." },
+    { "name": "سابوه مبطّن، بني", "price": 920, "sale": null, "category": "mules", "photo": "p_mule", "featured": true, "description": "وش عريض مبطّن وكعب عريض ثابت. تلبسيه وتنزلي على طول من غير رباط." },
+    { "name": "جزمة مفتوحة من ورا، بني", "price": 1080, "sale": 890, "category": "heels", "photo": "p_slingback", "featured": true, "description": "بوز مربع وكعب واطي عريض، بحزام رفيع يتظبط من الكاحل. تنفع ليوم مشاوير طويل." },
+    { "name": "صندل بحزام عريض، أسود", "price": 990, "sale": 790, "category": "sandals", "photo": "p_straps", "featured": true, "description": "حزام متقاطع بإبزيم على الكاحل وكعب رفيع عالي. جرّبيه في البيت قبل السهرة." },
+    { "name": "جزمة كعب قصير، أحمر", "price": 1020, "sale": 840, "category": "heels", "photo": "p_snake", "featured": false, "description": "نقشة جلد تعبان على أحمر، وكعب قصير رفيع. سيبيها هي اللي تبان والبسي سادة." },
+    { "name": "صندل برتقالي بكعب", "price": 760, "sale": 590, "category": "sandals", "photo": "p_orange", "featured": false, "description": "حزام رفيع على الكاحل وكعب عريض متوسط، مريح في الوقفة." }
+  ],
+  "text": {
+    "search_placeholder": "دوّري على جزمة",
+    "hero_kicker": "جزم وصنادل حريمي",
+    "hero_title_1": "كعب يليق",
+    "hero_title_2": "على مشيتك",
+    "hero_lead": "كعب عالي للسهرة وكعب واطي ليوم طويل. قوليلنا مقاسك وعرض رجلك ونختار معاكي.",
+    "hero_button": "شوفي الجزم",
+    "cats_title": "اختاري النوع",
+    "featured_title": "وصل جديد",
+    "sale_title": "عليها خصم",
+    "see_all": "عرض الكل",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري المقاس واللون، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألينا عن المقاس أو ارتفاع الكعب قبل ما تشتري.",
+    "trust_3_title": "المقاس مش مظبوط؟",
+    "trust_3_text": "كلمينا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "ممكن يعجبك كمان",
+    "footer_line": "جزم وصنادل حريمي لليوم العادي وللسهرة، نساعدك تختاري المقاس قبل ما تطلبي.",
+    "footer_shop": "تسوّقي",
+    "footer_order": "طلبك",
+    "empty_title": "الجزم في الطريق",
+    "empty_state": "بنجهّز أول مجموعة. ارجعي شوفينا قريب."
+  }
+}
