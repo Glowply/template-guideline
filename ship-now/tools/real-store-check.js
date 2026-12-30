@@ -664,6 +664,9 @@ if (require.main === module) {
   main().catch((e) => {
     console.error('\n' + e.message);
     process.exitCode = 1;
+  }).finally(() => {
+    // Chrome's connection sometimes never reports closing, which kept a finished check running.
+    if (process.argv[2] !== 'login') setTimeout(() => process.exit(), 1000);
   });
 } else {
   module.exports = { launchChrome, CDP, newPage, checkJs, SETTLE_JS, profileFor };
