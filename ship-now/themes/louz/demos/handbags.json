@@ -1,0 +1,72 @@
+{
+  "theme": "louz",
+  "slug": "louz-handbags",
+  "title": "Louz",
+  "picker": { "name": "لوز · شنط حريمي", "categories": ["ecommerce", "shoes"] },
+  "palettes": [
+    { "text": "#2A1A1E", "button": "#6B1F33", "footer": "#2B1018", "accent": "#EBCFCB", "surface": "#F6EEEB" },
+    { "name": "Camel / جملي", "text": "#2A2018", "button": "#85502C", "footer": "#2A1D14", "accent": "#EBD3B5", "surface": "#F7F0E7" },
+    { "name": "Navy / كحلي", "text": "#161C2A", "button": "#23365C", "footer": "#121A2E", "accent": "#D3DCEC", "surface": "#ECF0F6" },
+    { "name": "Black / أسود", "text": "#1A1818", "button": "#292525", "footer": "#141212", "accent": "#E4DAD2", "surface": "#F4F1EE" }
+  ],
+  "photos": {
+    "hero_main": { "pexels": 1381562, "width": 1600, "alt": "إيد ماسكة شنطة نبيتي لميع بإيد مجدولة وجنبها بالطو صوف رمادي", "credit": "EVG Kowalievska" },
+    "hero_side": { "pexels": 19354618, "width": 1200, "alt": "شنطة كروس بني بجيبين من قدام في إيد ست لابسة بالطو أسود", "credit": "Berna" },
+    "cat_tote": { "pixabay": 8775414, "alt": "ست قاعدة لابسة فستان أسود وماسكة شنطة توت نبيتي مضلعة", "credit": "Muneeb Malhotra" },
+    "cat_cross": { "pixabay": 8775413, "alt": "ست لابسة أبيض وعليها شنطة كروس نبيتي بكشكشة", "credit": "Muneeb Malhotra" },
+    "cat_hand": { "pixabay": 8775417, "alt": "ست قاعدة ومعاها شنطتين إيد مربعين، واحدة أخضر فاتح وواحدة بينك", "credit": "Muneeb Malhotra" },
+    "p_barrel": { "pexels": 22434759, "width": 1600, "alt": "شنطتين برميل بإيدين وحزام، واحدة نبيتي وواحدة موكا", "credit": "Muneeb Malhotra" },
+    "p_pleated": { "pexels": 22432985, "width": 1600, "alt": "شنطتين كروس بكشكشة، واحدة نبيتي متعلقة وواحدة رمادي", "credit": "Muneeb Malhotra" },
+    "p_square": { "pexels": 22432991, "width": 1600, "alt": "شنطة إيد مربعة خضرا وجنبها نفس الشكل بينك", "credit": "Muneeb Malhotra" },
+    "p_red": { "pixabay": 2356179, "alt": "شنطة توت حمرا بإيدين طويلة على خلفية بيضا", "credit": "Marlon_Delibasic" },
+    "p_flower": { "pexels": 26610519, "width": 1600, "alt": "شنطة إيد زيتوني مطرزة بورد برتقاني وأحمر", "credit": "Amjed wani" },
+    "p_box": { "pexels": 23223834, "width": 1600, "alt": "شنطتين كروس مربعين بسوستة، بني وأسود، على خلفية خوخي", "credit": "Muneeb Malhotra" }
+  },
+  "categories": [
+    { "slug": "tote-bags", "name": "توت", "photo": "cat_tote" },
+    { "slug": "hand-bags", "name": "شنط إيد", "photo": "cat_hand" },
+    { "slug": "crossbody", "name": "كروس", "photo": "cat_cross" }
+  ],
+  "products": [
+    { "name": "شنطة برميل بحزام، نبيتي", "price": 1150, "sale": null, "category": "hand-bags", "photo": "p_barrel", "featured": true, "description": "شكل برميل بإيدين قصيرة، ومعاها حزام طويل لو عايزاها كروس. في الصورة النبيتي والموكا." },
+    { "name": "كروس بكشكشة، نبيتي", "price": 850, "sale": null, "category": "crossbody", "photo": "p_pleated", "featured": true, "description": "كشكشة ناعمة على الوش وحزام بيتعلق بمشابك لونها دهبي. في الصورة النبيتي والرمادي." },
+    { "name": "شنطة إيد مربعة برباط، أخضر", "price": 1250, "sale": 1050, "category": "hand-bags", "photo": "p_square", "featured": true, "description": "شكل مربع ثابت، ورباط رفيع معقود على الإيد. في الصورة الأخضر والبينك." },
+    { "name": "توت سادة بإيدين طويلة، أحمر", "price": 990, "sale": 820, "category": "tote-bags", "photo": "p_red", "featured": false, "description": "توت سادة من غير نقوش، بحواف غامقة وحلقتين على الجنب لحزام طويل." },
+    { "name": "شنطة إيد مطرزة بورد", "price": 1450, "sale": 1190, "category": "hand-bags", "photo": "p_flower", "featured": true, "description": "تطريز ورد ملوّن على الوش كله، وإيدين مبرومة قصيرة. امسحيها بقماشة ناشفة وبلاش مية على التطريز." },
+    { "name": "كروس مربعة بسوستة، بني", "price": 780, "sale": 640, "category": "crossbody", "photo": "p_box", "featured": false, "description": "علبة صغيرة بسوستة على الوش وحزام بيتظبط طوله. في الصورة البني والأسود." }
+  ],
+  "text": {
+    "strip": "محتارة في الحجم؟ ابعتيلنا على واتساب ونختار سوا",
+    "search_placeholder": "دوّري على شنطة",
+    "hero_title": "شنطة واحدة تكفّي يومك",
+    "hero_lead": "شنط إيد وكروس وتوت للشغل والجامعة والخروج، بألوان تمشي مع اللي لابساه.",
+    "hero_button": "شوفي الشنط",
+    "featured_title": "شنط تشيليها كل يوم",
+    "featured_lead": "أشكال هادية وألوان تمشي مع أكتر من لبسة.",
+    "see_all": "كل الشنط",
+    "sizes_title": "إيه اللي هيدخل في شنطتك؟",
+    "sizes_lead": "الرسمات بنفس المقياس، والشكل المنقّط هو الموبايل والتابلت واللابتوب.",
+    "size_1_name": "ميني",
+    "size_1_size": "حوالي 20 × 13 سم",
+    "size_1_text": "موبايل ومفاتيح ومحفظة صغيرة",
+    "size_2_name": "وسط",
+    "size_2_size": "حوالي 28 × 20 سم",
+    "size_2_text": "تابلت 10 بوصة ونضارة ومحفظة",
+    "size_3_name": "توت",
+    "size_3_size": "حوالي 40 × 32 سم",
+    "size_3_text": "لابتوب 14 بوصة وملف ورق",
+    "sizes_note": "المقاس بيفرق من موديل للتاني. ابعتيلنا على واتساب اللي بتشيليه كل يوم، ونقولك أنهي شنطة تكفّيه.",
+    "cats_title": "بتدوّري على أنهي شكل؟",
+    "sale_title": "شنط سعرها نزل",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري الشنطة واللون، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألينا عن المقاس أو الخامة أو اللون قبل ما تشتري.",
+    "trust_3_title": "غيّرتي رأيك؟",
+    "trust_3_text": "كلمينا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "شنط تانية قريبة منها",
+    "footer_line": "شنط حريمي للشغل والجامعة والخروج، نساعدك تختاري الحجم قبل ما تطلبي.",
+    "empty_title": "الشنط بتتصوّر",
+    "empty_state": "بنجهّز أول مجموعة. ارجعي شوفينا قريب."
+  }
+}

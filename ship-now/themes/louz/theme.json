@@ -1,0 +1,56 @@
+{
+  "name": "لوز",
+  "name_en": "Louz",
+  "kit": true,
+  "mood": "A leather-goods atelier in wine. Two tall photos stand on a flat wine hero, one full height and one hanging lower, beside a light Readex Pro headline; three portrait product cards beside their own heading; a rose band with three bags drawn to one scale that shows what fits in each size; category tiles with the name under the photo; the sale as a compact two-column list with a small photo per line. No rounded corners, filled buttons.",
+  "fonts": {
+    "heading": "gfont-readexpro",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero_main": "Portrait (2:3), the bag held or worn, the bag a little below the middle, no face. Shown full height at the right edge. Import at 1600.",
+    "hero_side": "Portrait (2:3), a second bag photo in similar light, cropped to a narrow 1:2 strip: keep the bag left of the middle. Import at 1200."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline, three to five words, set large and light on two or three lines.",
+    "hero_lead": "One or two short sentences under the headline.",
+    "hero_button": "Button to /shop/.",
+    "featured_title": "Featured products' heading, in a narrow column beside the cards.",
+    "featured_lead": "One short sentence under it.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "sizes_title": "Heading of the size band.",
+    "sizes_lead": "One line: the drawings share one scale, and the dashed shapes are a phone, a tablet and a laptop.",
+    "size_1_name": "Small bag, its name.",
+    "size_1_size": "Small bag, about 20 × 13 cm (the drawing's size: don't change one without the other).",
+    "size_1_text": "Small bag, what fits: the drawing shows a phone.",
+    "size_2_name": "Medium bag, its name.",
+    "size_2_size": "Medium bag, about 28 × 20 cm.",
+    "size_2_text": "Medium bag, what fits: the drawing shows a 10-inch tablet.",
+    "size_3_name": "Large bag, its name.",
+    "size_3_size": "Large bag, about 40 × 32 cm.",
+    "size_3_text": "Large bag, what fits: the drawing shows a 14-inch laptop.",
+    "sizes_note": "One line: sizes differ by model, ask on WhatsApp.",
+    "cats_title": "Category tiles' heading.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "louz",
+    "radius": "0px",
+    "title_size": "24px",
+    "title_weight": 400,
+    "first_row": [3, 3, 2],
+    "bands": { "cats": [76, 40], "sale": [68, 40] }
+  }
+}
