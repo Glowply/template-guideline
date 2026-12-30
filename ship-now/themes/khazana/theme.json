@@ -1,0 +1,51 @@
+{
+  "name": "خزانة",
+  "name_en": "Khazana",
+  "kit": true,
+  "mood": "A family's shared wardrobe, sunny and tidy. The hero is two cupboard doors: a flat Accent half with the text, a photo half beside it, a handle on each side of the seam. Category tiles are drawers (photo above, label with a handle below); headings are centred; a mosaic of uneven banners holds one flat tile that explains choosing children's sizes by height, beside a measuring tape. IBM Plex Sans Arabic throughout, 12px corners, navy with sky blue.",
+  "fonts": {
+    "heading": "gfont-ibmplexsansarabic",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Portrait (2:3) or square, one person or outfit in the lower two thirds, plain sky or wall behind. Fills the left half on desktop, the top on phones. Import at 1600.",
+    "banner_1": "Any shape, the subject a little left of the middle (cropped tall on desktop, wide on phones). Import at 1600.",
+    "banner_2": "Wide (3:2): folded clothes or fabric, fills the whole frame. Import at 1600.",
+    "banner_3": "Portrait or square: shelves, a rack, one outfit. Import at 1200."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline, three to five words, set large on two lines.",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ under product rows' headings.",
+    "mosaic_title": "Heading above the banner mosaic.",
+    "banner_1_text": "Label on the tall banner, two or three words.",
+    "banner_2_text": "Label on the wide banner, two or three words.",
+    "banner_3_text": "Label on the small banner, two or three words.",
+    "size_title": "Size tile: heading, up to six words.",
+    "size_text": "Size tile: general advice on choosing a child's size, two sentences, no numbers unless they are the store's own.",
+    "size_link": "Size tile: link to /shop/.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "khazana",
+    "radius": "12px",
+    "title_size": "24px",
+    "title_weight": 700,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [72, 40], "sale": [72, 40] }
+  }
+}

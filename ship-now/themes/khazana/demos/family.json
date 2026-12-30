@@ -1,0 +1,67 @@
+{
+  "theme": "khazana",
+  "slug": "khazana-family",
+  "title": "Khazana",
+  "picker": { "name": "خزانة · ملابس للعيلة", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#14213D", "button": "#1D3A6B", "footer": "#13203A", "accent": "#BFE3F3", "surface": "#EAF2F7" },
+    { "name": "Mustard / مسطردة", "text": "#2B2212", "button": "#7F5200", "footer": "#2A2010", "accent": "#F7D98A", "surface": "#F8F1E0" },
+    { "name": "Green / أخضر", "text": "#17251D", "button": "#23614A", "footer": "#12261D", "accent": "#C4E5D0", "surface": "#EBF4EE" },
+    { "name": "Berry / توتي", "text": "#2A1622", "button": "#8C2455", "footer": "#2B1220", "accent": "#F6CCDC", "surface": "#F8ECF1" }
+  ],
+  "photos": {
+    "hero": { "pexels": 39635190, "width": 1600, "alt": "ست لابسة فستان أصفر قدام سما لبني صافية", "credit": "Wavy. revolution" },
+    "banner_1": { "pixabay": 5033381, "width": 1600, "alt": "إيد كبيرة بكم مقلم أصفر ماسكة إيد طفل لابس تيشيرت كحلي", "credit": "Endho" },
+    "banner_2": { "pexels": 934070, "width": 1600, "alt": "بنطلون جينز كحلي مطبق فوق بلوفر تريكو أبيض", "credit": "Ylanite Koppens" },
+    "banner_3": { "pixabay": 1853504, "width": 1200, "alt": "رفوف دولاب خشب عليها بلوفرات وقمصان مطبقة", "credit": "Pexels" },
+    "cat_women": { "pexels": 13433087, "width": 1200, "alt": "ست بفستان أصفر طاير في الهوا والسما وراها", "credit": "Minh Ngọc" },
+    "cat_men": { "pixabay": 5961193, "width": 1200, "alt": "قميص أبيض على شماعة قدام دولاب مفتوح", "credit": "congerdesign" },
+    "cat_kids": { "pexels": 28259743, "width": 1200, "alt": "هدوم أطفال تريكو متعلقة على ستاند خشب", "credit": "Ruxanda Scutelnic" },
+    "p_shirtdress": { "pexels": 4428388, "width": 1600, "alt": "قميص طويل لبني مقلم بحزام أبيض مفرود على الأرض", "credit": "Engin Akyurt" },
+    "p_coat": { "pexels": 14577586, "width": 1600, "alt": "بالطو وردي فاتح مفرود جنبه جينز وشنطة", "credit": "Pegah Sharifi" },
+    "p_shirt": { "pixabay": 4792226, "width": 1600, "alt": "راجل لابس قميص أبيض بكم طويل وبنطلون بيج", "credit": "Engin_Akyurt" },
+    "p_sweater": { "pexels": 8159428, "width": 1600, "alt": "بلوفر رجالي أزرق مفرود جنبه جزمة بني", "credit": "Nyara Aquino" },
+    "p_raincoat": { "pixabay": 5206355, "width": 1600, "alt": "جاكيت مطر أصفر للأطفال مبطن مقلم وجنبه جينز صغير", "credit": "MockupLab" },
+    "p_booties": { "pixabay": 2047596, "width": 1600, "alt": "لكلوك تريكو وردي فوق هدوم بيبي مطبقة", "credit": "TerriC" }
+  },
+  "categories": [
+    { "slug": "women", "name": "حريمي", "photo": "cat_women" },
+    { "slug": "men", "name": "رجالي", "photo": "cat_men" },
+    { "slug": "kids", "name": "أطفال", "photo": "cat_kids" }
+  ],
+  "products": [
+    { "name": "قميص طويل بحزام، لبني مقلم", "price": 890, "sale": null, "category": "women", "photo": "p_shirtdress", "featured": true, "description": "قميص طويل بزراير وحزام على الوسط، يتلبس فوق بنطلون أو جيبة. الكم بيتني ويتثبت بزرار." },
+    { "name": "بالطو بياقة عريضة، وردي فاتح", "price": 2450, "sale": 1990, "category": "women", "photo": "p_coat", "featured": true, "description": "بالطو بياقة عريضة وجيوب جانبية، واسع كفاية فوق البلوفر. السعر للبالطو لوحده." },
+    { "name": "قميص رجالي بكم طويل، أبيض", "price": 750, "sale": null, "category": "men", "photo": "p_shirt", "featured": true, "description": "قميص أبيض سادة بقصة مظبوطة على الجسم. ينفع للشغل، ومع الجينز في الخروج." },
+    { "name": "بلوفر رجالي برقبة مدورة، أزرق", "price": 980, "sale": 790, "category": "men", "photo": "p_sweater", "featured": false, "description": "تريكو سادة برقبة مدورة. اغسله على البارد وافرده وهو بينشف عشان يحافظ على شكله." },
+    { "name": "جاكيت مطر أطفال بكابيشون، أصفر", "price": 1150, "sale": 920, "category": "kids", "photo": "p_raincoat", "featured": true, "description": "جاكيت بكابيشون وبطانة مقلمة وأساور مطاط. خد مقاس أكبر لو هيتلبس فوق بلوفر." },
+    { "name": "لكلوك بيبي تريكو، وردي", "price": 240, "sale": 190, "category": "kids", "photo": "p_booties", "featured": false, "description": "لكلوك تريكو برقبة طويلة عشان مايتقلعش من الرجل. اغسله على الإيد بمية باردة." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على قطعة",
+    "hero_title": "دولاب العيلة كله هنا",
+    "hero_lead": "هدوم حريمي ورجالي وأطفال، من لبس البيت للخروجة. اطلب للكل مرة واحدة.",
+    "hero_button": "افتح الدولاب",
+    "cats_title": "بتشتري لمين؟",
+    "featured_title": "قطع بتتلبس كل يوم",
+    "see_all": "كل الهدوم",
+    "mosaic_title": "من رف لرف",
+    "banner_1_text": "خارجين سوا",
+    "banner_2_text": "جينز وتريكو",
+    "banner_3_text": "لبس الشتا",
+    "size_title": "المقاس بالطول مش بالسن",
+    "size_text": "ولاد من نفس السن بتفرق أطوالهم. قيس طول ابنك وهو واقف وضهره للحيطة، وابعتهولنا على واتساب نقولك ياخد إيه.",
+    "size_link": "ابدأ من المتجر",
+    "sale_title": "سعرها نزل",
+    "trust_1_title": "طلب واحد للعيلة",
+    "trust_1_text": "حط قطع الكل في السلة، واكتب العنوان، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألنا عن المقاس أو القماش قبل ما تشتري.",
+    "trust_3_title": "المقاس طلع مش مظبوط؟",
+    "trust_3_text": "كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "قطع تمشي معاها",
+    "footer_line": "هدوم حريمي ورجالي وأطفال، ونساعدك تختار المقاس قبل ما تطلب.",
+    "empty_title": "الدولاب بيتجهز",
+    "empty_state": "بنرص أول مجموعة على الرفوف. ارجع شوفنا قريب."
+  }
+}
