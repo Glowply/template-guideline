@@ -1,0 +1,48 @@
+{
+  "name": "خطوة",
+  "name_en": "Khotwa",
+  "kit": true,
+  "mood": "One pair of shoes in the dark. A full-width, near-black photo hero with the largest headline of any theme set across its floor; heavy Alexandria headings; tall category tiles that share the full width, whatever their number; square product cards with outlined buttons; a Surface band that shows how to measure your foot in three numbered steps beside a photo. Small 6px corners, cognac on white.",
+  "fonts": {
+    "heading": "gfont-alexandria",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Wide (3:2), very dark all round, one pair or one shoe in the middle, the bottom quarter empty (the headline sits there). Import at 1920.",
+    "guide": "Square or 4:5: shoes being worn, cropped below the face. Import at 1600."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline, three to five short words: it is set very large, on one line on desktop.",
+    "hero_lead": "One sentence beside the hero button.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "guide_title": "Heading of the measuring guide.",
+    "guide_1": "Measuring guide, step 1, one short sentence.",
+    "guide_2": "Measuring guide, step 2, one short sentence.",
+    "guide_3": "Measuring guide, step 3, one short sentence.",
+    "guide_button": "Button to /shop/ under the guide.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "khotwa",
+    "radius": "6px",
+    "title_size": "22px",
+    "title_weight": 700,
+    "first_row": [4, 3, 2],
+    "bands": { "cats": [64, 36], "sale": [64, 40] }
+  }
+}

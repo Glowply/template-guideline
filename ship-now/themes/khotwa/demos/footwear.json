@@ -1,0 +1,64 @@
+{
+  "theme": "khotwa",
+  "slug": "khotwa-footwear",
+  "title": "Khotwa",
+  "picker": { "name": "خطوة · جزم وأحذية", "categories": ["ecommerce", "shoes"] },
+  "palettes": [
+    { "text": "#1E1712", "button": "#9A4A1C", "footer": "#17120F", "accent": "#F3D3B0", "surface": "#F5EFE8" },
+    { "name": "Black / أسود", "text": "#161616", "button": "#242424", "footer": "#111111", "accent": "#E8E2D8", "surface": "#F3F2EF" },
+    { "name": "Olive / زيتوني", "text": "#1D211A", "button": "#56642F", "footer": "#1E2418", "accent": "#DFE6C6", "surface": "#F3F5EB" },
+    { "name": "Burgundy / نبيتي", "text": "#24171A", "button": "#7E2A3A", "footer": "#2A1418", "accent": "#F2D2D3", "surface": "#F7ECEB" }
+  ],
+  "photos": {
+    "hero": { "pexels": 9397837, "width": 1920, "alt": "بوت جلد هافان على أرضية سودا والنور جاي من ورا", "credit": "Ahmer Qureshi" },
+    "guide": { "pexels": 27127416, "width": 1600, "alt": "ست قاعدة على كرسي لابسة جينز وجزمة شامواه بني", "credit": "José Martin Segura Benites" },
+    "cat_men": { "pexels": 6765524, "width": 1200, "alt": "جزمة رجالي جلد بني بخرم وجواها قالب خشب", "credit": "Tima Miroshnichenko" },
+    "cat_women": { "pexels": 26772104, "width": 1200, "alt": "هاف بوت حريمي بيج بكعب رفيع على خلفية سودا", "credit": "José Martin Segura Benites" },
+    "cat_flat": { "pexels": 31935085, "width": 1200, "alt": "تلات موكاسان شامواه بألوان بني وهافان وبيج", "credit": "Mr Abrar visuals" },
+    "p_derby": { "pexels": 28387105, "width": 1600, "alt": "جزمة رجالي بني برباط على فرو أبيض", "credit": "Aj Collins Artistry" },
+    "p_oxford": { "pexels": 4637874, "width": 1600, "alt": "جزمة أوكسفورد جلد هافان بخرم على كنبة", "credit": "Milan" },
+    "p_sandal": { "pexels": 29870211, "width": 1600, "alt": "صندل بيج بكعب عريض وحزام على الكاحل", "credit": "José Martin Segura Benites" },
+    "p_wedge": { "pexels": 26925245, "width": 1600, "alt": "صندل نود بكعب روكيت على خلفية بيضا", "credit": "José Martin Segura Benites" },
+    "p_mule": { "pexels": 27174551, "width": 1600, "alt": "شبشب جلد أخضر فاتح بكعب خشب", "credit": "José Martin Segura Benites" },
+    "p_loafer": { "pexels": 27256448, "width": 1600, "alt": "موكاسان بيج لميع بكعب واطي على خلفية رمادي", "credit": "José Martin Segura Benites" }
+  },
+  "categories": [
+    { "slug": "men-shoes", "name": "جزم رجالي", "photo": "cat_men" },
+    { "slug": "women-shoes", "name": "جزم وصنادل حريمي", "photo": "cat_women" },
+    { "slug": "loafers", "name": "موكاسان", "photo": "cat_flat" }
+  ],
+  "products": [
+    { "name": "جزمة ديربي برباط، بني", "price": 1850, "sale": null, "category": "men-shoes", "photo": "p_derby", "featured": true, "description": "ديربي برباط ومقدمة مدورة، تمشي مع البدلة والجينز. لو رجلك عريضة، خد نمرة أكبر." },
+    { "name": "جزمة أوكسفورد بخرم، هافان", "price": 2100, "sale": 1790, "category": "men-shoes", "photo": "p_oxford", "featured": true, "description": "أوكسفورد بخرم على الوش ونعل مخيط. امسحها بقماشة ناشفة بعد اللبس وسيبها بعيد عن الشمس." },
+    { "name": "صندل بكعب عريض وحزام، بيج", "price": 1250, "sale": null, "category": "women-shoes", "photo": "p_sandal", "featured": true, "description": "كعب عريض ثابت وحزام بتوكة على الكاحل. لون هادي يمشي مع الفساتين والبدل." },
+    { "name": "صندل روكيت، نود", "price": 1150, "sale": 940, "category": "women-shoes", "photo": "p_wedge", "featured": false, "description": "كعب روكيت كامل بيوزع وزنك على الرجل كلها، وحزام بتوكة يتظبط على مقاسك." },
+    { "name": "ميول جلد بكعب خشب، أخضر فاتح", "price": 1300, "sale": 1090, "category": "women-shoes", "photo": "p_mule", "featured": false, "description": "مفتوحة من قدام ومن ورا، بتتلبس في ثانية. الكعب مربع وثابت على الأرض." },
+    { "name": "موكاسان لميع بكعب واطي، بيج", "price": 1350, "sale": null, "category": "loafers", "photo": "p_loafer", "featured": true, "description": "من غير رباط، بكعب واطي للمشوار الطويل. نضفه بفوطة مبلولة عصرتها كويس." }
+  ],
+  "text": {
+    "strip": "محتار في المقاس؟ ابعتلنا على واتساب ونختاره سوا",
+    "search_placeholder": "دوّر على جزمة",
+    "hero_title": "البس اللي يمشي معاك",
+    "hero_lead": "جزم رجالي وحريمي للشغل والخروج وكل يوم، اختار الشكل والنمرة واطلب من مكانك.",
+    "hero_button": "شوف الجزم",
+    "cats_title": "إنت بتدور على إيه؟",
+    "featured_title": "اخترنالك",
+    "see_all": "كل الجزم",
+    "guide_title": "قيس رجلك في دقيقة",
+    "guide_1": "اقف على ورقة وإنت لابس الشراب اللي هتلبسه مع الجزمة.",
+    "guide_2": "علّم عند الكعب وعند أطول صباع، وقيس المسافة بالسنتي.",
+    "guide_3": "قيس الرجلين الاتنين، وخد مقاس الأكبر. لسه محتار؟ ابعتلنا الرقم على واتساب.",
+    "guide_button": "اختار جزمتك",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار النمرة واللون، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألنا عن المقاس أو الخامة قبل ما تشتري.",
+    "trust_3_title": "المقاس مش مظبوط؟",
+    "trust_3_text": "كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "ممكن يعجبك كمان",
+    "footer_line": "جزم وأحذية رجالي وحريمي، نساعدك تختار المقاس قبل ما تطلب.",
+    "empty_title": "الجزم في الطريق",
+    "empty_state": "بنجهّز أول مجموعة. ارجع شوفنا قريب."
+  }
+}
