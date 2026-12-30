@@ -1,0 +1,63 @@
+{
+  "theme": "madina",
+  "slug": "madina-streetwear",
+  "title": "Madina",
+  "picker": { "name": "مدينة · ستريت وير", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#111111", "button": "#1A1A1A", "footer": "#0F0F0F", "accent": "#BDBCB9", "surface": "#DEDCD7" },
+    { "name": "Brick / طوبي", "text": "#17120F", "button": "#A8371D", "footer": "#1B1411", "accent": "#D9B7A4", "surface": "#ECE2DA" },
+    { "name": "Olive / زيتي", "text": "#14170F", "button": "#4B5726", "footer": "#191D12", "accent": "#BFC4A6", "surface": "#E4E6D8" },
+    { "name": "Cobalt / أزرق", "text": "#10131C", "button": "#2340B8", "footer": "#10162B", "accent": "#AEBBDC", "surface": "#E1E6F1" }
+  ],
+  "photos": {
+    "hero": { "pexels": 8159252, "width": 1600, "alt": "شاب ماشي لابس جاكيت أصفر بكابيشون وبنطلون أسود وماسك شنطة وسط", "credit": "Nyara Aquino" },
+    "feature": { "pexels": 26936522, "width": 1600, "alt": "راجل واقف لابس جاكيت منفوخ وبنطلون كارجو من نفس البيج", "credit": "Marlon Schmeiski" },
+    "cat_hoodies": { "pexels": 8346261, "width": 1200, "alt": "شابين واحد لابس هودي أسود والتاني هودي أبيض", "credit": "Ron Lach" },
+    "cat_jackets": { "pexels": 16845070, "width": 1200, "alt": "شاب لابس جاكيت مبطن برتقالي وبني على خلفية بيضا", "credit": "Luan Kawee" },
+    "cat_cargo": { "pexels": 13125260, "width": 1200, "alt": "بنطلون كارجو أخضر بجيوب على الجنب", "credit": "Ulises Peña" },
+    "p_white": { "pexels": 8217410, "width": 1600, "alt": "راجل بدقن لابس هودي أبيض سادة والكابيشون على راسه", "credit": "MART PRODUCTION" },
+    "p_grey": { "pexels": 5825332, "width": 1600, "alt": "شاب لابس هودي رمادي بسوستة قدام حيطة", "credit": "Missael Balboa" },
+    "p_bomber": { "pexels": 16069733, "width": 1600, "alt": "جاكيت بومبر أحمر بأساور رمادي فوق تيشيرت أسود", "credit": "Luis Quintero" },
+    "p_black": { "pexels": 37770971, "width": 1600, "alt": "شاب فاتح جاكيت أسود واسع فوق تيشيرت فاتح وبنطلون كارجو بيج", "credit": "Thedollasyn" },
+    "p_cargo": { "pexels": 17393929, "width": 1600, "alt": "شاب لابس بنطلون كارجو بيج وهودي أسود", "credit": "James L" },
+    "p_wide": { "pexels": 33055598, "width": 1600, "alt": "بنطلون أسود واسع مع كوتشي أبيض", "credit": "Youssef Mahmoud" }
+  },
+  "categories": [
+    { "slug": "hoodies", "name": "هوديز", "photo": "cat_hoodies" },
+    { "slug": "jackets", "name": "جواكت", "photo": "cat_jackets" },
+    { "slug": "cargo", "name": "كارجو وبناطيل", "photo": "cat_cargo" }
+  ],
+  "products": [
+    { "name": "هودي سادة، أبيض", "price": 890, "sale": null, "category": "hoodies", "photo": "p_white", "featured": true, "description": "هودي سادة بكابيشون ورباط وجيب من قدام. لو بتحبه واسع، خد مقاس أكبر." },
+    { "name": "هودي بسوستة، رمادي", "price": 950, "sale": 790, "category": "hoodies", "photo": "p_grey", "featured": true, "description": "سوستة من فوق لتحت وجيبين على الجنب. ينفع لوحده أو تحت الجاكيت." },
+    { "name": "جاكيت بومبر، أحمر", "price": 1450, "sale": null, "category": "jackets", "photo": "p_bomber", "featured": true, "description": "قصة بومبر بأساور ووسط ريب رمادي وجيوب على الجنب. لون لوحده يكفي الطقم." },
+    { "name": "جاكيت واسع، أسود", "price": 1600, "sale": 1290, "category": "jackets", "photo": "p_black", "featured": false, "description": "جاكيت أسود بقصة واسعة وأساور ريب، يتلبس فوق تيشيرت أو هودي خفيف." },
+    { "name": "بنطلون كارجو، بيج", "price": 820, "sale": null, "category": "cargo", "photo": "p_cargo", "featured": true, "description": "كارجو بجيوب كبيرة على الجنب وقصة مريحة في الحركة. يمشي مع الأسود والأبيض." },
+    { "name": "بنطلون واسع، أسود", "price": 720, "sale": 590, "category": "cargo", "photo": "p_wide", "featured": false, "description": "رجل واسعة ووسط مريح وجيبين. يتلبس مع هودي أو تيشيرت كل يوم." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على هودي",
+    "hero_word": "الشارع",
+    "hero_kicker": "هوديز وجواكت وكارجو بقصّات واسعة، للبس كل يوم.",
+    "hero_tag": "محتار في المقاس؟ ابعتلنا طولك ووزنك على واتساب.",
+    "hero_button": "ادخل المتجر",
+    "cats_link": "شوف القطع",
+    "featured_title": "اخترنالك",
+    "see_all": "كل القطع",
+    "feature_title_1": "لون واحد",
+    "feature_title_2": "من فوق لتحت",
+    "feature_text": "جاكيت وكارجو من نفس الدرجة، وكوتشي أبيض. طقم جاهز من غير ما تقف كتير قدام الدولاب.",
+    "feature_button": "كوّن طقمك",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار المقاس واللون، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألنا عن المقاس أو الخامة قبل ما تشتري.",
+    "trust_3_title": "المقاس مش مظبوط؟",
+    "trust_3_text": "كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "البسها مع",
+    "footer_line": "هوديز وجواكت وكارجو، نساعدك تختار المقاس قبل ما تطلب.",
+    "empty_title": "القطع في الطريق",
+    "empty_state": "بنجهّز أول مجموعة. ارجع شوفنا قريب."
+  }
+}
