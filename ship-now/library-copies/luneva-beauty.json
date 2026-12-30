@@ -1,0 +1,4979 @@
+{
+ "slug": "luneva-beauty",
+ "url": "https://glowplylibrary.com/luneva-beauty/",
+ "saved_at": "2026-12-30T21:52:41.596Z",
+ "home_id": "49",
+ "pages": [
+  {
+   "id": 49,
+   "postData": {
+    "post_title": "الرئيسية",
+    "post_name": "%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"text_colors\":{\"headings\":null,\"text\":null,\"link\":null,\"link_hover\":null},\"buttons\":{\"primary\":{\"background\":null,\"background_hover\":null,\"color\":null,\"color_hover\":null},\"secondary\":{\"background_hover\":null,\"color_hover\":null}}},\"meta\":{\"classes\":[\"store-scheme-media\"]}}},\"children\":[{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"cd70ed9f-7127-4c55-bccc-6903396cea3f\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/placehold.co\\/1440x640\",\"lazy_load\":false,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0645\\u0643\\u064a\\u0627\\u062c \\u0648\\u0639\\u0646\\u0627\\u064a\\u0629 \\u0628\\u0644\\u0645\\u0633\\u0627\\u062a \\u0630\\u0647\\u0628\\u064a\\u0629 \\u0639\\u0644\\u0649 \\u0642\\u0645\\u0627\\u0634 \\u0633\\u0627\\u062a\\u0627\\u0646\",\"media\":{\"id\":16,\"filename\":\"luneva-beauty-01.jpg\",\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01.jpg\",\"alt\":\"\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0645\\u0643\\u064a\\u0627\\u062c \\u0648\\u0639\\u0646\\u0627\\u064a\\u0629 \\u0628\\u0644\\u0645\\u0633\\u0627\\u062a \\u0630\\u0647\\u0628\\u064a\\u0629 \\u0639\\u0644\\u0649 \\u0642\\u0645\\u0627\\u0634 \\u0633\\u0627\\u062a\\u0627\\u0646\",\"caption\":\"\",\"mime\":\"image\\/jpeg\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-150x150.jpg\",\"orientation\":\"landscape\"},\"medium\":{\"height\":129,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-300x129.jpg\",\"orientation\":\"landscape\"},\"large\":{\"height\":439,\"width\":1024,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-1024x439.jpg\",\"orientation\":\"landscape\"},\"medium_large\":{\"height\":329,\"width\":768,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-768x329.jpg\",\"orientation\":\"landscape\"},\"1536x1536\":{\"height\":658,\"width\":1536,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-1536x658.jpg\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":257,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-600x257.jpg\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-300x300.jpg\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01.jpg\",\"height\":771,\"width\":1800,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01.jpg 1800w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-300x129.jpg 300w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-1024x439.jpg 1024w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-768x329.jpg 768w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-1536x658.jpg 1536w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-01-600x257.jpg 600w\",\"sizes\":\"(max-width: 1800px) 100vw, 1800px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"cf3a5e44-98c4-45a8-8300-3b1cf282c6a8\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"1d8b0e86-d14b-4081-a266-e59fdcd929d9\"]}}},\"children\":[]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\"]}}},\"children\":[{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"2e6e5346-9e2f-4b54-acae-dbbeea81de69\"]}}},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0643\\u062a\\u0634\\u0641\\u064a \\u0625\\u0634\\u0631\\u0627\\u0642\\u062a\\u0643 \\u0627\\u0644\\u062e\\u0627\\u0644\\u062f\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}},\"meta\":{\"classes\":[\"be9f3a5a-1ca5-40f6-8af9-e92f9c9fce12\"]}}},\"children\":[]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u062c\\u0631\\u0628\\u0629 \\u062c\\u0645\\u0627\\u0644 \\u0631\\u0627\\u0642\\u064a\\u0629 \\u0628\\u0631\\u0648\\u062d \\u0627\\u0644\\u0623\\u0632\\u064a\\u0627\\u0621 \\u0627\\u0644\\u0641\\u0627\\u062e\\u0631\\u0629\\u060c \\u0645\\u0639 \\u0645\\u062c\\u0645\\u0648\\u0639\\u0627\\u062a \\u0645\\u0643\\u064a\\u0627\\u062c \\u062d\\u0635\\u0631\\u064a\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}},\"meta\":{\"classes\":[\"c048b0ac-7c98-460d-adb5-c3a995c237ac\"]}}},\"children\":[]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"b010127a-a792-41e3-b9c2-97266912eec3\"]}}},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0642\\u064a \\u0627\\u0644\\u0622\\u0646\",\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"6aa1f333-4911-41c7-b804-ab420a228fdb\"]}}},\"children\":[]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0643\\u062a\\u0634\\u0641\\u064a \\u0627\\u0644\\u0645\\u062c\\u0645\\u0648\\u0639\\u0629\",\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"68de08d7-b481-4102-b96b-9a0d36d5c466\"]}}},\"children\":[]}]}]}]}]}]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-background-color)\"}},\"meta\":{\"classes\":[\"store-scheme-default\"]}}},\"children\":[{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"8a440023-06eb-4fd0-8eea-85836768db70\"]}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"4d70c1c5-e759-4f91-8f13-e65471c7464d\"]}}},\"children\":[{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0642\\u064a \\u062d\\u0633\\u0628 \\u0627\\u0644\\u0641\\u0626\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"1c8cfc7b-bb8e-479a-9a6d-d5962fdcd15e\"]}}},\"children\":[]}]},{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\TermLoopBuilder\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":156},\"advanced\":{\"raw_mode\":true},\"query\":{\"load_terms_by_query\":true,\"term_query\":\"return ['taxonomy'=>'product_cat','hide_empty'=>true,'parent'=>0,'exclude'=>[(int) get_option('default_product_cat')],'orderby'=>'menu_order','order'=>'ASC','number'=>8];\"}},\"meta\":{\"classes\":[\"d98e07ee-e0c8-4011-9e6a-cd2954986349\"]}}},\"children\":[]}]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-background-color)\"}},\"meta\":{\"classes\":[\"store-scheme-default\"]}}},\"children\":[{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"8a440023-06eb-4fd0-8eea-85836768db70\"]}}},\"children\":[{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"4d70c1c5-e759-4f91-8f13-e65471c7464d\"]}}},\"children\":[{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u062e\\u062a\\u0627\\u0631\\u0627\\u062a \\u0644\\u0643\\u0650\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"1c8cfc7b-bb8e-479a-9a6d-d5962fdcd15e\"]}}},\"children\":[]},{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"19a293b2-474c-4b76-90a5-000b5cca63cc\"]}}},\"children\":[{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0627\\u0644\\u0643\\u0644 \"}}}},\"children\":[]},{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg width=\\\"16\\\" height=\\\"16\\\" viewBox=\\\"0 0 24 24\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"2\\\" aria-hidden=\\\"true\\\"><path d=\\\"M15 6l-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}}}},\"children\":[]}]}]},{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\Wooproductslist\",\"properties\":{\"meta\":{\"classes\":[\"13b4010a-dc3d-4b09-ab0e-b8f203bd0970\"]},\"content\":{\"content\":{\"show_products\":\"featured\",\"product_count\":4,\"order_by\":\"date\",\"advanced\":{\"when_empty\":101}}},\"design\":{\"layout\":{\"products_per_row\":{\"breakpoint_base\":4,\"breakpoint_tablet_portrait\":3,\"breakpoint_phone_landscape\":2}}}}},\"children\":[]}]}]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-palette-surface)\"}},\"meta\":{\"classes\":[\"store-scheme-alt\"]}}},\"children\":[{\"id\":140,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"8a440023-06eb-4fd0-8eea-85836768db70\"]}}},\"children\":[{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"4d70c1c5-e759-4f91-8f13-e65471c7464d\"]}}},\"children\":[{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u062c\\u0631\\u0628\\u0629 \\u0627\\u0644\\u062c\\u0645\\u0627\\u0644\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"1c8cfc7b-bb8e-479a-9a6d-d5962fdcd15e\"]}}},\"children\":[]}]},{\"id\":139,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"1d76c9b8-3ca8-46eb-a6ca-7c01cd85722c\"]}}},\"children\":[{\"id\":133,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"dcf3fca4-55fe-4ba6-89cd-093a0d422858\"]}}},\"children\":[{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/placehold.co\\/600x600\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0639\\u0644\\u0628\\u0629 \\u0628\\u0644\\u0627\\u0634\\u0631 \\u0648\\u0647\\u0627\\u064a\\u0644\\u0627\\u064a\\u062a\\u0631 \\u0630\\u0647\\u0628\\u064a\\u0629\",\"media\":{\"id\":30,\"filename\":\"luneva-beauty-15.jpg\",\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-15.jpg\",\"alt\":\"\\u0639\\u0644\\u0628\\u0629 \\u0628\\u0644\\u0627\\u0634\\u0631 \\u0648\\u0647\\u0627\\u064a\\u0644\\u0627\\u064a\\u062a\\u0631 \\u0630\\u0647\\u0628\\u064a\\u0629\",\"caption\":\"\",\"mime\":\"image\\/jpeg\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-15-150x150.jpg\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-15-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-15-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-15-300x300.jpg\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-15.jpg\",\"height\":360,\"width\":360,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-15.jpg 360w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-15-300x300.jpg 300w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-15-150x150.jpg 150w\",\"sizes\":\"(max-width: 360px) 100vw, 360px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"28f8668e-2ec3-47a0-8fd4-d93a24a4d39b\"]}}},\"children\":[]},{\"id\":132,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/placehold.co\\/600x600\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0632\\u062c\\u0627\\u062c\\u0629 \\u0639\\u0637\\u0631 \\u0628\\u063a\\u0637\\u0627\\u0621 \\u0630\\u0647\\u0628\\u064a\",\"media\":{\"id\":33,\"filename\":\"luneva-beauty-18.jpg\",\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-18.jpg\",\"alt\":\"\\u0632\\u062c\\u0627\\u062c\\u0629 \\u0639\\u0637\\u0631 \\u0628\\u063a\\u0637\\u0627\\u0621 \\u0630\\u0647\\u0628\\u064a\",\"caption\":\"\",\"mime\":\"image\\/jpeg\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-18-150x150.jpg\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-18-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-18-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-18-300x300.jpg\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-18.jpg\",\"height\":360,\"width\":360,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-18.jpg 360w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-18-300x300.jpg 300w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-18-150x150.jpg 150w\",\"sizes\":\"(max-width: 360px) 100vw, 360px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"28f8668e-2ec3-47a0-8fd4-d93a24a4d39b\"]}}},\"children\":[]}]},{\"id\":135,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"894fa348-0206-43c4-af73-02c898be53a5\"]}}},\"children\":[{\"id\":134,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/placehold.co\\/700x900\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0623\\u062d\\u0645\\u0631 \\u0634\\u0641\\u0627\\u0647 \\u0646\\u0648\\u062f\",\"media\":{\"id\":31,\"filename\":\"luneva-beauty-16.jpg\",\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-16.jpg\",\"alt\":\"\\u0623\\u062d\\u0645\\u0631 \\u0634\\u0641\\u0627\\u0647 \\u0646\\u0648\\u062f\",\"caption\":\"\",\"mime\":\"image\\/jpeg\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-16-150x150.jpg\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":170,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-16-170x300.jpg\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-16-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-16-300x300.jpg\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-16.jpg\",\"height\":740,\"width\":420,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-16.jpg 420w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-16-170x300.jpg 170w\",\"sizes\":\"(max-width: 420px) 100vw, 420px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"28f8668e-2ec3-47a0-8fd4-d93a24a4d39b\",\"9d4f8e82-cca3-4a52-93bb-0e10fa8cf78e\"]}}},\"children\":[]}]},{\"id\":138,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"dcf3fca4-55fe-4ba6-89cd-093a0d422858\"]}}},\"children\":[{\"id\":136,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/placehold.co\\/600x600\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0645\\u0644\\u0645\\u0639 \\u0634\\u0641\\u0627\\u0647 \\u0646\\u0648\\u062f\",\"media\":{\"id\":32,\"filename\":\"luneva-beauty-17.jpg\",\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-17.jpg\",\"alt\":\"\\u0645\\u0644\\u0645\\u0639 \\u0634\\u0641\\u0627\\u0647 \\u0646\\u0648\\u062f\",\"caption\":\"\",\"mime\":\"image\\/jpeg\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-17-150x150.jpg\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-17-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-17-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-17-300x300.jpg\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-17.jpg\",\"height\":360,\"width\":360,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-17.jpg 360w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-17-300x300.jpg 300w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-17-150x150.jpg 150w\",\"sizes\":\"(max-width: 360px) 100vw, 360px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"28f8668e-2ec3-47a0-8fd4-d93a24a4d39b\"]}}},\"children\":[]},{\"id\":137,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/placehold.co\\/600x600\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0637\\u0642\\u0645 \\u0645\\u0627\\u0633\\u0643\\u0627\\u0631\\u0627 \\u0648\\u0622\\u064a\\u0644\\u0627\\u064a\\u0646\\u0631 \\u0641\\u064a \\u0639\\u0644\\u0628\\u0629\",\"media\":{\"id\":34,\"filename\":\"luneva-beauty-19.jpg\",\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-19.jpg\",\"alt\":\"\\u0637\\u0642\\u0645 \\u0645\\u0627\\u0633\\u0643\\u0627\\u0631\\u0627 \\u0648\\u0622\\u064a\\u0644\\u0627\\u064a\\u0646\\u0631 \\u0641\\u064a \\u0639\\u0644\\u0628\\u0629\",\"caption\":\"\",\"mime\":\"image\\/jpeg\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-19-150x150.jpg\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-19-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-19-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-19-300x300.jpg\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-19.jpg\",\"height\":360,\"width\":360,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-19.jpg 360w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-19-300x300.jpg 300w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-19-150x150.jpg 150w\",\"sizes\":\"(max-width: 360px) 100vw, 360px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"28f8668e-2ec3-47a0-8fd4-d93a24a4d39b\"]}}},\"children\":[]}]}]}]}]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-background-color)\"}},\"meta\":{\"classes\":[\"store-scheme-default\"]}}},\"children\":[{\"id\":147,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"8a440023-06eb-4fd0-8eea-85836768db70\"]}}},\"children\":[{\"id\":146,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"store-scheme-media\",\"fd6eaaff-ad63-4b99-b167-7ad92b010ba9\"]}}},\"children\":[{\"id\":141,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/placehold.co\\/1200x500\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0645\\u0643\\u064a\\u0627\\u062c \\u0648\\u0639\\u0646\\u0627\\u064a\\u0629\",\"media\":{\"id\":35,\"filename\":\"luneva-beauty-20.jpg\",\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20.jpg\",\"alt\":\"\",\"caption\":\"\",\"mime\":\"image\\/jpeg\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-150x150.jpg\",\"orientation\":\"landscape\"},\"medium\":{\"height\":90,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-300x90.jpg\",\"orientation\":\"landscape\"},\"large\":{\"height\":307,\"width\":1024,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-1024x307.jpg\",\"orientation\":\"landscape\"},\"medium_large\":{\"height\":230,\"width\":768,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-768x230.jpg\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":180,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-600x180.jpg\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-300x300.jpg\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20.jpg\",\"height\":360,\"width\":1200,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20.jpg 1200w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-300x90.jpg 300w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-1024x307.jpg 1024w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-768x230.jpg 768w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-20-600x180.jpg 600w\",\"sizes\":\"(max-width: 1200px) 100vw, 1200px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"dcb6ab02-c33a-497e-b79f-91e7a1d194bf\"]}}},\"children\":[]},{\"id\":142,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"1d8b0e86-d14b-4081-a266-e59fdcd929d9\"]}}},\"children\":[]},{\"id\":145,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"91bd6184-558a-4add-9d10-dc1199dbd17e\"]}}},\"children\":[{\"id\":143,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u062c\\u0645\\u0648\\u0639\\u0629 \\u062c\\u0645\\u0627\\u0644 \\u062d\\u0635\\u0631\\u064a\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"22f6026f-bf0b-415a-9013-0623ced9d209\"]}}},\"children\":[]},{\"id\":144,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0642\\u064a \\u0627\\u0644\\u0622\\u0646\",\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"6aa1f333-4911-41c7-b804-ab420a228fdb\"]}}},\"children\":[]}]}]}]}]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-background-color)\"}},\"meta\":{\"classes\":[\"store-scheme-default\"]}}},\"children\":[{\"id\":154,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"8a440023-06eb-4fd0-8eea-85836768db70\"]}}},\"children\":[{\"id\":152,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"4d70c1c5-e759-4f91-8f13-e65471c7464d\"]}}},\"children\":[{\"id\":148,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0648\\u0635\\u0644 \\u062d\\u062f\\u064a\\u062b\\u064b\\u0627\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"1c8cfc7b-bb8e-479a-9a6d-d5962fdcd15e\"]}}},\"children\":[]},{\"id\":151,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"19a293b2-474c-4b76-90a5-000b5cca63cc\"]}}},\"children\":[{\"id\":149,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0627\\u0644\\u0643\\u0644 \"}}}},\"children\":[]},{\"id\":150,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg width=\\\"16\\\" height=\\\"16\\\" viewBox=\\\"0 0 24 24\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"2\\\" aria-hidden=\\\"true\\\"><path d=\\\"M15 6l-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}}}},\"children\":[]}]}]},{\"id\":153,\"data\":{\"type\":\"EssentialElements\\\\Wooproductslist\",\"properties\":{\"meta\":{\"classes\":[\"13b4010a-dc3d-4b09-ab0e-b8f203bd0970\"]},\"content\":{\"content\":{\"show_products\":\"all\",\"product_count\":4,\"order_by\":\"date\",\"advanced\":{\"when_empty\":101}}},\"design\":{\"layout\":{\"products_per_row\":{\"breakpoint_base\":4,\"breakpoint_tablet_portrait\":3,\"breakpoint_phone_landscape\":2}}}}},\"children\":[]}]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-background-color)\"}},\"meta\":{\"classes\":[\"store-scheme-default\"]}}},\"children\":[{\"id\":161,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"8a440023-06eb-4fd0-8eea-85836768db70\"]}}},\"children\":[{\"id\":160,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"store-scheme-media\",\"fd6eaaff-ad63-4b99-b167-7ad92b010ba9\"]}}},\"children\":[{\"id\":155,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/placehold.co\\/1200x500\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0645\\u0643\\u064a\\u0627\\u062c \\u0648\\u0639\\u0646\\u0627\\u064a\\u0629\",\"media\":{\"id\":36,\"filename\":\"luneva-beauty-21.jpg\",\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21.jpg\",\"alt\":\"\",\"caption\":\"\",\"mime\":\"image\\/jpeg\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-150x150.jpg\",\"orientation\":\"landscape\"},\"medium\":{\"height\":90,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-300x90.jpg\",\"orientation\":\"landscape\"},\"large\":{\"height\":307,\"width\":1024,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-1024x307.jpg\",\"orientation\":\"landscape\"},\"medium_large\":{\"height\":230,\"width\":768,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-768x230.jpg\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-300x300.jpg\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":180,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-600x180.jpg\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-300x300.jpg\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21.jpg\",\"height\":360,\"width\":1200,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21.jpg 1200w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-300x90.jpg 300w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-1024x307.jpg 1024w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-768x230.jpg 768w, https:\\/\\/glowplylibrary.com\\/luneva-beauty\\/wp-content\\/uploads\\/sites\\/161\\/2026\\/12\\/luneva-beauty-21-600x180.jpg 600w\",\"sizes\":\"(max-width: 1200px) 100vw, 1200px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"dcb6ab02-c33a-497e-b79f-91e7a1d194bf\"]}}},\"children\":[]},{\"id\":156,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"1d8b0e86-d14b-4081-a266-e59fdcd929d9\"]}}},\"children\":[]},{\"id\":159,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"91bd6184-558a-4add-9d10-dc1199dbd17e\"]}}},\"children\":[{\"id\":157,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0644\\u0651\\u0644\\u064a \\u0646\\u0641\\u0633\\u0643 \\u0628\\u062c\\u0645\\u0627\\u0644 \\u0641\\u0627\\u062e\\u0631\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"22f6026f-bf0b-415a-9013-0623ced9d209\"]}}},\"children\":[]},{\"id\":158,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0643\\u062a\\u0634\\u0641\\u064a \\u0627\\u0644\\u0645\\u0632\\u064a\\u062f\",\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"6aa1f333-4911-41c7-b804-ab420a228fdb\"]}}},\"children\":[]}]}]}]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-background-color)\"}},\"meta\":{\"classes\":[\"store-scheme-default\"]},\"settings\":{\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"custom-php\",\"operand\":\"is\",\"value\":\"return count(wc_get_product_ids_on_sale()) > 0;\"}]]}}}},\"children\":[{\"id\":168,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"8a440023-06eb-4fd0-8eea-85836768db70\"]}}},\"children\":[{\"id\":166,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"4d70c1c5-e759-4f91-8f13-e65471c7464d\"]}}},\"children\":[{\"id\":162,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u062e\\u0641\\u064a\\u0636\\u0627\\u062a\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"1c8cfc7b-bb8e-479a-9a6d-d5962fdcd15e\"]}}},\"children\":[]},{\"id\":165,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"19a293b2-474c-4b76-90a5-000b5cca63cc\"]}}},\"children\":[{\"id\":163,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0627\\u0644\\u0643\\u0644 \"}}}},\"children\":[]},{\"id\":164,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg width=\\\"16\\\" height=\\\"16\\\" viewBox=\\\"0 0 24 24\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"2\\\" aria-hidden=\\\"true\\\"><path d=\\\"M15 6l-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}}}},\"children\":[]}]}]},{\"id\":167,\"data\":{\"type\":\"EssentialElements\\\\Wooproductslist\",\"properties\":{\"meta\":{\"classes\":[\"13b4010a-dc3d-4b09-ab0e-b8f203bd0970\"]},\"content\":{\"content\":{\"show_products\":\"sale\",\"product_count\":4,\"order_by\":\"date\",\"advanced\":{\"when_empty\":101}}},\"design\":{\"layout\":{\"products_per_row\":{\"breakpoint_base\":4,\"breakpoint_tablet_portrait\":3,\"breakpoint_phone_landscape\":2}}}}},\"children\":[]}]}]}]},\"_nextNodeId\":169,\"status\":\"exported\"}"
+   }
+  },
+  {
+   "id": 5,
+   "postData": {
+    "post_title": "السلة",
+    "post_name": "cart",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-background-color)\"}},\"meta\":{\"classes\":[\"store-scheme-default\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"4ae17670-843b-42f7-a424-641e67cc6f48\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0633\\u0644\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}},\"meta\":{\"classes\":[\"fc0934d8-c706-4cd2-bb73-adcfecfa6b7c\"]}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"eb9429ca-f824-46f9-a479-7ba77ef8e9ab\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Woopageshoppingcart\",\"properties\":[]},\"children\":[]}]}]}]}]},\"_nextNodeId\":105,\"status\":\"exported\"}"
+   }
+  },
+  {
+   "id": 6,
+   "postData": {
+    "post_title": "إتمام الطلب",
+    "post_name": "checkout",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-background-color)\"}},\"meta\":{\"classes\":[\"store-scheme-default\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"4ae17670-843b-42f7-a424-641e67cc6f48\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u062a\\u0645\\u0627\\u0645 \\u0627\\u0644\\u0637\\u0644\\u0628\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}},\"meta\":{\"classes\":[\"fc0934d8-c706-4cd2-bb73-adcfecfa6b7c\"]}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"eb9429ca-f824-46f9-a479-7ba77ef8e9ab\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Woopagecheckout\",\"properties\":[]},\"children\":[]}]}]}]}]},\"_nextNodeId\":105,\"status\":\"exported\"}"
+   }
+  },
+  {
+   "id": 7,
+   "postData": {
+    "post_title": "حسابي",
+    "post_name": "my-account",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"},\"size\":{\"container_width\":{\"breakpoint_base\":{\"number\":100,\"unit\":\"%\",\"style\":\"100%\"}}},\"spacing\":{\"padding\":{\"breakpoint_base\":{\"top\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"bottom\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"left\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"},\"right\":{\"number\":0,\"unit\":\"px\",\"style\":\"0px\"}}}},\"background\":{\"color\":\"var(--bde-background-color)\"}},\"meta\":{\"classes\":[\"store-scheme-default\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"4ae17670-843b-42f7-a424-641e67cc6f48\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0633\\u0627\\u0628\\u064a\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}},\"meta\":{\"classes\":[\"fc0934d8-c706-4cd2-bb73-adcfecfa6b7c\"]}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"eb9429ca-f824-46f9-a479-7ba77ef8e9ab\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Woopageaccount\",\"properties\":[]},\"children\":[]}]}]}]}]},\"_nextNodeId\":105,\"status\":\"exported\"}"
+   }
+  }
+ ],
+ "templates": {
+  "templateIds": [
+   {
+    "id": 52,
+    "title": "LUNÉVA BEAUTY — صفحة المنتج",
+    "settings": {
+     "type": "product",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 20
+    },
+    "postType": "breakdance_template",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FProductBuilder\",\"properties\":{\"meta\":{\"classes\":[\"store-scheme-default\",\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"fc103a58-4354-402f-bbd1-6ed7eef3d5ee\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"cc6629c1-38f5-4d05-a82f-e3e30bc6e293\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"1f23b9c0-dea1-4cd3-ac69-1e981890a5a8\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Swiper\",\"properties\":{\"content\":{\"slides\":{\"source\":\"images\",\"image_size\":\"large\",\"images\":\"[breakdance_dynamic field='product_gallery']\",\"images_dynamic_meta\":{\"field\":\"product_gallery\",\"shortcode\":\"[breakdance_dynamic field='product_gallery']\",\"attributes\":[]},\"link\":\"lightbox\"},\"zoom\":{\"enabled\":true,\"toggle\":true,\"panOnMouseMove\":true},\"navigation\":{\"enabled\":true},\"pagination\":{\"enabled\":false}},\"design\":{\"lightbox\":{\"thumbnails\":true,\"zoom\":true}},\"meta\":{\"classes\":[\"006e9863-bdd7-40fe-a1db-0335aed9d3b0\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"d2ba7bee-5aa8-4794-9fc1-96063d53646c\"]}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}},\"meta\":{\"classes\":[\"44847374-3a7f-4490-b9a4-c51b39198d5b\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"ad5a8f68-98ed-4c0f-91ba-2cd3d9694151\"]}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_excerpt']\",\"text_dynamic_meta\":{\"field\":\"post_excerpt\",\"shortcode\":\"[breakdance_dynamic field='post_excerpt']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"1ff6a761-d86b-402e-8df9-e5e47954ef3b\"]}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Wooproductcartbutton\",\"properties\":[]},\"children\":[]}]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Wooproducttabs\",\"properties\":{\"content\":{\"form\":{\"open_in_modal\":true}},\"design\":{\"layout\":{\"layout\":\"accordion\"}}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\RelatedProducts\",\"properties\":[]},\"children\":[]}]}]},\"_nextNodeId\":111,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 50,
+    "title": "LUNÉVA BEAUTY — المتجر والأقسام",
+    "settings": {
+     "type": "all-product-archives",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 10
+    },
+    "postType": "breakdance_template",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"store-scheme-default\",\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"0f4b569b-f37a-45cc-82e7-42ac973d24b3\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='archive_title' params='{\\\"disable_prefix\\\":\\\"true\\\"}']\",\"text_dynamic_meta\":{\"field\":\"archive_title\",\"shortcode\":\"[breakdance_dynamic field='archive_title' params='{\\\"disable_prefix\\\":\\\"true\\\"}']\",\"attributes\":{\"disable_prefix\":\"true\"}}}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}},\"meta\":{\"classes\":[\"0fdfbcb8-370d-4d42-b227-21616491e083\"]}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\Wooshoppage\",\"properties\":[]},\"children\":[]}]}]},\"_nextNodeId\":103,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "headerIds": [
+   {
+    "id": 45,
+    "title": "LUNÉVA BEAUTY — الهيدر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_header",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"store-scheme-default\",\"f0039755-ebbe-48e6-b188-302455495ba6\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"8c5eb269-2e6a-4440-8142-3c537789fd6b\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"fadca6cf-9d4c-4054-ad73-ba1ee1fb982f\"]}}},\"children\":[{\"id\":113,\"data\":{\"type\":\"GlowplyElements\\\\SiteLogo\",\"properties\":[]},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"948f3715-9059-4b46-8d60-e67d5040f95b\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\SearchFormV2\",\"properties\":{\"content\":{\"content\":{\"value\":\"[breakdance_dynamic field='search_query']\",\"limit_to_post_type\":\"product\",\"placeholder\":\"ابحث عن منتج…\",\"autocomplete\":{\"enabled\":false}}},\"meta\":{\"classes\":[\"c92d9196-6486-4ade-96a8-6cb344565a8f\"]},\"design\":{\"form\":{\"mode\":\"modal\",\"toggle_style\":\"icon\"}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"\\/my-account\\/\"}},\"meta\":{\"classes\":[\"4a531fce-75c2-44c0-928c-211c5dab0c13\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"حسابي\"}]}}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg width=\\\"22\\\" height=\\\"22\\\" viewBox=\\\"0 0 24 24\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"1.8\\\" aria-hidden=\\\"true\\\"><circle cx=\\\"12\\\" cy=\\\"8\\\" r=\\\"4\\\"><\\/circle><path d=\\\"M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}}}},\"children\":[]}]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\MiniCart\",\"properties\":{\"meta\":{\"classes\":[\"5a9b6b7e-c7fc-4386-b765-e96ccef9d9b7\"]},\"content\":{\"content\":{\"link\":{\"hide_count_when_empty\":true,\"hide_subtotal\":true},\"cart\":{\"primary_button\":\"checkout\",\"continue_shopping_link\":\"shop\",\"open_cart_on_add\":true}}},\"design\":{\"cart\":{\"style\":\"sidebar\",\"sidebar_position\":\"right\",\"full_screen_at\":\"breakpoint_phone_landscape\"}}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"تسوقي المجموعة الفاخرة\",\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"7e7c5d5e-69cb-4ce5-b295-d66cbd459f83\"]}}},\"children\":[]}]}]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"2d358752-660c-4931-aab8-30683b2fdb02\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"الفئات\"}]}}}},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"c52e1e87-2d1b-4181-b45f-e35e94a418ac\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\TermLoopBuilder\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":143},\"advanced\":{\"raw_mode\":true},\"query\":{\"load_terms_by_query\":true,\"term_query\":\"return ['taxonomy'=>'product_cat','hide_empty'=>true,'parent'=>0,'exclude'=>[(int) get_option('default_product_cat')],'orderby'=>'menu_order','order'=>'ASC','number'=>7];\"}},\"meta\":{\"classes\":[\"acdfbbfe-92cb-40a8-ae91-f8ca52b5e7cc\"]}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"المزيد\",\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"46efe740-3802-432b-920f-e606934be4ec\"]}}},\"children\":[]}]}]}]},\"_nextNodeId\":114,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "footerIds": [
+   {
+    "id": 47,
+    "title": "LUNÉVA BEAUTY — الفوتر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_footer",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"store-scheme-inverse\",\"8ea8b121-8367-46ac-94e1-c7c2abb81972\"]}}},\"children\":[{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"872ddbcd-0d28-4177-ab3b-54bbcaa3671e\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"5ba2ea8e-c186-4ecc-9633-d8c9a145e41a\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='site_title']\",\"text_dynamic_meta\":{\"field\":\"site_title\",\"shortcode\":\"[breakdance_dynamic field='site_title']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"p\"}},\"meta\":{\"classes\":[\"96aee7c9-d0bf-408a-a212-ebe06bccfc13\"]}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"مكياج وعناية بلمسة فاخرة، لإطلالة راقية في كل يوم.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}},\"meta\":{\"classes\":[\"fd51a763-d17b-4224-9967-967cfd751006\"]}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"cd58ca2a-e73d-4697-a697-5ac147ba5b2b\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"5ba2ea8e-c186-4ecc-9633-d8c9a145e41a\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"الفئات\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}},\"meta\":{\"classes\":[\"a08d8687-0306-4047-8a36-28e534018a14\"]}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\TermLoopBuilder\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":150},\"advanced\":{\"raw_mode\":true},\"query\":{\"load_terms_by_query\":true,\"term_query\":\"return ['taxonomy'=>'product_cat','hide_empty'=>true,'parent'=>0,'exclude'=>[(int) get_option('default_product_cat')],'orderby'=>'menu_order','order'=>'ASC','number'=>6];\"}},\"meta\":{\"classes\":[\"1537c77c-c617-4fe6-b032-9a420bf6c371\"]}}},\"children\":[]}]},{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"5ba2ea8e-c186-4ecc-9633-d8c9a145e41a\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"الصفحات\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}},\"meta\":{\"classes\":[\"a08d8687-0306-4047-8a36-28e534018a14\"]}}},\"children\":[]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"الرئيسية\",\"url\":\"\\/\"}},\"meta\":{\"classes\":[\"41ee2dc0-efcf-499a-924b-f9efe3657fba\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"المتجر\",\"url\":\"\\/shop\\/\"}},\"meta\":{\"classes\":[\"41ee2dc0-efcf-499a-924b-f9efe3657fba\"]}}},\"children\":[]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"السلة\",\"url\":\"\\/cart\\/\"}},\"meta\":{\"classes\":[\"41ee2dc0-efcf-499a-924b-f9efe3657fba\"]}}},\"children\":[]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"حسابي\",\"url\":\"\\/my-account\\/\"}},\"meta\":{\"classes\":[\"41ee2dc0-efcf-499a-924b-f9efe3657fba\"]}}},\"children\":[]}]}]},{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"ce097714-94eb-4c24-93d9-4dd4ef63258a\",\"08ccc05d-9053-43cb-82ac-ee4337332638\"]}}},\"children\":[{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"جميع الحقوق محفوظة\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"282bafa0-3111-45a6-9df8-eea7c107c224\"]}}},\"children\":[]}]}]}]},\"_nextNodeId\":117,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "popupIds": [],
+  "blockIds": [
+   {
+    "id": 156,
+    "title": "lv category tile",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"55bede70-51e7-40cc-bd51-1641ea6f14f1\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"4bf2012e-76b5-48fa-aa8e-5ac366845e9a\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"media_dynamic_meta\":{\"field\":\"woocommerce_category_image\",\"shortcode\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='term_name']\",\"custom_alt_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"ca28fa57-29e7-4e9d-a5d5-3b69d7df8fc5\"]}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"c0ecd6de-4086-4458-8918-01b07e803ca6\"]}}},\"children\":[]}]}]},\"_nextNodeId\":104,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 150,
+    "title": "lv footer cats",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"41ee2dc0-efcf-499a-924b-f9efe3657fba\"]}}},\"children\":[]}]},\"_nextNodeId\":101,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 143,
+    "title": "lv nav",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"55c38173-4795-448b-911b-f969f0a45a60\"]}}},\"children\":[]}]},\"_nextNodeId\":101,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 117,
+    "title": "lv category tile",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"55bede70-51e7-40cc-bd51-1641ea6f14f1\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"4bf2012e-76b5-48fa-aa8e-5ac366845e9a\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"media_dynamic_meta\":{\"field\":\"woocommerce_category_image\",\"shortcode\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='term_name']\",\"custom_alt_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"ca28fa57-29e7-4e9d-a5d5-3b69d7df8fc5\"]}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"c0ecd6de-4086-4458-8918-01b07e803ca6\"]}}},\"children\":[]}]}]},\"_nextNodeId\":104,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 111,
+    "title": "lv footer cats",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"41ee2dc0-efcf-499a-924b-f9efe3657fba\"]}}},\"children\":[]}]},\"_nextNodeId\":101,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 104,
+    "title": "lv nav",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"55c38173-4795-448b-911b-f969f0a45a60\"]}}},\"children\":[]}]},\"_nextNodeId\":101,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 101,
+    "title": "LUNÉVA BEAUTY — صف منتجات فاضي",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0647\\u062a\\u0638\\u0647\\u0631 \\u0647\\u0646\\u0627 \\u0642\\u0631\\u064a\\u0628.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}},\"meta\":{\"classes\":[\"ec7a7a43-067c-4ad2-8102-7128ba698335\"]}}},\"children\":[]}]},\"_nextNodeId\":101,\"status\":\"exported\"}"
+    }
+   }
+  ]
+ },
+ "settings": {
+  "globalSettings": {
+   "settings": {
+    "colors": {
+     "brand": "var(--bde-palette-button)",
+     "brand_hover": "color-mix(in srgb, var(--bde-palette-button) 86%, var(--bde-palette-text))",
+     "text": "var(--bde-palette-text)",
+     "headings": "var(--bde-palette-text)",
+     "links": "var(--bde-palette-button)",
+     "links_hover": "var(--bde-palette-button)",
+     "background": "#F9F3EE",
+     "palette": {
+      "colors": [
+       {
+        "label": "Text",
+        "cssVariableName": "bde-palette-text",
+        "value": "#0F0B09"
+       },
+       {
+        "label": "Button",
+        "cssVariableName": "bde-palette-button",
+        "value": "#9C6650"
+       },
+       {
+        "label": "Footer",
+        "cssVariableName": "bde-palette-footer",
+        "value": "#3B2A24"
+       },
+       {
+        "label": "Accent",
+        "cssVariableName": "bde-palette-accent",
+        "value": "#F3E1D3"
+       },
+       {
+        "label": "Surface",
+        "cssVariableName": "bde-palette-surface",
+        "value": "#EDE7E3"
+       },
+       {
+        "label": "Berry / توتي",
+        "cssVariableName": "bde-palette-text-2",
+        "value": "#0F090C"
+       },
+       {
+        "label": "Berry / توتي",
+        "cssVariableName": "bde-palette-button-2",
+        "value": "#8E4B63"
+       },
+       {
+        "label": "Berry / توتي",
+        "cssVariableName": "bde-palette-footer-2",
+        "value": "#3A2230"
+       },
+       {
+        "label": "Berry / توتي",
+        "cssVariableName": "bde-palette-accent-2",
+        "value": "#F4DDE3"
+       },
+       {
+        "label": "Berry / توتي",
+        "cssVariableName": "bde-palette-surface-2",
+        "value": "#EEE7E8"
+       },
+       {
+        "label": "Olive / زيتوني",
+        "cssVariableName": "bde-palette-text-3",
+        "value": "#0C0C09"
+       },
+       {
+        "label": "Olive / زيتوني",
+        "cssVariableName": "bde-palette-button-3",
+        "value": "#6F6A45"
+       },
+       {
+        "label": "Olive / زيتوني",
+        "cssVariableName": "bde-palette-footer-3",
+        "value": "#2F3024"
+       },
+       {
+        "label": "Olive / زيتوني",
+        "cssVariableName": "bde-palette-accent-3",
+        "value": "#ECE6CF"
+       },
+       {
+        "label": "Olive / زيتوني",
+        "cssVariableName": "bde-palette-surface-3",
+        "value": "#EBE9E1"
+       }
+      ]
+     }
+    },
+    "buttons": {
+     "primary": {
+      "background": "var(--bde-palette-button)",
+      "background_hover": "color-mix(in srgb, var(--bde-palette-button) 86%, var(--bde-palette-text))",
+      "typography": {
+       "color": {
+        "breakpoint_base": "#FFFFFF"
+       },
+       "color_hover": {
+        "breakpoint_base": "#FFFFFF"
+       },
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "secondary": {
+      "color": "#00000059",
+      "color_hover": "var(--bde-palette-button)",
+      "background_hover": "var(--bde-palette-button)",
+      "typography": {
+       "color": {
+        "breakpoint_base": "var(--bde-palette-text)"
+       },
+       "color_hover": {
+        "breakpoint_base": "#FFFFFF"
+       },
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "outline": true
+     }
+    },
+    "forms": {
+     "fields": {
+      "background": "var(--bde-palette-surface)",
+      "focused": {
+       "background": "var(--bde-palette-surface)",
+       "border": "var(--bde-palette-button)"
+      },
+      "placeholder": "color-mix(in srgb, var(--bde-palette-text) 64%, transparent)",
+      "required": {
+       "color": "#C62828"
+      },
+      "advanced": {
+       "radio_checkbox": {
+        "color": "var(--bde-palette-button)"
+       }
+      }
+     },
+     "typography": {
+      "labels": {
+       "color": "var(--bde-palette-text)"
+      },
+      "values": {
+       "color": "var(--bde-palette-text)"
+      }
+     }
+    },
+    "woocommerce": {
+     "colors": {
+      "brand": "var(--bde-palette-button)",
+      "brand_hover": "color-mix(in srgb, var(--bde-palette-button) 86%, var(--bde-palette-text))",
+      "text": "var(--bde-palette-text)",
+      "headings": "var(--bde-palette-text)",
+      "borders": "#0000001F",
+      "text_on_brand": "#FFFFFF"
+     },
+     "other": {
+      "notices": {
+       "success": {
+        "background": "#E3EEE9",
+        "text": "#18704A",
+        "icon": "#18704A",
+        "link": "#18704A"
+       },
+       "error": {
+        "background": "#F9EAEA",
+        "text": "#C62828",
+        "icon": "#C62828",
+        "link": "#C62828"
+       },
+       "info": {
+        "background": "var(--bde-palette-surface)",
+        "text": "var(--bde-palette-text)",
+        "icon": "var(--bde-palette-text)",
+        "link": "var(--bde-palette-button)"
+       }
+      },
+      "sale_badge": {
+       "background": "var(--bde-palette-accent)",
+       "text": "var(--bde-palette-text)",
+       "font_size": {
+        "breakpoint_base": {
+         "number": "{var-store-text-sm}",
+         "unit": "custom",
+         "style": "{var-store-text-sm}"
+        }
+       },
+       "font_weight": "{var-store-font-body-strong}"
+      },
+      "ratings": {
+       "star_color": "#B7791F"
+      },
+      "product_images": {
+       "border_color": "#0000001F"
+      },
+      "wrappers": {
+       "background": "var(--bde-palette-surface)",
+       "border": "#0000001F"
+      },
+      "tables": {
+       "header": "var(--bde-palette-surface)",
+       "background": "var(--bde-background-color)",
+       "border": "#0000001F"
+      },
+      "payment_box": {
+       "background": "var(--bde-palette-surface)",
+       "border_color": "#0000001F"
+      },
+      "widgets": {
+       "chip_background_hover": "var(--bde-palette-surface)",
+       "chip_text": "var(--bde-palette-text)",
+       "chip_text_hover": "var(--bde-palette-button)"
+      },
+      "misc": {
+       "remove_item_from_cart": "color-mix(in srgb, var(--bde-palette-text) 64%, transparent)",
+       "select2_active_item": "var(--bde-palette-surface)"
+      }
+     },
+     "buttons_links": {
+      "text_links": {
+       "color": "var(--bde-palette-button)",
+       "color_hover": "var(--bde-palette-button)"
+      },
+      "disabled": {
+       "background": "var(--bde-palette-surface)",
+       "text": "color-mix(in srgb, var(--bde-palette-text) 64%, transparent)"
+      }
+     },
+     "typography": {
+      "sizes": {
+       "small": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-sm}",
+          "unit": "custom",
+          "style": "{var-store-text-sm}"
+         }
+        }
+       },
+       "standard": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "medium": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "large": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-lg}",
+          "unit": "custom",
+          "style": "{var-store-text-lg}"
+         }
+        }
+       },
+       "extra_large": {
+        "font": "{var-store-font-heading}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-title-md}",
+          "unit": "custom",
+          "style": "{var-store-title-md}"
+         }
+        }
+       }
+      },
+      "weights": {
+       "normal": "400",
+       "medium": "{var-store-font-body-strong}",
+       "heavy": "{var-store-font-body-strong}"
+      }
+     }
+    },
+    "typography": {
+     "heading_font": "{var-store-font-heading}",
+     "body_font": "{var-store-font-body}",
+     "advanced": {
+      "body": {
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontSize": {
+           "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+           }
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-body}",
+            "unit": "custom",
+            "style": "{var-store-leading-body}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "headings": {
+       "all_headings": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontWeight": {
+            "breakpoint_base": "{var-store-font-heading-weight}"
+           },
+           "lineHeight": {
+            "breakpoint_base": {
+             "number": "{var-store-leading-heading}",
+             "unit": "custom",
+             "style": "{var-store-leading-heading}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h1": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-lg}",
+             "unit": "custom",
+             "style": "{var-store-title-lg}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h2": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-md}",
+             "unit": "custom",
+             "style": "{var-store-title-md}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h3": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h4": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h5": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h6": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "base_size": {
+      "breakpoint_base": {
+       "number": 16,
+       "unit": "px",
+       "style": "16px"
+      }
+     },
+     "ratio": {
+      "breakpoint_base": 1.333,
+      "breakpoint_tablet_portrait": 1.25,
+      "breakpoint_phone_landscape": 1.2
+     }
+    }
+   }
+  }
+ },
+ "presets": [],
+ "variables": {
+  "variables": [
+   {
+    "id": "store-bg",
+    "cssVariableName": "store-bg",
+    "label": "store-bg",
+    "value": "#F9F3EE",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text",
+    "cssVariableName": "store-text",
+    "label": "store-text",
+    "value": "#0F0B09",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-surface",
+    "cssVariableName": "store-surface",
+    "label": "store-surface",
+    "value": "#EDE7E3",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-muted",
+    "cssVariableName": "store-text-muted",
+    "label": "store-text-muted",
+    "value": "#615C59",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border",
+    "cssVariableName": "store-border",
+    "label": "store-border",
+    "value": "#DDD7D3",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border-strong",
+    "cssVariableName": "store-border-strong",
+    "label": "store-border-strong",
+    "value": "#847F7C",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand",
+    "cssVariableName": "store-brand",
+    "label": "store-brand",
+    "value": "#3B2A24",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-brand",
+    "cssVariableName": "store-on-brand",
+    "label": "store-on-brand",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand-text",
+    "cssVariableName": "store-brand-text",
+    "label": "store-brand-text",
+    "value": "#3B2A24",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button",
+    "cssVariableName": "store-button",
+    "label": "store-button",
+    "value": "#9C6650",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-button",
+    "cssVariableName": "store-on-button",
+    "label": "store-on-button",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button-hover",
+    "cssVariableName": "store-button-hover",
+    "label": "store-button-hover",
+    "value": "#865845",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-accent",
+    "cssVariableName": "store-accent",
+    "label": "store-accent",
+    "value": "#F3E1D3",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-accent",
+    "cssVariableName": "store-on-accent",
+    "label": "store-on-accent",
+    "value": "#0F0B09",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-link",
+    "cssVariableName": "store-link",
+    "label": "store-link",
+    "value": "#8C5C48",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-focus",
+    "cssVariableName": "store-focus",
+    "label": "store-focus",
+    "value": "#9C6650",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success-soft",
+    "cssVariableName": "store-success-soft",
+    "label": "store-success-soft",
+    "value": "#DEE3DA",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success",
+    "cssVariableName": "store-success",
+    "label": "store-success",
+    "value": "#18704A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning-soft",
+    "cssVariableName": "store-warning-soft",
+    "label": "store-warning-soft",
+    "value": "#EBE0D1",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning",
+    "cssVariableName": "store-warning",
+    "label": "store-warning",
+    "value": "#865600",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error-soft",
+    "cssVariableName": "store-error-soft",
+    "label": "store-error-soft",
+    "value": "#F4DFDA",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error",
+    "cssVariableName": "store-error",
+    "label": "store-error",
+    "value": "#C22727",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-sale",
+    "cssVariableName": "store-sale",
+    "label": "store-sale",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-rating",
+    "cssVariableName": "store-rating",
+    "label": "store-rating",
+    "value": "#B5781F",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-shadow",
+    "cssVariableName": "store-shadow",
+    "label": "store-shadow",
+    "value": "rgb(25 22 21 / 0.16)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scrim",
+    "cssVariableName": "store-scrim",
+    "label": "store-scrim",
+    "value": "rgb(17 17 17 / 0.6)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading",
+    "cssVariableName": "store-font-heading",
+    "label": "store-font-heading",
+    "value": "gfont-elmessiri",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body",
+    "cssVariableName": "store-font-body",
+    "label": "store-font-body",
+    "value": "gfont-tajawal",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-scale",
+    "cssVariableName": "store-font-heading-scale",
+    "label": "store-font-heading-scale",
+    "value": 0.966,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-scale",
+    "cssVariableName": "store-font-body-scale",
+    "label": "store-font-body-scale",
+    "value": 1,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-weight",
+    "cssVariableName": "store-font-heading-weight",
+    "label": "store-font-heading-weight",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-strong",
+    "cssVariableName": "store-font-body-strong",
+    "label": "store-font-body-strong",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-body",
+    "cssVariableName": "store-leading-body",
+    "label": "store-leading-body",
+    "value": {
+     "number": "1.8",
+     "unit": "custom",
+     "style": "1.8"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-ui",
+    "cssVariableName": "store-leading-ui",
+    "label": "store-leading-ui",
+    "value": {
+     "number": "1.5",
+     "unit": "custom",
+     "style": "1.5"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-heading",
+    "cssVariableName": "store-leading-heading",
+    "label": "store-leading-heading",
+    "value": {
+     "number": "1.6",
+     "unit": "custom",
+     "style": "1.6"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-sm",
+    "cssVariableName": "store-text-sm",
+    "label": "store-text-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-base",
+    "cssVariableName": "store-text-base",
+    "label": "store-text-base",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-lg",
+    "cssVariableName": "store-text-lg",
+    "label": "store-text-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-xl",
+    "cssVariableName": "store-text-xl",
+    "label": "store-text-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-field",
+    "cssVariableName": "store-text-field",
+    "label": "store-text-field",
+    "value": {
+     "number": "max(16px, var(--store-text-base))",
+     "unit": "custom",
+     "style": "max(16px, var(--store-text-base))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-sm",
+    "cssVariableName": "store-title-sm",
+    "label": "store-title-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-md",
+    "cssVariableName": "store-title-md",
+    "label": "store-title-md",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-lg",
+    "cssVariableName": "store-title-lg",
+    "label": "store-title-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-xl",
+    "cssVariableName": "store-title-xl",
+    "label": "store-title-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-card-ratio",
+    "cssVariableName": "store-card-ratio",
+    "label": "store-card-ratio",
+    "value": {
+     "number": "1 / 1",
+     "unit": "custom",
+     "style": "1 / 1"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-media-ratio",
+    "cssVariableName": "store-media-ratio",
+    "label": "store-media-ratio",
+    "value": {
+     "number": "1 / 1",
+     "unit": "custom",
+     "style": "1 / 1"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-section-space",
+    "cssVariableName": "store-section-space",
+    "label": "store-section-space",
+    "value": {
+     "number": "clamp(40px, 5vw, 64px)",
+     "unit": "custom",
+     "style": "clamp(40px, 5vw, 64px)"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-radius",
+    "cssVariableName": "store-radius",
+    "label": "store-radius",
+    "value": {
+     "number": 16,
+     "unit": "px",
+     "style": "16px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "Glowply"
+  ]
+ },
+ "selectors": {
+  "selectors": [
+   {
+    "id": "store-scheme-default",
+    "name": "store-scheme-default",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-alt",
+    "name": "store-scheme-alt",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-inverse",
+    "name": "store-scheme-inverse",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-highlight",
+    "name": "store-scheme-highlight",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-media",
+    "name": "store-scheme-media",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "89d7dd27-3bdf-4b67-8c7e-91b1ec89e09f",
+    "name": "gp-logo",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "ba412588-8c9e-4dd9-a12d-023242d928be",
+    "name": "gp-nav",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "f4808f67-1d95-44df-b294-0e967a56a969",
+    "name": "gp-menuslot",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "a08c4da8-af3f-4935-b96b-5284c2ba86f1",
+    "name": "gp-icon-btn",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "f3266727-b145-4f2b-8b75-081f3c1073f3",
+    "name": "gp-wish",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "16661e9a-4501-4923-afd4-bfe0e726531e",
+    "name": "gp-wish-top",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "e38cae3e-812e-4a19-91ed-209691814fae",
+    "name": "gp-count",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "f4bcf854-1824-4053-9613-0e7aa42db7d4",
+    "name": "gp-btn",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "04caee46-3c73-4a6d-8fac-fc420e090b80",
+    "name": "gp-btn-rose",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "28d8ef71-8ecd-4c97-a69b-4f7ca43a9aff",
+    "name": "gp-btn-sm",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "b3902e85-5997-4738-ab4e-08d218eea3c4",
+    "name": "gp-tools",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "bf2e5305-f4ae-44cd-8e18-1a497c4a35fa",
+    "name": "gp-bar",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "f857241a-4284-4279-b88f-a79854518092",
+    "name": "gp-wrap",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1a4d531b-678b-403f-b564-a6f311c1e1d3",
+    "name": "gp-header",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "b0df5e97-39e9-4387-b632-39cb1993019e",
+    "name": "gp-social",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "5e30cae9-2df6-4fe4-a6c8-1afa3e7465aa",
+    "name": "gp-box",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "da817e7e-a34f-4d38-ac02-d3670ea5862f",
+    "name": "gp-fcols",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "8ddd8fb3-57b7-4cec-850f-51a471243c36",
+    "name": "gp-pay",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1b236284-9f78-43ca-a695-e7e16e91ccc0",
+    "name": "gp-legal",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "45ab020f-46fd-4af7-b08a-0736ca7722f9",
+    "name": "gp-footer",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "d11a5d1b-f6b5-4a0b-a483-072b60daee78",
+    "name": "gp-hero-img",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "d99de90b-a43e-4f44-b2d8-8a96edcb581d",
+    "name": "gp-btn-line",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "9a7092f8-9f03-4265-bda8-13f361f6122a",
+    "name": "gp-actions",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "b7243c17-990d-42ef-8050-8d0606828d32",
+    "name": "gp-hero-text",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "71413aba-513c-480b-84ec-32f2b071cf79",
+    "name": "gp-hero",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "f9bc73ba-faa0-4bd9-b434-5643fbd3c237",
+    "name": "gp-title",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1be48b03-f70b-4e5e-953e-c2d8c2d6aeb1",
+    "name": "gp-tile",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "d4e29d54-d690-4b8b-ae1d-1efcc2bc62b6",
+    "name": "gp-circle",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "7a1e04c8-0d83-4e47-88b0-04486ef72e49",
+    "name": "gp-tiles",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "8ae8b8e4-0c18-4918-a1cf-5bf2f8522374",
+    "name": "gp-cats-top",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "fafb18a2-2669-4f27-9cff-260065284347",
+    "name": "gp-three",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "7db5c351-2953-4962-816a-ff2588e80ecf",
+    "name": "gp-ptag",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "52db5253-b63c-4dbc-ab30-8bfb0b1eb9c2",
+    "name": "gp-dark",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "abb66214-d215-4662-86a8-405bcbbca441",
+    "name": "gp-soft",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "ec11a44b-986e-4042-93ce-cdfff26bc5cb",
+    "name": "gp-plink",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "741e5ca2-7b20-409d-a9ca-d9eaf7d60128",
+    "name": "gp-pimg",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "b204cda4-553c-4d0a-a2ad-2d868093cddd",
+    "name": "gp-star-row",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "c4c17427-a78a-4856-a231-d0e01a381922",
+    "name": "gp-stars",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "bd68875c-7726-45b2-9469-d3704813ec4c",
+    "name": "gp-price",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "92c1b681-1b9e-4d41-a250-61df86d9e31d",
+    "name": "gp-dots-data",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "50c37c2b-c09e-40cb-8d1f-683ed0a95781",
+    "name": "gp-dots",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "3ff55fab-f60f-4631-81b3-98c627e1afba",
+    "name": "gp-cartbtn",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1e0e7184-33cc-4ba8-bb91-4231e65558dc",
+    "name": "gp-pfoot",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "d81dcbbb-7841-49c6-a6f4-cfaceeb70895",
+    "name": "gp-pbody",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "16549c3b-0451-4f37-83dd-dda5b2645074",
+    "name": "gp-pcard",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "efc27bda-6413-4a2f-85c1-91e5859a540e",
+    "name": "gp-products",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "eb871688-ae45-4967-aff6-790db33ce00f",
+    "name": "gp-col",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "d8138e12-d570-41c3-968d-be53de96f059",
+    "name": "gp-tall",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "d14872d7-586c-4ccf-b26a-5e037cbc8a73",
+    "name": "gp-collage",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "26a98077-381c-409e-8ee9-b7aa1af11a9d",
+    "name": "gp-banner",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "3f82f8e3-6358-4b82-9aa3-2875696003db",
+    "name": "gp-why",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "82d149d3-f700-4960-86c2-f3aa05bd94da",
+    "name": "gp-side",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "98430c2e-c716-457f-93eb-a900931e3b55",
+    "name": "gp-bento",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "e1e879f6-3b57-4786-822e-ba8e6d97d938",
+    "name": "gp-main",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "d117e5e0-bec0-4c90-bdb2-975efa56f4ab",
+    "name": "gp-arch-title",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "e2a45d09-f61e-45bf-85e1-efeb8e5eae6c",
+    "name": "gp-arch",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "49ca259e-5b35-460f-8f7a-32ac36e72aa9",
+    "name": "gp-pdp",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "006e9863-bdd7-40fe-a1db-0335aed9d3b0",
+    "name": "store-gallery",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "b308c90d-f414-4981-b66a-5bacc5cbf90b",
+    "name": "gp-pdp-media",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "77628eb7-2143-4785-b628-e92ee0e28520",
+    "name": "gp-pdp-title",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "9f96c3d9-d5ee-4b1c-8dca-60e18b15e9f0",
+    "name": "gp-pdp-price",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "2d92ffdf-0396-4040-ac90-4f5e43436ac1",
+    "name": "gp-pdp-text",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "89dbe176-5b51-4c2c-a115-3e080c20fb7d",
+    "name": "gp-pdp-info",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "b2e16f39-fa2f-4c15-b2c6-de9942fe3f05",
+    "name": "gp-pdp-cols",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "5ebdc0c0-4c6a-439f-8b1e-155ead1a5986",
+    "name": "gp-pname",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "016dbb3e-b4ad-4905-bd95-7c2ed1251e98",
+    "name": "gp-wishlist",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "724a6751-9d8a-423c-b52a-d5166c1874e6",
+    "name": "gp-wishpage",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "c45326fc-fd56-4a83-a345-fbf983a7945e",
+    "name": "gp-pdp-wish",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "ec7a7a43-067c-4ad2-8102-7128ba698335",
+    "name": "lv-empty",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        },
+        "padding": {
+         "top": {
+          "number": 24,
+          "unit": "px",
+          "style": "24px"
+         },
+         "right": {
+          "number": 24,
+          "unit": "px",
+          "style": "24px"
+         },
+         "bottom": {
+          "number": 24,
+          "unit": "px",
+          "style": "24px"
+         },
+         "left": {
+          "number": 24,
+          "unit": "px",
+          "style": "24px"
+         }
+        }
+       }
+      },
+      "size": {
+       "width": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       }
+      },
+      "typography": {
+       "text_align": "center",
+       "font_size": {
+        "number": "{var-store-text-base}",
+        "unit": "custom",
+        "style": "{var-store-text-base}"
+       },
+       "color": "color-mix(in srgb, var(--bde-palette-text) 64%, transparent)",
+       "line_height": {
+        "number": "{var-store-leading-body}",
+        "unit": "custom",
+        "style": "{var-store-leading-body}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "ce097714-94eb-4c24-93d9-4dd4ef63258a",
+    "name": "lv-wrap",
+    "properties": {
+     "breakpoint_base": {
+      "size": {
+       "width": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "max_width": {
+        "number": 1240,
+        "unit": "px",
+        "style": "1240px"
+       },
+       "box_sizing": "border-box"
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  margin-inline: auto;\n  padding-inline: 24px;\n}"
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-inline: 16px;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "8a440023-06eb-4fd0-8eea-85836768db70",
+    "name": "lv-sec",
+    "properties": {
+     "breakpoint_base": {
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-block: var(--store-section-space);\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "f0039755-ebbe-48e6-b188-302455495ba6",
+    "name": "lv-head",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "flex_direction": "column"
+      },
+      "borders": {
+       "borders": {
+        "top": {
+         "width": null,
+         "style": "",
+         "color": ""
+        },
+        "right": {
+         "width": null,
+         "style": "",
+         "color": ""
+        },
+        "bottom": {
+         "width": {
+          "number": 1,
+          "unit": "px",
+          "style": "1px"
+         },
+         "style": "solid",
+         "color": "#0000001F"
+        },
+        "left": {
+         "width": null,
+         "style": "",
+         "color": ""
+        }
+       }
+      },
+      "background": {
+       "background_color": "var(--bde-background-color)"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "8c5eb269-2e6a-4440-8142-3c537789fd6b",
+    "name": "lv-head-row",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "gap": {
+        "row": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        },
+        "column": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        }
+       },
+       "flex_align": {
+        "cross_axis": "center",
+        "primary_axis": "space-between"
+       }
+      },
+      "size": {
+       "min_height": {
+        "number": 72,
+        "unit": "px",
+        "style": "72px"
+       }
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "size": {
+       "min_height": {
+        "number": 60,
+        "unit": "px",
+        "style": "60px"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "fadca6cf-9d4c-4054-ad73-ba1ee1fb982f",
+    "name": "lv-logo",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "flex_align": {
+        "cross_axis": "center"
+       }
+      },
+      "size": {
+       "min_width": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       }
+      },
+      "flex_child": {
+       "flex_grow": 1,
+       "flex_shrink": 1,
+       "flex_basis": {
+        "number": null,
+        "unit": "auto",
+        "style": "auto"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "948f3715-9059-4b46-8d60-e67d5040f95b",
+    "name": "lv-tools",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "gap": {
+        "row": {
+         "number": 8,
+         "unit": "px",
+         "style": "8px"
+        },
+        "column": {
+         "number": 8,
+         "unit": "px",
+         "style": "8px"
+        }
+       },
+       "flex_align": {
+        "cross_axis": "center"
+       }
+      },
+      "flex_child": {
+       "flex_grow": 0,
+       "flex_shrink": 0,
+       "flex_basis": {
+        "number": null,
+        "unit": "auto",
+        "style": "auto"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "4a531fce-75c2-44c0-928c-211c5dab0c13",
+    "name": "lv-icon",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "inline-flex",
+       "flex_align": {
+        "cross_axis": "center",
+        "primary_axis": "center"
+       }
+      },
+      "size": {
+       "width": {
+        "number": 44,
+        "unit": "px",
+        "style": "44px"
+       },
+       "height": {
+        "number": 44,
+        "unit": "px",
+        "style": "44px"
+       }
+      },
+      "typography": {
+       "color": "var(--bde-palette-text)"
+      },
+      "borders": {
+       "border_radius": {
+        "all": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        },
+        "editMode": "all",
+        "topLeft": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        },
+        "topRight": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        },
+        "bottomRight": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        },
+        "bottomLeft": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        }
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [
+     {
+      "id": "94efba7d-7d26-4568-ab90-341169558956",
+      "name": "&:hover",
+      "properties": {
+       "breakpoint_base": {
+        "background": {
+         "background_color": "var(--bde-palette-surface)"
+        }
+       }
+      },
+      "type": "custom",
+      "children": [],
+      "locked": false,
+      "collection": "Default"
+     }
+    ],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "7e7c5d5e-69cb-4ce5-b295-d66cbd459f83",
+    "name": "lv-cta",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "inline-flex",
+       "flex_align": {
+        "cross_axis": "center"
+       }
+      },
+      "size": {
+       "min_height": {
+        "number": 40,
+        "unit": "px",
+        "style": "40px"
+       }
+      },
+      "typography": {
+       "color": "var(--bde-button-primary-text-color, #FFFFFF)",
+       "font_size": {
+        "number": "{var-store-text-sm}",
+        "unit": "custom",
+        "style": "{var-store-text-sm}"
+       },
+       "font_weight": "{var-store-font-body-strong}",
+       "style": {
+        "text_decoration": "none"
+       },
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      },
+      "borders": {
+       "border_radius": {
+        "all": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "editMode": "all",
+        "topLeft": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "topRight": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "bottomRight": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "bottomLeft": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        }
+       }
+      },
+      "background": {
+       "background_color": "var(--bde-button-primary-background-color, var(--bde-palette-button))"
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-inline: 18px;\n  white-space: nowrap;\n}"
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "layout": {
+       "display": "none"
+      }
+     }
+    },
+    "type": "class",
+    "children": [
+     {
+      "id": "7ddf52d2-7f8d-480d-8320-d4382a36ac40",
+      "name": "&:hover",
+      "properties": {
+       "breakpoint_base": {
+        "background": {
+         "background_color": "var(--bde-button-primary-background-color-hover, color-mix(in srgb, var(--bde-palette-button) 86%, var(--bde-palette-text)))"
+        }
+       }
+      },
+      "type": "custom",
+      "children": [],
+      "locked": false,
+      "collection": "Default"
+     }
+    ],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "2d358752-660c-4931-aab8-30683b2fdb02",
+    "name": "lv-nav",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "gap": {
+        "row": {
+         "number": 24,
+         "unit": "px",
+         "style": "24px"
+        },
+        "column": {
+         "number": 24,
+         "unit": "px",
+         "style": "24px"
+        }
+       },
+       "flex_align": {
+        "cross_axis": "center"
+       }
+      },
+      "size": {
+       "min_height": {
+        "number": 48,
+        "unit": "px",
+        "style": "48px"
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  overflow-x: auto;\n  scrollbar-width: none;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "c52e1e87-2d1b-4181-b45f-e35e94a418ac",
+    "name": "lv-nav-list",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex"
+      },
+      "flex_child": {
+       "flex_grow": 0,
+       "flex_shrink": 0,
+       "flex_basis": {
+        "number": null,
+        "unit": "auto",
+        "style": "auto"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "acdfbbfe-92cb-40a8-ae91-f8ca52b5e7cc",
+    "name": "lv-nav-loop",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "gap": {
+        "row": {
+         "number": 24,
+         "unit": "px",
+         "style": "24px"
+        },
+        "column": {
+         "number": 24,
+         "unit": "px",
+         "style": "24px"
+        }
+       },
+       "flex_align": {
+        "cross_axis": "center"
+       }
+      },
+      "flex_child": {
+       "flex_grow": 0,
+       "flex_shrink": 0,
+       "flex_basis": {
+        "number": null,
+        "unit": "auto",
+        "style": "auto"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "55c38173-4795-448b-911b-f969f0a45a60",
+    "name": "lv-nav-link",
+    "properties": {
+     "breakpoint_base": {
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-sm}",
+        "unit": "custom",
+        "style": "{var-store-text-sm}"
+       },
+       "font_weight": "{var-store-font-body-strong}",
+       "color": "var(--bde-palette-text)",
+       "style": {
+        "text_decoration": "none"
+       },
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  white-space: nowrap;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [
+     {
+      "id": "3e69d415-46eb-4578-8473-e8a1c9a72551",
+      "name": "&:hover",
+      "properties": {
+       "breakpoint_base": {
+        "typography": {
+         "color": "var(--bde-palette-footer)"
+        }
+       }
+      },
+      "type": "custom",
+      "children": [],
+      "locked": false,
+      "collection": "Default"
+     }
+    ],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "46efe740-3802-432b-920f-e606934be4ec",
+    "name": "lv-nav-more",
+    "properties": {
+     "breakpoint_base": {
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-sm}",
+        "unit": "custom",
+        "style": "{var-store-text-sm}"
+       },
+       "font_weight": "{var-store-font-body-strong}",
+       "color": "var(--bde-palette-footer)",
+       "style": {
+        "text_decoration": "none"
+       },
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      },
+      "flex_child": {
+       "flex_grow": 0,
+       "flex_shrink": 0,
+       "flex_basis": {
+        "number": null,
+        "unit": "auto",
+        "style": "auto"
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  white-space: nowrap;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "6aa1f333-4911-41c7-b804-ab420a228fdb",
+    "name": "lv-btn",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "inline-flex",
+       "flex_align": {
+        "cross_axis": "center",
+        "primary_axis": "center"
+       }
+      },
+      "size": {
+       "min_height": {
+        "number": 48,
+        "unit": "px",
+        "style": "48px"
+       }
+      },
+      "typography": {
+       "color": "var(--bde-button-primary-text-color, #FFFFFF)",
+       "font_size": {
+        "number": "{var-store-text-base}",
+        "unit": "custom",
+        "style": "{var-store-text-base}"
+       },
+       "font_weight": "{var-store-font-body-strong}",
+       "style": {
+        "text_decoration": "none"
+       },
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      },
+      "borders": {
+       "border_radius": {
+        "all": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "editMode": "all",
+        "topLeft": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "topRight": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "bottomRight": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "bottomLeft": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        }
+       }
+      },
+      "background": {
+       "background_color": "var(--bde-button-primary-background-color, var(--bde-palette-button))"
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-inline: 26px;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [
+     {
+      "id": "e1f5808d-3d76-4a32-9fde-f9baf1c2c8b0",
+      "name": "&:hover",
+      "properties": {
+       "breakpoint_base": {
+        "background": {
+         "background_color": "var(--bde-button-primary-background-color-hover, color-mix(in srgb, var(--bde-palette-button) 86%, var(--bde-palette-text)))"
+        }
+       }
+      },
+      "type": "custom",
+      "children": [],
+      "locked": false,
+      "collection": "Default"
+     }
+    ],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "4d70c1c5-e759-4f91-8f13-e65471c7464d",
+    "name": "lv-head-line",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "gap": {
+        "row": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        },
+        "column": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        }
+       },
+       "flex_align": {
+        "cross_axis": "end",
+        "primary_axis": "space-between"
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  margin-block-end: 28px;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1c8cfc7b-bb8e-479a-9a6d-d5962fdcd15e",
+    "name": "lv-h2",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-title-lg}",
+        "unit": "custom",
+        "style": "{var-store-title-lg}"
+       },
+       "font_weight": "{var-store-font-heading-weight}",
+       "text_align": "start",
+       "line_height": {
+        "number": "{var-store-leading-heading}",
+        "unit": "custom",
+        "style": "{var-store-leading-heading}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "19a293b2-474c-4b76-90a5-000b5cca63cc",
+    "name": "lv-more",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "inline-flex",
+       "gap": {
+        "row": {
+         "number": 6,
+         "unit": "px",
+         "style": "6px"
+        },
+        "column": {
+         "number": 6,
+         "unit": "px",
+         "style": "6px"
+        }
+       },
+       "flex_align": {
+        "cross_axis": "center"
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-sm}",
+        "unit": "custom",
+        "style": "{var-store-text-sm}"
+       },
+       "font_weight": "{var-store-font-body-strong}",
+       "color": "var(--bde-palette-footer)",
+       "style": {
+        "text_decoration": "none"
+       },
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      },
+      "flex_child": {
+       "flex_grow": 0,
+       "flex_shrink": 0,
+       "flex_basis": {
+        "number": null,
+        "unit": "auto",
+        "style": "auto"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "d98e07ee-e0c8-4011-9e6a-cd2954986349",
+    "name": "lv-cats",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "grid",
+       "gap": {
+        "row": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        },
+        "column": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        }
+       },
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_columns": [
+        {
+         "size": {
+          "number": "repeat(8,minmax(0,1fr))",
+          "unit": "custom",
+          "style": "repeat(8,minmax(0,1fr))"
+         }
+        }
+       ]
+      }
+     },
+     "breakpoint_tablet_portrait": {
+      "layout": {
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_columns": [
+        {
+         "size": {
+          "number": "repeat(4,minmax(0,1fr))",
+          "unit": "custom",
+          "style": "repeat(4,minmax(0,1fr))"
+         }
+        }
+       ]
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "layout": {
+       "display": "flex",
+       "gap": {
+        "row": {
+         "number": 12,
+         "unit": "px",
+         "style": "12px"
+        },
+        "column": {
+         "number": 12,
+         "unit": "px",
+         "style": "12px"
+        }
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  overflow-x: auto;\n  scrollbar-width: none;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "55bede70-51e7-40cc-bd51-1641ea6f14f1",
+    "name": "lv-cat",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "flex_direction": "column",
+       "gap": {
+        "row": {
+         "number": 10,
+         "unit": "px",
+         "style": "10px"
+        },
+        "column": {
+         "number": 10,
+         "unit": "px",
+         "style": "10px"
+        }
+       },
+       "flex_align": {
+        "cross_axis": "center"
+       }
+      },
+      "typography": {
+       "style": {
+        "text_decoration": "none"
+       },
+       "color": "var(--bde-palette-text)"
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "flex_child": {
+       "flex_grow": 0,
+       "flex_shrink": 0,
+       "flex_basis": {
+        "number": 92,
+        "unit": "px",
+        "style": "92px"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "4bf2012e-76b5-48fa-aa8e-5ac366845e9a",
+    "name": "lv-cat-img",
+    "properties": {
+     "breakpoint_base": {
+      "size": {
+       "width": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "aspect_ratio": "1/1",
+       "overflow": "hidden"
+      },
+      "borders": {
+       "border_radius": {
+        "all": {
+         "number": 50,
+         "unit": "%",
+         "style": "50%"
+        },
+        "editMode": "all",
+        "topLeft": {
+         "number": 50,
+         "unit": "%",
+         "style": "50%"
+        },
+        "topRight": {
+         "number": 50,
+         "unit": "%",
+         "style": "50%"
+        },
+        "bottomRight": {
+         "number": 50,
+         "unit": "%",
+         "style": "50%"
+        },
+        "bottomLeft": {
+         "number": 50,
+         "unit": "%",
+         "style": "50%"
+        }
+       }
+      },
+      "background": {
+       "background_color": "var(--bde-palette-surface)"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "ca28fa57-29e7-4e9d-a5d5-3b69d7df8fc5",
+    "name": "lv-cat-pic",
+    "properties": {
+     "breakpoint_base": {
+      "size": {
+       "width": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "height": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "object_fit": "cover"
+      },
+      "layout": {
+       "display": "block"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "c0ecd6de-4086-4458-8918-01b07e803ca6",
+    "name": "lv-cat-name",
+    "properties": {
+     "breakpoint_base": {
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-sm}",
+        "unit": "custom",
+        "style": "{var-store-text-sm}"
+       },
+       "font_weight": "{var-store-font-body-strong}",
+       "text_align": "center",
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "13b4010a-dc3d-4b09-ab0e-b8f203bd0970",
+    "name": "lv-row",
+    "properties": {
+     "breakpoint_base": {
+      "size": {
+       "width": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "872ddbcd-0d28-4177-ab3b-54bbcaa3671e",
+    "name": "lv-foot",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "grid",
+       "gap": {
+        "row": {
+         "number": 40,
+         "unit": "px",
+         "style": "40px"
+        },
+        "column": {
+         "number": 40,
+         "unit": "px",
+         "style": "40px"
+        }
+       },
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_columns": [
+        {
+         "size": {
+          "number": 2,
+          "unit": "fr",
+          "style": "2fr"
+         }
+        },
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        },
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        }
+       ]
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-block: 56px 40px;\n}"
+      }
+     },
+     "breakpoint_tablet_portrait": {
+      "layout": {
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_columns": [
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        },
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        }
+       ]
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "layout": {
+       "gap": {
+        "row": {
+         "number": 28,
+         "unit": "px",
+         "style": "28px"
+        },
+        "column": {
+         "number": 28,
+         "unit": "px",
+         "style": "28px"
+        }
+       },
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_columns": [
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        }
+       ]
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-block: 40px 28px;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "5ba2ea8e-c186-4ecc-9633-d8c9a145e41a",
+    "name": "lv-foot-col",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "flex_direction": "column",
+       "gap": {
+        "row": {
+         "number": 10,
+         "unit": "px",
+         "style": "10px"
+        },
+        "column": {
+         "number": 10,
+         "unit": "px",
+         "style": "10px"
+        }
+       }
+      },
+      "typography": {
+       "text_align": "start"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "96aee7c9-d0bf-408a-a212-ebe06bccfc13",
+    "name": "lv-foot-name",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-title-sm}",
+        "unit": "custom",
+        "style": "{var-store-title-sm}"
+       },
+       "font_weight": "{var-store-font-heading-weight}",
+       "line_height": {
+        "number": "{var-store-leading-heading}",
+        "unit": "custom",
+        "style": "{var-store-leading-heading}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "fd51a763-d17b-4224-9967-967cfd751006",
+    "name": "lv-foot-text",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-sm}",
+        "unit": "custom",
+        "style": "{var-store-text-sm}"
+       },
+       "line_height": {
+        "number": "{var-store-leading-body}",
+        "unit": "custom",
+        "style": "{var-store-leading-body}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "a08d8687-0306-4047-8a36-28e534018a14",
+    "name": "lv-foot-title",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-base}",
+        "unit": "custom",
+        "style": "{var-store-text-base}"
+       },
+       "font_weight": "{var-store-font-body-strong}",
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "41ee2dc0-efcf-499a-924b-f9efe3657fba",
+    "name": "lv-foot-link",
+    "properties": {
+     "breakpoint_base": {
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-sm}",
+        "unit": "custom",
+        "style": "{var-store-text-sm}"
+       },
+       "style": {
+        "text_decoration": "none"
+       },
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1537c77c-c617-4fe6-b032-9a420bf6c371",
+    "name": "lv-foot-loop",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "flex_direction": "column",
+       "gap": {
+        "row": {
+         "number": 10,
+         "unit": "px",
+         "style": "10px"
+        },
+        "column": {
+         "number": 10,
+         "unit": "px",
+         "style": "10px"
+        }
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "cd58ca2a-e73d-4697-a697-5ac147ba5b2b",
+    "name": "lv-social",
+    "properties": {
+     "breakpoint_base": {
+      "size": {
+       "min_height": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "08ccc05d-9053-43cb-82ac-ee4337332638",
+    "name": "lv-legal",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "gap": {
+        "row": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        },
+        "column": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        }
+       },
+       "flex_align": {
+        "primary_axis": "space-between"
+       }
+      },
+      "borders": {
+       "borders": {
+        "top": {
+         "width": {
+          "number": 1,
+          "unit": "px",
+          "style": "1px"
+         },
+         "style": "solid",
+         "color": "#00000059"
+        },
+        "right": {
+         "width": null,
+         "style": "",
+         "color": ""
+        },
+        "bottom": {
+         "width": null,
+         "style": "",
+         "color": ""
+        },
+        "left": {
+         "width": null,
+         "style": "",
+         "color": ""
+        }
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-block: 20px;\n}"
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "layout": {
+       "flex_direction": "column"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "282bafa0-3111-45a6-9df8-eea7c107c224",
+    "name": "lv-copy",
+    "properties": {
+     "breakpoint_base": {
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-sm}",
+        "unit": "custom",
+        "style": "{var-store-text-sm}"
+       },
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "0f4b569b-f37a-45cc-82e7-42ac973d24b3",
+    "name": "lv-shop",
+    "properties": {
+     "breakpoint_base": {
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-block: 32px 64px;\n}"
+      },
+      "background": {
+       "background_color": "var(--bde-background-color)"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "0fdfbcb8-370d-4d42-b227-21616491e083",
+    "name": "lv-shop-title",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-title-lg}",
+        "unit": "custom",
+        "style": "{var-store-title-lg}"
+       },
+       "font_weight": "{var-store-font-heading-weight}",
+       "text_align": "start",
+       "line_height": {
+        "number": "{var-store-leading-heading}",
+        "unit": "custom",
+        "style": "{var-store-leading-heading}"
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  margin-block-end: 24px;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "fc103a58-4354-402f-bbd1-6ed7eef3d5ee",
+    "name": "lv-pdp",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "flex_direction": "column",
+       "gap": {
+        "row": {
+         "number": 48,
+         "unit": "px",
+         "style": "48px"
+        },
+        "column": {
+         "number": 48,
+         "unit": "px",
+         "style": "48px"
+        }
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-block: 32px 64px;\n}"
+      },
+      "background": {
+       "background_color": "var(--bde-background-color)"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "cc6629c1-38f5-4d05-a82f-e3e30bc6e293",
+    "name": "lv-pdp-cols",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "grid",
+       "gap": {
+        "row": {
+         "number": 40,
+         "unit": "px",
+         "style": "40px"
+        },
+        "column": {
+         "number": 40,
+         "unit": "px",
+         "style": "40px"
+        }
+       },
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_columns": [
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        },
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        }
+       ],
+       "grid_align": {
+        "primary_axis": "start"
+       }
+      }
+     },
+     "breakpoint_tablet_portrait": {
+      "layout": {
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_columns": [
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "d2ba7bee-5aa8-4794-9fc1-96063d53646c",
+    "name": "lv-pdp-info",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "flex_direction": "column",
+       "gap": {
+        "row": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        },
+        "column": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        }
+       }
+      },
+      "typography": {
+       "text_align": "start"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "44847374-3a7f-4490-b9a4-c51b39198d5b",
+    "name": "lv-pdp-title",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-title-lg}",
+        "unit": "custom",
+        "style": "{var-store-title-lg}"
+       },
+       "font_weight": "{var-store-font-heading-weight}",
+       "line_height": {
+        "number": "{var-store-leading-heading}",
+        "unit": "custom",
+        "style": "{var-store-leading-heading}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "ad5a8f68-98ed-4c0f-91ba-2cd3d9694151",
+    "name": "lv-pdp-price",
+    "properties": {
+     "breakpoint_base": {
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-xl}",
+        "unit": "custom",
+        "style": "{var-store-text-xl}"
+       },
+       "font_weight": "{var-store-font-body-strong}",
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1ff6a761-d86b-402e-8df9-e5e47954ef3b",
+    "name": "lv-pdp-text",
+    "properties": {
+     "breakpoint_base": {
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-base}",
+        "unit": "custom",
+        "style": "{var-store-text-base}"
+       },
+       "color": "color-mix(in srgb, var(--bde-palette-text) 64%, transparent)",
+       "line_height": {
+        "number": "{var-store-leading-body}",
+        "unit": "custom",
+        "style": "{var-store-leading-body}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [
+     {
+      "id": "f2bbb163-fc19-49d3-a358-2fbd00c7b5e3",
+      "name": "&:empty",
+      "properties": {
+       "breakpoint_base": {
+        "layout": {
+         "display": "none"
+        }
+       }
+      },
+      "type": "custom",
+      "children": [],
+      "locked": false,
+      "collection": "Default"
+     }
+    ],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "4ae17670-843b-42f7-a424-641e67cc6f48",
+    "name": "lv-page",
+    "properties": {
+     "breakpoint_base": {
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-block: 32px 64px;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "fc0934d8-c706-4cd2-bb73-adcfecfa6b7c",
+    "name": "lv-page-title",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-title-lg}",
+        "unit": "custom",
+        "style": "{var-store-title-lg}"
+       },
+       "font_weight": "{var-store-font-heading-weight}",
+       "text_align": "start",
+       "line_height": {
+        "number": "{var-store-leading-heading}",
+        "unit": "custom",
+        "style": "{var-store-leading-heading}"
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  margin-block-end: 24px;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "cd70ed9f-7127-4c55-bccc-6903396cea3f",
+    "name": "lv-hero",
+    "properties": {
+     "breakpoint_base": {
+      "position": {
+       "position": "relative"
+      },
+      "size": {
+       "width": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "min_height": {
+        "number": 560,
+        "unit": "px",
+        "style": "560px"
+       },
+       "overflow": "hidden"
+      },
+      "layout": {
+       "display": "flex",
+       "flex_align": {
+        "cross_axis": "center"
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  color: #FFFFFF;\n  --bde-headings-color: #FFFFFF;\n  --bde-body-text-color: #FFFFFF;\n  --bde-text-color: #FFFFFF;\n  --bde-links-color: #FFFFFF;\n  --bde-links-color-hover: color-mix(in srgb, #FFFFFF 72%, transparent);\n  --bde-woo-base-text-color: #FFFFFF;\n  --bde-woo-base-headings-color: #FFFFFF;\n}\n:selector {\n  --bde-button-primary-background-color: var(--bde-palette-accent);\n  --bde-button-primary-background-color-hover: color-mix(in srgb, var(--bde-palette-accent) 86%, var(--bde-palette-text));\n  --bde-button-primary-border-color: var(--bde-palette-accent);\n  --bde-button-primary-border-color-hover: color-mix(in srgb, var(--bde-palette-accent) 86%, var(--bde-palette-text));\n  --bde-button-primary-text-color: var(--bde-palette-text);\n  --bde-button-primary-text-color-hover: var(--bde-palette-text);\n  --bde-button-secondary-background-color-hover: var(--bde-palette-accent);\n  --bde-button-secondary-text-color-hover: var(--bde-palette-text);\n}"
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "size": {
+       "min_height": {
+        "number": 480,
+        "unit": "px",
+        "style": "480px"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "cf3a5e44-98c4-45a8-8300-3b1cf282c6a8",
+    "name": "lv-hero-img",
+    "properties": {
+     "breakpoint_base": {
+      "position": {
+       "position": "absolute",
+       "top": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       },
+       "right": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       },
+       "bottom": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       },
+       "left": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       }
+      },
+      "size": {
+       "width": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "height": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "object_fit": "cover"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1d8b0e86-d14b-4081-a266-e59fdcd929d9",
+    "name": "lv-scrim",
+    "properties": {
+     "breakpoint_base": {
+      "position": {
+       "position": "absolute",
+       "top": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       },
+       "right": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       },
+       "bottom": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       },
+       "left": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       }
+      },
+      "background": {
+       "background_color": "#00000099"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "2e6e5346-9e2f-4b54-acae-dbbeea81de69",
+    "name": "lv-hero-copy",
+    "properties": {
+     "breakpoint_base": {
+      "position": {
+       "position": "relative"
+      },
+      "layout": {
+       "display": "flex",
+       "flex_direction": "column",
+       "gap": {
+        "row": {
+         "number": 18,
+         "unit": "px",
+         "style": "18px"
+        },
+        "column": {
+         "number": 18,
+         "unit": "px",
+         "style": "18px"
+        }
+       },
+       "flex_align": {
+        "cross_axis": "start"
+       }
+      },
+      "size": {
+       "max_width": {
+        "number": 520,
+        "unit": "px",
+        "style": "520px"
+       }
+      },
+      "typography": {
+       "text_align": "start"
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-block: 64px;\n}"
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-block: 48px;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "be9f3a5a-1ca5-40f6-8af9-e92f9c9fce12",
+    "name": "lv-hero-title",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-title-xl}",
+        "unit": "custom",
+        "style": "{var-store-title-xl}"
+       },
+       "font_weight": "{var-store-font-heading-weight}",
+       "line_height": {
+        "number": "{var-store-leading-heading}",
+        "unit": "custom",
+        "style": "{var-store-leading-heading}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "c048b0ac-7c98-460d-adb5-c3a995c237ac",
+    "name": "lv-hero-lead",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-text-lg}",
+        "unit": "custom",
+        "style": "{var-store-text-lg}"
+       },
+       "line_height": {
+        "number": "{var-store-leading-body}",
+        "unit": "custom",
+        "style": "{var-store-leading-body}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "b010127a-a792-41e3-b9c2-97266912eec3",
+    "name": "lv-actions",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "flex",
+       "gap": {
+        "row": {
+         "number": 12,
+         "unit": "px",
+         "style": "12px"
+        },
+        "column": {
+         "number": 12,
+         "unit": "px",
+         "style": "12px"
+        }
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  flex-wrap: wrap;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "68de08d7-b481-4102-b96b-9a0d36d5c466",
+    "name": "lv-btn-line",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "inline-flex",
+       "flex_align": {
+        "cross_axis": "center",
+        "primary_axis": "center"
+       }
+      },
+      "size": {
+       "min_height": {
+        "number": 48,
+        "unit": "px",
+        "style": "48px"
+       }
+      },
+      "typography": {
+       "color": "inherit",
+       "font_size": {
+        "number": "{var-store-text-base}",
+        "unit": "custom",
+        "style": "{var-store-text-base}"
+       },
+       "font_weight": "{var-store-font-body-strong}",
+       "style": {
+        "text_decoration": "none"
+       },
+       "line_height": {
+        "number": "{var-store-leading-ui}",
+        "unit": "custom",
+        "style": "{var-store-leading-ui}"
+       }
+      },
+      "borders": {
+       "border_radius": {
+        "all": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "editMode": "all",
+        "topLeft": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "topRight": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "bottomRight": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        },
+        "bottomLeft": {
+         "number": 999,
+         "unit": "px",
+         "style": "999px"
+        }
+       },
+       "borders": {
+        "top": {
+         "width": {
+          "number": 1,
+          "unit": "px",
+          "style": "1px"
+         },
+         "style": "solid",
+         "color": "currentColor"
+        },
+        "right": {
+         "width": {
+          "number": 1,
+          "unit": "px",
+          "style": "1px"
+         },
+         "style": "solid",
+         "color": "currentColor"
+        },
+        "bottom": {
+         "width": {
+          "number": 1,
+          "unit": "px",
+          "style": "1px"
+         },
+         "style": "solid",
+         "color": "currentColor"
+        },
+        "left": {
+         "width": {
+          "number": 1,
+          "unit": "px",
+          "style": "1px"
+         },
+         "style": "solid",
+         "color": "currentColor"
+        }
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  padding-inline: 26px;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1d76c9b8-3ca8-46eb-a6ca-7c01cd85722c",
+    "name": "lv-gallery",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "grid",
+       "gap": {
+        "row": {
+         "number": 12,
+         "unit": "px",
+         "style": "12px"
+        },
+        "column": {
+         "number": 12,
+         "unit": "px",
+         "style": "12px"
+        }
+       },
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_columns": [
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        },
+        {
+         "size": {
+          "number": 1.2,
+          "unit": "fr",
+          "style": "1.2fr"
+         }
+        },
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        }
+       ]
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "layout": {
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_columns": [
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        },
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "dcf3fca4-55fe-4ba6-89cd-093a0d422858",
+    "name": "lv-gcol",
+    "properties": {
+     "breakpoint_base": {
+      "layout": {
+       "display": "grid",
+       "gap": {
+        "row": {
+         "number": 12,
+         "unit": "px",
+         "style": "12px"
+        },
+        "column": {
+         "number": 12,
+         "unit": "px",
+         "style": "12px"
+        }
+       },
+       "grid": {
+        "enable_advanced_mode": true
+       },
+       "grid_template_rows": [
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        },
+        {
+         "size": {
+          "number": 1,
+          "unit": "fr",
+          "style": "1fr"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "28f8668e-2ec3-47a0-8fd4-d93a24a4d39b",
+    "name": "lv-gimg",
+    "properties": {
+     "breakpoint_base": {
+      "size": {
+       "width": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "height": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "min_height": {
+        "number": 200,
+        "unit": "px",
+        "style": "200px"
+       },
+       "object_fit": "cover"
+      },
+      "layout": {
+       "display": "block"
+      },
+      "borders": {
+       "border_radius": {
+        "all": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        },
+        "editMode": "all",
+        "topLeft": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        },
+        "topRight": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        },
+        "bottomRight": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        },
+        "bottomLeft": {
+         "number": "{var-store-radius}",
+         "unit": "custom",
+         "style": "{var-store-radius}"
+        }
+       }
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "size": {
+       "min_height": {
+        "number": 150,
+        "unit": "px",
+        "style": "150px"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "9d4f8e82-cca3-4a52-93bb-0e10fa8cf78e",
+    "name": "lv-gtall",
+    "properties": {
+     "breakpoint_base": {
+      "size": {
+       "min_height": {
+        "number": 412,
+        "unit": "px",
+        "style": "412px"
+       }
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "size": {
+       "min_height": {
+        "number": 300,
+        "unit": "px",
+        "style": "300px"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "fd6eaaff-ad63-4b99-b167-7ad92b010ba9",
+    "name": "lv-banner",
+    "properties": {
+     "breakpoint_base": {
+      "position": {
+       "position": "relative"
+      },
+      "layout": {
+       "display": "flex",
+       "flex_align": {
+        "cross_axis": "center",
+        "primary_axis": "center"
+       }
+      },
+      "size": {
+       "min_height": {
+        "number": 240,
+        "unit": "px",
+        "style": "240px"
+       },
+       "overflow": "hidden"
+      },
+      "borders": {
+       "border_radius": {
+        "all": {
+         "number": "calc(var(--store-radius) * 1.5)",
+         "unit": "custom",
+         "style": "calc(var(--store-radius) * 1.5)"
+        },
+        "editMode": "all",
+        "topLeft": {
+         "number": "calc(var(--store-radius) * 1.5)",
+         "unit": "custom",
+         "style": "calc(var(--store-radius) * 1.5)"
+        },
+        "topRight": {
+         "number": "calc(var(--store-radius) * 1.5)",
+         "unit": "custom",
+         "style": "calc(var(--store-radius) * 1.5)"
+        },
+        "bottomRight": {
+         "number": "calc(var(--store-radius) * 1.5)",
+         "unit": "custom",
+         "style": "calc(var(--store-radius) * 1.5)"
+        },
+        "bottomLeft": {
+         "number": "calc(var(--store-radius) * 1.5)",
+         "unit": "custom",
+         "style": "calc(var(--store-radius) * 1.5)"
+        }
+       }
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  color: #FFFFFF;\n  --bde-headings-color: #FFFFFF;\n  --bde-body-text-color: #FFFFFF;\n  --bde-text-color: #FFFFFF;\n  --bde-links-color: #FFFFFF;\n  --bde-links-color-hover: color-mix(in srgb, #FFFFFF 72%, transparent);\n  --bde-woo-base-text-color: #FFFFFF;\n  --bde-woo-base-headings-color: #FFFFFF;\n}\n:selector {\n  --bde-button-primary-background-color: var(--bde-palette-accent);\n  --bde-button-primary-background-color-hover: color-mix(in srgb, var(--bde-palette-accent) 86%, var(--bde-palette-text));\n  --bde-button-primary-border-color: var(--bde-palette-accent);\n  --bde-button-primary-border-color-hover: color-mix(in srgb, var(--bde-palette-accent) 86%, var(--bde-palette-text));\n  --bde-button-primary-text-color: var(--bde-palette-text);\n  --bde-button-primary-text-color-hover: var(--bde-palette-text);\n  --bde-button-secondary-background-color-hover: var(--bde-palette-accent);\n  --bde-button-secondary-text-color-hover: var(--bde-palette-text);\n}"
+      }
+     },
+     "breakpoint_phone_landscape": {
+      "size": {
+       "min_height": {
+        "number": 200,
+        "unit": "px",
+        "style": "200px"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "dcb6ab02-c33a-497e-b79f-91e7a1d194bf",
+    "name": "lv-banner-img",
+    "properties": {
+     "breakpoint_base": {
+      "position": {
+       "position": "absolute",
+       "top": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       },
+       "right": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       },
+       "bottom": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       },
+       "left": {
+        "number": 0,
+        "unit": "px",
+        "style": "0px"
+       }
+      },
+      "size": {
+       "width": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "height": {
+        "number": 100,
+        "unit": "%",
+        "style": "100%"
+       },
+       "object_fit": "cover"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "91bd6184-558a-4add-9d10-dc1199dbd17e",
+    "name": "lv-banner-copy",
+    "properties": {
+     "breakpoint_base": {
+      "position": {
+       "position": "relative"
+      },
+      "layout": {
+       "display": "flex",
+       "flex_direction": "column",
+       "gap": {
+        "row": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        },
+        "column": {
+         "number": 16,
+         "unit": "px",
+         "style": "16px"
+        }
+       },
+       "flex_align": {
+        "cross_axis": "center"
+       }
+      },
+      "spacing": {
+       "spacing": {
+        "padding": {
+         "top": {
+          "number": 32,
+          "unit": "px",
+          "style": "32px"
+         },
+         "right": {
+          "number": 32,
+          "unit": "px",
+          "style": "32px"
+         },
+         "bottom": {
+          "number": 32,
+          "unit": "px",
+          "style": "32px"
+         },
+         "left": {
+          "number": 32,
+          "unit": "px",
+          "style": "32px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "text_align": "center"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "22f6026f-bf0b-415a-9013-0623ced9d209",
+    "name": "lv-banner-title",
+    "properties": {
+     "breakpoint_base": {
+      "spacing": {
+       "spacing": {
+        "margin": {
+         "top": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "right": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "bottom": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         },
+         "left": {
+          "number": 0,
+          "unit": "px",
+          "style": "0px"
+         }
+        }
+       }
+      },
+      "typography": {
+       "font_size": {
+        "number": "{var-store-title-md}",
+        "unit": "custom",
+        "style": "{var-store-title-md}"
+       },
+       "font_weight": "{var-store-font-heading-weight}",
+       "line_height": {
+        "number": "{var-store-leading-heading}",
+        "unit": "custom",
+        "style": "{var-store-leading-heading}"
+       }
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "894fa348-0206-43c4-af73-02c898be53a5",
+    "name": "lv-gmid",
+    "properties": {
+     "breakpoint_phone_landscape": {
+      "grid_child": {
+       "column_start": "1",
+       "column_end": "-1",
+       "order": -1
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "c92d9196-6486-4ade-96a8-6cb344565a8f",
+    "name": "lv-search",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "5a9b6b7e-c7fc-4386-b765-e96ccef9d9b7",
+    "name": "lv-cart",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "8ea8b121-8367-46ac-94e1-c7c2abb81972",
+    "name": "lv-footer",
+    "properties": {
+     "breakpoint_base": {
+      "background": {
+       "background_color": "var(--bde-palette-footer)"
+      },
+      "custom_css": {
+       "custom_css": ":selector {\n  color: #FFFFFF;\n  --bde-headings-color: #FFFFFF;\n  --bde-body-text-color: #FFFFFF;\n  --bde-text-color: #FFFFFF;\n  --bde-links-color: #FFFFFF;\n  --bde-links-color-hover: color-mix(in srgb, #FFFFFF 72%, transparent);\n  --bde-woo-base-text-color: #FFFFFF;\n  --bde-woo-base-headings-color: #FFFFFF;\n}"
+      }
+     }
+    },
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "1f23b9c0-dea1-4cd3-ac69-1e981890a5a8",
+    "name": "lv-pdp-media",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   },
+   {
+    "id": "eb9429ca-f824-46f9-a479-7ba77ef8e9ab",
+    "name": "lv-page-slot",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Default"
+   }
+  ],
+  "collections": [
+   "Glowply"
+  ]
+ },
+ "categories": [
+  {
+   "name": "أحمر الشفاه",
+   "slug": "%d8%a3%d8%ad%d9%85%d8%b1-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d9%87",
+   "count": 1,
+   "image": "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-02.jpg"
+  },
+  {
+   "name": "البلاشر والهايلايتر",
+   "slug": "%d8%a7%d9%84%d8%a8%d9%84%d8%a7%d8%b4%d8%b1-%d9%88%d8%a7%d9%84%d9%87%d8%a7%d9%8a%d9%84%d8%a7%d9%8a%d8%aa%d8%b1",
+   "count": 1,
+   "image": "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-08.jpg"
+  },
+  {
+   "name": "السيروم",
+   "slug": "%d8%a7%d9%84%d8%b3%d9%8a%d8%b1%d9%88%d9%85",
+   "count": 1,
+   "image": "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-06.jpg"
+  },
+  {
+   "name": "العطور",
+   "slug": "%d8%a7%d9%84%d8%b9%d8%b7%d9%88%d8%b1",
+   "count": 1,
+   "image": "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-05.jpg"
+  },
+  {
+   "name": "العناية بالبشرة",
+   "slug": "%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%a8%d8%b4%d8%b1%d8%a9",
+   "count": 1,
+   "image": "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-04.jpg"
+  },
+  {
+   "name": "المجموعات",
+   "slug": "%d8%a7%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a7%d8%aa",
+   "count": 1,
+   "image": "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-10.jpg"
+  },
+  {
+   "name": "كريم الأساس",
+   "slug": "%d9%83%d8%b1%d9%8a%d9%85-%d8%a7%d9%84%d8%a3%d8%b3%d8%a7%d8%b3",
+   "count": 1,
+   "image": "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-03.jpg"
+  },
+  {
+   "name": "مكياج العيون",
+   "slug": "%d9%85%d9%83%d9%8a%d8%a7%d8%ac-%d8%a7%d9%84%d8%b9%d9%8a%d9%88%d9%86",
+   "count": 1,
+   "image": "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-07.jpg"
+  },
+  {
+   "name": "ملمع الشفاه",
+   "slug": "%d9%85%d9%84%d9%85%d8%b9-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d9%87",
+   "count": 1,
+   "image": "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-09.jpg"
+  }
+ ],
+ "products": [
+  {
+   "name": "كريم أساس سائل بلمسة حريرية",
+   "price": "520",
+   "regular_price": "520",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d9%83%d8%b1%d9%8a%d9%85-%d8%a7%d9%84%d8%a3%d8%b3%d8%a7%d8%b3"
+   ],
+   "images": [
+    "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-11.jpg"
+   ]
+  },
+  {
+   "name": "طقم الكريم المجدد وسيروم الإشراقة",
+   "price": "890",
+   "regular_price": "890",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%a8%d8%b4%d8%b1%d8%a9"
+   ],
+   "images": [
+    "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-12.jpg"
+   ]
+  },
+  {
+   "name": "أحمر شفاه نود مخملي",
+   "price": "320",
+   "regular_price": "320",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a3%d8%ad%d9%85%d8%b1-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d9%87"
+   ],
+   "images": [
+    "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-13.jpg"
+   ]
+  },
+  {
+   "name": "كريم الأساس وسيروم الإشراقة",
+   "price": "760",
+   "regular_price": "760",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a7%d9%84%d8%b3%d9%8a%d8%b1%d9%88%d9%85"
+   ],
+   "images": [
+    "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-14.jpg"
+   ]
+  },
+  {
+   "name": "باليت بلاشر وهايلايتر",
+   "price": "450",
+   "regular_price": "450",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a7%d9%84%d8%a8%d9%84%d8%a7%d8%b4%d8%b1-%d9%88%d8%a7%d9%84%d9%87%d8%a7%d9%8a%d9%84%d8%a7%d9%8a%d8%aa%d8%b1"
+   ],
+   "images": [
+    "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-15.jpg"
+   ]
+  },
+  {
+   "name": "ملمع شفاه نود",
+   "price": "260",
+   "regular_price": "260",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d9%85%d9%84%d9%85%d8%b9-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d9%87"
+   ],
+   "images": [
+    "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-17.jpg"
+   ]
+  },
+  {
+   "name": "عطر زهري بغطاء ذهبي",
+   "price": "950",
+   "regular_price": "950",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a7%d9%84%d8%b9%d8%b7%d9%88%d8%b1"
+   ],
+   "images": [
+    "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-18.jpg"
+   ]
+  },
+  {
+   "name": "طقم ماسكارا وآيلاينر",
+   "price": "480",
+   "regular_price": "480",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d9%85%d9%83%d9%8a%d8%a7%d8%ac-%d8%a7%d9%84%d8%b9%d9%8a%d9%88%d9%86"
+   ],
+   "images": [
+    "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-19.jpg"
+   ]
+  },
+  {
+   "name": "مجموعة جمال حصرية — إصدار محدود",
+   "price": "1250",
+   "regular_price": "1250",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a7%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-10.jpg"
+   ]
+  }
+ ],
+ "photos": [
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-01.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-01-150x150.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-01-300x129.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-01-1024x439.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-01-768x329.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-01-1536x658.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-01-300x300.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-01-600x257.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-15.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-15-150x150.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-15-300x300.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-18.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-18-150x150.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-18-300x300.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-16.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-16-150x150.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-16-170x300.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-16-300x300.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-17.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-17-150x150.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-17-300x300.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-19.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-19-150x150.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-19-300x300.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-20.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-20-150x150.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-20-300x90.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-20-1024x307.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-20-768x230.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-20-300x300.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-20-600x180.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-21.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-21-150x150.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-21-300x90.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-21-1024x307.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-21-768x230.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-21-300x300.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-21-600x180.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-02.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-08.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-06.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-05.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-04.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-10.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-03.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-07.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-09.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-11.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-12.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-13.jpg",
+  "https://glowplylibrary.com/luneva-beauty/wp-content/uploads/sites/161/2026/12/luneva-beauty-14.jpg"
+ ]
+}

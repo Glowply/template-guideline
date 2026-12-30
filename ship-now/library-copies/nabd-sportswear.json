@@ -1,0 +1,1792 @@
+{
+ "slug": "nabd-sportswear",
+ "url": "https://glowplylibrary.com/nabd-sportswear/",
+ "saved_at": "2026-12-30T21:52:47.340Z",
+ "home_id": "55",
+ "pages": [
+  {
+   "id": 55,
+   "postData": {
+    "post_title": "الرئيسية",
+    "post_name": "%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"nabd-root\",\"nabd-hero\"],\"friendlyName\":\"\\u0627\\u0644\\u0648\\u0627\\u062c\\u0647\\u0629\"}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-hero-media\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01.webp\",\"lazy_load\":false,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0631\\u064a\\u0627\\u0636\\u064a \\u0628\\u0645\\u0644\\u0627\\u0628\\u0633 \\u062a\\u0645\\u0631\\u064a\\u0646 \\u0633\\u0648\\u062f\\u0627\\u0621 \\u064a\\u0639\\u0645\\u0644 \\u0625\\u0637\\u0627\\u0644\\u0629 \\u0642\\u0628\\u0644 \\u0627\\u0644\\u062c\\u0631\\u064a\",\"media\":{\"id\":20,\"filename\":\"nabd-sportswear-img01.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01.webp\",\"alt\":\"\\u0631\\u064a\\u0627\\u0636\\u064a \\u0628\\u0645\\u0644\\u0627\\u0628\\u0633 \\u062a\\u0645\\u0631\\u064a\\u0646 \\u0633\\u0648\\u062f\\u0627\\u0621 \\u064a\\u0639\\u0645\\u0644 \\u0625\\u0637\\u0627\\u0644\\u0629 \\u0642\\u0628\\u0644 \\u0627\\u0644\\u062c\\u0631\\u064a\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":125,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-300x125.webp\",\"orientation\":\"landscape\"},\"large\":{\"height\":426,\"width\":1024,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-1024x426.webp\",\"orientation\":\"landscape\"},\"medium_large\":{\"height\":320,\"width\":768,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-768x320.webp\",\"orientation\":\"landscape\"},\"1536x1536\":{\"height\":639,\"width\":1536,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-1536x639.webp\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":250,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-600x250.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01.webp\",\"height\":799,\"width\":1920,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01.webp 1920w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-300x125.webp 300w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-1024x426.webp 1024w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-768x320.webp 768w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-1536x639.webp 1536w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img01-600x250.webp 600w\",\"sizes\":\"(max-width: 1920px) 100vw, 1920px\"}},\"alt\":\"from_media_library\"}}}},\"children\":[]}]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-hero-text\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u062e\\u062a\\u064a\\u0627\\u0631\\u0643 \\u0627\\u0644\\u0623\\u0641\\u0636\\u0644<br>\\u0644\\u0643\\u0644 \\u062a\\u0645\\u0631\\u064a\\u0646.\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u0644\\u0627\\u0628\\u0633 \\u0648\\u0623\\u062d\\u0630\\u064a\\u0629 \\u0631\\u064a\\u0627\\u0636\\u064a\\u0629 \\u0645\\u0631\\u064a\\u062d\\u0629 \\u062a\\u062a\\u062d\\u0631\\u0651\\u0643 \\u0645\\u0639\\u0643\\u060c \\u0645\\u0646 \\u0627\\u0644\\u062c\\u064a\\u0645 \\u0644\\u0644\\u062c\\u0631\\u064a \\u0644\\u0643\\u0644 \\u064a\\u0648\\u0645.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/shop\\/\"}},\"meta\":{\"classes\":[\"nabd-btn\",\"nabd-btn-accent\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \\u0627\\u0644\\u0622\\u0646 \"}}}},\"children\":[]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M17 17 7 7M7 16V7h9\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]}]}]},{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}},\"meta\":{\"classes\":[\"nabd-hero-perks\"]}}},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><rect x=\\\"3\\\" y=\\\"6\\\" width=\\\"18\\\" height=\\\"13\\\" rx=\\\"2\\\"><\\/rect><path d=\\\"M3 10h18\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645\"}}}},\"children\":[]}]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 12a8 8 0 1 0 2.4-5.7\\\"><\\/path><path d=\\\"M4 4v4h4\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}}}},\"children\":[]}]}]}]}]},{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"nabd-root\",\"nabd-wrap\"],\"friendlyName\":\"\\u0627\\u0644\\u0623\\u0642\\u0633\\u0627\\u0645\"}}},\"children\":[{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\TermLoopBuilder\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":59},\"advanced\":{\"raw_mode\":true},\"query\":{\"load_terms_by_query\":true,\"taxonomy\":\"product_cat\",\"hide_empty\":false,\"limit\":4,\"term_query\":\"return ['taxonomy' => 'product_cat', 'hide_empty' => false, 'orderby' => 'menu_order', 'number' => 4, 'exclude' => [(int) get_option('default_product_cat')]];\"}},\"meta\":{\"classes\":[\"nabd-cats\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0623\\u0642\\u0633\\u0627\\u0645\"}]}}}},\"children\":[]}]},{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"nabd-root\",\"nabd-wrap\",\"nabd-sec\"],\"friendlyName\":\"\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0645\\u0645\\u064a\\u0632\\u0629\"}}},\"children\":[{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-head\"]}}},\"children\":[{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0645\\u0645\\u064a\\u0632\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0643\\u0644 \\u0645\\u0627 \\u062a\\u062d\\u062a\\u0627\\u062c\\u0647 \\u0644\\u062a\\u0645\\u0631\\u064a\\u0646\\u0643 \\u0641\\u064a \\u0645\\u0643\\u0627\\u0646 \\u0648\\u0627\\u062d\\u062f\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]}]},{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":64},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-featured\",\"operand\":\"is\",\"value\":\"featured\"}]]}}}},\"meta\":{\"classes\":[\"nabd-grid4\"]}}},\"children\":[]},{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-more\"]}}},\"children\":[{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/shop\\/\"}},\"meta\":{\"classes\":[\"nabd-btn\"]}}},\"children\":[{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0627\\u0644\\u0643\\u0644 \"}}}},\"children\":[]},{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M17 17 7 7M7 16V7h9\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]}]}]}]},{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"nabd-root\",\"nabd-band\"],\"friendlyName\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0631\\u0648\\u0627\\u062c\\u0627\\u064b\"}}},\"children\":[{\"id\":147,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-wrap\"]}}},\"children\":[{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-band-media\"]}}},\"children\":[{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img10.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0631\\u064a\\u0627\\u0636\\u064a \\u064a\\u0639\\u0645\\u0644 \\u0625\\u0637\\u0627\\u0644\\u0629 \\u0639\\u0644\\u0649 \\u0645\\u0645\\u0634\\u0649 \\u0628\\u062c\\u0627\\u0646\\u0628 \\u0627\\u0644\\u0628\\u062d\\u0631\",\"media\":{\"id\":21,\"filename\":\"nabd-sportswear-img10.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img10.webp\",\"alt\":\"\\u0631\\u064a\\u0627\\u0636\\u064a \\u064a\\u0639\\u0645\\u0644 \\u0625\\u0637\\u0627\\u0644\\u0629 \\u0639\\u0644\\u0649 \\u0645\\u0645\\u0634\\u0649 \\u0628\\u062c\\u0627\\u0646\\u0628 \\u0627\\u0644\\u0628\\u062d\\u0631\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img10-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":254,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img10-254x300.webp\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img10-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img10-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img10.webp\",\"height\":649,\"width\":550,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img10.webp 550w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img10-254x300.webp 254w\",\"sizes\":\"(max-width: 550px) 100vw, 550px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"nabd-i1\"]}}},\"children\":[]}]},{\"id\":132,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-band-media\"]}}},\"children\":[{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img11.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0631\\u064a\\u0627\\u0636\\u064a \\u064a\\u062d\\u0645\\u0644 \\u0634\\u0646\\u0637\\u0629 \\u062c\\u064a\\u0645 \\u0628\\u0631\\u062a\\u0642\\u0627\\u0644\\u064a\\u0629\",\"media\":{\"id\":22,\"filename\":\"nabd-sportswear-img11.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img11.webp\",\"alt\":\"\\u0631\\u064a\\u0627\\u0636\\u064a \\u064a\\u062d\\u0645\\u0644 \\u0634\\u0646\\u0637\\u0629 \\u062c\\u064a\\u0645 \\u0628\\u0631\\u062a\\u0642\\u0627\\u0644\\u064a\\u0629\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img11-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":254,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img11-254x300.webp\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img11-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img11-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img11.webp\",\"height\":649,\"width\":550,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img11.webp 550w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img11-254x300.webp 254w\",\"sizes\":\"(max-width: 550px) 100vw, 550px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"nabd-i2\"]}}},\"children\":[]}]},{\"id\":146,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-band-text\"]}}},\"children\":[{\"id\":133,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0631\\u0648\\u0627\\u062c\\u0627\\u064b \\u0647\\u0630\\u0627 \\u0627\\u0644\\u0623\\u0633\\u0628\\u0648\\u0639\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"nabd-kick\"]}}},\"children\":[]},{\"id\":134,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062c\\u0647\\u0651\\u0632 \\u0646\\u0641\\u0633\\u0643<br>\\u0644\\u0644\\u062a\\u0645\\u0631\\u064a\\u0646 \\u0627\\u0644\\u062c\\u0627\\u064a\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]},{\"id\":135,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0642\\u0637\\u0639 \\u062e\\u0641\\u064a\\u0641\\u0629 \\u0628\\u062a\\u062a\\u0646\\u0641\\u0651\\u0633 \\u0648\\u0628\\u062a\\u0646\\u0634\\u0641 \\u0628\\u0633\\u0631\\u0639\\u0629\\u060c \\u0628\\u0642\\u0635\\u0651\\u0627\\u062a \\u0645\\u0631\\u064a\\u062d\\u0629 \\u0641\\u064a \\u0627\\u0644\\u062c\\u064a\\u0645 \\u0648\\u0628\\u0631\\u0651\\u0647.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":142,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}},\"meta\":{\"classes\":[\"nabd-band-list\"]}}},\"children\":[{\"id\":137,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":136,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0627\\u0645\\u0627\\u062a \\u0628\\u062a\\u0633\\u062d\\u0628 \\u0627\\u0644\\u0639\\u0631\\u0642\"}}}},\"children\":[]}]},{\"id\":139,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":138,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u0642\\u0627\\u0633\\u0627\\u062a \\u0645\\u0646 S \\u0644\\u0640 XXL\"}}}},\"children\":[]}]},{\"id\":141,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":140,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u0633\\u0647\\u0644 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}}}},\"children\":[]}]}]},{\"id\":145,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/shop\\/\"}},\"meta\":{\"classes\":[\"nabd-btn\"]}}},\"children\":[{\"id\":143,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0643\\u062a\\u0634\\u0641 \\u0627\\u0644\\u0622\\u0646 \"}}}},\"children\":[]},{\"id\":144,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M17 17 7 7M7 16V7h9\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]}]}]}]}]},{\"id\":148,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"nabd-root\",\"nabd-wrap\",\"nabd-sec\"],\"friendlyName\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0645\\u0628\\u064a\\u0639\\u0627\\u064b\"}}},\"children\":[{\"id\":151,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-head\"]}}},\"children\":[{\"id\":149,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0645\\u0628\\u064a\\u0639\\u0627\\u064b\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]},{\"id\":150,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0642\\u0637\\u0639 \\u0627\\u0644\\u0644\\u064a \\u0639\\u0645\\u0644\\u0627\\u0621\\u0646\\u0627 \\u0628\\u064a\\u0637\\u0644\\u0628\\u0648\\u0647\\u0627 \\u0643\\u0644 \\u0623\\u0633\\u0628\\u0648\\u0639\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]}]},{\"id\":152,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":71},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"php\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\"},\"php\":\"return ['post_type' => 'product', 'post_status' => 'publish', 'posts_per_page' => 4, 'meta_key' => 'total_sales', 'orderby' => 'meta_value_num', 'order' => 'DESC'];\"}}},\"meta\":{\"classes\":[\"nabd-grid4\"]}}},\"children\":[]},{\"id\":156,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-more\"]}}},\"children\":[{\"id\":155,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/shop\\/?orderby=popularity\"}},\"meta\":{\"classes\":[\"nabd-btn\"]}}},\"children\":[{\"id\":153,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0627\\u0644\\u0643\\u0644 \"}}}},\"children\":[]},{\"id\":154,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M17 17 7 7M7 16V7h9\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]}]}]}]},{\"id\":157,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"nabd-root\",\"nabd-look\"],\"friendlyName\":\"\\u0627\\u0634\\u062a\\u0631\\u064a \\u0627\\u0644\\u0625\\u0637\\u0644\\u0627\\u0644\\u0629 \\u0643\\u0627\\u0645\\u0644\\u0629\"}}},\"children\":[{\"id\":188,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-wrap\"]}}},\"children\":[{\"id\":160,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-head\"]}}},\"children\":[{\"id\":158,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0634\\u062a\\u0631\\u064a \\u0627\\u0644\\u0625\\u0637\\u0644\\u0627\\u0644\\u0629 \\u0643\\u0627\\u0645\\u0644\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\",\"attributes\":[{\"name\":\"id\",\"value\":\"look-h\"}]}}}},\"children\":[]},{\"id\":159,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0642\\u0637\\u0639\\u062a\\u064a\\u0646 \\u0645\\u062a\\u0646\\u0627\\u0633\\u0642\\u064a\\u0646 \\u0641\\u064a \\u062e\\u0637\\u0648\\u0629 \\u0648\\u0627\\u062d\\u062f\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]}]},{\"id\":187,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-look-grid\"]}}},\"children\":[{\"id\":162,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-look-media\"]}}},\"children\":[{\"id\":161,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0631\\u064a\\u0627\\u0636\\u064a \\u064a\\u0639\\u0645\\u0644 \\u0625\\u0637\\u0627\\u0644\\u0629 \\u0639\\u0644\\u0649 \\u0627\\u0644\\u0634\\u0627\\u0637\\u0626 \\u0628\\u0645\\u0644\\u0627\\u0628\\u0633 \\u062a\\u0645\\u0631\\u064a\\u0646\",\"media\":{\"id\":23,\"filename\":\"nabd-sportswear-img16.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16.webp\",\"alt\":\"\\u0631\\u064a\\u0627\\u0636\\u064a \\u064a\\u0639\\u0645\\u0644 \\u0625\\u0637\\u0627\\u0644\\u0629 \\u0639\\u0644\\u0649 \\u0627\\u0644\\u0634\\u0627\\u0637\\u0626 \\u0628\\u0645\\u0644\\u0627\\u0628\\u0633 \\u062a\\u0645\\u0631\\u064a\\u0646\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":217,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16-300x217.webp\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":435,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16-600x435.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16.webp\",\"height\":497,\"width\":686,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16.webp 686w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16-300x217.webp 300w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img16-600x435.webp 600w\",\"sizes\":\"(max-width: 686px) 100vw, 686px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"nabd-i3\"]}}},\"children\":[]}]},{\"id\":186,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"form\",\"attributes\":[{\"name\":\"data-products\",\"value\":\"36,32\"}]}},\"meta\":{\"classes\":[\"nabd-look-items\"]}}},\"children\":[{\"id\":171,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-li\"]}}},\"children\":[{\"id\":164,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-li-img\"]}}},\"children\":[{\"id\":163,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img17.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"decorative\",\"media\":{\"id\":24,\"filename\":\"nabd-sportswear-img17.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img17.webp\",\"alt\":\"\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img17-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":254,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img17-254x300.webp\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img17-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img17-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img17.webp\",\"height\":355,\"width\":300,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img17.webp 300w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img17-254x300.webp 254w\",\"sizes\":\"(max-width: 300px) 100vw, 300px\"}},\"alt\":\"from_media_library\"}}}},\"children\":[]}]},{\"id\":170,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-li-info\"]}}},\"children\":[{\"id\":165,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u064a\\u0634\\u064a\\u0631\\u062a \\u0642\\u0637\\u0646 \\u0646\\u0628\\u064a\\u062a\\u064a\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":166,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"350 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"nabd-li-price\"]}}},\"children\":[]},{\"id\":169,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-li-opts\"]}}},\"children\":[{\"id\":167,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<span class=\\\"nabd-sr\\\">\\u0627\\u0644\\u0644\\u0648\\u0646<\\/span><select><option>\\u0646\\u0628\\u064a\\u062a\\u064a<\\/option><option>\\u0623\\u0633\\u0648\\u062f<\\/option><option>\\u0623\\u0628\\u064a\\u0636<\\/option><\\/select>\"}},\"settings\":{\"advanced\":{\"tag\":\"label\"}}}},\"children\":[]},{\"id\":168,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<span class=\\\"nabd-sr\\\">\\u0627\\u0644\\u0645\\u0642\\u0627\\u0633<\\/span><select><option>S<\\/option><option selected>M<\\/option><option>L<\\/option><option>XL<\\/option><\\/select>\"}},\"settings\":{\"advanced\":{\"tag\":\"label\"}}}},\"children\":[]}]}]}]},{\"id\":180,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-li\"]}}},\"children\":[{\"id\":173,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-li-img\"]}}},\"children\":[{\"id\":172,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img18.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"decorative\",\"media\":{\"id\":25,\"filename\":\"nabd-sportswear-img18.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img18.webp\",\"alt\":\"\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img18-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":254,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img18-254x300.webp\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img18-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img18-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img18.webp\",\"height\":355,\"width\":300,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img18.webp 300w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img18-254x300.webp 254w\",\"sizes\":\"(max-width: 300px) 100vw, 300px\"}},\"alt\":\"from_media_library\"}}}},\"children\":[]}]},{\"id\":179,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-li-info\"]}}},\"children\":[{\"id\":174,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u0648\\u0631\\u062a \\u062c\\u0631\\u064a \\u0623\\u0633\\u0648\\u062f\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":175,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"450 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"nabd-li-price\"]}}},\"children\":[]},{\"id\":178,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-li-opts\"]}}},\"children\":[{\"id\":176,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<span class=\\\"nabd-sr\\\">\\u0627\\u0644\\u0644\\u0648\\u0646<\\/span><select><option>\\u0623\\u0633\\u0648\\u062f<\\/option><option>\\u0643\\u062d\\u0644\\u064a<\\/option><\\/select>\"}},\"settings\":{\"advanced\":{\"tag\":\"label\"}}}},\"children\":[]},{\"id\":177,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<span class=\\\"nabd-sr\\\">\\u0627\\u0644\\u0645\\u0642\\u0627\\u0633<\\/span><select><option>S<\\/option><option selected>M<\\/option><option>L<\\/option><option>XL<\\/option><\\/select>\"}},\"settings\":{\"advanced\":{\"tag\":\"label\"}}}},\"children\":[]}]}]}]},{\"id\":183,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-look-total\"]}}},\"children\":[{\"id\":181,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u062c\\u0645\\u0627\\u0644\\u064a \\u0627\\u0644\\u0625\\u0637\\u0644\\u0627\\u0644\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":182,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"800 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]}]},{\"id\":184,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0636\\u0641 \\u0627\\u0644\\u0642\\u0637\\u0639\\u062a\\u064a\\u0646 \\u0644\\u0644\\u0633\\u0644\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"}]}},\"meta\":{\"classes\":[\"nabd-btn\",\"nabd-look-add\"]}}},\"children\":[]},{\"id\":185,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\"}},\"settings\":{\"advanced\":{\"tag\":\"p\",\"attributes\":[{\"name\":\"role\",\"value\":\"status\"},{\"name\":\"aria-live\",\"value\":\"polite\"}]}},\"meta\":{\"classes\":[\"nabd-look-done\"]}}},\"children\":[]}]}]}]}]},{\"id\":189,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"nabd-root\",\"nabd-cta\"],\"friendlyName\":\"\\u062c\\u0627\\u0647\\u0632 \\u062a\\u0628\\u062f\\u0623\\u061f\"}}},\"children\":[{\"id\":190,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"decorative\",\"media\":{\"id\":26,\"filename\":\"nabd-sportswear-img19.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19.webp\",\"alt\":\"\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":114,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-300x114.webp\",\"orientation\":\"landscape\"},\"large\":{\"height\":390,\"width\":1024,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-1024x390.webp\",\"orientation\":\"landscape\"},\"medium_large\":{\"height\":293,\"width\":768,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-768x293.webp\",\"orientation\":\"landscape\"},\"1536x1536\":{\"height\":586,\"width\":1536,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-1536x586.webp\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":229,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-600x229.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19.webp\",\"height\":732,\"width\":1920,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19.webp 1920w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-300x114.webp 300w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-1024x390.webp 1024w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-768x293.webp 768w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-1536x586.webp 1536w, https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/wp-content\\/uploads\\/sites\\/168\\/2026\\/12\\/nabd-sportswear-img19-600x229.webp 600w\",\"sizes\":\"(max-width: 1920px) 100vw, 1920px\"}},\"alt\":\"from_media_library\"}}}},\"children\":[]},{\"id\":198,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-wrap\",\"nabd-cta-text\"]}}},\"children\":[{\"id\":191,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062c\\u0627\\u0647\\u0632 \\u062a\\u0628\\u062f\\u0623\\u061f\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"nabd-kick\"]}}},\"children\":[]},{\"id\":192,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0645\\u0631\\u0651\\u0646 \\u0628\\u062b\\u0642\\u0629\\u060c<br>\\u0648\\u0625\\u062d\\u0646\\u0627 \\u0639\\u0644\\u064a\\u0646\\u0627 \\u0627\\u0644\\u0628\\u0627\\u0642\\u064a\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]},{\"id\":193,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0644\\u0643\\u0644 \\u0627\\u0644\\u0645\\u062d\\u0627\\u0641\\u0638\\u0627\\u062a\\u060c \\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645\\u060c \\u0648\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":197,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":196,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/shop\\/\"}},\"meta\":{\"classes\":[\"nabd-btn\",\"nabd-btn-accent\"]}}},\"children\":[{\"id\":194,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \\u0627\\u0644\\u0622\\u0646 \"}}}},\"children\":[]},{\"id\":195,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M17 17 7 7M7 16V7h9\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]}]}]}]}]}]},\"_nextNodeId\":199,\"status\":\"exported\"}"
+   }
+  }
+ ],
+ "templates": {
+  "templateIds": [],
+  "headerIds": [
+   {
+    "id": 47,
+    "title": "NABD · الهيدر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_header",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-root\",\"nabd-hdr\",\"store-scheme-default\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-topbar\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-wrap\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645 \\u0641\\u064a \\u0643\\u0644 \\u0627\\u0644\\u0645\\u062d\\u0627\\u0641\\u0638\\u0627\\u062a\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"nabd-t-side\"]}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0645\\u062c\\u0627\\u0646\\u064a \\u0639\\u0644\\u0649 \\u0627\\u0644\\u0637\\u0644\\u0628\\u0627\\u062a \\u0641\\u0648\\u0642 <b>1,500 \\u062c.\\u0645<\\/b>\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"nabd-t-side\"]}}},\"children\":[]}]}]},{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"header\"}},\"meta\":{\"classes\":[\"nabd-header\"]}}},\"children\":[{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-wrap\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"NABD<i><\\/i>\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/\"}},\"meta\":{\"classes\":[\"nabd-logo\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"NABD\\u060c \\u0627\\u0644\\u0635\\u0641\\u062d\\u0629 \\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\"}]}}}},\"children\":[]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0642\\u0627\\u0626\\u0645\\u0629\"}]}},\"meta\":{\"classes\":[\"nabd-menu-btn\"]}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 7h16M4 12h16M4 17h16\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]}]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"nav\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0623\\u0642\\u0633\\u0627\\u0645\"}]}},\"meta\":{\"classes\":[\"nabd-nav\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/\"}},\"meta\":{\"classes\":[\"nabd-on\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u062c\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/product-category\\/%d8%b1%d8%ac%d8%a7%d9%84\\/\"}}}},\"children\":[]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0646\\u0633\\u0627\\u0621\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/product-category\\/%d9%86%d8%b3%d8%a7%d8%a1\\/\"}}}},\"children\":[]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u062d\\u0630\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/product-category\\/%d8%a3%d8%ad%d8%b0%d9%8a%d8%a9-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9\\/\"}}}},\"children\":[]},{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u0643\\u0633\\u0633\\u0648\\u0627\\u0631\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/product-category\\/%d8%a5%d9%83%d8%b3%d8%b3%d9%88%d8%a7%d8%b1%d8%a7%d8%aa\\/\"}}}},\"children\":[]}]},{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-icons\"]}}},\"children\":[{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-act\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0628\\u062d\\u062b\"}]}}}},\"children\":[{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"11\\\" cy=\\\"11\\\" r=\\\"7\\\"><\\/circle><path d=\\\"m20 20-3.5-3.5\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]},{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\SearchFormV2\",\"properties\":{\"content\":{\"content\":{\"value\":\"[breakdance_dynamic field='search_query']\",\"limit_to_post_type\":\"product\",\"placeholder\":\"\\u0627\\u0628\\u062d\\u062b \\u0639\\u0646 \\u0645\\u0646\\u062a\\u062c\"}},\"meta\":{\"classes\":[\"nabd-search-tool\"]},\"design\":{\"form\":{\"mode\":\"modal\",\"toggle_style\":\"icon\",\"modal_position\":\"top\"}}}},\"children\":[]}]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/my-account\\/\"}},\"meta\":{\"classes\":[\"nabd-hide-m\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u062d\\u0633\\u0627\\u0628\\u064a\"}]}}}},\"children\":[{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"12\\\" cy=\\\"8\\\" r=\\\"4\\\"><\\/circle><path d=\\\"M4 21c0-4 4-6 8-6s8 2 8 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]}]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-act\"]}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M5 8h14l-1 13H6L5 8z\\\"><\\/path><path d=\\\"M9 8V6a3 3 0 0 1 6 0v2\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"nabd-ic\"]}}},\"children\":[]},{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\MiniCart\",\"properties\":{\"meta\":{\"classes\":[\"nabd-cart-tool\"]},\"content\":{\"content\":{\"link\":{\"hide_subtotal\":true,\"hide_subtotal_when_empty\":true,\"hide_count\":false,\"hide_count_when_empty\":false},\"cart\":{\"primary_button\":\"checkout\",\"continue_shopping_link\":\"shop\",\"open_cart_on_add\":true}}},\"design\":{\"cart\":{\"style\":\"sidebar\",\"sidebar_position\":\"right\"}}}},\"children\":[]}]}]}]}]}]}]},\"_nextNodeId\":126,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "footerIds": [
+   {
+    "id": 51,
+    "title": "NABD · الفوتر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_footer",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":152,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-root\",\"nabd-ftr\",\"store-scheme-default\"]}}},\"children\":[{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-marquee\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-hidden\",\"value\":\"true\"}]}}}},\"children\":[{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-marquee-track\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0645\\u062c\\u0627\\u0646\\u064a \\u0641\\u0648\\u0642 1,500 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0627\\u0645\\u0627\\u062a \\u0628\\u062a\\u062a\\u0646\\u0641\\u0651\\u0633\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0645\\u062c\\u0627\\u0646\\u064a \\u0641\\u0648\\u0642 1,500 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0627\\u0645\\u0627\\u062a \\u0628\\u062a\\u062a\\u0646\\u0641\\u0651\\u0633\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0645\\u062c\\u0627\\u0646\\u064a \\u0641\\u0648\\u0642 1,500 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0627\\u0645\\u0627\\u062a \\u0628\\u062a\\u062a\\u0646\\u0641\\u0651\\u0633\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0645\\u062c\\u0627\\u0646\\u064a \\u0641\\u0648\\u0642 1,500 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0627\\u0645\\u0627\\u062a \\u0628\\u062a\\u062a\\u0646\\u0641\\u0651\\u0633\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":151,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"footer\"}},\"meta\":{\"classes\":[\"nabd-footer\"]}}},\"children\":[{\"id\":146,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-wrap\",\"nabd-f-grid\"]}}},\"children\":[{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-f-about\"]}}},\"children\":[{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"NABD<i><\\/i>\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/\"}},\"meta\":{\"classes\":[\"nabd-logo\"]}}},\"children\":[]},{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u0644\\u0627\\u0628\\u0633 \\u0648\\u0623\\u062d\\u0630\\u064a\\u0629 \\u0631\\u064a\\u0627\\u0636\\u064a\\u0629 \\u0645\\u0631\\u064a\\u062d\\u0629 \\u0644\\u0643\\u0644 \\u062a\\u0645\\u0631\\u064a\\u0646. \\u0627\\u0634\\u062a\\u0631\\u0643 \\u0644\\u064a\\u0635\\u0644\\u0643 \\u0643\\u0644 \\u062c\\u062f\\u064a\\u062f \\u0642\\u0628\\u0644 \\u0627\\u0644\\u062c\\u0645\\u064a\\u0639.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"form\"}},\"meta\":{\"classes\":[\"nabd-news\"]}}},\"children\":[{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<label for=\\\"nl\\\" class=\\\"nabd-sr\\\">\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a<\\/label><input id=\\\"nl\\\" type=\\\"email\\\" placeholder=\\\"\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\\">\"}}}},\"children\":[]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0634\\u062a\\u0631\\u0627\\u0643\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"}]}}}},\"children\":[]}]}]},{\"id\":134,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0623\\u0642\\u0633\\u0627\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":133,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u062c\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/product-category\\/%d8%b1%d8%ac%d8%a7%d9%84\\/\"}}}},\"children\":[]}]},{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0646\\u0633\\u0627\\u0621\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/product-category\\/%d9%86%d8%b3%d8%a7%d8%a1\\/\"}}}},\"children\":[]}]},{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u062d\\u0630\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/product-category\\/%d8%a3%d8%ad%d8%b0%d9%8a%d8%a9-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9\\/\"}}}},\"children\":[]}]},{\"id\":132,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u0643\\u0633\\u0633\\u0648\\u0627\\u0631\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/product-category\\/%d8%a5%d9%83%d8%b3%d8%b3%d9%88%d8%a7%d8%b1%d8%a7%d8%aa\\/\"}}}},\"children\":[]}]}]}]},{\"id\":145,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":135,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u0648\\u0627\\u0628\\u0637 \\u0633\\u0631\\u064a\\u0639\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":144,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":137,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":136,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/\"}}}},\"children\":[]}]},{\"id\":139,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":138,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0645\\u062a\\u062c\\u0631\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/shop\\/\"}}}},\"children\":[]}]},{\"id\":141,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":140,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0633\\u0644\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/cart\\/\"}}}},\"children\":[]}]},{\"id\":143,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":142,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u062a\\u0645\\u0627\\u0645 \\u0627\\u0644\\u0637\\u0644\\u0628\",\"url\":\"https:\\/\\/glowplylibrary.com\\/nabd-sportswear\\/checkout\\/\"}}}},\"children\":[]}]}]}]}]},{\"id\":150,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-legal\"]}}},\"children\":[{\"id\":149,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-wrap\"]}}},\"children\":[{\"id\":147,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u00a9 2026 NABD. \\u062c\\u0645\\u064a\\u0639 \\u0627\\u0644\\u062d\\u0642\\u0648\\u0642 \\u0645\\u062d\\u0641\\u0648\\u0638\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":148,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645 \\u00b7 \\u0628\\u0637\\u0627\\u0642\\u0627\\u062a \\u0628\\u0646\\u0643\\u064a\\u0629 \\u00b7 \\u0645\\u062d\\u0627\\u0641\\u0638 \\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]}]},{\"id\":153,\"data\":{\"type\":\"EssentialElements\\\\FJavaScriptCode\",\"properties\":{\"content\":{\"content\":{\"javascript_code\":\"\\/* The prototype's \\\"\\u0623\\u0636\\u0641 \\u0627\\u0644\\u0642\\u0637\\u0639\\u062a\\u064a\\u0646 \\u0644\\u0644\\u0633\\u0644\\u0629\\\", adapted: it adds the look's two real products to the cart (the\\n   store's own add-to-cart), refreshes the bag count, then shows the prototype's message. *\\/\\ndocument.querySelectorAll('.nabd-look-items').forEach(function(f){\\n  var msg=f.querySelector('.nabd-look-done'),btn=f.querySelector('.nabd-look-add'),t;\\n  var ids=(f.getAttribute('data-products')||'').split(',').filter(Boolean);\\n  if(!btn||!ids.length||!window.jQuery)return;\\n  var $=window.jQuery,label=btn.textContent.trim();\\n  function url(){\\n    var p=window.wc_add_to_cart_params;\\n    if(p&&p.wc_ajax_url)return p.wc_ajax_url.replace('%%endpoint%%','add_to_cart');\\n    var home=document.querySelector('a.nabd-logo');\\n    return (home?home.href:'\\/')+'?wc-ajax=add_to_cart';\\n  }\\n  function add(id){\\n    return new Promise(function(ok,no){\\n      $.post(url(),{product_id:id,quantity:1}).done(function(r){(r&&!r.error)?ok(r):no(r);}).fail(no);\\n    });\\n  }\\n  btn.addEventListener('click',function(e){\\n    e.preventDefault();\\n    if(btn.disabled)return;\\n    btn.disabled=true;\\n    var last=null;\\n    ids.reduce(function(p,id){return p.then(function(){return add(id).then(function(r){last=r;});});},Promise.resolve())\\n    .then(function(){\\n      if(last&&last.fragments){$.each(last.fragments,function(k,v){$(k).replaceWith(v);});$(document.body).trigger('wc_fragments_refreshed');}\\n      btn.textContent='\\u062a\\u0645\\u062a \\u0627\\u0644\\u0625\\u0636\\u0627\\u0641\\u0629 \\u2713';if(msg)msg.textContent='\\u062a\\u0645\\u062a \\u0625\\u0636\\u0627\\u0641\\u0629 \\u0627\\u0644\\u0642\\u0637\\u0639\\u062a\\u064a\\u0646 \\u0625\\u0644\\u0649 \\u0627\\u0644\\u0633\\u0644\\u0629.';\\n    },function(){\\n      btn.textContent=label;\\n    })\\n    .then(function(){\\n      btn.disabled=false;\\n      clearTimeout(t);t=setTimeout(function(){btn.textContent=label;if(msg)msg.textContent='';},2500);\\n    });\\n  });\\n});\\n\"}}}},\"children\":[]}]}]},\"_nextNodeId\":154,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "popupIds": [],
+  "blockIds": [
+   {
+    "id": 71,
+    "title": "NABD · بطاقة منتج (الأكثر مبيعاً)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"nabd-pc\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"nabd-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"nabd-badge\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"nabd-pc-add\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"nabd-price\"]}}},\"children\":[]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"text_dynamic_meta\":{\"field\":\"product_description\",\"shortcode\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"attributes\":{\"description_type\":\"short\"}}}},\"meta\":{\"classes\":[\"nabd-swatches\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0623\\u0644\\u0648\\u0627\\u0646 \\u0627\\u0644\\u0645\\u062a\\u0627\\u062d\\u0629\"}]}}}},\"children\":[]}]}]},\"_nextNodeId\":110,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 64,
+    "title": "NABD · بطاقة منتج (منتجات مميزة)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"nabd-pc\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"nabd-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"nabd-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"nabd-badge\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"nabd-pc-add\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"nabd-price\"]}}},\"children\":[]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"text_dynamic_meta\":{\"field\":\"product_description\",\"shortcode\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"attributes\":{\"description_type\":\"short\"}}}},\"meta\":{\"classes\":[\"nabd-swatches\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0623\\u0644\\u0648\\u0627\\u0646 \\u0627\\u0644\\u0645\\u062a\\u0627\\u062d\\u0629\"}]}}}},\"children\":[]}]}]},\"_nextNodeId\":110,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 59,
+    "title": "NABD · بطاقة قسم",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"nabd-cat\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"media_dynamic_meta\":{\"field\":\"woocommerce_category_image\",\"shortcode\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"from_media_library\"}}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},\"_nextNodeId\":103,\"status\":\"exported\"}"
+    }
+   }
+  ]
+ },
+ "settings": {
+  "globalSettings": {
+   "settings": {
+    "colors": {
+     "brand": "{var-store-button}",
+     "brand_hover": "{var-store-button-hover}",
+     "text": "{var-store-text}",
+     "headings": "{var-store-text}",
+     "links": "{var-store-link}",
+     "links_hover": "{var-store-link}",
+     "background": "{var-store-bg}"
+    },
+    "buttons": {
+     "primary": {
+      "background": "{var-store-button}",
+      "background_hover": "{var-store-button-hover}",
+      "typography": {
+       "color": "{var-store-on-button}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "secondary": {
+      "color": "{var-store-border-strong}",
+      "color_hover": "{var-store-button}",
+      "background_hover": "{var-store-button}",
+      "typography": {
+       "color": "{var-store-text}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "outline": true
+     }
+    },
+    "forms": {
+     "fields": {
+      "background": "{var-store-surface}",
+      "focused": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-focus}"
+      },
+      "placeholder": "{var-store-text-muted}",
+      "required": {
+       "color": "{var-store-error}"
+      },
+      "advanced": {
+       "radio_checkbox": {
+        "color": "{var-store-button}"
+       }
+      }
+     },
+     "typography": {
+      "labels": {
+       "color": "{var-store-text}"
+      },
+      "values": {
+       "color": "{var-store-text}"
+      }
+     }
+    },
+    "woocommerce": {
+     "colors": {
+      "brand": "{var-store-button}",
+      "brand_hover": "{var-store-button-hover}",
+      "text": "{var-store-text}",
+      "headings": "{var-store-text}",
+      "borders": "{var-store-border}",
+      "text_on_brand": "{var-store-on-button}"
+     },
+     "other": {
+      "notices": {
+       "success": {
+        "background": "{var-store-success-soft}",
+        "text": "{var-store-success}",
+        "icon": "{var-store-success}",
+        "link": "{var-store-success}"
+       },
+       "error": {
+        "background": "{var-store-error-soft}",
+        "text": "{var-store-error}",
+        "icon": "{var-store-error}",
+        "link": "{var-store-error}"
+       },
+       "info": {
+        "background": "{var-store-surface}",
+        "text": "{var-store-text}",
+        "icon": "{var-store-text}",
+        "link": "{var-store-link}"
+       }
+      },
+      "sale_badge": {
+       "background": "{var-store-accent}",
+       "text": "{var-store-on-accent}",
+       "font_size": {
+        "breakpoint_base": {
+         "number": "{var-store-text-sm}",
+         "unit": "custom",
+         "style": "{var-store-text-sm}"
+        }
+       },
+       "font_weight": "{var-store-font-body-strong}"
+      },
+      "ratings": {
+       "star_color": "{var-store-rating}"
+      },
+      "product_images": {
+       "border_color": "{var-store-border}"
+      },
+      "wrappers": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-border}"
+      },
+      "tables": {
+       "header": "{var-store-surface}",
+       "background": "{var-store-bg}",
+       "border": "{var-store-border}"
+      },
+      "payment_box": {
+       "background": "{var-store-surface}",
+       "border_color": "{var-store-border}"
+      },
+      "widgets": {
+       "chip_background_hover": "{var-store-surface}",
+       "chip_text": "{var-store-text}",
+       "chip_text_hover": "{var-store-link}"
+      },
+      "misc": {
+       "remove_item_from_cart": "{var-store-text-muted}",
+       "select2_active_item": "{var-store-surface}"
+      }
+     },
+     "buttons_links": {
+      "text_links": {
+       "color": "{var-store-link}",
+       "color_hover": "{var-store-link}"
+      },
+      "disabled": {
+       "background": "{var-store-surface}",
+       "text": "{var-store-text-muted}"
+      }
+     },
+     "typography": {
+      "sizes": {
+       "small": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-sm}",
+          "unit": "custom",
+          "style": "{var-store-text-sm}"
+         }
+        }
+       },
+       "standard": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "medium": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "large": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-lg}",
+          "unit": "custom",
+          "style": "{var-store-text-lg}"
+         }
+        }
+       },
+       "extra_large": {
+        "font": "{var-store-font-heading}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-title-md}",
+          "unit": "custom",
+          "style": "{var-store-title-md}"
+         }
+        }
+       }
+      },
+      "weights": {
+       "normal": "400",
+       "medium": "{var-store-font-body-strong}",
+       "heavy": "{var-store-font-body-strong}"
+      }
+     }
+    },
+    "typography": {
+     "heading_font": "{var-store-font-heading}",
+     "body_font": "{var-store-font-body}",
+     "advanced": {
+      "body": {
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontSize": {
+           "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+           }
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-body}",
+            "unit": "custom",
+            "style": "{var-store-leading-body}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "headings": {
+       "all_headings": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontWeight": {
+            "breakpoint_base": "{var-store-font-heading-weight}"
+           },
+           "lineHeight": {
+            "breakpoint_base": {
+             "number": "{var-store-leading-heading}",
+             "unit": "custom",
+             "style": "{var-store-leading-heading}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h1": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-lg}",
+             "unit": "custom",
+             "style": "{var-store-title-lg}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h2": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-md}",
+             "unit": "custom",
+             "style": "{var-store-title-md}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h3": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h4": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h5": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h6": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "base_size": {
+      "breakpoint_base": {
+       "number": 16,
+       "unit": "px",
+       "style": "16px"
+      }
+     },
+     "ratio": {
+      "breakpoint_base": 1.333,
+      "breakpoint_tablet_portrait": 1.25,
+      "breakpoint_phone_landscape": 1.2
+     }
+    }
+   }
+  }
+ },
+ "presets": [],
+ "variables": {
+  "variables": [
+   {
+    "id": "store-bg",
+    "cssVariableName": "store-bg",
+    "label": "store-bg",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text",
+    "cssVariableName": "store-text",
+    "label": "store-text",
+    "value": "#050505",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-surface",
+    "cssVariableName": "store-surface",
+    "label": "store-surface",
+    "value": "#F3F3F3",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-muted",
+    "cssVariableName": "store-text-muted",
+    "label": "store-text-muted",
+    "value": "#5D5D5D",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border",
+    "cssVariableName": "store-border",
+    "label": "store-border",
+    "value": "#E1E1E1",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border-strong",
+    "cssVariableName": "store-border-strong",
+    "label": "store-border-strong",
+    "value": "#828282",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand",
+    "cssVariableName": "store-brand",
+    "label": "store-brand",
+    "value": "#141414",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-brand",
+    "cssVariableName": "store-on-brand",
+    "label": "store-on-brand",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand-text",
+    "cssVariableName": "store-brand-text",
+    "label": "store-brand-text",
+    "value": "#141414",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button",
+    "cssVariableName": "store-button",
+    "label": "store-button",
+    "value": "#141414",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-button",
+    "cssVariableName": "store-on-button",
+    "label": "store-on-button",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button-hover",
+    "cssVariableName": "store-button-hover",
+    "label": "store-button-hover",
+    "value": "#353535",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-accent",
+    "cssVariableName": "store-accent",
+    "label": "store-accent",
+    "value": "#C84B31",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-accent",
+    "cssVariableName": "store-on-accent",
+    "label": "store-on-accent",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-link",
+    "cssVariableName": "store-link",
+    "label": "store-link",
+    "value": "#141414",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-focus",
+    "cssVariableName": "store-focus",
+    "label": "store-focus",
+    "value": "#141414",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success-soft",
+    "cssVariableName": "store-success-soft",
+    "label": "store-success-soft",
+    "value": "#E3EEE9",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success",
+    "cssVariableName": "store-success",
+    "label": "store-success",
+    "value": "#18704A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning-soft",
+    "cssVariableName": "store-warning-soft",
+    "label": "store-warning-soft",
+    "value": "#F0EBE0",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning",
+    "cssVariableName": "store-warning",
+    "label": "store-warning",
+    "value": "#865600",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error-soft",
+    "cssVariableName": "store-error-soft",
+    "label": "store-error-soft",
+    "value": "#F9EAEA",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error",
+    "cssVariableName": "store-error",
+    "label": "store-error",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-sale",
+    "cssVariableName": "store-sale",
+    "label": "store-sale",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-rating",
+    "cssVariableName": "store-rating",
+    "label": "store-rating",
+    "value": "#B7791F",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-shadow",
+    "cssVariableName": "store-shadow",
+    "label": "store-shadow",
+    "value": "rgb(18 18 18 / 0.16)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scrim",
+    "cssVariableName": "store-scrim",
+    "label": "store-scrim",
+    "value": "rgb(17 17 17 / 0.6)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading",
+    "cssVariableName": "store-font-heading",
+    "label": "store-font-heading",
+    "value": "gfont-baloobhaijaan2",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body",
+    "cssVariableName": "store-font-body",
+    "label": "store-font-body",
+    "value": "gfont-tajawal",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-scale",
+    "cssVariableName": "store-font-heading-scale",
+    "label": "store-font-heading-scale",
+    "value": 1.054,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-scale",
+    "cssVariableName": "store-font-body-scale",
+    "label": "store-font-body-scale",
+    "value": 1,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-weight",
+    "cssVariableName": "store-font-heading-weight",
+    "label": "store-font-heading-weight",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-strong",
+    "cssVariableName": "store-font-body-strong",
+    "label": "store-font-body-strong",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-body",
+    "cssVariableName": "store-leading-body",
+    "label": "store-leading-body",
+    "value": {
+     "number": "1.8",
+     "unit": "custom",
+     "style": "1.8"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-ui",
+    "cssVariableName": "store-leading-ui",
+    "label": "store-leading-ui",
+    "value": {
+     "number": "1.45",
+     "unit": "custom",
+     "style": "1.45"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-heading",
+    "cssVariableName": "store-leading-heading",
+    "label": "store-leading-heading",
+    "value": {
+     "number": "1.45",
+     "unit": "custom",
+     "style": "1.45"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-sm",
+    "cssVariableName": "store-text-sm",
+    "label": "store-text-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-base",
+    "cssVariableName": "store-text-base",
+    "label": "store-text-base",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-lg",
+    "cssVariableName": "store-text-lg",
+    "label": "store-text-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-xl",
+    "cssVariableName": "store-text-xl",
+    "label": "store-text-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-field",
+    "cssVariableName": "store-text-field",
+    "label": "store-text-field",
+    "value": {
+     "number": "max(16px, var(--store-text-base))",
+     "unit": "custom",
+     "style": "max(16px, var(--store-text-base))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-sm",
+    "cssVariableName": "store-title-sm",
+    "label": "store-title-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-md",
+    "cssVariableName": "store-title-md",
+    "label": "store-title-md",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-lg",
+    "cssVariableName": "store-title-lg",
+    "label": "store-title-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-xl",
+    "cssVariableName": "store-title-xl",
+    "label": "store-title-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-card-ratio",
+    "cssVariableName": "store-card-ratio",
+    "label": "store-card-ratio",
+    "value": {
+     "number": "5 / 6",
+     "unit": "custom",
+     "style": "5 / 6"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-media-ratio",
+    "cssVariableName": "store-media-ratio",
+    "label": "store-media-ratio",
+    "value": {
+     "number": "5 / 6",
+     "unit": "custom",
+     "style": "5 / 6"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-section-space",
+    "cssVariableName": "store-section-space",
+    "label": "store-section-space",
+    "value": {
+     "number": 72,
+     "unit": "px",
+     "style": "72px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-radius",
+    "cssVariableName": "store-radius",
+    "label": "store-radius",
+    "value": {
+     "number": 4,
+     "unit": "px",
+     "style": "4px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "Glowply"
+  ]
+ },
+ "selectors": {
+  "selectors": [
+   {
+    "id": "nabd-proto",
+    "name": "nabd-proto",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": {
+     "breakpoint_base": {
+      "custom_css": {
+       "custom_css": "\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAIRsdO_q.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAI5sdO_q.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAI9sdO_q.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAIFsdA.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAIRsdO_q.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAI5sdO_q.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAI9sdO_q.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAIFsdA.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iura6YBj_oCad4k1nzSBC45I.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iura6YBj_oCad4k1nzGBCw.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l8KiHrRpiYlJ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l8KiHrFpiQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l4qkHrRpiYlJ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l4qkHrFpiQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l5anHrRpiYlJ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l5anHrFpiQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n/* nabd-sportswear: base. The builder styles body, headings and links globally; the prototype was made\n   against browser defaults, so inside the design's roots those go back to the browser's. */\n.nabd-root{font-size:16px;font-weight:400;line-height:normal;text-align:start;--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\nhtml .bde-section.nabd-root>.section-container{display:contents}\n:where(.nabd-root) :is(h1,h2,h3,h4,h5,h6){font-family:inherit;font-weight:bold;line-height:inherit;color:inherit}\n:where(.nabd-root) h1{font-size:2em}:where(.nabd-root) h2{font-size:1.5em}:where(.nabd-root) h3{font-size:1.17em}:where(.nabd-root) h4{font-size:1em}:where(.nabd-root) h5{font-size:.83em}:where(.nabd-root) h6{font-size:.67em}\n:where(.nabd-root) .bde-f-svg-icon2>svg:not([fill]){fill:inherit}\n:where(.nabd-root) :is(.bde-term-loop,.bde-post-loop){width:auto;max-width:none}\n.nabd-root.nabd-root{--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\n\n/* nabd-sportswear: the prototype's stylesheet */\n:root{--ink:#141414;--muted:#6E6E6E;--line:#E7E7E7;--card:#F5F5F5;--accent:#C84B31;--accent-dk:#A93B24;--dark:#1C1C1C;--hero:#EDEAE6}\n:where(.nabd-root),:where(.nabd-root) *{box-sizing:border-box}\n.nabd-root{margin:0;font-family:'Tajawal',sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}\n.nabd-root.nabd-root{color:var(--ink);background:#fff}\n:where(.nabd-root) a{color:inherit;text-decoration:none}\n:where(.nabd-root) h1,:where(.nabd-root) h2,:where(.nabd-root) h3,:where(.nabd-root) h4,.nabd-logo,.nabd-cat span,.nabd-li-info strong{font-family:'Baloo Bhaijaan 2','Tajawal',sans-serif}\n:where(.nabd-root) img{display:block;width:100%;height:100%;object-fit:cover}\n:where(.nabd-root) button{font:inherit;color:inherit}\n.nabd-ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}\n.nabd-wrap{max-width:1360px;margin-inline:auto;padding-inline:40px}\n.nabd-btn{display:inline-flex;align-items:center;gap:10px;height:50px;padding-inline:28px;background:var(--ink);color:#fff;font-size:14px;font-weight:500;border:0;border-radius:4px;cursor:pointer;transition:background .2s}\n.nabd-btn:hover{background:#333}\n.nabd-btn .nabd-ic{width:16px;height:16px}\n.nabd-btn-accent{background:var(--accent)}\n.nabd-btn-accent:hover{background:var(--accent-dk)}\n.nabd-topbar{background:var(--dark);color:#fff;font-size:13px}\n.nabd-topbar .nabd-wrap{display:flex;justify-content:space-between;align-items:center;height:40px;gap:16px}\n.nabd-topbar b{font-weight:600}\n.nabd-topbar .nabd-t-side{color:#BDBDBD}\n.nabd-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}\n.nabd-header .nabd-wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px}\n.nabd-logo{display:inline-flex;align-items:baseline;gap:4px;font-size:32px;font-weight:700;letter-spacing:.02em;direction:ltr;justify-self:start}\n.nabd-logo i{width:9px;height:9px;border-radius:50%;background:var(--accent)}\n.nabd-nav{display:flex;gap:32px;font-size:15px;font-weight:500}\n.nabd-nav a{padding-block:8px;border-bottom:2px solid transparent;transition:border-color .2s}\n.nabd-nav a:hover,.nabd-nav a.nabd-on{border-color:var(--ink)}\n.nabd-icons{display:flex;justify-content:flex-end;gap:6px}\n.nabd-icons a,.nabd-menu-btn{position:relative;width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:none;border:0;cursor:pointer;transition:background .2s}\n.nabd-icons a:hover{background:var(--card)}\n.nabd-count{position:absolute;top:4px;inset-inline-end:2px;min-width:18px;height:18px;padding-inline:4px;border-radius:9px;background:var(--ink);color:#fff;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center}\n.nabd-menu-btn{display:none}\n.nabd-hero{margin:24px 24px 0;position:relative;height:clamp(480px,40vw,580px);background:var(--hero);overflow:hidden}\n.nabd-hero.nabd-hero{background:var(--hero)}\n.nabd-hero-media{position:absolute;inset:0}\n.nabd-hero-media img{transform:scaleX(-1);object-position:50% 20%}\n.nabd-hero-text{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;gap:22px;max-width:560px;padding-inline-start:max(56px,calc((100vw - 1360px)/2 + 16px))}\n.nabd-hero h1{margin:0;font-size:60px;line-height:1.15;font-weight:700}\n.nabd-hero p{margin:0;max-width:400px;font-size:17px;line-height:1.8;color:#363939}\n.nabd-hero-perks{display:none;gap:18px;flex-wrap:wrap;font-size:14px;color:#4A4A4A;list-style:none;margin:2px 0 0;padding:0}\n.nabd-hero-perks li{display:inline-flex;align-items:center;gap:6px}\n.nabd-hero-perks .nabd-ic{width:18px;height:18px}\n.nabd-cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:24px 0}\n.nabd-cat{position:relative;display:block;aspect-ratio:5/6;overflow:hidden;background:var(--card)}\n.nabd-cat img{transition:transform .7s ease}\n.nabd-cat:hover img{transform:scale(1.05)}\n.nabd-cat span{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);background:var(--dark);color:#fff;font-size:17px;font-weight:600;padding:11px 22px;border-radius:3px;white-space:nowrap;transition:background .2s}\n.nabd-cat:hover span{background:var(--accent)}\n.nabd-sec{padding-block:72px}\n.nabd-head{text-align:center;margin-bottom:36px}\n.nabd-head h2{margin:0 0 8px;font-size:40px;font-weight:700}\n.nabd-head p{margin:0;color:var(--muted);font-size:15px}\n.nabd-more{display:flex;justify-content:center;margin-top:40px}\n.nabd-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 24px}\n.nabd-pc{position:relative;text-align:center}\n.nabd-pc-img{position:relative;aspect-ratio:5/6;background:var(--card);overflow:hidden;margin-bottom:16px}\n.nabd-pc-media{display:block;height:100%}\n.nabd-pc-img img{transition:transform .6s ease}\n.nabd-pc:hover .nabd-pc-img img{transform:scale(1.04)}\n.nabd-badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--ink);color:#fff;font-size:12px;font-weight:500;padding:5px 10px;border-radius:2px}\n.nabd-badge.nabd-sale{background:var(--accent)}\n.nabd-badge.nabd-out{background:#fff;color:var(--ink)}\n.nabd-pc-add{position:absolute;inset-inline:12px;bottom:12px;height:44px;border:0;border-radius:3px;background:var(--ink);color:#fff;font-size:14px;font-weight:500;cursor:pointer;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s,background .2s}\n.nabd-pc-add:hover{background:var(--accent)}\n.nabd-pc:hover .nabd-pc-add,.nabd-pc-add:focus-visible{opacity:1;transform:none}\n.nabd-pc-add[disabled]{background:#9A9A9A;cursor:not-allowed}\n.nabd-pc h3{margin:0 0 8px;font-size:18px;font-weight:600}\n.nabd-price{font-size:15px;font-weight:600}\n.nabd-price s{margin-inline-start:8px;font-weight:400;color:var(--muted);font-size:14px}\n.nabd-price .nabd-now{color:var(--accent)}\n.nabd-swatches{display:flex;justify-content:center;gap:6px;margin-top:10px}\n.nabd-swatches i{width:14px;height:14px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.15)}\n.nabd-band{background:var(--card)}\n.nabd-band.nabd-band{background:var(--card)}\n.nabd-band .nabd-wrap{display:grid;grid-template-columns:1fr 1fr 1.05fr;gap:20px;align-items:center;padding-block:72px}\n.nabd-band-media{aspect-ratio:4/5;overflow:hidden}\n.nabd-band-text{padding-inline-start:36px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}\n.nabd-band-text .nabd-kick{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.02em}\n.nabd-band-text h2{margin:0;font-size:42px;line-height:1.2;font-weight:700}\n.nabd-band-text p{margin:0;max-width:360px;font-size:16px;line-height:1.8;color:#4A4A4A}\n.nabd-band-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}\n.nabd-band-list li{display:flex;align-items:center;gap:10px}\n.nabd-band-list li::before{content:\"\";width:6px;height:6px;border-radius:50%;background:var(--accent)}\n.nabd-look{padding-block:8px 80px}\n.nabd-look-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;max-width:1120px;margin-inline:auto}\n.nabd-look-media{aspect-ratio:686/497;overflow:hidden;background:var(--card)}\n.nabd-look-items{display:flex;flex-direction:column;gap:18px}\n.nabd-li{display:flex;gap:18px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}\n.nabd-li-img{flex:none;width:110px;aspect-ratio:5/6;background:var(--card);overflow:hidden}\n.nabd-li-info{display:flex;flex-direction:column;gap:6px;min-width:0}\n.nabd-li-info strong{font-size:18px;font-weight:600}\n.nabd-li-price{font-size:15px;font-weight:600}\n.nabd-li-opts{display:flex;gap:10px;margin-top:6px;flex-wrap:wrap}\n.nabd-li-opts select{font:inherit;font-size:14px;height:40px;padding-inline:12px 32px;border:1px solid #CFCFCF;border-radius:4px;background:#fff;color:var(--ink);cursor:pointer}\n.nabd-look-total{display:flex;justify-content:space-between;align-items:center;font-size:15px}\n.nabd-look-total strong{font-size:20px;font-weight:700}\n.nabd-look-add{width:100%;justify-content:center}\n.nabd-look-done{margin:0;min-height:20px;font-size:14px;color:#2E7D4F;font-weight:500}\n.nabd-cta{position:relative;height:440px;overflow:hidden;color:#fff;display:flex;align-items:center}\n.nabd-cta.nabd-cta{color:#fff}\n.nabd-cta>img{position:absolute;inset:0;object-position:50% 35%}\n.nabd-cta::after{content:\"\";position:absolute;inset:0;background:linear-gradient(to left,rgba(0,0,0,.6),rgba(0,0,0,.05) 60%)}\n.nabd-cta-text{position:relative;z-index:1;width:100%;display:flex;flex-direction:column;gap:16px;align-items:flex-start}\n.nabd-cta .nabd-kick{font-size:14px;font-weight:600;color:#F3B5A6}\n.nabd-cta h2{margin:0;font-size:46px;line-height:1.2;font-weight:700}\n.nabd-cta p{margin:0;font-size:16px;color:#E8E8E8;max-width:420px;line-height:1.8}\n.nabd-marquee{background:var(--dark);color:#fff;overflow:hidden;white-space:nowrap}\n.nabd-marquee-track{display:inline-flex;padding-block:20px;font-size:16px;font-weight:500;animation:run 48s linear infinite}\n.nabd-marquee-track span{display:inline-flex;align-items:center;gap:36px;padding-inline-end:36px}\n.nabd-marquee-track span::after{content:\"★\";color:var(--accent)}\n@keyframes run{from{transform:translateX(0)}to{transform:translateX(50%)}}\n@media (prefers-reduced-motion:reduce){\n .nabd-marquee-track{animation:none}\n}\n.nabd-footer{background:#242424;color:#D6D6D6}\n.nabd-f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;padding-block:64px 48px}\n.nabd-f-grid h4{margin:0 0 20px;color:#fff;font-size:19px;font-weight:600}\n.nabd-f-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:14px}\n.nabd-f-grid ul a:hover{color:#fff}\n.nabd-f-about .nabd-logo{color:#fff;font-size:28px;margin-bottom:14px}\n.nabd-f-about p{margin:0 0 20px;font-size:14px;line-height:1.8;max-width:380px}\n.nabd-news{display:flex;max-width:400px;border:1px solid #555;border-radius:4px;overflow:hidden}\n.nabd-news input{flex:1;min-width:0;background:none;border:0;padding:14px 16px;color:#fff;font:inherit;font-size:14px;outline:none}\n.nabd-news input::placeholder{color:#9A9A9A}\n.nabd-news button{border:0;background:#fff;color:var(--ink);font-weight:600;font-size:13px;padding-inline:20px;cursor:pointer}\n.nabd-legal{border-top:1px solid #3A3A3A}\n.nabd-legal .nabd-wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:22px;font-size:13px;color:#A8A8A8}\n.nabd-legal .nabd-wrap.nabd-wrap{color:#A8A8A8}\n.nabd-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n:where(.nabd-root) a:focus-visible,:where(.nabd-root) button:focus-visible,:where(.nabd-root) input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}\n@media (hover:none){\n .nabd-pc-add{opacity:1;transform:none}\n}\n@media (max-width:980px){\n .nabd-wrap{padding-inline:20px}\n .nabd-topbar .nabd-t-side{display:none}\n .nabd-topbar .nabd-wrap{justify-content:center;height:36px;font-size:12px}\n .nabd-header .nabd-wrap{height:64px}\n .nabd-nav,.nabd-icons .nabd-hide-m{display:none}\n .nabd-menu-btn{display:inline-flex;justify-self:start;order:-1}\n .nabd-logo{font-size:26px;justify-self:center}\n .nabd-hero{margin:0;height:auto;display:flex;flex-direction:column}\n .nabd-hero-media{position:relative;height:380px}\n .nabd-hero-media img{object-position:73% 25%}\n .nabd-hero-media::after{content:\"\";position:absolute;inset-inline:0;bottom:0;height:70px;background:linear-gradient(to top,var(--hero),rgba(237,234,230,0))}\n .nabd-hero-text{padding:8px 20px 32px;max-width:none;gap:14px}\n .nabd-hero h1{font-size:34px;line-height:1.2}\n .nabd-hero p{font-size:16px;line-height:1.75}\n .nabd-hero-text .nabd-btn{width:100%;justify-content:center;height:54px;font-size:16px}\n .nabd-hero-perks{display:flex}\n .nabd-cats{grid-template-columns:1fr 1fr;gap:12px;padding-top:12px}\n .nabd-cat span{bottom:14px;font-size:13px;padding:9px 16px}\n .nabd-sec{padding-block:52px}\n .nabd-head h2{font-size:28px}\n .nabd-grid4{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;scrollbar-width:none}\n .nabd-grid4::-webkit-scrollbar{display:none}\n .nabd-grid4 .nabd-pc{flex:0 0 calc((100% - 28px)/2.2);scroll-snap-align:start}\n .nabd-look-grid{grid-template-columns:1fr;gap:24px}\n .nabd-look-media{aspect-ratio:4/3}\n .nabd-cta{height:auto;min-height:420px}\n .nabd-cta::after{background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.25))}\n .nabd-cta-text{padding-block:48px}\n .nabd-cta h2{font-size:32px}\n .nabd-band .nabd-wrap{grid-template-columns:1fr 1fr;padding-block:52px;gap:12px}\n .nabd-band-text{grid-column:1/-1;padding:20px 0 0}\n .nabd-band-text h2{font-size:30px}\n .nabd-f-grid{grid-template-columns:1fr 1fr;gap:32px;padding-block:48px 32px}\n .nabd-f-about{grid-column:1/-1}\n}\n/* the prototype's inline styles */\n.nabd-i1{object-position:50% 30% !important}\n.nabd-i2{object-position:50% 25% !important}\n.nabd-i3{object-position:50% 40% !important}\n/* nabd-sportswear: added for the build */\n.nabd-hdr{display:contents}\n.nabd-ftr{display:contents}\n.nabd-icons .nabd-act{position:relative;width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;cursor:pointer;transition:background .2s}\n.nabd-icons .nabd-act:hover{background:var(--card)}\n.nabd-search-tool,.nabd-cart-tool{position:absolute;inset:0}\n.nabd-search-tool .bde-search-form-v2__toggle{position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;border:0;background:none;opacity:0;cursor:pointer}\n.nabd-cart-tool .bde-mini-cart-toggle{position:absolute;inset:0;display:block;padding:0;margin:0;border:0;background:none;color:inherit;text-decoration:none}\n.nabd-cart-tool .bde-mini-cart-toggle__subtotal,.nabd-cart-tool .bde-mini-cart-toggle__icon{display:none}\n.nabd-cart-tool .bde-mini-cart-toggle__counter{position:absolute;top:4px;inset-inline-end:2px;min-width:18px;height:18px;margin:0;padding:0 4px;border:0;border-radius:9px;background:var(--ink);color:#fff;font-size:11px;font-weight:600;line-height:1;display:flex;align-items:center;justify-content:center;transform:none;box-shadow:none}\n.nabd-cta>.section-container>img{position:absolute;inset:0;object-position:50% 35%}\n.nabd-pc-add.nabd-pc-add{display:block;padding:0;color:#fff}\n.nabd-pc-add.nabd-pc-add a.button{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font-size:0;line-height:1;box-shadow:none;cursor:pointer}\n.nabd-pc-add.nabd-pc-add a.button::after{content:\"أضف للسلة\";font-size:14px;font-weight:500}\n.nabd-pc-add.nabd-pc-add a.button.loading{opacity:.5}\n.nabd-pc-add.nabd-pc-add a.button.added::before{display:none}\n.nabd-pc-add .added_to_cart{display:none}\n.nabd-pc-add.nabd-pc-add:has(a.button:not(.add_to_cart_button)){background:#9A9A9A;cursor:not-allowed}\n.nabd-pc-add.nabd-pc-add a.button:not(.add_to_cart_button){pointer-events:none}\n.nabd-pc-add.nabd-pc-add a.button:not(.add_to_cart_button)::after{content:\"غير متوفر حالياً\"}\n.nabd-pc:has(.nabd-price del) .nabd-badge{background:var(--accent)}\n.nabd-pc:has(.nabd-pc-add a.button:not(.add_to_cart_button)) .nabd-badge{background:#fff;color:var(--ink)}\n.nabd-badge:empty{display:none}\n.nabd-price .woocommerce-Price-currencySymbol{display:none}\n.nabd-price bdi::after{content:\"ج.م\"}\n.nabd-price bdi{direction:rtl}\n.nabd-price .screen-reader-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n.nabd-price{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center}\n.nabd-price ins{text-decoration:none;order:-1;color:var(--accent)}\n.nabd-price del{margin-inline-start:8px;font-weight:400;color:var(--muted);font-size:14px}\n.nabd-swatches p{display:contents}\n.nabd-news>.bde-f-text{display:flex;flex:1;min-width:0}\n.nabd-hero.nabd-hero{width:auto}\n"
+      }
+     }
+    }
+   },
+   {
+    "id": "nabd-act",
+    "name": "nabd-act",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-badge",
+    "name": "nabd-badge",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-band",
+    "name": "nabd-band",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-band-list",
+    "name": "nabd-band-list",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-band-media",
+    "name": "nabd-band-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-band-text",
+    "name": "nabd-band-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-btn",
+    "name": "nabd-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-btn-accent",
+    "name": "nabd-btn-accent",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-cart-tool",
+    "name": "nabd-cart-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-cat",
+    "name": "nabd-cat",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-cats",
+    "name": "nabd-cats",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-cta",
+    "name": "nabd-cta",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-cta-text",
+    "name": "nabd-cta-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-f-about",
+    "name": "nabd-f-about",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-f-grid",
+    "name": "nabd-f-grid",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-footer",
+    "name": "nabd-footer",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-ftr",
+    "name": "nabd-ftr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-grid4",
+    "name": "nabd-grid4",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-hdr",
+    "name": "nabd-hdr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-head",
+    "name": "nabd-head",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-header",
+    "name": "nabd-header",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-hero",
+    "name": "nabd-hero",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-hero-media",
+    "name": "nabd-hero-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-hero-perks",
+    "name": "nabd-hero-perks",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-hero-text",
+    "name": "nabd-hero-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-hide-m",
+    "name": "nabd-hide-m",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-i1",
+    "name": "nabd-i1",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-i2",
+    "name": "nabd-i2",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-i3",
+    "name": "nabd-i3",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-ic",
+    "name": "nabd-ic",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-icons",
+    "name": "nabd-icons",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-kick",
+    "name": "nabd-kick",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-legal",
+    "name": "nabd-legal",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-li",
+    "name": "nabd-li",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-li-img",
+    "name": "nabd-li-img",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-li-info",
+    "name": "nabd-li-info",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-li-opts",
+    "name": "nabd-li-opts",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-li-price",
+    "name": "nabd-li-price",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-logo",
+    "name": "nabd-logo",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-look",
+    "name": "nabd-look",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-look-add",
+    "name": "nabd-look-add",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-look-done",
+    "name": "nabd-look-done",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-look-grid",
+    "name": "nabd-look-grid",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-look-items",
+    "name": "nabd-look-items",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-look-media",
+    "name": "nabd-look-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-look-total",
+    "name": "nabd-look-total",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-marquee",
+    "name": "nabd-marquee",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-marquee-track",
+    "name": "nabd-marquee-track",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-menu-btn",
+    "name": "nabd-menu-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-more",
+    "name": "nabd-more",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-nav",
+    "name": "nabd-nav",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-news",
+    "name": "nabd-news",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-on",
+    "name": "nabd-on",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-pc",
+    "name": "nabd-pc",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-pc-add",
+    "name": "nabd-pc-add",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-pc-img",
+    "name": "nabd-pc-img",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-pc-media",
+    "name": "nabd-pc-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-price",
+    "name": "nabd-price",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-root",
+    "name": "nabd-root",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-search-tool",
+    "name": "nabd-search-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-sec",
+    "name": "nabd-sec",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-sr",
+    "name": "nabd-sr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-swatches",
+    "name": "nabd-swatches",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-t-side",
+    "name": "nabd-t-side",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-topbar",
+    "name": "nabd-topbar",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "nabd-wrap",
+    "name": "nabd-wrap",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "nabd-sportswear",
+    "properties": []
+   },
+   {
+    "id": "store-scheme-default",
+    "name": "store-scheme-default",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-alt",
+    "name": "store-scheme-alt",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-inverse",
+    "name": "store-scheme-inverse",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-highlight",
+    "name": "store-scheme-highlight",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-media",
+    "name": "store-scheme-media",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "nabd-sportswear",
+   "Glowply"
+  ]
+ },
+ "categories": [
+  {
+   "name": "إكسسوارات",
+   "slug": "%d8%a5%d9%83%d8%b3%d8%b3%d9%88%d8%a7%d8%b1%d8%a7%d8%aa",
+   "count": 1,
+   "image": "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img05-0c13b4.webp"
+  },
+  {
+   "name": "رجال",
+   "slug": "%d8%b1%d8%ac%d8%a7%d9%84",
+   "count": 5,
+   "image": null
+  },
+  {
+   "name": "ملابس التمرين",
+   "slug": "%d9%85%d9%84%d8%a7%d8%a8%d8%b3-%d8%a7%d9%84%d8%aa%d9%85%d8%b1%d9%8a%d9%86",
+   "count": 3,
+   "image": "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img02-fdd287.webp"
+  },
+  {
+   "name": "ملابس رياضية",
+   "slug": "%d9%85%d9%84%d8%a7%d8%a8%d8%b3-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9",
+   "count": 4,
+   "image": "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img04-289332.webp"
+  },
+  {
+   "name": "نساء",
+   "slug": "%d9%86%d8%b3%d8%a7%d8%a1",
+   "count": 2,
+   "image": null
+  }
+ ],
+ "products": [
+  {
+   "name": "شورت جري أسود",
+   "price": "450",
+   "regular_price": "450",
+   "minor_unit": 0,
+   "short_description": "<p><i style=\"background:#1A1A1A\"></i><i style=\"background:#2C3E64\"></i></p>",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84",
+    "%d9%85%d9%84%d8%a7%d8%a8%d8%b3-%d8%a7%d9%84%d8%aa%d9%85%d8%b1%d9%8a%d9%86"
+   ],
+   "images": [
+    "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img06-a93f1e.webp"
+   ]
+  },
+  {
+   "name": "هودي رمادي قطن",
+   "price": "990",
+   "regular_price": "990",
+   "minor_unit": 0,
+   "short_description": "<p><i style=\"background:#C9C9C9\"></i><i style=\"background:#1A1A1A\"></i><i style=\"background:#2E4A3A\"></i></p>",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84",
+    "%d9%85%d9%84%d8%a7%d8%a8%d8%b3-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9"
+   ],
+   "images": [
+    "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img07-92e9c6.webp"
+   ]
+  },
+  {
+   "name": "تيشيرت قطن نبيتي",
+   "price": "350",
+   "regular_price": "350",
+   "minor_unit": 0,
+   "short_description": "<p><i style=\"background:#7A1E2C\"></i><i style=\"background:#1A1A1A\"></i><i style=\"background:#F2F2F2\"></i></p>",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84",
+    "%d9%85%d9%84%d8%a7%d8%a8%d8%b3-%d8%a7%d9%84%d8%aa%d9%85%d8%b1%d9%8a%d9%86"
+   ],
+   "images": [
+    "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img08-4322dc.webp"
+   ]
+  },
+  {
+   "name": "شورت قطن بطبعة",
+   "price": "440",
+   "regular_price": "520",
+   "minor_unit": 0,
+   "short_description": "<p><i style=\"background:#3A4450\"></i></p>",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84",
+    "%d9%85%d9%84%d8%a7%d8%a8%d8%b3-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9"
+   ],
+   "images": [
+    "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img09-98bdc6.webp"
+   ]
+  },
+  {
+   "name": "شنطة جيم جلد",
+   "price": "1650",
+   "regular_price": "1650",
+   "minor_unit": 0,
+   "short_description": "<p><i style=\"background:#1A1A1A\"></i><i style=\"background:#6B4A2E\"></i></p>",
+   "description": "",
+   "categories": [
+    "%d8%a5%d9%83%d8%b3%d8%b3%d9%88%d8%a7%d8%b1%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img12-1df4c1.webp"
+   ]
+  },
+  {
+   "name": "سويت شيرت رمادي",
+   "price": "850",
+   "regular_price": "850",
+   "minor_unit": 0,
+   "short_description": "<p><i style=\"background:#B5B5B5\"></i><i style=\"background:#1F2A44\"></i></p>",
+   "description": "",
+   "categories": [
+    "%d9%85%d9%84%d8%a7%d8%a8%d8%b3-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9",
+    "%d9%86%d8%b3%d8%a7%d8%a1"
+   ],
+   "images": [
+    "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img13-141545.webp"
+   ]
+  },
+  {
+   "name": "تيشيرت أبيض بأكمام طويلة",
+   "price": "420",
+   "regular_price": "420",
+   "minor_unit": 0,
+   "short_description": "<p><i style=\"background:#F4F4F2\"></i><i style=\"background:#1A1A1A\"></i></p>",
+   "description": "",
+   "categories": [
+    "%d9%85%d9%84%d8%a7%d8%a8%d8%b3-%d8%a7%d9%84%d8%aa%d9%85%d8%b1%d9%8a%d9%86",
+    "%d9%86%d8%b3%d8%a7%d8%a1"
+   ],
+   "images": [
+    "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img14-9f18f6.webp"
+   ]
+  },
+  {
+   "name": "بنطلون رمادي مريح",
+   "price": "790",
+   "regular_price": "790",
+   "minor_unit": 0,
+   "short_description": "<p><i style=\"background:#BDBAB4\"></i><i style=\"background:#1A1A1A\"></i></p>",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84",
+    "%d9%85%d9%84%d8%a7%d8%a8%d8%b3-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d8%a9"
+   ],
+   "images": [
+    "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img15-05d6af.webp"
+   ]
+  }
+ ],
+ "photos": [
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img01.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img01-150x150.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img01-300x125.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img01-1024x426.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img01-768x320.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img01-1536x639.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img01-300x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img01-600x250.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img10.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img10-150x150.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img10-254x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img10-300x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img11.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img11-150x150.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img11-254x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img11-300x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img16.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img16-150x150.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img16-300x217.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img16-300x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img16-600x435.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img17.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img17-150x150.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img17-254x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img17-300x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img18.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img18-150x150.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img18-254x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img18-300x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img19.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img19-150x150.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img19-300x114.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img19-1024x390.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img19-768x293.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img19-1536x586.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img19-300x300.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img19-600x229.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img05-0c13b4.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img02-fdd287.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img04-289332.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img06-a93f1e.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img07-92e9c6.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img08-4322dc.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img09-98bdc6.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img12-1df4c1.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img13-141545.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img14-9f18f6.webp",
+  "https://glowplylibrary.com/nabd-sportswear/wp-content/uploads/sites/168/2026/12/nabd-sportswear-img15-05d6af.webp"
+ ]
+}

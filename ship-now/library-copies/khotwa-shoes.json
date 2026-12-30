@@ -1,0 +1,1617 @@
+{
+ "slug": "khotwa-shoes",
+ "url": "https://glowplylibrary.com/khotwa-shoes/",
+ "saved_at": "2026-12-30T21:52:46.748Z",
+ "home_id": "49",
+ "pages": [
+  {
+   "id": 49,
+   "postData": {
+    "post_title": "الرئيسية",
+    "post_name": "%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"khotwa-root\",\"khotwa-hero\"],\"friendlyName\":\"\\u0627\\u0644\\u0648\\u0627\\u062c\\u0647\\u0629\"}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-hero-media\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01.webp\",\"lazy_load\":false,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u062d\\u0630\\u0627\\u0621 \\u062c\\u0644\\u062f \\u0628\\u0646\\u064a \\u0628\\u0631\\u0628\\u0627\\u0637 \\u0648\\u0643\\u0639\\u0628 \\u062e\\u0634\\u0628 \\u0639\\u0644\\u0649 \\u0643\\u0631\\u0633\\u064a \\u062c\\u0644\\u062f\",\"media\":{\"id\":20,\"filename\":\"khotwa-shoes-img01.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01.webp\",\"alt\":\"\\u062d\\u0630\\u0627\\u0621 \\u062c\\u0644\\u062f \\u0628\\u0646\\u064a \\u0628\\u0631\\u0628\\u0627\\u0637 \\u0648\\u0643\\u0639\\u0628 \\u062e\\u0634\\u0628 \\u0639\\u0644\\u0649 \\u0643\\u0631\\u0633\\u064a \\u062c\\u0644\\u062f\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":150,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-300x150.webp\",\"orientation\":\"landscape\"},\"large\":{\"height\":512,\"width\":1024,\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-1024x512.webp\",\"orientation\":\"landscape\"},\"medium_large\":{\"height\":384,\"width\":768,\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-768x384.webp\",\"orientation\":\"landscape\"},\"1536x1536\":{\"height\":768,\"width\":1536,\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-1536x768.webp\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":300,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-600x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01.webp\",\"height\":960,\"width\":1920,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01.webp 1920w, https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-300x150.webp 300w, https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-1024x512.webp 1024w, https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-768x384.webp 768w, https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-1536x768.webp 1536w, https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/wp-content\\/uploads\\/sites\\/166\\/2026\\/12\\/khotwa-shoes-img01-600x300.webp 600w\",\"sizes\":\"(max-width: 1920px) 100vw, 1920px\"}},\"alt\":\"from_media_library\"}}}},\"children\":[]}]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-wrap\",\"khotwa-hero-in\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-hero-text\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0648\\u0635\\u0644 \\u062d\\u062f\\u064a\\u062b\\u0627\\u064b\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khotwa-hero-kick\"]}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0646\\u0627\\u0642\\u0629 \\u0641\\u064a<br>\\u0643\\u0644 \\u062e\\u0637\\u0648\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0635\\u0645\\u064a\\u0645\\u0627\\u062a \\u062c\\u062f\\u064a\\u062f\\u0629 \\u0628\\u062e\\u0627\\u0645\\u0627\\u062a \\u0645\\u0631\\u064a\\u062d\\u0629 \\u0648\\u0623\\u0644\\u0648\\u0627\\u0646 \\u062a\\u0646\\u0627\\u0633\\u0628 \\u0643\\u0644 \\u0625\\u0637\\u0644\\u0627\\u0644\\u0629. \\u0627\\u062e\\u062a\\u0627\\u0631 \\u0627\\u0644\\u0645\\u0648\\u062f\\u064a\\u0644 \\u0627\\u0644\\u0644\\u064a \\u064a\\u0639\\u0628\\u0651\\u0631 \\u0639\\u0646\\u0643 \\u0648\\u0627\\u0645\\u0634\\u064a \\u0628\\u062b\\u0642\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \\u0627\\u0644\\u062c\\u062f\\u064a\\u062f\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/shop\\/?orderby=date\"}},\"meta\":{\"classes\":[\"khotwa-hero-btn\"]}}},\"children\":[]}]}]}]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"khotwa-root\",\"khotwa-wrap\",\"khotwa-sec\"],\"friendlyName\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \\u062d\\u0633\\u0628 \\u0627\\u0644\\u0646\\u0648\\u0639\"}}},\"children\":[{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-sec-head\"]}}},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \\u062d\\u0633\\u0628 \\u0627\\u0644\\u0646\\u0648\\u0639\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]},{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-seg\"]}}},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u062c\\u0627\\u0644\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%b1%d8%ac%d8%a7%d9%84%d9%8a\\/\"}},\"meta\":{\"classes\":[\"khotwa-on\"]}}},\"children\":[]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0631\\u064a\\u0645\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%ad%d8%b1%d9%8a%d9%85%d9%8a\\/\"}}}},\"children\":[]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0637\\u0641\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%a3%d8%b7%d9%81%d8%a7%d9%84\\/\"}}}},\"children\":[]}]}]},{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\TermLoopBuilder\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":53},\"advanced\":{\"raw_mode\":true},\"query\":{\"load_terms_by_query\":true,\"taxonomy\":\"product_cat\",\"hide_empty\":false,\"limit\":5,\"term_query\":\"return ['taxonomy' => 'product_cat', 'hide_empty' => false, 'orderby' => 'menu_order', 'number' => 5, 'exclude' => [(int) get_option('default_product_cat')]];\"}},\"meta\":{\"classes\":[\"khotwa-cats\"]}}},\"children\":[]}]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"khotwa-root\",\"khotwa-wrap\",\"khotwa-sec\",\"khotwa-flush\"],\"friendlyName\":\"\\u0648\\u0635\\u0644 \\u062d\\u062f\\u064a\\u062b\\u0627\\u064b\"}}},\"children\":[{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-sec-head\"]}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0648\\u0635\\u0644 \\u062d\\u062f\\u064a\\u062b\\u0627\\u064b\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]},{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/shop\\/?orderby=date\"}},\"meta\":{\"classes\":[\"khotwa-ulink\"]}}},\"children\":[{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0627\\u0644\\u0643\\u0644 \"}}}},\"children\":[]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-i2\",\"khotwa-ic\"]}}},\"children\":[]}]}]},{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":58},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\"}}}},\"meta\":{\"classes\":[\"khotwa-grid4\"]}}},\"children\":[]}]},{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"khotwa-root\",\"khotwa-wrap\",\"khotwa-sec\",\"khotwa-flush\"],\"friendlyName\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0645\\u0628\\u064a\\u0639\\u0627\\u064b\"}}},\"children\":[{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-sec-head\"]}}},\"children\":[{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0645\\u0628\\u064a\\u0639\\u0627\\u064b\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]},{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/shop\\/?orderby=popularity\"}},\"meta\":{\"classes\":[\"khotwa-ulink\"]}}},\"children\":[{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0627\\u0644\\u0643\\u0644 \"}}}},\"children\":[]},{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-i2\",\"khotwa-ic\"]}}},\"children\":[]}]}]},{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":63},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"php\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\"},\"php\":\"return ['post_type' => 'product', 'post_status' => 'publish', 'posts_per_page' => 4, 'meta_key' => 'total_sales', 'orderby' => 'meta_value_num', 'order' => 'DESC'];\"}}},\"meta\":{\"classes\":[\"khotwa-grid4\"]}}},\"children\":[]}]}]},\"_nextNodeId\":132,\"status\":\"exported\"}"
+   }
+  }
+ ],
+ "templates": {
+  "templateIds": [],
+  "headerIds": [
+   {
+    "id": 41,
+    "title": "KHOTWA · الهيدر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_header",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-root\",\"khotwa-hdr\",\"store-scheme-default\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-topbar\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-wrap\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u0627\\u0644\\u0645\\u0642\\u0627\\u0633 \\u0645\\u062c\\u0627\\u0646\\u0627\\u064b \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"nav\"}}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u062a\\u0628\\u0651\\u0639 \\u0637\\u0644\\u0628\\u0643\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/my-account\\/\"}}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0644\\u064a\\u0644 \\u0627\\u0644\\u0645\\u0642\\u0627\\u0633\\u0627\\u062a\",\"url\":\"#\"}}}},\"children\":[]}]}]}]},{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"header\",\"attributes\":[{\"name\":\"id\",\"value\":\"hdr\"}]}},\"meta\":{\"classes\":[\"khotwa-header\"]}}},\"children\":[{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-wrap\"]}}},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-i1\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0642\\u0627\\u0626\\u0645\\u0629\"}]}},\"meta\":{\"classes\":[\"khotwa-menu-btn\"]}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 7h16M4 12h16M4 17h16\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"KHOTWA\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/\"}},\"meta\":{\"classes\":[\"khotwa-logo\",\"khotwa-lat\"]}}},\"children\":[]}]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"nav\"}},\"meta\":{\"classes\":[\"khotwa-nav\"]}}},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u062c\\u0627\\u0644\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%b1%d8%ac%d8%a7%d9%84%d9%8a\\/\"}}}},\"children\":[]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0631\\u064a\\u0645\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%ad%d8%b1%d9%8a%d9%85%d9%8a\\/\"}}}},\"children\":[]},{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0637\\u0641\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%a3%d8%b7%d9%81%d8%a7%d9%84\\/\"}}}},\"children\":[]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u064a\\u0627\\u0636\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a\\/\"}}}},\"children\":[]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0643\\u0627\\u062c\\u0648\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d9%83%d8%a7%d8%ac%d9%88%d8%a7%d9%84\\/\"}}}},\"children\":[]},{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0639\\u0631\\u0648\\u0636\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/shop\\/\"}},\"meta\":{\"classes\":[\"khotwa-hot\"]}}},\"children\":[]}]},{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-actions\"]}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-act\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0628\\u062d\\u062b\"}]}}}},\"children\":[{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"11\\\" cy=\\\"11\\\" r=\\\"7\\\"><\\/circle><path d=\\\"m20 20-3.5-3.5\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\SearchFormV2\",\"properties\":{\"content\":{\"content\":{\"value\":\"[breakdance_dynamic field='search_query']\",\"limit_to_post_type\":\"product\",\"placeholder\":\"\\u0627\\u0628\\u062d\\u062b \\u0639\\u0646 \\u0645\\u0646\\u062a\\u062c\"}},\"meta\":{\"classes\":[\"khotwa-search-tool\"]},\"design\":{\"form\":{\"mode\":\"modal\",\"toggle_style\":\"icon\",\"modal_position\":\"top\"}}}},\"children\":[]}]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/my-account\\/\"}},\"meta\":{\"classes\":[\"khotwa-hide-m\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u062d\\u0633\\u0627\\u0628\\u064a\"}]}}}},\"children\":[{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"12\\\" cy=\\\"8\\\" r=\\\"4\\\"><\\/circle><path d=\\\"M4 21c0-4 4-6 8-6s8 2 8 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]}]},{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-act\"]}}},\"children\":[{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M5 8h14l-1 13H6L5 8z\\\"><\\/path><path d=\\\"M9 8V6a3 3 0 0 1 6 0v2\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]},{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\MiniCart\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-cart-tool\"]},\"content\":{\"content\":{\"link\":{\"hide_subtotal\":true,\"hide_subtotal_when_empty\":true,\"hide_count\":false,\"hide_count_when_empty\":false},\"cart\":{\"primary_button\":\"checkout\",\"continue_shopping_link\":\"shop\",\"open_cart_on_add\":true}}},\"design\":{\"cart\":{\"style\":\"sidebar\",\"sidebar_position\":\"right\"}}}},\"children\":[]}]}]}]}]}]}]},\"_nextNodeId\":129,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "footerIds": [
+   {
+    "id": 45,
+    "title": "KHOTWA · الفوتر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_footer",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":281,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"footer\"}},\"meta\":{\"classes\":[\"khotwa-root\",\"store-scheme-default\"]}}},\"children\":[{\"id\":243,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-services\"]}}},\"children\":[{\"id\":242,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-wrap\"]}}},\"children\":[{\"id\":226,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-svc\"]}}},\"children\":[{\"id\":222,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 12a8 8 0 1 0 2.4-5.7\\\"><\\/path><path d=\\\"M4 4v4h4\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]},{\"id\":225,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":223,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u0627\\u0644\\u0645\\u0642\\u0627\\u0633 \\u0645\\u062c\\u0627\\u0646\\u0627\\u064b\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":224,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":231,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-svc\"]}}},\"children\":[{\"id\":227,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M3 6h11v10H3zM14 10h4l3 3v3h-7\\\"><\\/path><circle cx=\\\"7\\\" cy=\\\"18\\\" r=\\\"1.7\\\"><\\/circle><circle cx=\\\"17\\\" cy=\\\"18\\\" r=\\\"1.7\\\"><\\/circle><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]},{\"id\":230,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":228,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0648\\u0635\\u064a\\u0644 \\u0633\\u0631\\u064a\\u0639\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":229,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0644\\u0643\\u0644 \\u0627\\u0644\\u0645\\u062d\\u0627\\u0641\\u0638\\u0627\\u062a\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":236,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-svc\"]}}},\"children\":[{\"id\":232,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z\\\"><\\/path><path d=\\\"m9 12 2 2 4-4\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]},{\"id\":235,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":233,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0623\\u0635\\u0644\\u064a\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":234,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062c\\u0648\\u062f\\u0629 \\u0645\\u0636\\u0645\\u0648\\u0646\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":241,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-svc\"]}}},\"children\":[{\"id\":237,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><rect x=\\\"3\\\" y=\\\"6\\\" width=\\\"18\\\" height=\\\"13\\\" rx=\\\"2\\\"><\\/rect><path d=\\\"M3 10h18\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]},{\"id\":240,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":238,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0641\\u0639 \\u0622\\u0645\\u0646\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":239,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645 \\u0623\\u0648 \\u0628\\u0627\\u0644\\u0628\\u0637\\u0627\\u0642\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]}]}]},{\"id\":280,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-footer\"]}}},\"children\":[{\"id\":276,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-wrap\",\"khotwa-foot-grid\"]}}},\"children\":[{\"id\":246,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-foot-about\"]}}},\"children\":[{\"id\":244,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0646 \\u0627\\u0644\\u0645\\u062a\\u062c\\u0631\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":245,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u062d\\u0630\\u064a\\u0629 \\u0645\\u062e\\u062a\\u0627\\u0631\\u0629 \\u0628\\u0639\\u0646\\u0627\\u064a\\u0629 \\u0644\\u0643\\u0644 \\u064a\\u0648\\u0645 \\u0648\\u0644\\u0643\\u0644 \\u0645\\u0646\\u0627\\u0633\\u0628\\u0629\\u060c \\u0628\\u062e\\u0627\\u0645\\u0627\\u062a \\u0645\\u0631\\u064a\\u062d\\u0629 \\u0648\\u062a\\u0635\\u0645\\u064a\\u0645\\u0627\\u062a \\u062a\\u0643\\u0645\\u0651\\u0644 \\u0625\\u0637\\u0644\\u0627\\u0644\\u062a\\u0643 \\u0648\\u062a\\u0645\\u0634\\u064a \\u0645\\u0639\\u0627\\u0643 \\u0641\\u064a \\u0643\\u0644 \\u062e\\u0637\\u0648\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]}]},{\"id\":257,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":247,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":256,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":249,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":248,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u062c\\u0627\\u0644\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%b1%d8%ac%d8%a7%d9%84%d9%8a\\/\"}}}},\"children\":[]}]},{\"id\":251,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":250,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0631\\u064a\\u0645\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%ad%d8%b1%d9%8a%d9%85%d9%8a\\/\"}}}},\"children\":[]}]},{\"id\":253,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":252,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0637\\u0641\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/product-category\\/%d8%a3%d8%b7%d9%81%d8%a7%d9%84\\/\"}}}},\"children\":[]}]},{\"id\":255,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":254,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0639\\u0631\\u0648\\u0636\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/shop\\/\"}}}},\"children\":[]}]}]}]},{\"id\":268,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":258,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u0648\\u0627\\u0628\\u0637 \\u0633\\u0631\\u064a\\u0639\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":267,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":260,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":259,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/\"}}}},\"children\":[]}]},{\"id\":262,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":261,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0645\\u062a\\u062c\\u0631\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/shop\\/\"}}}},\"children\":[]}]},{\"id\":264,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":263,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0633\\u0644\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/cart\\/\"}}}},\"children\":[]}]},{\"id\":266,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":265,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u062a\\u0645\\u0627\\u0645 \\u0627\\u0644\\u0637\\u0644\\u0628\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khotwa-shoes\\/checkout\\/\"}}}},\"children\":[]}]}]}]},{\"id\":275,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-news\"]}}},\"children\":[{\"id\":269,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0634\\u062a\\u0631\\u0643 \\u0641\\u064a \\u0646\\u0634\\u0631\\u062a\\u0646\\u0627\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":270,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0643\\u0646 \\u0623\\u0648\\u0644 \\u0645\\u0646 \\u064a\\u0639\\u0631\\u0641 \\u0628\\u0627\\u0644\\u0645\\u0648\\u062f\\u064a\\u0644\\u0627\\u062a \\u0627\\u0644\\u062c\\u062f\\u064a\\u062f\\u0629 \\u0648\\u0627\\u0644\\u0639\\u0631\\u0648\\u0636.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":274,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"form\"}}}},\"children\":[{\"id\":271,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<label for=\\\"nl\\\" class=\\\"khotwa-sr\\\">\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a<\\/label><input id=\\\"nl\\\" type=\\\"email\\\" placeholder=\\\"\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\\">\"}}}},\"children\":[]},{\"id\":273,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0634\\u062a\\u0631\\u0627\\u0643\"}]}}}},\"children\":[{\"id\":272,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]}]}]}]}]},{\"id\":279,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-wrap\",\"khotwa-legal\"]}}},\"children\":[{\"id\":277,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u00a9 2026 KHOTWA. \\u062c\\u0645\\u064a\\u0639 \\u0627\\u0644\\u062d\\u0642\\u0648\\u0642 \\u0645\\u062d\\u0641\\u0648\\u0638\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":278,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645 \\u00b7 \\u0628\\u0637\\u0627\\u0642\\u0627\\u062a \\u0628\\u0646\\u0643\\u064a\\u0629 \\u00b7 \\u0645\\u062d\\u0627\\u0641\\u0638 \\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":282,\"data\":{\"type\":\"EssentialElements\\\\FJavaScriptCode\",\"properties\":{\"content\":{\"content\":{\"javascript_code\":\"\\/* The prototype's header script: the header over the hero turns solid once the page scrolls past 40px. *\\/\\n(function(){var h=document.getElementById(\\\"hdr\\\");if(!h)return;function f(){h.classList.toggle(\\\"khotwa-solid\\\",window.scrollY>40);}f();window.addEventListener(\\\"scroll\\\",f,{passive:true});})();\\n\"}}}},\"children\":[]}]}]},\"_nextNodeId\":283,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "popupIds": [],
+  "blockIds": [
+   {
+    "id": 63,
+    "title": "KHOTWA · بطاقة منتج (الأكثر مبيعاً)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"khotwa-pc\"]}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khotwa-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"khotwa-tag\"]}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u0641 \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"khotwa-pc-wish\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]}]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-pc-add\"]}}},\"children\":[]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_excerpt']\",\"text_dynamic_meta\":{\"field\":\"post_excerpt\",\"shortcode\":\"[breakdance_dynamic field='post_excerpt']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"small\"}}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khotwa-price\"]}}},\"children\":[]}]}]},\"_nextNodeId\":112,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 58,
+    "title": "KHOTWA · بطاقة منتج (وصل حديثاً)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"khotwa-pc\"]}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khotwa-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"khotwa-tag\"]}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u0641 \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"khotwa-pc-wish\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]}]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"khotwa-pc-add\"]}}},\"children\":[]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_excerpt']\",\"text_dynamic_meta\":{\"field\":\"post_excerpt\",\"shortcode\":\"[breakdance_dynamic field='post_excerpt']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"small\"}}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khotwa-price\"]}}},\"children\":[]}]}]},\"_nextNodeId\":112,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 53,
+    "title": "KHOTWA · بطاقة نوع",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khotwa-cat\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"media_dynamic_meta\":{\"field\":\"woocommerce_category_image\",\"shortcode\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"from_media_library\"}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khotwa-cat-name\"]}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khotwa-ic\"]}}},\"children\":[]}]}]}]},\"_nextNodeId\":105,\"status\":\"exported\"}"
+    }
+   }
+  ]
+ },
+ "settings": {
+  "globalSettings": {
+   "settings": {
+    "colors": {
+     "brand": "{var-store-button}",
+     "brand_hover": "{var-store-button-hover}",
+     "text": "{var-store-text}",
+     "headings": "{var-store-text}",
+     "links": "{var-store-link}",
+     "links_hover": "{var-store-link}",
+     "background": "{var-store-bg}"
+    },
+    "buttons": {
+     "primary": {
+      "background": "{var-store-button}",
+      "background_hover": "{var-store-button-hover}",
+      "typography": {
+       "color": "{var-store-on-button}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "secondary": {
+      "color": "{var-store-border-strong}",
+      "color_hover": "{var-store-button}",
+      "background_hover": "{var-store-button}",
+      "typography": {
+       "color": "{var-store-text}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "outline": true
+     }
+    },
+    "forms": {
+     "fields": {
+      "background": "{var-store-surface}",
+      "focused": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-focus}"
+      },
+      "placeholder": "{var-store-text-muted}",
+      "required": {
+       "color": "{var-store-error}"
+      },
+      "advanced": {
+       "radio_checkbox": {
+        "color": "{var-store-button}"
+       }
+      }
+     },
+     "typography": {
+      "labels": {
+       "color": "{var-store-text}"
+      },
+      "values": {
+       "color": "{var-store-text}"
+      }
+     }
+    },
+    "woocommerce": {
+     "colors": {
+      "brand": "{var-store-button}",
+      "brand_hover": "{var-store-button-hover}",
+      "text": "{var-store-text}",
+      "headings": "{var-store-text}",
+      "borders": "{var-store-border}",
+      "text_on_brand": "{var-store-on-button}"
+     },
+     "other": {
+      "notices": {
+       "success": {
+        "background": "{var-store-success-soft}",
+        "text": "{var-store-success}",
+        "icon": "{var-store-success}",
+        "link": "{var-store-success}"
+       },
+       "error": {
+        "background": "{var-store-error-soft}",
+        "text": "{var-store-error}",
+        "icon": "{var-store-error}",
+        "link": "{var-store-error}"
+       },
+       "info": {
+        "background": "{var-store-surface}",
+        "text": "{var-store-text}",
+        "icon": "{var-store-text}",
+        "link": "{var-store-link}"
+       }
+      },
+      "sale_badge": {
+       "background": "{var-store-accent}",
+       "text": "{var-store-on-accent}",
+       "font_size": {
+        "breakpoint_base": {
+         "number": "{var-store-text-sm}",
+         "unit": "custom",
+         "style": "{var-store-text-sm}"
+        }
+       },
+       "font_weight": "{var-store-font-body-strong}"
+      },
+      "ratings": {
+       "star_color": "{var-store-rating}"
+      },
+      "product_images": {
+       "border_color": "{var-store-border}"
+      },
+      "wrappers": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-border}"
+      },
+      "tables": {
+       "header": "{var-store-surface}",
+       "background": "{var-store-bg}",
+       "border": "{var-store-border}"
+      },
+      "payment_box": {
+       "background": "{var-store-surface}",
+       "border_color": "{var-store-border}"
+      },
+      "widgets": {
+       "chip_background_hover": "{var-store-surface}",
+       "chip_text": "{var-store-text}",
+       "chip_text_hover": "{var-store-link}"
+      },
+      "misc": {
+       "remove_item_from_cart": "{var-store-text-muted}",
+       "select2_active_item": "{var-store-surface}"
+      }
+     },
+     "buttons_links": {
+      "text_links": {
+       "color": "{var-store-link}",
+       "color_hover": "{var-store-link}"
+      },
+      "disabled": {
+       "background": "{var-store-surface}",
+       "text": "{var-store-text-muted}"
+      }
+     },
+     "typography": {
+      "sizes": {
+       "small": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-sm}",
+          "unit": "custom",
+          "style": "{var-store-text-sm}"
+         }
+        }
+       },
+       "standard": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "medium": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "large": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-lg}",
+          "unit": "custom",
+          "style": "{var-store-text-lg}"
+         }
+        }
+       },
+       "extra_large": {
+        "font": "{var-store-font-heading}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-title-md}",
+          "unit": "custom",
+          "style": "{var-store-title-md}"
+         }
+        }
+       }
+      },
+      "weights": {
+       "normal": "400",
+       "medium": "{var-store-font-body-strong}",
+       "heavy": "{var-store-font-body-strong}"
+      }
+     }
+    },
+    "typography": {
+     "heading_font": "{var-store-font-heading}",
+     "body_font": "{var-store-font-body}",
+     "advanced": {
+      "body": {
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontSize": {
+           "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+           }
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-body}",
+            "unit": "custom",
+            "style": "{var-store-leading-body}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "headings": {
+       "all_headings": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontWeight": {
+            "breakpoint_base": "{var-store-font-heading-weight}"
+           },
+           "lineHeight": {
+            "breakpoint_base": {
+             "number": "{var-store-leading-heading}",
+             "unit": "custom",
+             "style": "{var-store-leading-heading}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h1": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-lg}",
+             "unit": "custom",
+             "style": "{var-store-title-lg}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h2": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-md}",
+             "unit": "custom",
+             "style": "{var-store-title-md}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h3": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h4": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h5": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h6": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "base_size": {
+      "breakpoint_base": {
+       "number": 16,
+       "unit": "px",
+       "style": "16px"
+      }
+     },
+     "ratio": {
+      "breakpoint_base": 1.333,
+      "breakpoint_tablet_portrait": 1.25,
+      "breakpoint_phone_landscape": 1.2
+     }
+    }
+   }
+  }
+ },
+ "presets": [],
+ "variables": {
+  "variables": [
+   {
+    "id": "store-bg",
+    "cssVariableName": "store-bg",
+    "label": "store-bg",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text",
+    "cssVariableName": "store-text",
+    "label": "store-text",
+    "value": "#040404",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-surface",
+    "cssVariableName": "store-surface",
+    "label": "store-surface",
+    "value": "#F2F2F2",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-muted",
+    "cssVariableName": "store-text-muted",
+    "label": "store-text-muted",
+    "value": "#5C5C5C",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border",
+    "cssVariableName": "store-border",
+    "label": "store-border",
+    "value": "#E1E1E1",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border-strong",
+    "cssVariableName": "store-border-strong",
+    "label": "store-border-strong",
+    "value": "#828282",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand",
+    "cssVariableName": "store-brand",
+    "label": "store-brand",
+    "value": "#111111",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-brand",
+    "cssVariableName": "store-on-brand",
+    "label": "store-on-brand",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand-text",
+    "cssVariableName": "store-brand-text",
+    "label": "store-brand-text",
+    "value": "#111111",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button",
+    "cssVariableName": "store-button",
+    "label": "store-button",
+    "value": "#111111",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-button",
+    "cssVariableName": "store-on-button",
+    "label": "store-on-button",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button-hover",
+    "cssVariableName": "store-button-hover",
+    "label": "store-button-hover",
+    "value": "#323232",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-accent",
+    "cssVariableName": "store-accent",
+    "label": "store-accent",
+    "value": "#E4572E",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-accent",
+    "cssVariableName": "store-on-accent",
+    "label": "store-on-accent",
+    "value": "#040404",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-link",
+    "cssVariableName": "store-link",
+    "label": "store-link",
+    "value": "#111111",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-focus",
+    "cssVariableName": "store-focus",
+    "label": "store-focus",
+    "value": "#111111",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success-soft",
+    "cssVariableName": "store-success-soft",
+    "label": "store-success-soft",
+    "value": "#E3EEE9",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success",
+    "cssVariableName": "store-success",
+    "label": "store-success",
+    "value": "#18704A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning-soft",
+    "cssVariableName": "store-warning-soft",
+    "label": "store-warning-soft",
+    "value": "#F0EBE0",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning",
+    "cssVariableName": "store-warning",
+    "label": "store-warning",
+    "value": "#865600",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error-soft",
+    "cssVariableName": "store-error-soft",
+    "label": "store-error-soft",
+    "value": "#F9EAEA",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error",
+    "cssVariableName": "store-error",
+    "label": "store-error",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-sale",
+    "cssVariableName": "store-sale",
+    "label": "store-sale",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-rating",
+    "cssVariableName": "store-rating",
+    "label": "store-rating",
+    "value": "#B7791F",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-shadow",
+    "cssVariableName": "store-shadow",
+    "label": "store-shadow",
+    "value": "rgb(17 17 17 / 0.16)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scrim",
+    "cssVariableName": "store-scrim",
+    "label": "store-scrim",
+    "value": "rgb(17 17 17 / 0.6)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading",
+    "cssVariableName": "store-font-heading",
+    "label": "store-font-heading",
+    "value": "gfont-cairo",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body",
+    "cssVariableName": "store-font-body",
+    "label": "store-font-body",
+    "value": "gfont-cairo",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-scale",
+    "cssVariableName": "store-font-heading-scale",
+    "label": "store-font-heading-scale",
+    "value": 0.929,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-scale",
+    "cssVariableName": "store-font-body-scale",
+    "label": "store-font-body-scale",
+    "value": 0.929,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-weight",
+    "cssVariableName": "store-font-heading-weight",
+    "label": "store-font-heading-weight",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-strong",
+    "cssVariableName": "store-font-body-strong",
+    "label": "store-font-body-strong",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-body",
+    "cssVariableName": "store-leading-body",
+    "label": "store-leading-body",
+    "value": {
+     "number": "1.75",
+     "unit": "custom",
+     "style": "1.75"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-ui",
+    "cssVariableName": "store-leading-ui",
+    "label": "store-leading-ui",
+    "value": {
+     "number": "1.45",
+     "unit": "custom",
+     "style": "1.45"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-heading",
+    "cssVariableName": "store-leading-heading",
+    "label": "store-leading-heading",
+    "value": {
+     "number": "1.45",
+     "unit": "custom",
+     "style": "1.45"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-sm",
+    "cssVariableName": "store-text-sm",
+    "label": "store-text-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-base",
+    "cssVariableName": "store-text-base",
+    "label": "store-text-base",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-lg",
+    "cssVariableName": "store-text-lg",
+    "label": "store-text-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-xl",
+    "cssVariableName": "store-text-xl",
+    "label": "store-text-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-field",
+    "cssVariableName": "store-text-field",
+    "label": "store-text-field",
+    "value": {
+     "number": "max(16px, var(--store-text-base))",
+     "unit": "custom",
+     "style": "max(16px, var(--store-text-base))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-sm",
+    "cssVariableName": "store-title-sm",
+    "label": "store-title-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-md",
+    "cssVariableName": "store-title-md",
+    "label": "store-title-md",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-lg",
+    "cssVariableName": "store-title-lg",
+    "label": "store-title-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-xl",
+    "cssVariableName": "store-title-xl",
+    "label": "store-title-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-card-ratio",
+    "cssVariableName": "store-card-ratio",
+    "label": "store-card-ratio",
+    "value": {
+     "number": "1 / 1",
+     "unit": "custom",
+     "style": "1 / 1"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-media-ratio",
+    "cssVariableName": "store-media-ratio",
+    "label": "store-media-ratio",
+    "value": {
+     "number": "1 / 1",
+     "unit": "custom",
+     "style": "1 / 1"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-section-space",
+    "cssVariableName": "store-section-space",
+    "label": "store-section-space",
+    "value": {
+     "number": 64,
+     "unit": "px",
+     "style": "64px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-radius",
+    "cssVariableName": "store-radius",
+    "label": "store-radius",
+    "value": {
+     "number": 16,
+     "unit": "px",
+     "style": "16px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "Glowply"
+  ]
+ },
+ "selectors": {
+  "selectors": [
+   {
+    "id": "khotwa-proto",
+    "name": "khotwa-proto",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": {
+     "breakpoint_base": {
+      "custom_css": {
+       "custom_css": "\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 500;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLySOxK-vA.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 500;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLyTOxK-vA.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 500;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 700;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLySOxK-vA.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 700;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLyTOxK-vA.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 700;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 800;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLySOxK-vA.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 800;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLyTOxK-vA.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 800;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 900;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLySOxK-vA.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 900;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLyTOxK-vA.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 900;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS4J0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS4J0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS4J0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS4J0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS4J0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Marcellus';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81WPoK7Es.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Marcellus';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n/* khotwa-shoes: base. The builder styles body, headings and links globally; the prototype was made\n   against browser defaults, so inside the design's roots those go back to the browser's. */\n.khotwa-root{font-size:16px;font-weight:400;line-height:normal;text-align:start;--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\nhtml .bde-section.khotwa-root>.section-container{display:contents}\n:where(.khotwa-root) :is(h1,h2,h3,h4,h5,h6){font-family:inherit;font-weight:bold;line-height:inherit;color:inherit}\n:where(.khotwa-root) h1{font-size:2em}:where(.khotwa-root) h2{font-size:1.5em}:where(.khotwa-root) h3{font-size:1.17em}:where(.khotwa-root) h4{font-size:1em}:where(.khotwa-root) h5{font-size:.83em}:where(.khotwa-root) h6{font-size:.67em}\n:where(.khotwa-root) .bde-f-svg-icon2>svg:not([fill]){fill:inherit}\n:where(.khotwa-root) :is(.bde-term-loop,.bde-post-loop){width:auto;max-width:none}\n.khotwa-root.khotwa-root{--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\n\n/* khotwa-shoes: the prototype's stylesheet */\n:root{--bg:#EEEDE9;--ink:#111;--acc:#E4572E;--acc-t:#B93E18;--muted:#66645F;--line:#DAD8D2}\n:where(.khotwa-root),:where(.khotwa-root) *{box-sizing:border-box}\n.khotwa-root{margin:0;font-family:'Cairo',sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}\n.khotwa-root.khotwa-root{color:var(--ink);background:#fff}\n:where(.khotwa-root) a{color:inherit;text-decoration:none}\n:where(.khotwa-root) img{display:block;width:100%;height:100%;object-fit:cover}\n:where(.khotwa-root) button{font:inherit;color:inherit}\n.khotwa-ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}\n.khotwa-wrap{max-width:1340px;margin-inline:auto;padding-inline:44px}\n.khotwa-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n.khotwa-lat{font-family:'Archivo',sans-serif;direction:ltr}\n.khotwa-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding-inline:30px;background:var(--ink);color:#fff;font-size:15px;font-weight:700}\n.khotwa-btn:hover{background:var(--acc-t)}\n.khotwa-ulink{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding-bottom:4px;border-bottom:2px solid currentColor}\n.khotwa-topbar{background:var(--ink);color:#fff;font-size:12px}\n.khotwa-topbar .khotwa-wrap{display:flex;justify-content:space-between;height:34px;align-items:center}\n.khotwa-topbar nav{display:flex;gap:18px}\n.khotwa-header{position:sticky;top:0;z-index:50;margin-bottom:-70px;color:#fff;transition:background .3s,color .3s,box-shadow .3s}\n.khotwa-header.khotwa-solid{background:var(--bg);color:var(--ink);box-shadow:0 1px 0 var(--line)}\n.khotwa-nav .khotwa-hot{color:var(--acc-t)}\n.khotwa-header:not(.khotwa-solid) .khotwa-nav .khotwa-hot{color:#FFB596}\n.khotwa-header .khotwa-wrap{display:flex;justify-content:space-between;align-items:center;height:70px;gap:24px}\n.khotwa-logo{font-family:'Marcellus',serif;font-size:30px;font-weight:400;letter-spacing:.08em;line-height:1}\n.khotwa-nav{display:flex;gap:30px;font-size:15px;font-weight:600}\n.khotwa-nav a:hover{color:var(--acc-t)}\n.khotwa-actions{display:flex;gap:6px}\n.khotwa-actions a{position:relative;width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center}\n.khotwa-count{position:absolute;top:4px;inset-inline-end:2px;min-width:17px;height:17px;border-radius:9px;background:var(--acc);color:var(--ink);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}\n.khotwa-menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer}\n.khotwa-hero{position:relative;height:clamp(580px,47vw,740px);overflow:hidden;background:#5A3A26;color:#fff}\n.khotwa-hero.khotwa-hero{background:#5A3A26;color:#fff}\n.khotwa-hero-media{position:absolute;inset:0}\n.khotwa-hero-media img{transform:scaleX(-1);object-position:50% 55%}\n.khotwa-hero-media::after{content:\"\";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,12,8,.42),rgba(20,12,8,0) 22%),linear-gradient(to left,rgba(28,16,10,.62),rgba(28,16,10,.38) 45%,rgba(28,16,10,.12) 75%)}\n.khotwa-hero-in{position:relative;z-index:1;height:100%;display:flex;align-items:center;padding-top:60px}\n.khotwa-hero-text{max-width:640px;display:flex;flex-direction:column;gap:22px}\n.khotwa-hero-kick{font-size:16px;font-weight:600;letter-spacing:.04em;color:#F3E7DE}\n.khotwa-hero h1{margin:0;font-size:clamp(64px,7vw,104px);line-height:1.08;font-weight:800;letter-spacing:-.01em}\n.khotwa-hero p{margin:4px 0 0;max-width:560px;font-size:20px;line-height:1.75;color:#F1E8E1}\n.khotwa-hero-btn{display:inline-flex;align-items:center;justify-content:center;height:64px;padding-inline:40px;margin-top:14px;background:#D8CDC7;color:#1E1714;font-size:16px;font-weight:700;letter-spacing:.06em;transition:background .25s,color .25s}\n.khotwa-hero-btn:hover{background:#fff}\n.khotwa-sec{padding-block:64px}\n.khotwa-sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:28px;gap:20px;flex-wrap:wrap}\n.khotwa-sec-head h2{margin:0;font-size:30px;font-weight:800}\n.khotwa-seg{display:flex;background:var(--bg);border-radius:999px;padding:4px;font-size:14px;font-weight:600}\n.khotwa-seg a{height:38px;padding-inline:20px;border-radius:999px;display:inline-flex;align-items:center}\n.khotwa-seg a.khotwa-on{background:var(--ink);color:#fff}\n.khotwa-cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}\n.khotwa-cat{position:relative;display:block;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--bg);color:#fff}\n.khotwa-cat img{transition:transform .6s}\n.khotwa-cat:hover img{transform:scale(1.05)}\n.khotwa-cat::after{content:\"\";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.5),rgba(0,0,0,0) 50%)}\n.khotwa-cat span{position:absolute;inset-inline:18px;bottom:16px;z-index:2;display:flex;justify-content:space-between;align-items:center;font-size:19px;font-weight:700}\n.khotwa-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 18px}\n.khotwa-pc{display:flex;flex-direction:column;gap:5px}\n.khotwa-pc-img{position:relative;margin-bottom:10px}\n.khotwa-pc-media{display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:var(--bg)}\n.khotwa-pc-media img{transition:transform .6s}\n.khotwa-pc:hover .khotwa-pc-media img{transform:scale(1.05)}\n.khotwa-pc-wish{position:absolute;top:10px;inset-inline-end:10px;width:38px;height:38px;border-radius:50%;border:0;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}\n.khotwa-pc-wish .khotwa-ic{width:17px;height:17px}\n.khotwa-pc-add{position:absolute;inset-inline:10px;bottom:10px;height:44px;border:0;border-radius:10px;background:var(--ink);color:#fff;font-size:14px;font-weight:700;cursor:pointer;opacity:0;transform:translateY(6px);transition:.25s}\n.khotwa-pc:hover .khotwa-pc-add,.khotwa-pc-add:focus{opacity:1;transform:none}\n.khotwa-tag{position:absolute;top:10px;inset-inline-start:10px;background:var(--acc);color:var(--ink);font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px}\n.khotwa-pc small{font-size:12px;color:var(--muted)}\n.khotwa-pc h3{margin:0;font-size:16px;font-weight:700}\n.khotwa-pc .khotwa-price{font-size:15px;font-weight:700}\n.khotwa-pc .khotwa-price s{margin-inline-start:8px;color:var(--muted);font-weight:500;font-size:13px}\n.khotwa-services{background:var(--bg)}\n.khotwa-services .khotwa-wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:36px}\n.khotwa-svc{display:flex;gap:14px;align-items:center}\n.khotwa-svc .khotwa-ic{width:28px;height:28px;stroke-width:1.4;flex:none}\n.khotwa-svc strong{display:block;font-size:14px;font-weight:700}\n.khotwa-svc span{font-size:13px;color:var(--muted)}\n.khotwa-footer{background:var(--ink);color:#fff;padding-block:120px 72px}\n.khotwa-foot-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(110px,.45fr) minmax(110px,.45fr) minmax(0,1.1fr);gap:48px}\n.khotwa-foot-grid h4{margin:0 0 22px;font-size:17px;font-weight:700}\n.khotwa-foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:16px;color:#E6E4DF}\n.khotwa-foot-grid ul a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}\n.khotwa-foot-about p{margin:0;max-width:500px;font-size:16px;line-height:1.85;color:#E6E4DF}\n.khotwa-news p{margin:0 0 30px;font-size:16px;line-height:1.85;color:#E6E4DF}\n.khotwa-news form{display:flex;align-items:center;border-bottom:1px solid #8E8B85;transition:border-color .2s}\n.khotwa-news form:focus-within{border-color:#fff}\n.khotwa-news input{flex:1;min-width:0;height:52px;border:0;background:transparent;color:#fff;padding:0;font:inherit;font-size:16px;outline:0}\n.khotwa-news input::placeholder{color:#E6E4DF;opacity:1}\n.khotwa-news button{display:grid;place-items:center;width:44px;height:44px;border:0;background:none;color:#fff;cursor:pointer;margin-inline-end:-10px}\n.khotwa-news button .khotwa-ic{width:22px;height:22px;stroke-width:1.4}\n.khotwa-legal{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 32px;margin-top:120px;font-size:14px;color:#BDBAB3}\n@media (hover:none){\n .khotwa-pc-add{opacity:1;transform:none}\n}\n@media (max-width:980px){\n .khotwa-wrap{padding-inline:20px}\n .khotwa-nav,.khotwa-actions .khotwa-hide-m,.khotwa-topbar nav{display:none}\n .khotwa-menu-btn{display:inline-flex}\n .khotwa-header .khotwa-wrap{height:64px}\n .khotwa-logo{font-size:24px}\n .khotwa-header{margin-bottom:-64px}\n .khotwa-hero{height:720px}\n .khotwa-hero-media img{object-position:86% 50%}\n .khotwa-hero-media::after{background:linear-gradient(to bottom,rgba(20,12,8,.5),rgba(20,12,8,0) 18%),linear-gradient(to top,rgba(28,16,10,.92),rgba(28,16,10,.72) 34%,rgba(28,16,10,.15) 62%,rgba(28,16,10,0) 75%)}\n .khotwa-hero-in{align-items:flex-end;padding-top:0;padding-bottom:36px}\n .khotwa-hero-text{gap:14px}\n .khotwa-hero h1{font-size:48px}\n .khotwa-hero p{font-size:16px;line-height:1.7}\n .khotwa-hero-btn{width:100%;height:56px;margin-top:6px}\n .khotwa-cats{grid-template-columns:repeat(2,minmax(0,1fr))}\n .khotwa-cats .khotwa-cat:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:5/4}\n .khotwa-cats .khotwa-cat:last-child:nth-child(odd) img{object-position:50% 28%}\n .khotwa-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}\n .khotwa-services .khotwa-wrap{grid-template-columns:repeat(2,minmax(0,1fr))}\n .khotwa-footer{padding-block:72px 48px}\n .khotwa-foot-grid{grid-template-columns:1fr 1fr;gap:40px 24px}\n .khotwa-foot-about,.khotwa-news{grid-column:1/-1}\n .khotwa-legal{margin-top:64px;flex-direction:column;align-items:flex-start}\n}\n:where(.khotwa-root) a:focus-visible,:where(.khotwa-root) button:focus-visible,:where(.khotwa-root) input:focus-visible{outline:2px solid currentColor;outline-offset:3px}\n/* the prototype's inline styles */\n.khotwa-i1{display:flex !important;align-items:center !important;gap:6px !important}\n.khotwa-i2{width:16px !important;height:16px !important}\n/* khotwa-shoes: added for the build */\n.khotwa-hdr{display:contents}\n.khotwa-act{position:relative;width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center}\n.khotwa-search-tool,.khotwa-cart-tool{position:absolute;inset:0}\n.khotwa-search-tool .bde-search-form-v2__toggle{position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;border:0;background:none;opacity:0;cursor:pointer}\n.khotwa-cart-tool .bde-mini-cart-toggle{position:absolute;inset:0;display:block;padding:0;margin:0;border:0;background:none;color:inherit;text-decoration:none}\n.khotwa-cart-tool .bde-mini-cart-toggle__subtotal,.khotwa-cart-tool .bde-mini-cart-toggle__icon{display:none}\n.khotwa-cart-tool .bde-mini-cart-toggle__counter{position:absolute;top:4px;inset-inline-end:2px;min-width:17px;height:17px;margin:0;padding:0;border:0;border-radius:9px;background:var(--acc);color:var(--ink);font-size:10px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;transform:none;box-shadow:none}\n.khotwa-flush.khotwa-flush{padding-top:0}\n.khotwa-cat span .khotwa-cat-name{position:static;display:inline;font:inherit}\n.khotwa-pc-add.khotwa-pc-add{display:block;padding:0;color:#fff}\n.khotwa-pc-add.khotwa-pc-add a.button{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font-size:0;line-height:1;box-shadow:none;cursor:pointer}\n.khotwa-pc-add.khotwa-pc-add a.button::after{content:\"أضف للسلة\";font-size:14px;font-weight:700}\n.khotwa-pc-add.khotwa-pc-add a.button.loading{opacity:.5}\n.khotwa-pc-add.khotwa-pc-add a.button.added::before{display:none}\n.khotwa-pc-add .added_to_cart{display:none}\n.khotwa-tag:empty{display:none}\n.khotwa-pc small p{margin:0;display:inline}\n.khotwa-price .woocommerce-Price-currencySymbol{display:none}\n.khotwa-price bdi::after{content:\"ج.م\"}\n.khotwa-price bdi{direction:rtl}\n.khotwa-price .screen-reader-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n.khotwa-price{display:flex;flex-wrap:wrap;align-items:baseline}\n.khotwa-price ins{text-decoration:none;order:-1}\n.khotwa-pc .khotwa-price del{margin-inline-start:8px;color:var(--muted);font-weight:500;font-size:13px}\n.khotwa-news form>.bde-f-text{display:flex;flex:1;min-width:0}\nhtml:has(body:not(.home)) .khotwa-header{background:var(--bg);color:var(--ink);box-shadow:0 1px 0 var(--line);margin-bottom:0}\nhtml:has(body:not(.home)) .khotwa-header .khotwa-nav .khotwa-hot{color:var(--acc-t)}\n"
+      }
+     }
+    }
+   },
+   {
+    "id": "khotwa-act",
+    "name": "khotwa-act",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-actions",
+    "name": "khotwa-actions",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-cart-tool",
+    "name": "khotwa-cart-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-cat",
+    "name": "khotwa-cat",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-cat-name",
+    "name": "khotwa-cat-name",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-cats",
+    "name": "khotwa-cats",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-flush",
+    "name": "khotwa-flush",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-foot-about",
+    "name": "khotwa-foot-about",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-foot-grid",
+    "name": "khotwa-foot-grid",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-footer",
+    "name": "khotwa-footer",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-grid4",
+    "name": "khotwa-grid4",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-hdr",
+    "name": "khotwa-hdr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-header",
+    "name": "khotwa-header",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-hero",
+    "name": "khotwa-hero",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-hero-btn",
+    "name": "khotwa-hero-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-hero-in",
+    "name": "khotwa-hero-in",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-hero-kick",
+    "name": "khotwa-hero-kick",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-hero-media",
+    "name": "khotwa-hero-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-hero-text",
+    "name": "khotwa-hero-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-hide-m",
+    "name": "khotwa-hide-m",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-hot",
+    "name": "khotwa-hot",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-i1",
+    "name": "khotwa-i1",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-i2",
+    "name": "khotwa-i2",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-ic",
+    "name": "khotwa-ic",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-lat",
+    "name": "khotwa-lat",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-legal",
+    "name": "khotwa-legal",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-logo",
+    "name": "khotwa-logo",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-menu-btn",
+    "name": "khotwa-menu-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-nav",
+    "name": "khotwa-nav",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-news",
+    "name": "khotwa-news",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-on",
+    "name": "khotwa-on",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-pc",
+    "name": "khotwa-pc",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-pc-add",
+    "name": "khotwa-pc-add",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-pc-img",
+    "name": "khotwa-pc-img",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-pc-media",
+    "name": "khotwa-pc-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-pc-wish",
+    "name": "khotwa-pc-wish",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-price",
+    "name": "khotwa-price",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-root",
+    "name": "khotwa-root",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-search-tool",
+    "name": "khotwa-search-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-sec",
+    "name": "khotwa-sec",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-sec-head",
+    "name": "khotwa-sec-head",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-seg",
+    "name": "khotwa-seg",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-services",
+    "name": "khotwa-services",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-sr",
+    "name": "khotwa-sr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-svc",
+    "name": "khotwa-svc",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-tag",
+    "name": "khotwa-tag",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-topbar",
+    "name": "khotwa-topbar",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-ulink",
+    "name": "khotwa-ulink",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "khotwa-wrap",
+    "name": "khotwa-wrap",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khotwa-shoes",
+    "properties": []
+   },
+   {
+    "id": "store-scheme-default",
+    "name": "store-scheme-default",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-alt",
+    "name": "store-scheme-alt",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-inverse",
+    "name": "store-scheme-inverse",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-highlight",
+    "name": "store-scheme-highlight",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-media",
+    "name": "store-scheme-media",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "khotwa-shoes",
+   "Glowply"
+  ]
+ },
+ "categories": [
+  {
+   "name": "حريمي",
+   "slug": "%d8%ad%d8%b1%d9%8a%d9%85%d9%8a",
+   "count": 5,
+   "image": null
+  },
+  {
+   "name": "رجالي",
+   "slug": "%d8%b1%d8%ac%d8%a7%d9%84%d9%8a",
+   "count": 3,
+   "image": null
+  },
+  {
+   "name": "رسمي",
+   "slug": "%d8%b1%d8%b3%d9%85%d9%8a",
+   "count": 2,
+   "image": "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img04.webp"
+  },
+  {
+   "name": "رياضي",
+   "slug": "%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a",
+   "count": 2,
+   "image": "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img02.webp"
+  },
+  {
+   "name": "كاجوال",
+   "slug": "%d9%83%d8%a7%d8%ac%d9%88%d8%a7%d9%84",
+   "count": 3,
+   "image": "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img03.webp"
+  },
+  {
+   "name": "كعب عالي",
+   "slug": "%d9%83%d8%b9%d8%a8-%d8%b9%d8%a7%d9%84%d9%8a",
+   "count": 1,
+   "image": "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img06.webp"
+  }
+ ],
+ "products": [
+  {
+   "name": "سنيكرز جلد أبيض",
+   "price": "1890",
+   "regular_price": "1890",
+   "minor_unit": 0,
+   "short_description": "<p>مقاسات 40–45</p>",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84%d9%8a",
+    "%d9%83%d8%a7%d8%ac%d9%88%d8%a7%d9%84"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img07-fbade7.webp"
+   ]
+  },
+  {
+   "name": "حذاء جري خفيف",
+   "price": "2350",
+   "regular_price": "2350",
+   "minor_unit": 0,
+   "short_description": "<p>مقاسات 39–46</p>",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84%d9%8a",
+    "%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img08-859363.webp"
+   ]
+  },
+  {
+   "name": "لوفر جلد بني",
+   "price": "1650",
+   "regular_price": "1650",
+   "minor_unit": 0,
+   "short_description": "<p>مقاسات 40–45</p>",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84%d9%8a",
+    "%d8%b1%d8%b3%d9%85%d9%8a"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img09-90ba68.webp"
+   ]
+  },
+  {
+   "name": "حذاء كعب أسود",
+   "price": "1290",
+   "regular_price": "1290",
+   "minor_unit": 0,
+   "short_description": "<p>مقاسات 36–41</p>",
+   "description": "",
+   "categories": [
+    "%d8%ad%d8%b1%d9%8a%d9%85%d9%8a",
+    "%d9%83%d8%b9%d8%a8-%d8%b9%d8%a7%d9%84%d9%8a"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img10-6adc32.webp"
+   ]
+  },
+  {
+   "name": "حذاء رياضي خفيف",
+   "price": "1450",
+   "regular_price": "1450",
+   "minor_unit": 0,
+   "short_description": "<p>مقاسات 36–41</p>",
+   "description": "",
+   "categories": [
+    "%d8%ad%d8%b1%d9%8a%d9%85%d9%8a",
+    "%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img11-3e9420.webp"
+   ]
+  },
+  {
+   "name": "سنيكرز ألوان باستيل",
+   "price": "1750",
+   "regular_price": "1750",
+   "minor_unit": 0,
+   "short_description": "<p>مقاسات 36–42</p>",
+   "description": "",
+   "categories": [
+    "%d8%ad%d8%b1%d9%8a%d9%85%d9%8a",
+    "%d9%83%d8%a7%d8%ac%d9%88%d8%a7%d9%84"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img12-0e86c9.webp"
+   ]
+  },
+  {
+   "name": "حذاء ديربي جلد",
+   "price": "1790",
+   "regular_price": "2100",
+   "minor_unit": 0,
+   "short_description": "<p>مقاسات 36–41</p>",
+   "description": "",
+   "categories": [
+    "%d8%ad%d8%b1%d9%8a%d9%85%d9%8a",
+    "%d8%b1%d8%b3%d9%85%d9%8a"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img13-551c58.webp"
+   ]
+  },
+  {
+   "name": "سنيكرز يومي",
+   "price": "1650",
+   "regular_price": "1650",
+   "minor_unit": 0,
+   "short_description": "<p>مقاسات 36–41</p>",
+   "description": "",
+   "categories": [
+    "%d8%ad%d8%b1%d9%8a%d9%85%d9%8a",
+    "%d9%83%d8%a7%d8%ac%d9%88%d8%a7%d9%84"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img11-3e9420.webp"
+   ]
+  }
+ ],
+ "photos": [
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img01.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img01-150x150.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img01-300x150.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img01-1024x512.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img01-768x384.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img01-1536x768.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img01-300x300.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img01-600x300.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img04.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img02.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img03.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img06.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img07-fbade7.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img08-859363.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img09-90ba68.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img10-6adc32.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img11-3e9420.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img12-0e86c9.webp",
+  "https://glowplylibrary.com/khotwa-shoes/wp-content/uploads/sites/166/2026/12/khotwa-shoes-img13-551c58.webp"
+ ]
+}

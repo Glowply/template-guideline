@@ -1,0 +1,1797 @@
+{
+ "slug": "khazana-fashion",
+ "url": "https://glowplylibrary.com/khazana-fashion/",
+ "saved_at": "2026-12-30T21:52:44.403Z",
+ "home_id": "50",
+ "pages": [
+  {
+   "id": 50,
+   "postData": {
+    "post_title": "الرئيسية",
+    "post_name": "%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"khazana-root\",\"khazana-hero\"],\"friendlyName\":\"\\u0627\\u0644\\u0648\\u0627\\u062c\\u0647\\u0629\"}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-hero-text\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u062c\\u0645\\u0648\\u0639\\u0629 \\u062c\\u062f\\u064a\\u062f\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-kick\"]}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0633\\u062a\\u0627\\u064a\\u0644.<br>\\u062b\\u0642\\u0629.<br>\\u0623\\u0646\\u062a\\u0650.\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u0644\\u0627\\u0628\\u0633 \\u0644\\u0644\\u0639\\u0627\\u0626\\u0644\\u0629 \\u0643\\u0644\\u0647\\u0627\\u060c \\u0628\\u062e\\u0627\\u0645\\u0627\\u062a \\u0645\\u0631\\u064a\\u062d\\u0629 \\u0648\\u0642\\u0635\\u0651\\u0627\\u062a \\u062a\\u0646\\u0627\\u0633\\u0628 \\u0643\\u0644 \\u064a\\u0648\\u0645.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u0627\\u0647\\u062f\\u064a \\u0627\\u0644\\u0645\\u062c\\u0645\\u0648\\u0639\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/shop\\/\"}},\"meta\":{\"classes\":[\"khazana-btn\",\"khazana-btn-dark\"]}}},\"children\":[]}]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-hero-media\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01.webp\",\"lazy_load\":false,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0645\\u0648\\u062f\\u064a\\u0644 \\u0628\\u0641\\u0633\\u062a\\u0627\\u0646 \\u0623\\u0635\\u0641\\u0631 \\u0648\\u0627\\u0633\\u0639 \\u062a\\u062d\\u062a \\u0633\\u0645\\u0627\\u0621 \\u0632\\u0631\\u0642\\u0627\\u0621\",\"media\":{\"id\":13,\"filename\":\"khazana-fashion-img01.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01.webp\",\"alt\":\"\\u0645\\u0648\\u062f\\u064a\\u0644 \\u0628\\u0641\\u0633\\u062a\\u0627\\u0646 \\u0623\\u0635\\u0641\\u0631 \\u0648\\u0627\\u0633\\u0639 \\u062a\\u062d\\u062a \\u0633\\u0645\\u0627\\u0621 \\u0632\\u0631\\u0642\\u0627\\u0621\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":200,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-200x300.webp\",\"orientation\":\"portrait\"},\"large\":{\"height\":1024,\"width\":683,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-683x1024.webp\",\"orientation\":\"portrait\"},\"medium_large\":{\"height\":1152,\"width\":768,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-768x1152.webp\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":900,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-600x900.webp\",\"orientation\":\"portrait\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01.webp\",\"height\":1500,\"width\":1000,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01.webp 1000w, https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-200x300.webp 200w, https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-683x1024.webp 683w, https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-768x1152.webp 768w, https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img01-600x900.webp 600w\",\"sizes\":\"(max-width: 1000px) 100vw, 1000px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"khazana-i2\"]}}},\"children\":[]}]}]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"khazana-root\",\"khazana-wrap\",\"khazana-sec\"],\"friendlyName\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \\u062d\\u0633\\u0628 \\u0627\\u0644\\u0642\\u0633\\u0645\"}}},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-center-head\"]}}},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \\u062d\\u0633\\u0628 \\u0627\\u0644\\u0642\\u0633\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0643\\u0644 \\u0645\\u0627 \\u062a\\u062d\\u062a\\u0627\\u062c\\u0647 \\u0627\\u0644\\u0639\\u0627\\u0626\\u0644\\u0629 \\u0641\\u064a \\u0645\\u0643\\u0627\\u0646 \\u0648\\u0627\\u062d\\u062f\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]}]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\TermLoopBuilder\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":54},\"advanced\":{\"raw_mode\":true},\"query\":{\"load_terms_by_query\":true,\"taxonomy\":\"product_cat\",\"hide_empty\":false,\"limit\":4,\"term_query\":\"return ['taxonomy' => 'product_cat', 'hide_empty' => false, 'orderby' => 'menu_order', 'number' => 4, 'exclude' => [(int) get_option('default_product_cat')]];\"}},\"meta\":{\"classes\":[\"khazana-caps\"]}}},\"children\":[]}]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"khazana-root\",\"khazana-wrap\",\"khazana-sec\",\"khazana-new-sec\"],\"friendlyName\":\"\\u0648\\u0635\\u0644 \\u062d\\u062f\\u064a\\u062b\\u0627\\u064b\"}}},\"children\":[{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-center-head\"]}}},\"children\":[{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0648\\u0635\\u0644 \\u062d\\u062f\\u064a\\u062b\\u0627\\u064b\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]}]},{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-tabs\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"role\",\"value\":\"tablist\"},{\"name\":\"aria-label\",\"value\":\"\\u062a\\u0635\\u0641\\u064a\\u0629 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a\"},{\"name\":\"data-filter\",\"value\":\"\"}]}}}},\"children\":[{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0643\\u0644\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"data-cat\",\"value\":\"all\"},{\"name\":\"aria-selected\",\"value\":\"true\"},{\"name\":\"aria-controls\",\"value\":\"new-grid\"}]}},\"meta\":{\"classes\":[\"khazana-on\"]}}},\"children\":[]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0641\\u0633\\u0627\\u062a\\u064a\\u0646\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"data-cat\",\"value\":\"dresses\"},{\"name\":\"aria-selected\",\"value\":\"false\"},{\"name\":\"aria-controls\",\"value\":\"new-grid-dresses\"}]}}}},\"children\":[]},{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0631\\u064a\\u0643\\u0648\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"data-cat\",\"value\":\"knit\"},{\"name\":\"aria-selected\",\"value\":\"false\"},{\"name\":\"aria-controls\",\"value\":\"new-grid-knit\"}]}}}},\"children\":[]},{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u064a\\u0634\\u064a\\u0631\\u062a\\u0627\\u062a\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"data-cat\",\"value\":\"tees\"},{\"name\":\"aria-selected\",\"value\":\"false\"},{\"name\":\"aria-controls\",\"value\":\"new-grid-tees\"}]}}}},\"children\":[]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u064a\\u0646\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"data-cat\",\"value\":\"denim\"},{\"name\":\"aria-selected\",\"value\":\"false\"},{\"name\":\"aria-controls\",\"value\":\"new-grid-denim\"}]}}}},\"children\":[]},{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0647\\u0648\\u062f\\u064a\\u0632\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"data-cat\",\"value\":\"hoodies\"},{\"name\":\"aria-selected\",\"value\":\"false\"},{\"name\":\"aria-controls\",\"value\":\"new-grid-hoodies\"}]}}}},\"children\":[]}]},{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":59},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":6,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\"}}}},\"meta\":{\"classes\":[\"khazana-grid6\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"new-grid\"},{\"name\":\"data-panel\",\"value\":\"all\"}]}}}},\"children\":[]},{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":62},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":6,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u0641\\u0633\\u0627\\u062a\\u064a\\u0646\",\"value\":\"20\"}]}]]}}}},\"meta\":{\"classes\":[\"khazana-grid6\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"new-grid-dresses\"},{\"name\":\"data-panel\",\"value\":\"dresses\"},{\"name\":\"hidden\",\"value\":\"\"}]}}}},\"children\":[]},{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":65},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":6,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u062a\\u0631\\u064a\\u0643\\u0648\",\"value\":\"21\"}]}]]}}}},\"meta\":{\"classes\":[\"khazana-grid6\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"new-grid-knit\"},{\"name\":\"data-panel\",\"value\":\"knit\"},{\"name\":\"hidden\",\"value\":\"\"}]}}}},\"children\":[]},{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":68},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":6,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u062a\\u064a\\u0634\\u064a\\u0631\\u062a\\u0627\\u062a\",\"value\":\"22\"}]}]]}}}},\"meta\":{\"classes\":[\"khazana-grid6\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"new-grid-tees\"},{\"name\":\"data-panel\",\"value\":\"tees\"},{\"name\":\"hidden\",\"value\":\"\"}]}}}},\"children\":[]},{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":71},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":6,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u062f\\u064a\\u0646\\u0645\",\"value\":\"23\"}]}]]}}}},\"meta\":{\"classes\":[\"khazana-grid6\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"new-grid-denim\"},{\"name\":\"data-panel\",\"value\":\"denim\"},{\"name\":\"hidden\",\"value\":\"\"}]}}}},\"children\":[]},{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":74},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":6,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u0647\\u0648\\u062f\\u064a\\u0632\",\"value\":\"24\"}]}]]}}}},\"meta\":{\"classes\":[\"khazana-grid6\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"new-grid-hoodies\"},{\"name\":\"data-panel\",\"value\":\"hoodies\"},{\"name\":\"hidden\",\"value\":\"\"}]}}}},\"children\":[]},{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0644\\u0627 \\u062a\\u0648\\u062c\\u062f \\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0641\\u064a \\u0647\\u0630\\u0627 \\u0627\\u0644\\u0642\\u0633\\u0645 \\u062d\\u0627\\u0644\\u064a\\u0627\\u064b.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\",\"attributes\":[{\"name\":\"hidden\",\"value\":\"\"}]}},\"meta\":{\"classes\":[\"khazana-empty\"]}}},\"children\":[]},{\"id\":132,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-more\"]}}},\"children\":[{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0643\\u0644 \\u0627\\u0644\\u062c\\u062f\\u064a\\u062f\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/shop\\/?orderby=date\"}},\"meta\":{\"classes\":[\"khazana-btn\"]}}},\"children\":[]}]}]},{\"id\":133,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"khazana-root\",\"khazana-wrap\"],\"friendlyName\":\"\\u0639\\u0631\\u0648\\u0636 \\u0648\\u062a\\u0634\\u0643\\u064a\\u0644\\u0627\\u062a\"}}},\"children\":[{\"id\":164,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-bento\"]}}},\"children\":[{\"id\":141,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/product-category\\/%d8%ac%d9%88%d8%a7%d9%83%d8%aa-%d9%88%d9%85%d8%b9%d8%a7%d8%b7%d9%81\\/\"}},\"meta\":{\"classes\":[\"khazana-tile\",\"khazana-big\"]}}},\"children\":[{\"id\":134,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img12.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"decorative\",\"media\":{\"id\":14,\"filename\":\"khazana-fashion-img12.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img12.webp\",\"alt\":\"\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img12-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":160,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img12-160x300.webp\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img12-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img12-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img12.webp\",\"height\":750,\"width\":400,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img12.webp 400w, https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img12-160x300.webp 160w\",\"sizes\":\"(max-width: 400px) 100vw, 400px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"khazana-i4\"]}}},\"children\":[]},{\"id\":140,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-tile-text\"]}}},\"children\":[{\"id\":135,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u0639\\u0627\\u0637\\u0641<br>\\u0644\\u0644\\u0623\\u064a\\u0627\\u0645 \\u0627\\u0644\\u0628\\u0627\\u0631\\u062f\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":136,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0641\\u0621 \\u0648\\u0623\\u0646\\u0627\\u0642\\u0629 \\u0643\\u0644 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":139,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"em\"}}}},\"children\":[{\"id\":137,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \"}}}},\"children\":[]},{\"id\":138,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-i3\",\"khazana-ic\"]}}},\"children\":[]}]}]}]},{\"id\":148,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/product-category\\/%d9%81%d8%b3%d8%a7%d8%aa%d9%8a%d9%86\\/\"}},\"meta\":{\"classes\":[\"khazana-tile\"]}}},\"children\":[{\"id\":142,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img13.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"decorative\",\"media\":{\"id\":15,\"filename\":\"khazana-fashion-img13.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img13.webp\",\"alt\":\"\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img13-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":169,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img13-169x300.webp\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img13-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img13-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img13.webp\",\"height\":889,\"width\":500,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img13.webp 500w, https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img13-169x300.webp 169w\",\"sizes\":\"(max-width: 500px) 100vw, 500px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"khazana-i5\"]}}},\"children\":[]},{\"id\":147,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-tile-text\"]}}},\"children\":[{\"id\":143,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0641\\u0633\\u0627\\u062a\\u064a\\u0646 \\u0644\\u0643\\u0644 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":146,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"em\"}}}},\"children\":[{\"id\":144,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \"}}}},\"children\":[]},{\"id\":145,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-i3\",\"khazana-ic\"]}}},\"children\":[]}]}]}]},{\"id\":156,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/shop\\/\"}},\"meta\":{\"classes\":[\"khazana-tile\"]}}},\"children\":[{\"id\":149,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img14.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"decorative\",\"media\":{\"id\":16,\"filename\":\"khazana-fashion-img14.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img14.webp\",\"alt\":\"\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img14-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":200,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img14-200x300.webp\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img14-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img14-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img14.webp\",\"height\":750,\"width\":500,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img14.webp 500w, https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img14-200x300.webp 200w\",\"sizes\":\"(max-width: 500px) 100vw, 500px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"khazana-i2\"]}}},\"children\":[]},{\"id\":155,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-tile-text\"]}}},\"children\":[{\"id\":150,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u0643\\u0633\\u0633\\u0648\\u0627\\u0631\\u0627\\u062a\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":151,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0641\\u0627\\u0635\\u064a\\u0644 \\u062a\\u0643\\u0645\\u0651\\u0644 \\u0627\\u0644\\u0633\\u062a\\u0627\\u064a\\u0644\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":154,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"em\"}}}},\"children\":[{\"id\":152,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \"}}}},\"children\":[]},{\"id\":153,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-i3\",\"khazana-ic\"]}}},\"children\":[]}]}]}]},{\"id\":163,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/shop\\/\"}},\"meta\":{\"classes\":[\"khazana-tile\",\"khazana-wide\",\"khazana-sale\"]}}},\"children\":[{\"id\":157,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img15.webp\",\"lazy_load\":true,\"alt_when_from_url\":\"decorative\",\"media\":{\"id\":17,\"filename\":\"khazana-fashion-img15.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img15.webp\",\"alt\":\"\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img15-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":300,\"width\":200,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img15-200x300.webp\",\"orientation\":\"portrait\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img15-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img15-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img15.webp\",\"height\":750,\"width\":500,\"orientation\":\"portrait\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img15.webp 500w, https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/wp-content\\/uploads\\/sites\\/164\\/2026\\/12\\/khazana-fashion-img15-200x300.webp 200w\",\"sizes\":\"(max-width: 500px) 100vw, 500px\"}},\"alt\":\"from_media_library\"}},\"meta\":{\"classes\":[\"khazana-i6\"]}}},\"children\":[]},{\"id\":162,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-tile-text\"]}}},\"children\":[{\"id\":158,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u062e\\u062a\\u064a\\u0627\\u0631\\u0627\\u062a \\u0627\\u0644\\u0645\\u0648\\u0633\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":159,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u0644\\u064a\\u0632\\u0631\\u0627\\u062a \\u0628\\u0642\\u0635\\u0651\\u0627\\u062a \\u0648\\u0627\\u0633\\u0639\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":160,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0642\\u0637\\u0639 \\u0623\\u0633\\u0627\\u0633\\u064a\\u0629 \\u062a\\u0646\\u0627\\u0633\\u0628 \\u0627\\u0644\\u0634\\u063a\\u0644 \\u0648\\u0627\\u0644\\u062e\\u0631\\u0648\\u062c\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":161,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \\u0627\\u0644\\u0628\\u0644\\u064a\\u0632\\u0631\\u0627\\u062a\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-btn\"]}}},\"children\":[]}]}]}]}]},{\"id\":165,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"khazana-root\",\"khazana-wrap\",\"khazana-sec\"],\"friendlyName\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0637\\u0644\\u0628\\u0627\\u064b\"}}},\"children\":[{\"id\":167,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-center-head\"]}}},\"children\":[{\"id\":166,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0637\\u0644\\u0628\\u0627\\u064b\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}}}},\"children\":[]}]},{\"id\":168,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":81},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"php\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\"},\"php\":\"return ['post_type' => 'product', 'post_status' => 'publish', 'posts_per_page' => 4, 'meta_key' => 'total_sales', 'orderby' => 'meta_value_num', 'order' => 'DESC'];\"}}},\"meta\":{\"classes\":[\"khazana-grid4\"]}}},\"children\":[]}]}]},\"_nextNodeId\":169,\"status\":\"exported\"}"
+   }
+  }
+ ],
+ "templates": {
+  "templateIds": [],
+  "headerIds": [
+   {
+    "id": 42,
+    "title": "KHAZANA · الهيدر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_header",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"header\"}},\"meta\":{\"classes\":[\"khazana-root\",\"khazana-header\",\"store-scheme-default\"]}}},\"children\":[{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-wrap\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"nav\"}},\"meta\":{\"classes\":[\"khazana-nav\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0642\\u0627\\u0626\\u0645\\u0629\"}]}},\"meta\":{\"classes\":[\"khazana-menu-btn\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 7h16M4 12h16M4 17h16\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0646\\u0633\\u0627\\u0621\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/product-category\\/%d9%86%d8%b3%d8%a7%d8%a1\\/\"}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u062c\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/product-category\\/%d8%b1%d8%ac%d8%a7%d9%84\\/\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0637\\u0641\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/product-category\\/%d8%a3%d8%b7%d9%81%d8%a7%d9%84\\/\"}}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062c\\u062f\\u064a\\u062f\\u0646\\u0627\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/shop\\/?orderby=date\"}}}},\"children\":[]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u062e\\u0641\\u064a\\u0636\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/shop\\/\"}}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"KHAZANA\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/\"}},\"meta\":{\"classes\":[\"khazana-logo\"]}}},\"children\":[]},{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-actions\"]}}},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-act\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0628\\u062d\\u062b\"}]}}}},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"11\\\" cy=\\\"11\\\" r=\\\"7\\\"><\\/circle><path d=\\\"m20 20-3.5-3.5\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\SearchFormV2\",\"properties\":{\"content\":{\"content\":{\"value\":\"[breakdance_dynamic field='search_query']\",\"limit_to_post_type\":\"product\",\"placeholder\":\"\\u0627\\u0628\\u062d\\u062b \\u0639\\u0646 \\u0645\\u0646\\u062a\\u062c\"}},\"meta\":{\"classes\":[\"khazana-search-tool\"]},\"design\":{\"form\":{\"mode\":\"modal\",\"toggle_style\":\"icon\",\"modal_position\":\"top\"}}}},\"children\":[]}]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/my-account\\/\"}},\"meta\":{\"classes\":[\"khazana-hide-m\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u062d\\u0633\\u0627\\u0628\\u064a\"}]}}}},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"12\\\" cy=\\\"8\\\" r=\\\"4\\\"><\\/circle><path d=\\\"M4 21c0-4 4-6 8-6s8 2 8 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]}]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-act\"]}}},\"children\":[{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M5 8h14l-1 13H6L5 8z\\\"><\\/path><path d=\\\"M9 8V6a3 3 0 0 1 6 0v2\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]},{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\MiniCart\",\"properties\":{\"meta\":{\"classes\":[\"khazana-cart-tool\"]},\"content\":{\"content\":{\"link\":{\"hide_subtotal\":true,\"hide_subtotal_when_empty\":true,\"hide_count\":false,\"hide_count_when_empty\":false},\"cart\":{\"primary_button\":\"checkout\",\"continue_shopping_link\":\"shop\",\"open_cart_on_add\":true}}},\"design\":{\"cart\":{\"style\":\"sidebar\",\"sidebar_position\":\"right\"}}}},\"children\":[]}]}]}]}]}]},\"_nextNodeId\":120,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "footerIds": [
+   {
+    "id": 46,
+    "title": "KHAZANA · الفوتر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_footer",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":156,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"footer\"}},\"meta\":{\"classes\":[\"khazana-root\",\"store-scheme-default\"]}}},\"children\":[{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-services\"]}}},\"children\":[{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-wrap\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-svc\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M3 6h11v10H3zM14 10h4l3 3v3h-7\\\"><\\/path><circle cx=\\\"7\\\" cy=\\\"18\\\" r=\\\"1.7\\\"><\\/circle><circle cx=\\\"17\\\" cy=\\\"18\\\" r=\\\"1.7\\\"><\\/circle><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0644\\u0643\\u0644 \\u0627\\u0644\\u0645\\u062d\\u0627\\u0641\\u0638\\u0627\\u062a\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u062c\\u0627\\u0646\\u064a \\u0641\\u0648\\u0642 1,000 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-svc\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 12a8 8 0 1 0 2.4-5.7\\\"><\\/path><path d=\\\"M4 4v4h4\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0631\\u062c\\u0627\\u0639 \\u0633\\u0647\\u0644\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-svc\"]}}},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z\\\"><\\/path><path d=\\\"m9 12 2 2 4-4\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062c\\u0648\\u062f\\u0629 \\u0645\\u0636\\u0645\\u0648\\u0646\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0627\\u0645\\u0627\\u062a \\u0645\\u062e\\u062a\\u0627\\u0631\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-svc\"]}}},\"children\":[{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><rect x=\\\"3\\\" y=\\\"6\\\" width=\\\"18\\\" height=\\\"13\\\" rx=\\\"2\\\"><\\/rect><path d=\\\"M3 10h18\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062f\\u0641\\u0639 \\u0622\\u0645\\u0646\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645 \\u0623\\u0648 \\u0623\\u0648\\u0646\\u0644\\u0627\\u064a\\u0646\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]}]}]},{\"id\":155,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-footer\"]}}},\"children\":[{\"id\":154,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-wrap\"]}}},\"children\":[{\"id\":150,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-foot-grid\"]}}},\"children\":[{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-news\"]}}},\"children\":[{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"KHAZANA\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}},\"meta\":{\"classes\":[\"khazana-i1\"]}}},\"children\":[]},{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0634\\u062a\\u0631\\u0643 \\u0644\\u064a\\u0635\\u0644\\u0643 \\u0643\\u0644 \\u0639\\u0631\\u0636 \\u062c\\u062f\\u064a\\u062f \\u0642\\u0628\\u0644 \\u0627\\u0644\\u062c\\u0645\\u064a\\u0639.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"form\"}}}},\"children\":[{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<label for=\\\"nl\\\" class=\\\"khazana-sr\\\">\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a<\\/label><input id=\\\"nl\\\" type=\\\"email\\\" placeholder=\\\"\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\\">\"}}}},\"children\":[]},{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0634\\u062a\\u0631\\u0627\\u0643\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"}]}}}},\"children\":[]}]}]},{\"id\":138,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0623\\u0642\\u0633\\u0627\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":137,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0646\\u0633\\u0627\\u0621\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/product-category\\/%d9%86%d8%b3%d8%a7%d8%a1\\/\"}}}},\"children\":[]}]},{\"id\":132,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u062c\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/product-category\\/%d8%b1%d8%ac%d8%a7%d9%84\\/\"}}}},\"children\":[]}]},{\"id\":134,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":133,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0637\\u0641\\u0627\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/product-category\\/%d8%a3%d8%b7%d9%81%d8%a7%d9%84\\/\"}}}},\"children\":[]}]},{\"id\":136,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":135,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u062e\\u0641\\u064a\\u0636\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/shop\\/\"}}}},\"children\":[]}]}]}]},{\"id\":149,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":139,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u0648\\u0627\\u0628\\u0637 \\u0633\\u0631\\u064a\\u0639\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":148,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":141,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":140,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/\"}}}},\"children\":[]}]},{\"id\":143,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":142,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0645\\u062a\\u062c\\u0631\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/shop\\/\"}}}},\"children\":[]}]},{\"id\":145,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":144,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0633\\u0644\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/cart\\/\"}}}},\"children\":[]}]},{\"id\":147,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":146,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u062a\\u0645\\u0627\\u0645 \\u0627\\u0644\\u0637\\u0644\\u0628\",\"url\":\"https:\\/\\/glowplylibrary.com\\/khazana-fashion\\/checkout\\/\"}}}},\"children\":[]}]}]}]}]},{\"id\":153,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-legal\"]}}},\"children\":[{\"id\":151,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u00a9 2026 KHAZANA. \\u062c\\u0645\\u064a\\u0639 \\u0627\\u0644\\u062d\\u0642\\u0648\\u0642 \\u0645\\u062d\\u0641\\u0648\\u0638\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":152,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645 \\u00b7 \\u0628\\u0637\\u0627\\u0642\\u0627\\u062a \\u0628\\u0646\\u0643\\u064a\\u0629 \\u00b7 \\u0645\\u062d\\u0627\\u0641\\u0638 \\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]}]},{\"id\":157,\"data\":{\"type\":\"EssentialElements\\\\FJavaScriptCode\",\"properties\":{\"content\":{\"content\":{\"javascript_code\":\"\\/* The prototype's filter tabs, adapted: each tab has its own product loop (the category's newest),\\n   and the tab shows its loop instead of hiding cards in one grid. *\\/\\ndocument.querySelectorAll('[data-filter]').forEach(function(list){\\n  var tabs=list.querySelectorAll('[role=tab]');\\n  var box=list.parentNode;\\n  var panels=box.querySelectorAll('[data-panel]');\\n  var empty=box.querySelector('.khazana-empty');\\n  function show(cat,animate){\\n    var shown=0;\\n    panels.forEach(function(p){\\n      var ok=p.getAttribute('data-panel')===cat;\\n      p.hidden=!ok;\\n      if(ok){\\n        var items=p.querySelectorAll('.khazana-pc');shown=items.length;\\n        if(animate)items.forEach(function(it){it.classList.remove('khazana-fade');void it.offsetWidth;it.classList.add('khazana-fade');});\\n      }\\n    });\\n    if(empty)empty.hidden=shown>0;\\n  }\\n  function pick(tab){\\n    tabs.forEach(function(t){var on=t===tab;t.classList.toggle('khazana-on',on);t.setAttribute('aria-selected',on?'true':'false');});\\n    show(tab.getAttribute('data-cat'),true);\\n  }\\n  show('all',false);\\n  list.addEventListener('click',function(e){var t=e.target.closest('[role=tab]');if(t)pick(t);});\\n});\\n\"}}}},\"children\":[]}]}]},\"_nextNodeId\":158,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "popupIds": [],
+  "blockIds": [
+   {
+    "id": 81,
+    "title": "KHAZANA · بطاقة منتج (الأكثر طلباً)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"khazana-pc\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khazana-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"khazana-tag\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-add\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-row\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u0641 \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"khazana-wish\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":112,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 74,
+    "title": "KHAZANA · بطاقة منتج (وصل حديثاً: هوديز)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"khazana-pc\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khazana-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"khazana-tag\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-add\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-row\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u0641 \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"khazana-wish\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":112,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 71,
+    "title": "KHAZANA · بطاقة منتج (وصل حديثاً: دينم)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"khazana-pc\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khazana-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"khazana-tag\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-add\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-row\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u0641 \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"khazana-wish\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":112,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 68,
+    "title": "KHAZANA · بطاقة منتج (وصل حديثاً: تيشيرتات)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"khazana-pc\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khazana-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"khazana-tag\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-add\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-row\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u0641 \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"khazana-wish\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":112,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 65,
+    "title": "KHAZANA · بطاقة منتج (وصل حديثاً: تريكو)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"khazana-pc\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khazana-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"khazana-tag\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-add\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-row\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u0641 \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"khazana-wish\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":112,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 62,
+    "title": "KHAZANA · بطاقة منتج (وصل حديثاً: فساتين)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"khazana-pc\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khazana-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"khazana-tag\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-add\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-row\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u0641 \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"khazana-wish\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":112,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 59,
+    "title": "KHAZANA · بطاقة منتج (وصل حديثاً)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"khazana-pc\"]}}},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khazana-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"khazana-tag\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"khazana-pc-add\"]}}},\"children\":[]}]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"khazana-row\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u0641 \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"khazana-wish\"]}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-ic\"]}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":112,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 54,
+    "title": "KHAZANA · بطاقة قسم",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"khazana-cap\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"media_dynamic_meta\":{\"field\":\"woocommerce_category_image\",\"shortcode\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"from_media_library\"}}}},\"children\":[]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"khazana-cap-text\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_description']\",\"text_dynamic_meta\":{\"field\":\"term_description\",\"shortcode\":\"[breakdance_dynamic field='term_description']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"em\"}}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642 \"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"khazana-i3\",\"khazana-ic\"]}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":108,\"status\":\"exported\"}"
+    }
+   }
+  ]
+ },
+ "settings": {
+  "globalSettings": {
+   "settings": {
+    "colors": {
+     "brand": "{var-store-button}",
+     "brand_hover": "{var-store-button-hover}",
+     "text": "{var-store-text}",
+     "headings": "{var-store-text}",
+     "links": "{var-store-link}",
+     "links_hover": "{var-store-link}",
+     "background": "{var-store-bg}"
+    },
+    "buttons": {
+     "primary": {
+      "background": "{var-store-button}",
+      "background_hover": "{var-store-button-hover}",
+      "typography": {
+       "color": "{var-store-on-button}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "secondary": {
+      "color": "{var-store-border-strong}",
+      "color_hover": "{var-store-button}",
+      "background_hover": "{var-store-button}",
+      "typography": {
+       "color": "{var-store-text}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "outline": true
+     }
+    },
+    "forms": {
+     "fields": {
+      "background": "{var-store-surface}",
+      "focused": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-focus}"
+      },
+      "placeholder": "{var-store-text-muted}",
+      "required": {
+       "color": "{var-store-error}"
+      },
+      "advanced": {
+       "radio_checkbox": {
+        "color": "{var-store-button}"
+       }
+      }
+     },
+     "typography": {
+      "labels": {
+       "color": "{var-store-text}"
+      },
+      "values": {
+       "color": "{var-store-text}"
+      }
+     }
+    },
+    "woocommerce": {
+     "colors": {
+      "brand": "{var-store-button}",
+      "brand_hover": "{var-store-button-hover}",
+      "text": "{var-store-text}",
+      "headings": "{var-store-text}",
+      "borders": "{var-store-border}",
+      "text_on_brand": "{var-store-on-button}"
+     },
+     "other": {
+      "notices": {
+       "success": {
+        "background": "{var-store-success-soft}",
+        "text": "{var-store-success}",
+        "icon": "{var-store-success}",
+        "link": "{var-store-success}"
+       },
+       "error": {
+        "background": "{var-store-error-soft}",
+        "text": "{var-store-error}",
+        "icon": "{var-store-error}",
+        "link": "{var-store-error}"
+       },
+       "info": {
+        "background": "{var-store-surface}",
+        "text": "{var-store-text}",
+        "icon": "{var-store-text}",
+        "link": "{var-store-link}"
+       }
+      },
+      "sale_badge": {
+       "background": "{var-store-accent}",
+       "text": "{var-store-on-accent}",
+       "font_size": {
+        "breakpoint_base": {
+         "number": "{var-store-text-sm}",
+         "unit": "custom",
+         "style": "{var-store-text-sm}"
+        }
+       },
+       "font_weight": "{var-store-font-body-strong}"
+      },
+      "ratings": {
+       "star_color": "{var-store-rating}"
+      },
+      "product_images": {
+       "border_color": "{var-store-border}"
+      },
+      "wrappers": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-border}"
+      },
+      "tables": {
+       "header": "{var-store-surface}",
+       "background": "{var-store-bg}",
+       "border": "{var-store-border}"
+      },
+      "payment_box": {
+       "background": "{var-store-surface}",
+       "border_color": "{var-store-border}"
+      },
+      "widgets": {
+       "chip_background_hover": "{var-store-surface}",
+       "chip_text": "{var-store-text}",
+       "chip_text_hover": "{var-store-link}"
+      },
+      "misc": {
+       "remove_item_from_cart": "{var-store-text-muted}",
+       "select2_active_item": "{var-store-surface}"
+      }
+     },
+     "buttons_links": {
+      "text_links": {
+       "color": "{var-store-link}",
+       "color_hover": "{var-store-link}"
+      },
+      "disabled": {
+       "background": "{var-store-surface}",
+       "text": "{var-store-text-muted}"
+      }
+     },
+     "typography": {
+      "sizes": {
+       "small": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-sm}",
+          "unit": "custom",
+          "style": "{var-store-text-sm}"
+         }
+        }
+       },
+       "standard": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "medium": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "large": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-lg}",
+          "unit": "custom",
+          "style": "{var-store-text-lg}"
+         }
+        }
+       },
+       "extra_large": {
+        "font": "{var-store-font-heading}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-title-md}",
+          "unit": "custom",
+          "style": "{var-store-title-md}"
+         }
+        }
+       }
+      },
+      "weights": {
+       "normal": "400",
+       "medium": "{var-store-font-body-strong}",
+       "heavy": "{var-store-font-body-strong}"
+      }
+     }
+    },
+    "typography": {
+     "heading_font": "{var-store-font-heading}",
+     "body_font": "{var-store-font-body}",
+     "advanced": {
+      "body": {
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontSize": {
+           "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+           }
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-body}",
+            "unit": "custom",
+            "style": "{var-store-leading-body}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "headings": {
+       "all_headings": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontWeight": {
+            "breakpoint_base": "{var-store-font-heading-weight}"
+           },
+           "lineHeight": {
+            "breakpoint_base": {
+             "number": "{var-store-leading-heading}",
+             "unit": "custom",
+             "style": "{var-store-leading-heading}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h1": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-lg}",
+             "unit": "custom",
+             "style": "{var-store-title-lg}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h2": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-md}",
+             "unit": "custom",
+             "style": "{var-store-title-md}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h3": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h4": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h5": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h6": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "base_size": {
+      "breakpoint_base": {
+       "number": 16,
+       "unit": "px",
+       "style": "16px"
+      }
+     },
+     "ratio": {
+      "breakpoint_base": 1.333,
+      "breakpoint_tablet_portrait": 1.25,
+      "breakpoint_phone_landscape": 1.2
+     }
+    }
+   }
+  }
+ },
+ "presets": [],
+ "variables": {
+  "variables": [
+   {
+    "id": "store-bg",
+    "cssVariableName": "store-bg",
+    "label": "store-bg",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text",
+    "cssVariableName": "store-text",
+    "label": "store-text",
+    "value": "#070707",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-surface",
+    "cssVariableName": "store-surface",
+    "label": "store-surface",
+    "value": "#F3F3F3",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-muted",
+    "cssVariableName": "store-text-muted",
+    "label": "store-text-muted",
+    "value": "#5E5E5E",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border",
+    "cssVariableName": "store-border",
+    "label": "store-border",
+    "value": "#E1E1E1",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border-strong",
+    "cssVariableName": "store-border-strong",
+    "label": "store-border-strong",
+    "value": "#838383",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand",
+    "cssVariableName": "store-brand",
+    "label": "store-brand",
+    "value": "#1A1A1A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-brand",
+    "cssVariableName": "store-on-brand",
+    "label": "store-on-brand",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand-text",
+    "cssVariableName": "store-brand-text",
+    "label": "store-brand-text",
+    "value": "#1A1A1A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button",
+    "cssVariableName": "store-button",
+    "label": "store-button",
+    "value": "#1A1A1A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-button",
+    "cssVariableName": "store-on-button",
+    "label": "store-on-button",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button-hover",
+    "cssVariableName": "store-button-hover",
+    "label": "store-button-hover",
+    "value": "#3A3A3A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-accent",
+    "cssVariableName": "store-accent",
+    "label": "store-accent",
+    "value": "#E3EDF7",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-accent",
+    "cssVariableName": "store-on-accent",
+    "label": "store-on-accent",
+    "value": "#070707",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-link",
+    "cssVariableName": "store-link",
+    "label": "store-link",
+    "value": "#1A1A1A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-focus",
+    "cssVariableName": "store-focus",
+    "label": "store-focus",
+    "value": "#1A1A1A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success-soft",
+    "cssVariableName": "store-success-soft",
+    "label": "store-success-soft",
+    "value": "#E3EEE9",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success",
+    "cssVariableName": "store-success",
+    "label": "store-success",
+    "value": "#18704A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning-soft",
+    "cssVariableName": "store-warning-soft",
+    "label": "store-warning-soft",
+    "value": "#F0EBE0",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning",
+    "cssVariableName": "store-warning",
+    "label": "store-warning",
+    "value": "#865600",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error-soft",
+    "cssVariableName": "store-error-soft",
+    "label": "store-error-soft",
+    "value": "#F9EAEA",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error",
+    "cssVariableName": "store-error",
+    "label": "store-error",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-sale",
+    "cssVariableName": "store-sale",
+    "label": "store-sale",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-rating",
+    "cssVariableName": "store-rating",
+    "label": "store-rating",
+    "value": "#B7791F",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-shadow",
+    "cssVariableName": "store-shadow",
+    "label": "store-shadow",
+    "value": "rgb(19 19 19 / 0.16)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scrim",
+    "cssVariableName": "store-scrim",
+    "label": "store-scrim",
+    "value": "rgb(17 17 17 / 0.6)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading",
+    "cssVariableName": "store-font-heading",
+    "label": "store-font-heading",
+    "value": "gfont-readexpro",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body",
+    "cssVariableName": "store-font-body",
+    "label": "store-font-body",
+    "value": "gfont-readexpro",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-scale",
+    "cssVariableName": "store-font-heading-scale",
+    "label": "store-font-heading-scale",
+    "value": 0.923,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-scale",
+    "cssVariableName": "store-font-body-scale",
+    "label": "store-font-body-scale",
+    "value": 0.923,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-weight",
+    "cssVariableName": "store-font-heading-weight",
+    "label": "store-font-heading-weight",
+    "value": 500,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-strong",
+    "cssVariableName": "store-font-body-strong",
+    "label": "store-font-body-strong",
+    "value": 500,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-body",
+    "cssVariableName": "store-leading-body",
+    "label": "store-leading-body",
+    "value": {
+     "number": "1.8",
+     "unit": "custom",
+     "style": "1.8"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-ui",
+    "cssVariableName": "store-leading-ui",
+    "label": "store-leading-ui",
+    "value": {
+     "number": "1.5",
+     "unit": "custom",
+     "style": "1.5"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-heading",
+    "cssVariableName": "store-leading-heading",
+    "label": "store-leading-heading",
+    "value": {
+     "number": "1.5",
+     "unit": "custom",
+     "style": "1.5"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-sm",
+    "cssVariableName": "store-text-sm",
+    "label": "store-text-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-base",
+    "cssVariableName": "store-text-base",
+    "label": "store-text-base",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-lg",
+    "cssVariableName": "store-text-lg",
+    "label": "store-text-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-xl",
+    "cssVariableName": "store-text-xl",
+    "label": "store-text-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-field",
+    "cssVariableName": "store-text-field",
+    "label": "store-text-field",
+    "value": {
+     "number": "max(16px, var(--store-text-base))",
+     "unit": "custom",
+     "style": "max(16px, var(--store-text-base))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-sm",
+    "cssVariableName": "store-title-sm",
+    "label": "store-title-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-md",
+    "cssVariableName": "store-title-md",
+    "label": "store-title-md",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-lg",
+    "cssVariableName": "store-title-lg",
+    "label": "store-title-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-xl",
+    "cssVariableName": "store-title-xl",
+    "label": "store-title-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-card-ratio",
+    "cssVariableName": "store-card-ratio",
+    "label": "store-card-ratio",
+    "value": {
+     "number": "3 / 4",
+     "unit": "custom",
+     "style": "3 / 4"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-media-ratio",
+    "cssVariableName": "store-media-ratio",
+    "label": "store-media-ratio",
+    "value": {
+     "number": "3 / 4",
+     "unit": "custom",
+     "style": "3 / 4"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-section-space",
+    "cssVariableName": "store-section-space",
+    "label": "store-section-space",
+    "value": {
+     "number": 64,
+     "unit": "px",
+     "style": "64px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-radius",
+    "cssVariableName": "store-radius",
+    "label": "store-radius",
+    "value": {
+     "number": 0,
+     "unit": "px",
+     "style": "0px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "Glowply"
+  ]
+ },
+ "selectors": {
+  "selectors": [
+   {
+    "id": "khazana-proto",
+    "name": "khazana-proto",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": {
+     "breakpoint_base": {
+      "custom_css": {
+       "custom_css": "\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 200;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw1ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 200;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw_ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 200;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw-ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 200;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2IwwZEw.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw1ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw_ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw-ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2IwwZEw.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw1ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw_ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw-ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2IwwZEw.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw1ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw_ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw-ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2IwwZEw.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw1ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw_ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2Iw-ZEzMhQ.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Readex Pro';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/readexpro/v27/SLXYc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2IwwZEw.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n/* khazana-fashion: base. The builder styles body, headings and links globally; the prototype was made\n   against browser defaults, so inside the design's roots those go back to the browser's. */\n.khazana-root{font-size:16px;font-weight:400;line-height:normal;text-align:start;--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\nhtml .bde-section.khazana-root>.section-container{display:contents}\n:where(.khazana-root) :is(h1,h2,h3,h4,h5,h6){font-family:inherit;font-weight:bold;line-height:inherit;color:inherit}\n:where(.khazana-root) h1{font-size:2em}:where(.khazana-root) h2{font-size:1.5em}:where(.khazana-root) h3{font-size:1.17em}:where(.khazana-root) h4{font-size:1em}:where(.khazana-root) h5{font-size:.83em}:where(.khazana-root) h6{font-size:.67em}\n:where(.khazana-root) .bde-f-svg-icon2>svg:not([fill]){fill:inherit}\n:where(.khazana-root) :is(.bde-term-loop,.bde-post-loop){width:auto;max-width:none}\n.khazana-root.khazana-root{--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\n\n/* khazana-fashion: the prototype's stylesheet */\n:root{--ink:#1A1A1A;--muted:#6B6B6B;--line:#E6E5E2;--soft:#F2F1EE}\n:where(.khazana-root),:where(.khazana-root) *{box-sizing:border-box}\n.khazana-root{margin:0;font-family:'Readex Pro',sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}\n.khazana-root.khazana-root{color:var(--ink);background:#fff}\n:where(.khazana-root) a{color:inherit;text-decoration:none}\n:where(.khazana-root) img{display:block;width:100%;height:100%;object-fit:cover}\n:where(.khazana-root) button{font:inherit;color:inherit}\n.khazana-ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}\n.khazana-wrap{max-width:1360px;margin-inline:auto;padding-inline:40px}\n.khazana-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n.khazana-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:48px;padding-inline:28px;background:#fff;color:var(--ink);font-size:14px;font-weight:400;border:1px solid var(--line)}\n.khazana-btn-dark{background:var(--ink);color:#fff;border-color:var(--ink)}\n.khazana-header{background:#fff;border-bottom:1px solid var(--line)}\n.khazana-header.khazana-header{background:#fff}\n.khazana-header .khazana-wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:70px}\n.khazana-nav{display:flex;gap:28px;font-size:14px}\n.khazana-nav a:hover{color:var(--muted)}\n.khazana-logo{font-size:24px;font-weight:300;letter-spacing:.34em;direction:ltr;margin-inline-start:.34em}\n.khazana-actions{display:flex;justify-content:flex-end;gap:14px}\n.khazana-actions a{position:relative;width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center}\n.khazana-badge{position:absolute;top:3px;inset-inline-end:2px;min-width:16px;height:16px;border-radius:8px;background:var(--ink);color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center}\n.khazana-menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer}\n.khazana-hero{display:grid;grid-template-columns:1fr 1fr;height:520px;background:#E3EDF7}\n.khazana-hero.khazana-hero{background:#E3EDF7}\n.khazana-hero-media{overflow:hidden}\n.khazana-hero-text{display:flex;flex-direction:column;justify-content:center;gap:18px;padding-block:48px;padding-inline:max(40px,calc((100vw - 1360px)/2 + 40px)) 56px}\n.khazana-hero-text .khazana-kick{font-size:13px;color:#4E5A66}\n.khazana-hero h1{margin:0;font-size:52px;line-height:1.15;font-weight:500}\n.khazana-hero p{margin:0;max-width:340px;font-size:16px;line-height:1.8;font-weight:300;color:#3A434C}\n.khazana-sec{padding-block:64px}\n.khazana-center-head{text-align:center;margin-bottom:28px}\n.khazana-center-head h2{margin:0 0 8px;font-size:30px;font-weight:400}\n.khazana-center-head p{margin:0;color:var(--muted);font-size:14px}\n.khazana-caps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}\n.khazana-cap{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:var(--soft);color:#fff}\n.khazana-cap img{transition:transform .7s}\n.khazana-cap:hover img{transform:scale(1.05)}\n.khazana-cap::after{content:\"\";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,.28) 28%,rgba(0,0,0,0) 52%)}\n.khazana-cap-text{text-shadow:0 1px 8px rgba(0,0,0,.25)}\n.khazana-cap-text{position:absolute;inset-inline:22px;bottom:20px;z-index:2;display:flex;flex-direction:column;gap:4px}\n.khazana-cap-text strong{font-size:20px;font-weight:500}\n.khazana-cap-text span{font-size:13px;font-weight:300}\n.khazana-cap-text em{font-style:normal;font-size:13px;margin-top:8px;display:inline-flex;align-items:center;gap:6px}\n.khazana-tabs{display:flex;justify-content:center;gap:28px;margin-bottom:30px;font-size:14px;color:var(--muted);flex-wrap:wrap}\n.khazana-tabs button{background:none;border:0;border-bottom:1px solid transparent;padding:0 0 8px;font:inherit;color:inherit;cursor:pointer;transition:color .2s,border-color .2s}\n.khazana-tabs button:hover{color:var(--ink)}\n.khazana-tabs button.khazana-on{color:var(--ink);border-color:var(--ink)}\n:where(.khazana-root) [hidden]{display:none!important}\n.khazana-empty{text-align:center;color:var(--muted);font-size:14px;padding-block:40px}\n@keyframes pcIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n.khazana-pc.khazana-fade{animation:pcIn .35s ease both}\n@media (prefers-reduced-motion:reduce){\n .khazana-pc.khazana-fade{animation:none}\n}\n.khazana-grid6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 14px}\n.khazana-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 18px}\n.khazana-pc{display:flex;flex-direction:column;gap:6px}\n.khazana-pc-img{position:relative;margin-bottom:8px}\n.khazana-pc-media{display:block;aspect-ratio:3/4;overflow:hidden;background:var(--soft)}\n.khazana-pc-media img{transition:transform .6s}\n.khazana-pc:hover .khazana-pc-media img{transform:scale(1.04)}\n.khazana-tag{position:absolute;top:8px;inset-inline-start:8px;background:#fff;font-size:10px;padding:3px 8px}\n.khazana-pc-add{position:absolute;inset-inline:8px;bottom:8px;height:40px;border:0;background:#fff;font-size:12px;cursor:pointer;opacity:0;transform:translateY(6px);transition:.25s}\n.khazana-pc:hover .khazana-pc-add,.khazana-pc-add:focus{opacity:1;transform:none}\n.khazana-pc h3{margin:0;font-size:13px;font-weight:400;line-height:1.5}\n.khazana-pc .khazana-row{display:flex;justify-content:space-between;align-items:center}\n.khazana-pc .khazana-price{font-size:14px;font-weight:500}\n.khazana-pc .khazana-price s{color:var(--muted);font-weight:300;font-size:12px;margin-inline-start:6px}\n.khazana-wish{background:none;border:0;padding:4px;cursor:pointer;display:inline-flex}\n.khazana-wish .khazana-ic{width:17px;height:17px}\n.khazana-more{display:flex;justify-content:center;margin-top:36px}\n.khazana-bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:250px 250px;gap:12px}\n.khazana-tile{position:relative;overflow:hidden;background:var(--soft);color:#fff;display:block}\n.khazana-tile img{position:absolute;inset:0;transition:transform .7s}\n.khazana-tile:hover img{transform:scale(1.04)}\n.khazana-tile::after{content:\"\";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.6),rgba(0,0,0,.25) 35%,rgba(0,0,0,0) 65%)}\n.khazana-tile-text{text-shadow:0 1px 8px rgba(0,0,0,.25)}\n.khazana-tile.khazana-big{grid-column:span 2;grid-row:span 2}\n.khazana-tile.khazana-wide{grid-column:span 2}\n.khazana-tile-text{position:absolute;inset-inline:26px;bottom:24px;z-index:2;display:flex;flex-direction:column;gap:8px;max-width:320px}\n.khazana-tile-text strong{font-size:26px;font-weight:400;line-height:1.25}\n.khazana-tile.khazana-big .khazana-tile-text strong{font-size:32px}\n.khazana-tile-text span{font-size:14px;font-weight:300}\n.khazana-tile-text em{font-style:normal;font-size:13px;display:inline-flex;align-items:center;gap:6px}\n.khazana-tile.khazana-sale{background:#7E9AB8}\n.khazana-tile.khazana-sale::after{background:linear-gradient(to left,rgba(40,62,90,.65),rgba(40,62,90,0) 70%)}\n.khazana-tile.khazana-sale .khazana-tile-text{top:28px;bottom:auto}\n.khazana-tile.khazana-sale strong{font-size:32px;font-weight:300}\n.khazana-tile.khazana-sale .khazana-btn{height:42px;margin-top:6px;align-self:flex-start;border:0}\n.khazana-services{border-top:1px solid var(--line)}\n.khazana-services .khazana-wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:36px}\n.khazana-svc{display:flex;gap:14px;align-items:center}\n.khazana-svc .khazana-ic{width:26px;height:26px;stroke-width:1.3;flex:none}\n.khazana-svc strong{display:block;font-size:13px;font-weight:500;margin-bottom:2px}\n.khazana-svc span{font-size:12px;color:var(--muted)}\n.khazana-footer{background:var(--soft);padding-top:60px}\n.khazana-foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}\n.khazana-foot-grid h4{margin:0 0 16px;font-size:14px;font-weight:500}\n.khazana-foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:11px;font-size:13px;color:#4A4A4A}\n.khazana-news p{margin:0 0 16px;font-size:13px;line-height:1.8;color:#4A4A4A}\n.khazana-news form{display:flex;gap:8px;max-width:400px}\n.khazana-news input{flex:1;min-width:0;height:46px;border:1px solid #D6D5D1;background:#fff;padding-inline:14px;font:inherit;font-size:13px}\n.khazana-news button{height:46px;padding-inline:22px;border:0;background:var(--ink);color:#fff;font-size:13px;cursor:pointer}\n.khazana-legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:52px;padding-block:20px;border-top:1px solid #DEDDD9;font-size:12px;color:var(--muted)}\n@media (hover:none){\n .khazana-pc-add{opacity:1;transform:none}\n}\n@media (max-width:1100px){\n .khazana-grid6{grid-template-columns:repeat(3,minmax(0,1fr))}\n}\n@media (max-width:980px){\n .khazana-wrap{padding-inline:20px}\n .khazana-nav a,.khazana-actions .khazana-hide-m{display:none}\n .khazana-menu-btn{display:inline-flex}\n .khazana-header .khazana-wrap{height:64px}\n .khazana-logo{font-size:18px}\n .khazana-hero{grid-template-columns:1fr;height:auto}\n .khazana-hero-text{padding:36px 20px 44px}\n .khazana-hero h1{font-size:38px}\n .khazana-hero-media{height:380px;order:-1}\n .khazana-caps{grid-template-columns:repeat(2,minmax(0,1fr))}\n .khazana-grid6,.khazana-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}\n .khazana-bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}\n .khazana-tile{min-height:240px}\n .khazana-tile.khazana-big,.khazana-tile.khazana-wide{grid-column:1/-1}\n .khazana-tile.khazana-big{min-height:440px}\n .khazana-tile.khazana-wide{min-height:300px}\n .khazana-services .khazana-wrap{grid-template-columns:repeat(2,minmax(0,1fr))}\n .khazana-foot-grid{grid-template-columns:1fr 1fr}\n .khazana-news{grid-column:1/-1}\n}\n:where(.khazana-root) a:focus-visible,:where(.khazana-root) button:focus-visible,:where(.khazana-root) input:focus-visible{outline:2px solid currentColor;outline-offset:3px}\n/* the prototype's inline styles */\n.khazana-i1{letter-spacing:.3em !important;direction:ltr !important;text-align:right !important;font-weight:300 !important;font-size:20px !important}\n.khazana-i2{object-position:50% 62% !important}\n.khazana-i3{width:16px !important;height:16px !important}\n.khazana-i4{object-position:50% 30% !important}\n.khazana-i5{object-position:50% 80% !important}\n.khazana-i6{object-position:50% 22% !important}\n/* khazana-fashion: added for the build */\n.khazana-act{position:relative;width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center}\n.khazana-search-tool,.khazana-cart-tool{position:absolute;inset:0}\n.khazana-search-tool .bde-search-form-v2__toggle{position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;border:0;background:none;opacity:0;cursor:pointer}\n.khazana-cart-tool .bde-mini-cart-toggle{position:absolute;inset:0;display:block;padding:0;margin:0;border:0;background:none;color:inherit;text-decoration:none}\n.khazana-cart-tool .bde-mini-cart-toggle__subtotal,.khazana-cart-tool .bde-mini-cart-toggle__icon{display:none}\n.khazana-cart-tool .bde-mini-cart-toggle__counter{position:absolute;top:3px;inset-inline-end:2px;min-width:16px;height:16px;margin:0;padding:0;border:0;border-radius:8px;background:var(--ink);color:#fff;font-size:10px;line-height:1;display:flex;align-items:center;justify-content:center;transform:none;box-shadow:none}\n.khazana-new-sec.khazana-new-sec{padding-top:8px}\n.khazana-pc-add.khazana-pc-add{display:block;padding:0;color:var(--ink)}\n.khazana-pc-add.khazana-pc-add a.button{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font-size:0;line-height:1;box-shadow:none;cursor:pointer}\n.khazana-pc-add.khazana-pc-add a.button::after{content:\"أضف للسلة\";font-size:12px}\n.khazana-pc-add.khazana-pc-add a.button.loading{opacity:.5}\n.khazana-pc-add.khazana-pc-add a.button.added::before{display:none}\n.khazana-pc-add .added_to_cart{display:none}\n.khazana-tag:empty{display:none}\n.khazana-price .woocommerce-Price-currencySymbol{display:none}\n.khazana-price bdi::after{content:\"ج.م\"}\n.khazana-price bdi{direction:rtl}\n.khazana-price .screen-reader-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n.khazana-price{display:flex;flex-wrap:wrap;align-items:baseline}\n.khazana-price ins{text-decoration:none;order:-1}\n.khazana-pc .khazana-price del{color:var(--muted);font-weight:300;font-size:12px;margin-inline-start:6px}\n.khazana-cap-text>span p{margin:0}\n.khazana-news form>.bde-f-text{display:flex;flex:1;min-width:0}\n"
+      }
+     }
+    }
+   },
+   {
+    "id": "khazana-act",
+    "name": "khazana-act",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-actions",
+    "name": "khazana-actions",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-bento",
+    "name": "khazana-bento",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-big",
+    "name": "khazana-big",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-btn",
+    "name": "khazana-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-btn-dark",
+    "name": "khazana-btn-dark",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-cap",
+    "name": "khazana-cap",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-cap-text",
+    "name": "khazana-cap-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-caps",
+    "name": "khazana-caps",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-cart-tool",
+    "name": "khazana-cart-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-center-head",
+    "name": "khazana-center-head",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-empty",
+    "name": "khazana-empty",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-foot-grid",
+    "name": "khazana-foot-grid",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-footer",
+    "name": "khazana-footer",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-grid4",
+    "name": "khazana-grid4",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-grid6",
+    "name": "khazana-grid6",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-header",
+    "name": "khazana-header",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-hero",
+    "name": "khazana-hero",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-hero-media",
+    "name": "khazana-hero-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-hero-text",
+    "name": "khazana-hero-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-hide-m",
+    "name": "khazana-hide-m",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-i1",
+    "name": "khazana-i1",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-i2",
+    "name": "khazana-i2",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-i3",
+    "name": "khazana-i3",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-i4",
+    "name": "khazana-i4",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-i5",
+    "name": "khazana-i5",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-i6",
+    "name": "khazana-i6",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-ic",
+    "name": "khazana-ic",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-kick",
+    "name": "khazana-kick",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-legal",
+    "name": "khazana-legal",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-logo",
+    "name": "khazana-logo",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-menu-btn",
+    "name": "khazana-menu-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-more",
+    "name": "khazana-more",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-nav",
+    "name": "khazana-nav",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-new-sec",
+    "name": "khazana-new-sec",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-news",
+    "name": "khazana-news",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-on",
+    "name": "khazana-on",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-pc",
+    "name": "khazana-pc",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-pc-add",
+    "name": "khazana-pc-add",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-pc-img",
+    "name": "khazana-pc-img",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-pc-media",
+    "name": "khazana-pc-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-price",
+    "name": "khazana-price",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-root",
+    "name": "khazana-root",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-row",
+    "name": "khazana-row",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-sale",
+    "name": "khazana-sale",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-search-tool",
+    "name": "khazana-search-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-sec",
+    "name": "khazana-sec",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-services",
+    "name": "khazana-services",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-sr",
+    "name": "khazana-sr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-svc",
+    "name": "khazana-svc",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-tabs",
+    "name": "khazana-tabs",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-tag",
+    "name": "khazana-tag",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-tile",
+    "name": "khazana-tile",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-tile-text",
+    "name": "khazana-tile-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-wide",
+    "name": "khazana-wide",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-wish",
+    "name": "khazana-wish",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "khazana-wrap",
+    "name": "khazana-wrap",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "khazana-fashion",
+    "properties": []
+   },
+   {
+    "id": "store-scheme-default",
+    "name": "store-scheme-default",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-alt",
+    "name": "store-scheme-alt",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-inverse",
+    "name": "store-scheme-inverse",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-highlight",
+    "name": "store-scheme-highlight",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-media",
+    "name": "store-scheme-media",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "khazana-fashion",
+   "Glowply"
+  ]
+ },
+ "categories": [
+  {
+   "name": "أطفال",
+   "slug": "%d8%a3%d8%b7%d9%81%d8%a7%d9%84",
+   "count": 2,
+   "image": "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img04-a4a529.webp"
+  },
+  {
+   "name": "تريكو",
+   "slug": "%d8%aa%d8%b1%d9%8a%d9%83%d9%88",
+   "count": 1,
+   "image": null
+  },
+  {
+   "name": "تيشيرتات",
+   "slug": "%d8%aa%d9%8a%d8%b4%d9%8a%d8%b1%d8%aa%d8%a7%d8%aa",
+   "count": 1,
+   "image": null
+  },
+  {
+   "name": "جواكت ومعاطف",
+   "slug": "%d8%ac%d9%88%d8%a7%d9%83%d8%aa-%d9%88%d9%85%d8%b9%d8%a7%d8%b7%d9%81",
+   "count": 1,
+   "image": "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img05-17ffe5.webp"
+  },
+  {
+   "name": "دينم",
+   "slug": "%d8%af%d9%8a%d9%86%d9%85",
+   "count": 1,
+   "image": null
+  },
+  {
+   "name": "رجال",
+   "slug": "%d8%b1%d8%ac%d8%a7%d9%84",
+   "count": 3,
+   "image": "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img03-f1bd56.webp"
+  },
+  {
+   "name": "فساتين",
+   "slug": "%d9%81%d8%b3%d8%a7%d8%aa%d9%8a%d9%86",
+   "count": 1,
+   "image": null
+  },
+  {
+   "name": "نساء",
+   "slug": "%d9%86%d8%b3%d8%a7%d8%a1",
+   "count": 5,
+   "image": "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img02-145f4f.webp"
+  },
+  {
+   "name": "هوديز",
+   "slug": "%d9%87%d9%88%d8%af%d9%8a%d8%b2",
+   "count": 2,
+   "image": null
+  }
+ ],
+ "products": [
+  {
+   "name": "فستان ميدي بلفّة جانبية",
+   "price": "1650",
+   "regular_price": "1650",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d9%81%d8%b3%d8%a7%d8%aa%d9%8a%d9%86",
+    "%d9%86%d8%b3%d8%a7%d8%a1"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img06-956951.webp"
+   ]
+  },
+  {
+   "name": "سويتر تريكو برقبة عالية",
+   "price": "990",
+   "regular_price": "990",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%aa%d8%b1%d9%8a%d9%83%d9%88",
+    "%d9%86%d8%b3%d8%a7%d8%a1"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img07-797101.webp"
+   ]
+  },
+  {
+   "name": "تيشيرت أوفرسايز كحلي",
+   "price": "450",
+   "regular_price": "450",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%aa%d9%8a%d8%b4%d9%8a%d8%b1%d8%aa%d8%a7%d8%aa",
+    "%d9%86%d8%b3%d8%a7%d8%a1"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img08-6b85a5.webp"
+   ]
+  },
+  {
+   "name": "جاكيت جينز بفرو للأطفال",
+   "price": "950",
+   "regular_price": "950",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a3%d8%b7%d9%81%d8%a7%d9%84",
+    "%d8%ac%d9%88%d8%a7%d9%83%d8%aa-%d9%88%d9%85%d8%b9%d8%a7%d8%b7%d9%81",
+    "%d8%af%d9%8a%d9%86%d9%85"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img09-ffee9f.webp"
+   ]
+  },
+  {
+   "name": "جاكيت هودي قصير بسوستة",
+   "price": "990",
+   "regular_price": "990",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d9%86%d8%b3%d8%a7%d8%a1",
+    "%d9%87%d9%88%d8%af%d9%8a%d8%b2"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img10-ee5d03.webp"
+   ]
+  },
+  {
+   "name": "سويت شيرت بني أوفرسايز",
+   "price": "850",
+   "regular_price": "850",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d9%86%d8%b3%d8%a7%d8%a1",
+    "%d9%87%d9%88%d8%af%d9%8a%d8%b2"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img11-ee34aa.webp"
+   ]
+  },
+  {
+   "name": "هودي أسود رجالي",
+   "price": "1050",
+   "regular_price": "1050",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img16-419c05.webp"
+   ]
+  },
+  {
+   "name": "تيشيرت رمادي أوفرسايز",
+   "price": "280",
+   "regular_price": "350",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img17-82882c.webp"
+   ]
+  },
+  {
+   "name": "بلوزة منقّطة بنات",
+   "price": "420",
+   "regular_price": "420",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a3%d8%b7%d9%81%d8%a7%d9%84"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img18-410ba6.webp"
+   ]
+  },
+  {
+   "name": "سويت شيرت أخضر رجالي",
+   "price": "890",
+   "regular_price": "890",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%b1%d8%ac%d8%a7%d9%84"
+   ],
+   "images": [
+    "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img19-42c1b6.webp"
+   ]
+  }
+ ],
+ "photos": [
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img01.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img01-150x150.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img01-200x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img01-683x1024.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img01-768x1152.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img01-300x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img01-600x900.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img12.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img12-150x150.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img12-160x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img12-300x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img13.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img13-150x150.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img13-169x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img13-300x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img14.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img14-150x150.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img14-200x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img14-300x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img15.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img15-150x150.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img15-200x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img15-300x300.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img04-a4a529.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img05-17ffe5.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img03-f1bd56.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img02-145f4f.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img06-956951.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img07-797101.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img08-6b85a5.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img09-ffee9f.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img10-ee5d03.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img11-ee34aa.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img16-419c05.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img17-82882c.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img18-410ba6.webp",
+  "https://glowplylibrary.com/khazana-fashion/wp-content/uploads/sites/164/2026/12/khazana-fashion-img19-42c1b6.webp"
+ ]
+}

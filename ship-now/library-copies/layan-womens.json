@@ -1,0 +1,1609 @@
+{
+ "slug": "layan-womens",
+ "url": "https://glowplylibrary.com/layan-womens/",
+ "saved_at": "2026-12-30T21:52:45.196Z",
+ "home_id": "48",
+ "pages": [
+  {
+   "id": 48,
+   "postData": {
+    "post_title": "الرئيسية",
+    "post_name": "%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":170,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"layan-root\",\"layan-hero\"],\"friendlyName\":\"الواجهة\"}}},\"children\":[{\"id\":172,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-hero-media\"]}}},\"children\":[{\"id\":171,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01.webp\",\"lazy_load\":false,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"موديل ترتدي قبعة وبليزر كتان أبيض مع حلق وسلاسل ذهبية\",\"media\":{\"id\":15,\"filename\":\"layan-womens-img01.webp\",\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01.webp\",\"alt\":\"موديل ترتدي قبعة وبليزر كتان أبيض مع حلق وسلاسل ذهبية\",\"caption\":\"\",\"mime\":\"image/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":200,\"width\":300,\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-300x200.webp\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":400,\"width\":600,\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-600x400.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01.webp\",\"height\":1280,\"width\":1920,\"orientation\":\"landscape\"},\"large\":{\"height\":683,\"width\":1024,\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-1024x683.webp\",\"orientation\":\"landscape\"},\"medium_large\":{\"height\":512,\"width\":768,\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-768x512.webp\",\"orientation\":\"landscape\"},\"1536x1536\":{\"height\":1024,\"width\":1536,\"url\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-1536x1024.webp\",\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01.webp 1920w, https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-300x200.webp 300w, https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-1024x683.webp 1024w, https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-768x512.webp 768w, https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-1536x1024.webp 1536w, https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-600x400.webp 600w\",\"sizes\":\"(max-width: 1920px) 100vw, 1920px\"}},\"alt\":\"from_media_library\"}}}},\"children\":[],\"_parentId\":172}],\"_parentId\":170},{\"id\":180,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-wrap\",\"layan-hero-inner\"]}}},\"children\":[{\"id\":179,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-hero-text\"]}}},\"children\":[{\"id\":173,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"المجموعة الجديدة\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}},\"meta\":{\"classes\":[\"layan-kicker\"]}}},\"children\":[],\"_parentId\":179},{\"id\":174,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"أناقة هادئة<br>بلمسة ذهبية\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}},\"meta\":{\"classes\":[\"layan-serif\"]}}},\"children\":[],\"_parentId\":179},{\"id\":175,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"قطع من الكتان بقصّات خالدة، تكمّلها إكسسوارات ذهبية ناعمة.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}},\"meta\":{\"classes\":[\"layan-lead\"]}}},\"children\":[],\"_parentId\":179},{\"id\":178,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-hero-cta\"]}}},\"children\":[{\"id\":176,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"تسوّقي المجموعة\",\"url\":\"https://glowplylibrary.com/layan-womens/shop/\"}},\"meta\":{\"classes\":[\"layan-btn\"]}}},\"children\":[],\"_parentId\":178},{\"id\":177,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"وصل حديثاً\",\"url\":\"https://glowplylibrary.com/layan-womens/shop/?orderby=date\"}},\"meta\":{\"classes\":[\"layan-ulink\"]}}},\"children\":[],\"_parentId\":178}],\"_parentId\":179}],\"_parentId\":180}],\"_parentId\":170}],\"_parentId\":1},{\"id\":181,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"layan-root\",\"layan-wrap\",\"layan-sec\"],\"friendlyName\":\"تسوّقي حسب الفئة\"}}},\"children\":[{\"id\":184,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-sec-head\"]}}},\"children\":[{\"id\":182,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"تسوّقي حسب الفئة\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"layan-serif\"]}}},\"children\":[],\"_parentId\":184},{\"id\":183,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"كل الفئات\",\"url\":\"https://glowplylibrary.com/layan-womens/shop/\"}},\"meta\":{\"classes\":[\"layan-ulink\"]}}},\"children\":[],\"_parentId\":184}],\"_parentId\":181},{\"id\":185,\"data\":{\"type\":\"EssentialElements\\\\TermLoopBuilder\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":107},\"advanced\":{\"raw_mode\":true},\"query\":{\"load_terms_by_query\":true,\"taxonomy\":\"product_cat\",\"hide_empty\":false,\"limit\":5,\"term_query\":\"return ['taxonomy' => 'product_cat', 'hide_empty' => false, 'orderby' => 'menu_order', 'number' => 5, 'exclude' => [(int) get_option('default_product_cat')]];\"}},\"meta\":{\"classes\":[\"layan-cats\"]}}},\"children\":[],\"_parentId\":181}],\"_parentId\":1},{\"id\":186,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"layan-root\",\"layan-wrap\",\"layan-sec\"],\"friendlyName\":\"وصل حديثاً\"}}},\"children\":[{\"id\":189,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-sec-head\"]}}},\"children\":[{\"id\":187,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"وصل حديثاً\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"layan-serif\"]}}},\"children\":[],\"_parentId\":189},{\"id\":188,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"عرض الكل\",\"url\":\"https://glowplylibrary.com/layan-womens/shop/?orderby=date\"}},\"meta\":{\"classes\":[\"layan-ulink\"]}}},\"children\":[],\"_parentId\":189}],\"_parentId\":186},{\"id\":190,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":112},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\"}}}},\"meta\":{\"classes\":[\"layan-grid4\"]}}},\"children\":[],\"_parentId\":186}],\"_parentId\":1},{\"id\":191,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"layan-root\",\"layan-duo\"],\"friendlyName\":\"أكملي إطلالتكِ\"}}},\"children\":[{\"id\":199,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-wrap\",\"layan-duo-grid\"]}}},\"children\":[{\"id\":197,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-duo-text\"]}}},\"children\":[{\"id\":192,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"أكملي إطلالتكِ\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}},\"meta\":{\"classes\":[\"layan-kicker\"]}}},\"children\":[],\"_parentId\":197},{\"id\":193,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"تفاصيل<br>تصنع الفرق\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"layan-serif\"]}}},\"children\":[],\"_parentId\":197},{\"id\":194,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"حقائب وأحذية مختارة لتكمّل قطع الموسم.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[],\"_parentId\":197},{\"id\":196,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":195,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"تسوّقي الحقائب والأحذية\",\"url\":\"https://glowplylibrary.com/layan-womens/product-category/%d8%ad%d9%82%d8%a7%d8%a6%d8%a8/\"}},\"meta\":{\"classes\":[\"layan-ulink\"]}}},\"children\":[],\"_parentId\":196}],\"_parentId\":197}],\"_parentId\":199},{\"id\":198,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":117},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":2,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-featured\",\"operand\":\"is\",\"value\":\"featured\"}]]}}}},\"meta\":{\"classes\":[\"layan-duo-items\"]}}},\"children\":[],\"_parentId\":199}],\"_parentId\":191}],\"_parentId\":1},{\"id\":200,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"layan-root\",\"layan-wrap\",\"layan-sec\"],\"friendlyName\":\"الأكثر مبيعاً\"}}},\"children\":[{\"id\":203,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-sec-head\"]}}},\"children\":[{\"id\":201,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"الأكثر مبيعاً\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\"}},\"meta\":{\"classes\":[\"layan-serif\"]}}},\"children\":[],\"_parentId\":203},{\"id\":202,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"عرض الكل\",\"url\":\"https://glowplylibrary.com/layan-womens/shop/\"}},\"meta\":{\"classes\":[\"layan-ulink\"]}}},\"children\":[],\"_parentId\":203}],\"_parentId\":200},{\"id\":204,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":122},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"php\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\"},\"php\":\"return ['post_type' => 'product', 'post_status' => 'publish', 'posts_per_page' => 4, 'meta_key' => 'total_sales', 'orderby' => 'meta_value_num', 'order' => 'DESC'];\"}}},\"meta\":{\"classes\":[\"layan-grid4\"]}}},\"children\":[],\"_parentId\":200}],\"_parentId\":1}]},\"_nextNodeId\":205,\"status\":\"exported\"}"
+   }
+  }
+ ],
+ "templates": {
+  "templateIds": [],
+  "headerIds": [
+   {
+    "id": 41,
+    "title": "LAYAN · الهيدر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_header",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":137,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-root\",\"layan-hdr\",\"store-scheme-default\"]}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0645\\u062c\\u0627\\u0646\\u064a \\u0644\\u0644\\u0637\\u0644\\u0628\\u0627\\u062a \\u0641\\u0648\\u0642 1,500 \\u062c.\\u0645 \\u00b7 \\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"meta\":{\"classes\":[\"layan-topbar\"]}}},\"children\":[]},{\"id\":136,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"header\"}},\"meta\":{\"classes\":[\"layan-header\"]}}},\"children\":[{\"id\":135,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-wrap\"]}}},\"children\":[{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"nav\"}},\"meta\":{\"classes\":[\"layan-nav\"]}}},\"children\":[{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0648\\u0635\\u0644 \\u062d\\u062f\\u064a\\u062b\\u0627\\u064b\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/shop\\/?orderby=date\"}}}},\"children\":[]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0641\\u0633\\u0627\\u062a\\u064a\\u0646\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/product-category\\/%d9%81%d8%b3%d8%a7%d8%aa%d9%8a%d9%86\\/\"}}}},\"children\":[]},{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u0644\\u064a\\u0632\\u0631\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/product-category\\/%d8%a8%d9%84%d9%8a%d8%b2%d8%b1%d8%a7%d8%aa\\/\"}}}},\"children\":[]},{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0628\\u0627\\u064a\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/product-category\\/%d8%b9%d8%a8%d8%a7%d9%8a%d8%a7%d8%aa\\/\"}}}},\"children\":[]},{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u062e\\u0641\\u064a\\u0636\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/shop\\/\"}}}},\"children\":[]}]},{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0642\\u0627\\u0626\\u0645\\u0629\"}]}},\"meta\":{\"classes\":[\"layan-menu-btn\"]}}},\"children\":[{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 7h16M4 12h16M4 17h16\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"layan-ic\"]}}},\"children\":[]}]},{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"LAYAN\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/\"}},\"meta\":{\"classes\":[\"layan-logo\",\"layan-wordmark\"]}}},\"children\":[]},{\"id\":134,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-actions\"]}}},\"children\":[{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-act-search\"]}}},\"children\":[{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u062d\\u062b\"}},\"meta\":{\"classes\":[\"layan-hide-m\"]}}},\"children\":[]},{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\SearchFormV2\",\"properties\":{\"content\":{\"content\":{\"value\":\"[breakdance_dynamic field='search_query']\",\"limit_to_post_type\":\"product\",\"placeholder\":\"\\u0627\\u0628\\u062d\\u062b \\u0639\\u0646 \\u0645\\u0646\\u062a\\u062c\"}},\"meta\":{\"classes\":[\"layan-search-tool\"]},\"design\":{\"form\":{\"mode\":\"modal\",\"toggle_style\":\"icon\",\"modal_position\":\"top\"}}}},\"children\":[]}]},{\"id\":132,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0633\\u0627\\u0628\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/my-account\\/\"}},\"meta\":{\"classes\":[\"layan-hide-m\"]}}},\"children\":[]},{\"id\":133,\"data\":{\"type\":\"EssentialElements\\\\MiniCart\",\"properties\":{\"meta\":{\"classes\":[\"layan-cart-tool\"]},\"content\":{\"content\":{\"link\":{\"hide_subtotal\":true,\"hide_subtotal_when_empty\":true,\"hide_count\":false,\"hide_count_when_empty\":false},\"cart\":{\"primary_button\":\"checkout\",\"continue_shopping_link\":\"shop\",\"open_cart_on_add\":true}}},\"design\":{\"cart\":{\"style\":\"sidebar\",\"sidebar_position\":\"right\"}}}},\"children\":[]}]}]}]}]}]},\"_nextNodeId\":138,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "footerIds": [
+   {
+    "id": 45,
+    "title": "LAYAN · الفوتر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_footer",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":213,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"footer\"}},\"meta\":{\"classes\":[\"layan-root\",\"store-scheme-default\"]}}},\"children\":[{\"id\":177,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-wrap\",\"layan-services\"]}}},\"children\":[{\"id\":161,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-svc\"]}}},\"children\":[{\"id\":157,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M3 6h11v10H3zM14 10h4l3 3v3h-7\\\"><\\/path><circle cx=\\\"7\\\" cy=\\\"18\\\" r=\\\"1.7\\\"><\\/circle><circle cx=\\\"17\\\" cy=\\\"18\\\" r=\\\"1.7\\\"><\\/circle><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"layan-ic\"]}}},\"children\":[]},{\"id\":160,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":158,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0645\\u062c\\u0627\\u0646\\u064a\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":159,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0644\\u0644\\u0637\\u0644\\u0628\\u0627\\u062a \\u0641\\u0648\\u0642 1,500 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":166,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-svc\"]}}},\"children\":[{\"id\":162,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 12a8 8 0 1 0 2.4-5.7\\\"><\\/path><path d=\\\"M4 4v4h4\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"layan-ic\"]}}},\"children\":[]},{\"id\":165,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":163,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u0633\\u0647\\u0644\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":164,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645 \\u0645\\u0646 \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":171,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-svc\"]}}},\"children\":[{\"id\":167,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z\\\"><\\/path><path d=\\\"m9 12 2 2 4-4\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"layan-ic\"]}}},\"children\":[]},{\"id\":170,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":168,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062c\\u0648\\u062f\\u0629 \\u0645\\u0636\\u0645\\u0648\\u0646\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":169,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0643\\u0644 \\u0642\\u0637\\u0639\\u0629 \\u062a\\u064f\\u0641\\u062d\\u0635 \\u0642\\u0628\\u0644 \\u0627\\u0644\\u0634\\u062d\\u0646\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":176,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-svc\"]}}},\"children\":[{\"id\":172,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 5h16v11H9l-5 4z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"layan-ic\"]}}},\"children\":[]},{\"id\":175,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":173,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u0633\\u0627\\u0639\\u062f\\u0629 \\u0641\\u064a \\u0627\\u0644\\u0627\\u062e\\u062a\\u064a\\u0627\\u0631\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":174,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0646\\u0633\\u0627\\u0639\\u062f\\u0643\\u0650 \\u0641\\u064a \\u0627\\u0644\\u0645\\u0642\\u0627\\u0633 \\u0648\\u0627\\u0644\\u062a\\u0646\\u0633\\u064a\\u0642\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]}]},{\"id\":208,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-footer\"]}}},\"children\":[{\"id\":206,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-wrap\",\"layan-foot-grid\"]}}},\"children\":[{\"id\":183,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-news\"]}}},\"children\":[{\"id\":178,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0646\\u0636\\u0645\\u064a \\u0644\\u0642\\u0627\\u0626\\u0645\\u062a\\u0646\\u0627\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":179,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0643\\u0648\\u0646\\u064a \\u0623\\u0648\\u0644 \\u0645\\u0646 \\u064a\\u0639\\u0631\\u0641 \\u0628\\u0627\\u0644\\u0645\\u062c\\u0645\\u0648\\u0639\\u0627\\u062a \\u0627\\u0644\\u062c\\u062f\\u064a\\u062f\\u0629 \\u0648\\u0627\\u0644\\u0639\\u0631\\u0648\\u0636 \\u0627\\u0644\\u062e\\u0627\\u0635\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":182,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"form\"}}}},\"children\":[{\"id\":180,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<label for=\\\"nl\\\" class=\\\"layan-sr\\\">\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a<\\/label><input id=\\\"nl\\\" type=\\\"email\\\" placeholder=\\\"\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\\">\"}}}},\"children\":[]},{\"id\":181,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0634\\u062a\\u0631\\u0627\\u0643\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"}]}}}},\"children\":[]}]}]},{\"id\":194,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":184,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642\\u064a\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":193,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":186,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":185,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0648\\u0635\\u0644 \\u062d\\u062f\\u064a\\u062b\\u0627\\u064b\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/shop\\/?orderby=date\"}}}},\"children\":[]}]},{\"id\":188,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":187,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0641\\u0633\\u0627\\u062a\\u064a\\u0646\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/product-category\\/%d9%81%d8%b3%d8%a7%d8%aa%d9%8a%d9%86\\/\"}}}},\"children\":[]}]},{\"id\":190,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":189,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u0644\\u064a\\u0632\\u0631\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/product-category\\/%d8%a8%d9%84%d9%8a%d8%b2%d8%b1%d8%a7%d8%aa\\/\"}}}},\"children\":[]}]},{\"id\":192,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":191,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u062e\\u0641\\u064a\\u0636\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/shop\\/\"}}}},\"children\":[]}]}]}]},{\"id\":205,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":195,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u0648\\u0627\\u0628\\u0637 \\u0633\\u0631\\u064a\\u0639\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":204,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":197,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":196,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/\"}}}},\"children\":[]}]},{\"id\":199,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":198,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0645\\u062a\\u062c\\u0631\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/shop\\/\"}}}},\"children\":[]}]},{\"id\":201,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":200,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0633\\u0644\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/cart\\/\"}}}},\"children\":[]}]},{\"id\":203,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":202,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u062a\\u0645\\u0627\\u0645 \\u0627\\u0644\\u0637\\u0644\\u0628\",\"url\":\"https:\\/\\/glowplylibrary.com\\/layan-womens\\/checkout\\/\"}}}},\"children\":[]}]}]}]}]},{\"id\":207,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"LAYAN\"}},\"meta\":{\"classes\":[\"layan-big-mark\",\"layan-wordmark\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-hidden\",\"value\":\"true\"}]}}}},\"children\":[]}]},{\"id\":212,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-legal\"]}}},\"children\":[{\"id\":211,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-i1\",\"layan-wrap\"]}}},\"children\":[{\"id\":209,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u00a9 2026 LAYAN. \\u062c\\u0645\\u064a\\u0639 \\u0627\\u0644\\u062d\\u0642\\u0648\\u0642 \\u0645\\u062d\\u0641\\u0648\\u0638\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":210,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645 \\u00b7 \\u0628\\u0637\\u0627\\u0642\\u0627\\u062a \\u0628\\u0646\\u0643\\u064a\\u0629 \\u00b7 \\u0645\\u062d\\u0627\\u0641\\u0638 \\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":214,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "popupIds": [],
+  "blockIds": [
+   {
+    "id": 122,
+    "title": "LAYAN · بطاقة منتج (الأكثر مبيعاً)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"layan-pc\"]}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"layan-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"meta\":{\"classes\":[\"layan-tag\"]},\"settings\":{\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u064a\\u0641\\u064a \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"layan-pc-wish\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"layan-ic\"]}}},\"children\":[]}]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"layan-pc-add\"]}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"layan-price\"]}}},\"children\":[]}]}]},\"_nextNodeId\":111,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 117,
+    "title": "LAYAN · بطاقة منتج (مختارات)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"layan-pc\"]}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"layan-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"meta\":{\"classes\":[\"layan-tag\"]},\"settings\":{\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u064a\\u0641\\u064a \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"layan-pc-wish\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"layan-ic\"]}}},\"children\":[]}]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"layan-pc-add\"]}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"layan-price\"]}}},\"children\":[]}]}]},\"_nextNodeId\":111,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 112,
+    "title": "LAYAN · بطاقة منتج (وصل حديثاً)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"layan-pc\"]}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"layan-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"meta\":{\"classes\":[\"layan-tag\"]},\"settings\":{\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0623\\u0636\\u064a\\u0641\\u064a \\u0644\\u0644\\u0645\\u0641\\u0636\\u0644\\u0629\"}]}},\"meta\":{\"classes\":[\"layan-pc-wish\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"layan-ic\"]}}},\"children\":[]}]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"layan-pc-add\"]}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"layan-price\"]}}},\"children\":[]}]}]},\"_nextNodeId\":111,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 107,
+    "title": "LAYAN · بطاقة فئة",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"layan-cat\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"media_dynamic_meta\":{\"field\":\"woocommerce_category_image\",\"shortcode\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='term_name']\",\"custom_alt_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"layan-cat-label\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"layan-ic\"]}}},\"children\":[]}]}]}]},\"_nextNodeId\":105,\"status\":\"exported\"}"
+    }
+   }
+  ]
+ },
+ "settings": {
+  "globalSettings": {
+   "settings": {
+    "colors": {
+     "brand": "{var-store-button}",
+     "brand_hover": "{var-store-button-hover}",
+     "text": "{var-store-text}",
+     "headings": "{var-store-text}",
+     "links": "{var-store-link}",
+     "links_hover": "{var-store-link}",
+     "background": "{var-store-bg}"
+    },
+    "buttons": {
+     "primary": {
+      "background": "{var-store-button}",
+      "background_hover": "{var-store-button-hover}",
+      "typography": {
+       "color": "{var-store-on-button}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "secondary": {
+      "color": "{var-store-border-strong}",
+      "color_hover": "{var-store-button}",
+      "background_hover": "{var-store-button}",
+      "typography": {
+       "color": "{var-store-text}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "outline": true
+     }
+    },
+    "forms": {
+     "fields": {
+      "background": "{var-store-surface}",
+      "focused": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-focus}"
+      },
+      "placeholder": "{var-store-text-muted}",
+      "required": {
+       "color": "{var-store-error}"
+      },
+      "advanced": {
+       "radio_checkbox": {
+        "color": "{var-store-button}"
+       }
+      }
+     },
+     "typography": {
+      "labels": {
+       "color": "{var-store-text}"
+      },
+      "values": {
+       "color": "{var-store-text}"
+      }
+     }
+    },
+    "woocommerce": {
+     "colors": {
+      "brand": "{var-store-button}",
+      "brand_hover": "{var-store-button-hover}",
+      "text": "{var-store-text}",
+      "headings": "{var-store-text}",
+      "borders": "{var-store-border}",
+      "text_on_brand": "{var-store-on-button}"
+     },
+     "other": {
+      "notices": {
+       "success": {
+        "background": "{var-store-success-soft}",
+        "text": "{var-store-success}",
+        "icon": "{var-store-success}",
+        "link": "{var-store-success}"
+       },
+       "error": {
+        "background": "{var-store-error-soft}",
+        "text": "{var-store-error}",
+        "icon": "{var-store-error}",
+        "link": "{var-store-error}"
+       },
+       "info": {
+        "background": "{var-store-surface}",
+        "text": "{var-store-text}",
+        "icon": "{var-store-text}",
+        "link": "{var-store-link}"
+       }
+      },
+      "sale_badge": {
+       "background": "{var-store-accent}",
+       "text": "{var-store-on-accent}",
+       "font_size": {
+        "breakpoint_base": {
+         "number": "{var-store-text-sm}",
+         "unit": "custom",
+         "style": "{var-store-text-sm}"
+        }
+       },
+       "font_weight": "{var-store-font-body-strong}"
+      },
+      "ratings": {
+       "star_color": "{var-store-rating}"
+      },
+      "product_images": {
+       "border_color": "{var-store-border}"
+      },
+      "wrappers": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-border}"
+      },
+      "tables": {
+       "header": "{var-store-surface}",
+       "background": "{var-store-bg}",
+       "border": "{var-store-border}"
+      },
+      "payment_box": {
+       "background": "{var-store-surface}",
+       "border_color": "{var-store-border}"
+      },
+      "widgets": {
+       "chip_background_hover": "{var-store-surface}",
+       "chip_text": "{var-store-text}",
+       "chip_text_hover": "{var-store-link}"
+      },
+      "misc": {
+       "remove_item_from_cart": "{var-store-text-muted}",
+       "select2_active_item": "{var-store-surface}"
+      }
+     },
+     "buttons_links": {
+      "text_links": {
+       "color": "{var-store-link}",
+       "color_hover": "{var-store-link}"
+      },
+      "disabled": {
+       "background": "{var-store-surface}",
+       "text": "{var-store-text-muted}"
+      }
+     },
+     "typography": {
+      "sizes": {
+       "small": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-sm}",
+          "unit": "custom",
+          "style": "{var-store-text-sm}"
+         }
+        }
+       },
+       "standard": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "medium": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "large": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-lg}",
+          "unit": "custom",
+          "style": "{var-store-text-lg}"
+         }
+        }
+       },
+       "extra_large": {
+        "font": "{var-store-font-heading}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-title-md}",
+          "unit": "custom",
+          "style": "{var-store-title-md}"
+         }
+        }
+       }
+      },
+      "weights": {
+       "normal": "400",
+       "medium": "{var-store-font-body-strong}",
+       "heavy": "{var-store-font-body-strong}"
+      }
+     }
+    },
+    "typography": {
+     "heading_font": "{var-store-font-heading}",
+     "body_font": "{var-store-font-body}",
+     "advanced": {
+      "body": {
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontSize": {
+           "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+           }
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-body}",
+            "unit": "custom",
+            "style": "{var-store-leading-body}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "headings": {
+       "all_headings": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontWeight": {
+            "breakpoint_base": "{var-store-font-heading-weight}"
+           },
+           "lineHeight": {
+            "breakpoint_base": {
+             "number": "{var-store-leading-heading}",
+             "unit": "custom",
+             "style": "{var-store-leading-heading}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h1": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-lg}",
+             "unit": "custom",
+             "style": "{var-store-title-lg}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h2": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-md}",
+             "unit": "custom",
+             "style": "{var-store-title-md}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h3": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h4": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h5": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h6": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "base_size": {
+      "breakpoint_base": {
+       "number": 16,
+       "unit": "px",
+       "style": "16px"
+      }
+     },
+     "ratio": {
+      "breakpoint_base": 1.333,
+      "breakpoint_tablet_portrait": 1.25,
+      "breakpoint_phone_landscape": 1.2
+     }
+    }
+   }
+  }
+ },
+ "presets": [],
+ "variables": {
+  "variables": [
+   {
+    "id": "store-bg",
+    "cssVariableName": "store-bg",
+    "label": "store-bg",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text",
+    "cssVariableName": "store-text",
+    "label": "store-text",
+    "value": "#050505",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-surface",
+    "cssVariableName": "store-surface",
+    "label": "store-surface",
+    "value": "#F3F3F3",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-muted",
+    "cssVariableName": "store-text-muted",
+    "label": "store-text-muted",
+    "value": "#5D5D5D",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border",
+    "cssVariableName": "store-border",
+    "label": "store-border",
+    "value": "#E1E1E1",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border-strong",
+    "cssVariableName": "store-border-strong",
+    "label": "store-border-strong",
+    "value": "#828282",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand",
+    "cssVariableName": "store-brand",
+    "label": "store-brand",
+    "value": "#121212",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-brand",
+    "cssVariableName": "store-on-brand",
+    "label": "store-on-brand",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand-text",
+    "cssVariableName": "store-brand-text",
+    "label": "store-brand-text",
+    "value": "#121212",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button",
+    "cssVariableName": "store-button",
+    "label": "store-button",
+    "value": "#121212",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-button",
+    "cssVariableName": "store-on-button",
+    "label": "store-on-button",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button-hover",
+    "cssVariableName": "store-button-hover",
+    "label": "store-button-hover",
+    "value": "#333333",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-accent",
+    "cssVariableName": "store-accent",
+    "label": "store-accent",
+    "value": "#C8C1B8",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-accent",
+    "cssVariableName": "store-on-accent",
+    "label": "store-on-accent",
+    "value": "#050505",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-link",
+    "cssVariableName": "store-link",
+    "label": "store-link",
+    "value": "#121212",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-focus",
+    "cssVariableName": "store-focus",
+    "label": "store-focus",
+    "value": "#121212",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success-soft",
+    "cssVariableName": "store-success-soft",
+    "label": "store-success-soft",
+    "value": "#E3EEE9",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success",
+    "cssVariableName": "store-success",
+    "label": "store-success",
+    "value": "#18704A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning-soft",
+    "cssVariableName": "store-warning-soft",
+    "label": "store-warning-soft",
+    "value": "#F0EBE0",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning",
+    "cssVariableName": "store-warning",
+    "label": "store-warning",
+    "value": "#865600",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error-soft",
+    "cssVariableName": "store-error-soft",
+    "label": "store-error-soft",
+    "value": "#F9EAEA",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error",
+    "cssVariableName": "store-error",
+    "label": "store-error",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-sale",
+    "cssVariableName": "store-sale",
+    "label": "store-sale",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-rating",
+    "cssVariableName": "store-rating",
+    "label": "store-rating",
+    "value": "#B7791F",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-shadow",
+    "cssVariableName": "store-shadow",
+    "label": "store-shadow",
+    "value": "rgb(17 17 17 / 0.16)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scrim",
+    "cssVariableName": "store-scrim",
+    "label": "store-scrim",
+    "value": "rgb(17 17 17 / 0.6)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading",
+    "cssVariableName": "store-font-heading",
+    "label": "store-font-heading",
+    "value": "gfont-markazitext",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body",
+    "cssVariableName": "store-font-body",
+    "label": "store-font-body",
+    "value": "gfont-ibmplexsansarabic",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-scale",
+    "cssVariableName": "store-font-heading-scale",
+    "label": "store-font-heading-scale",
+    "value": 1.288,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-scale",
+    "cssVariableName": "store-font-body-scale",
+    "label": "store-font-body-scale",
+    "value": 1.033,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-weight",
+    "cssVariableName": "store-font-heading-weight",
+    "label": "store-font-heading-weight",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-strong",
+    "cssVariableName": "store-font-body-strong",
+    "label": "store-font-body-strong",
+    "value": 500,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-body",
+    "cssVariableName": "store-leading-body",
+    "label": "store-leading-body",
+    "value": {
+     "number": "1.8",
+     "unit": "custom",
+     "style": "1.8"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-ui",
+    "cssVariableName": "store-leading-ui",
+    "label": "store-leading-ui",
+    "value": {
+     "number": "1.45",
+     "unit": "custom",
+     "style": "1.45"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-heading",
+    "cssVariableName": "store-leading-heading",
+    "label": "store-leading-heading",
+    "value": {
+     "number": "1.3",
+     "unit": "custom",
+     "style": "1.3"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-sm",
+    "cssVariableName": "store-text-sm",
+    "label": "store-text-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-base",
+    "cssVariableName": "store-text-base",
+    "label": "store-text-base",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-lg",
+    "cssVariableName": "store-text-lg",
+    "label": "store-text-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-xl",
+    "cssVariableName": "store-text-xl",
+    "label": "store-text-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-field",
+    "cssVariableName": "store-text-field",
+    "label": "store-text-field",
+    "value": {
+     "number": "max(16px, var(--store-text-base))",
+     "unit": "custom",
+     "style": "max(16px, var(--store-text-base))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-sm",
+    "cssVariableName": "store-title-sm",
+    "label": "store-title-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-md",
+    "cssVariableName": "store-title-md",
+    "label": "store-title-md",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-lg",
+    "cssVariableName": "store-title-lg",
+    "label": "store-title-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-xl",
+    "cssVariableName": "store-title-xl",
+    "label": "store-title-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-card-ratio",
+    "cssVariableName": "store-card-ratio",
+    "label": "store-card-ratio",
+    "value": {
+     "number": "4 / 5",
+     "unit": "custom",
+     "style": "4 / 5"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-media-ratio",
+    "cssVariableName": "store-media-ratio",
+    "label": "store-media-ratio",
+    "value": {
+     "number": "4 / 5",
+     "unit": "custom",
+     "style": "4 / 5"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-section-space",
+    "cssVariableName": "store-section-space",
+    "label": "store-section-space",
+    "value": {
+     "number": 64,
+     "unit": "px",
+     "style": "64px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-radius",
+    "cssVariableName": "store-radius",
+    "label": "store-radius",
+    "value": {
+     "number": 0,
+     "unit": "px",
+     "style": "0px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "Glowply"
+  ]
+ },
+ "selectors": {
+  "selectors": [
+   {
+    "id": "layan-proto",
+    "name": "layan-proto",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens",
+    "properties": {
+     "breakpoint_base": {
+      "custom_css": {
+       "custom_css": "\n\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUrtLMA7w.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUgtLMA7w.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUutLM.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/amiri/v30/J7acnpd8CGxBHp2VkaY6zp5yGw.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/amiri/v30/J7acnpd8CGxBHp2VkaYxzp5yGw.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/amiri/v30/J7acnpd8CGxBHp2VkaY_zp4.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Bodoni Moda';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJT2SKjEXw.woff2) format('woff2');\n  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;\n}\n\n@font-face {\n  font-family: 'Bodoni Moda';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJTkSKjEXw.woff2) format('woff2');\n  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;\n}\n\n@font-face {\n  font-family: 'Bodoni Moda';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSESKjEXw.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Bodoni Moda';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKg.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Bodoni Moda';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJT2SKjEXw.woff2) format('woff2');\n  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;\n}\n\n@font-face {\n  font-family: 'Bodoni Moda';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJTkSKjEXw.woff2) format('woff2');\n  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;\n}\n\n@font-face {\n  font-family: 'Bodoni Moda';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSESKjEXw.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Bodoni Moda';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKg.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOW_uCRXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOW_uCZXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOW_uCaXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOW_uCUXMQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys43PWrfQ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ysw3PWrfQ.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ysz3PWrfQ.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys93PU.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CRXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CZXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CaXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CUXMQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCRXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCZXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCaXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCUXMQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n/* layan-womens: base. The builder styles body, headings and links globally; the prototype was made\n   against browser defaults, so inside the design's roots those go back to the browser's. */\n.layan-root{font-size:16px;font-weight:400;line-height:normal;text-align:start;--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\nhtml .bde-section.layan-root>.section-container{display:contents}\n:where(.layan-root) :is(h1,h2,h3,h4,h5,h6){font-family:inherit;font-weight:bold;line-height:inherit;color:inherit}\n:where(.layan-root) h1{font-size:2em}:where(.layan-root) h2{font-size:1.5em}:where(.layan-root) h3{font-size:1.17em}:where(.layan-root) h4{font-size:1em}:where(.layan-root) h5{font-size:.83em}:where(.layan-root) h6{font-size:.67em}\n:where(.layan-root) .bde-f-svg-icon2>svg:not([fill]){fill:inherit}\n:where(.layan-root) :is(.bde-term-loop,.bde-post-loop){width:auto;max-width:none}\n.layan-root.layan-root{--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\n\n/* layan-womens: the prototype's stylesheet */\n:root{--ink:#121212;--muted:#6B6762;--line:#E9E6E1;--soft:#F4F2EE}\n:where(.layan-root),:where(.layan-root) *{box-sizing:border-box}\n.layan-root{margin:0;font-family:'IBM Plex Sans Arabic',sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}\n.layan-root.layan-root{color:var(--ink);background:#fff}\n:where(.layan-root) a{color:inherit;text-decoration:none}\n:where(.layan-root) img{display:block;width:100%;height:100%;object-fit:cover}\n:where(.layan-root) button{font:inherit;color:inherit}\n.layan-ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}\n.layan-wrap{max-width:1360px;margin-inline:auto;padding-inline:44px}\n.layan-serif{font-family:'Amiri',serif;font-weight:400}\n.layan-wordmark{font-family:'Bodoni Moda',serif;font-weight:500;letter-spacing:.22em}\n.layan-ulink{display:inline-block;font-size:13px;font-weight:500;padding-bottom:6px;border-bottom:1px solid currentColor}\n.layan-btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding-inline:34px;background:var(--ink);color:#fff;font-size:14px;font-weight:500;transition:background .2s}\n.layan-btn:hover{background:#3A3633}\n.layan-topbar{background:var(--ink);color:#fff;font-size:12px;text-align:center;padding:9px 16px}\n.layan-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}\n.layan-header .layan-wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px}\n.layan-nav{display:flex;gap:30px;font-size:13px;font-weight:500}\n.layan-nav a:hover,.layan-actions a:hover{color:var(--muted)}\n.layan-logo{font-size:26px}\n.layan-actions{display:flex;gap:26px;justify-content:flex-end;align-items:center;font-size:13px;font-weight:500}\n.layan-actions a{display:inline-flex;align-items:center;gap:8px}\n.layan-menu-btn{display:none;background:none;border:0;padding:10px;cursor:pointer}\n.layan-kicker{margin:0;font-size:13px;font-weight:500;color:var(--muted)}\n.layan-hero{--wall:#C8C1B8;position:relative;height:clamp(500px,40vw,640px);background:var(--wall);overflow:hidden}\n.layan-hero.layan-hero{background:var(--wall)}\n.layan-hero-media{position:absolute;inset:0}\n.layan-hero-media img{object-position:0% 26%}\n.layan-hero-inner{position:relative;z-index:1;height:100%;display:flex;align-items:center}\n.layan-hero-text{max-width:430px;display:flex;flex-direction:column;gap:20px}\n.layan-hero .layan-kicker{color:#3B3733;letter-spacing:.02em}\n.layan-hero h1{margin:0;font-size:60px;line-height:1.15}\n.layan-hero p.layan-lead{margin:0;max-width:360px;text-wrap:pretty;font-size:16px;line-height:1.9;color:#2E2B28}\n.layan-hero-cta{display:flex;align-items:center;gap:28px;margin-top:6px}\n.layan-cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}\n.layan-cat{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;background:var(--soft)}\n.layan-cat img{mix-blend-mode:multiply;transition:transform .6s ease}\n.layan-cat:hover img{transform:scale(1.04)}\n.layan-cat-label{position:absolute;inset-inline:12px;bottom:12px;height:48px;display:flex;align-items:center;justify-content:space-between;padding-inline:18px;background:#fff;font-size:14px;font-weight:500;transition:background .2s,color .2s}\n.layan-cat-label .layan-ic{width:18px;height:18px}\n.layan-cat:hover .layan-cat-label{background:var(--ink);color:#fff}\n.layan-sec{padding-block:64px}\n.layan-sec+.layan-sec{padding-top:16px}\n.layan-sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:30px}\n.layan-sec-head h2{margin:0;font-size:36px;line-height:1.2}\n.layan-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 22px}\n.layan-pc{position:relative;display:flex;flex-direction:column;gap:6px}\n.layan-pc-img{position:relative;margin-bottom:10px}\n.layan-pc-media{display:block;aspect-ratio:4/5;overflow:hidden;background:var(--soft)}\n.layan-pc-media img{transition:transform .6s ease}\n.layan-pc:hover .layan-pc-media img{transform:scale(1.04)}\n.layan-pc-wish{position:absolute;top:12px;inset-inline-end:12px;width:38px;height:38px;border-radius:50%;border:0;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}\n.layan-pc-wish .layan-ic{width:17px;height:17px}\n.layan-pc-add{position:absolute;inset-inline:12px;bottom:12px;height:44px;border:0;background:#fff;font-size:13px;font-weight:500;cursor:pointer;opacity:0;transform:translateY(6px);transition:.25s}\n.layan-pc:hover .layan-pc-add,.layan-pc-add:focus{opacity:1;transform:none}\n.layan-pc h3{margin:0;font-size:14px;font-weight:500}\n.layan-pc .layan-price{font-size:14px;color:var(--muted)}\n.layan-pc .layan-price s{margin-inline-start:8px;font-size:13px}\n.layan-tag{position:absolute;top:12px;inset-inline-start:12px;background:#fff;font-size:11px;font-weight:600;padding:5px 10px}\n.layan-duo{background:var(--soft)}\n.layan-duo.layan-duo{background:var(--soft)}\n.layan-duo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 22px;align-items:center;padding-block:64px}\n.layan-duo-text{grid-column:span 2;display:flex;flex-direction:column;gap:18px;padding-inline-end:56px}\n.layan-duo-text h2{margin:0;font-size:46px;line-height:1.2}\n.layan-duo-text p{margin:0;max-width:360px;font-size:16px;line-height:1.9;color:#45413D}\n.layan-duo .layan-pc-media{background:#fff}\n.layan-services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:40px;border-top:1px solid var(--line)}\n.layan-svc{display:flex;gap:14px;align-items:flex-start}\n.layan-svc .layan-ic{width:26px;height:26px;flex:none;stroke-width:1.3}\n.layan-svc strong{display:block;font-size:13px;font-weight:600;margin-bottom:4px}\n.layan-svc span{font-size:13px;color:var(--muted)}\n.layan-footer{background:var(--soft);padding-top:64px;overflow:hidden}\n.layan-foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}\n.layan-foot-grid h4{margin:0 0 18px;font-size:13px;font-weight:600}\n.layan-foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:14px;color:#45413D}\n.layan-news p{margin:0 0 18px;font-size:14px;line-height:1.8;color:#45413D;max-width:340px}\n.layan-news form{display:flex;border-bottom:1px solid var(--ink);max-width:380px}\n.layan-news input{flex:1;min-width:0;border:0;background:none;padding:12px 0;font:inherit;font-size:14px;outline:none}\n.layan-news button{border:0;background:none;font-weight:600;font-size:13px;cursor:pointer}\n.layan-big-mark{font-size:clamp(80px,14vw,200px);line-height:.8;text-align:center;color:#E3DFD8;margin-top:56px;letter-spacing:.12em;direction:ltr;white-space:nowrap}\n.layan-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n.layan-legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:22px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);background:#fff}\n@media (hover:none){\n .layan-pc-add{opacity:1;transform:none}\n}\n@media (max-width:980px){\n .layan-wrap{padding-inline:20px}\n .layan-nav,.layan-actions .layan-hide-m{display:none}\n .layan-menu-btn{display:inline-flex}\n .layan-header .layan-wrap{height:68px}\n .layan-logo{font-size:24px}\n .layan-hero-text{max-width:320px}\n .layan-hero h1{font-size:44px}\n .layan-hero p.layan-lead{font-size:15px}\n .layan-cats{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;scrollbar-width:none}\n .layan-cats::-webkit-scrollbar{display:none}\n .layan-cat{flex:0 0 calc((100% - 36px)/3.4);scroll-snap-align:start}\n .layan-cat-label{inset-inline:8px;bottom:8px;height:40px;padding-inline:12px;font-size:13px}\n .layan-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}\n .layan-sec{padding-block:48px}\n .layan-sec+.layan-sec{padding-top:8px}\n .layan-sec-head h2{font-size:32px}\n .layan-duo-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding-block:48px}\n .layan-duo-text{grid-column:1/-1;padding-inline-end:0}\n .layan-duo-text h2{font-size:38px}\n .layan-services{grid-template-columns:repeat(2,minmax(0,1fr))}\n .layan-foot-grid{grid-template-columns:1fr 1fr}\n .layan-news{grid-column:1/-1}\n}\n@media (max-width:700px){\n .layan-hero{height:auto;background:var(--wall)}\n .layan-hero.layan-hero{background:var(--wall)}\n .layan-hero-media{position:relative;height:440px}\n .layan-hero-media img{object-position:16% 18%}\n .layan-hero-inner{height:auto;padding-block:36px 44px}\n .layan-hero-text{max-width:none;gap:16px}\n .layan-hero h1{font-size:40px}\n .layan-cat{flex-basis:calc((100% - 24px)/2.4)}\n}\n:where(.layan-root) a:focus-visible,:where(.layan-root) button:focus-visible,:where(.layan-root) input:focus-visible{outline:2px solid currentColor;outline-offset:3px}\n/* the prototype's inline styles */\n.layan-i1{display:flex !important;justify-content:space-between !important;flex-wrap:wrap !important;gap:12px !important;width:100% !important}\n/* layan-womens: added for the build */\n.layan-hdr{display:contents}\n.layan-header{-webkit-backdrop-filter:none;backdrop-filter:none}\n.layan-header::before{content:\"\";position:absolute;inset:0;z-index:-1;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);pointer-events:none}\n.layan-act-search{display:inline-flex;align-items:center;gap:8px;position:relative;cursor:pointer}\n.layan-search-tool{display:flex}\n.layan-search-tool .bde-search-form-v2__toggle{display:flex;align-items:center;justify-content:center;width:20px;height:20px;padding:0;margin:0;border:0;background:none;color:inherit;cursor:pointer;box-shadow:none}\n.layan-search-tool .bde-search-form-v2__toggle svg{width:20px;height:20px}\n.layan-search-tool .bde-search-form-v2__toggle::after{content:\"\";position:absolute;inset:0}\n.layan-cart-tool .bde-mini-cart-toggle{display:inline-flex;align-items:center;gap:0;padding:0;margin:0;color:inherit;font-size:13px;font-weight:500;text-decoration:none;background:none;border:0}\n.layan-cart-tool .bde-mini-cart-toggle::before{content:\"الحقيبة (\"}\n.layan-cart-tool .bde-mini-cart-toggle::after{content:\")\"}\n.layan-cart-tool .bde-mini-cart-toggle:hover{color:var(--muted)}\n.layan-cart-tool .bde-mini-cart-toggle__subtotal,.layan-cart-tool .bde-mini-cart-toggle__icon{display:none}\n.layan-cart-tool .bde-mini-cart-toggle__counter{position:static;display:inline;width:auto;min-width:0;height:auto;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;line-height:inherit;transform:none;box-shadow:none}\n.layan-pc-add.layan-pc-add{display:block;padding:0;color:var(--ink)}\n.layan-pc-add.layan-pc-add a.button{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font-size:0;line-height:1;box-shadow:none;cursor:pointer}\n.layan-pc-add.layan-pc-add a.button::after{content:\"أضيفي للحقيبة\";font-size:13px;font-weight:500}\n.layan-pc-add.layan-pc-add a.button.loading{opacity:.5}\n.layan-pc-add.layan-pc-add a.button.added::before{display:none}\n.layan-pc-add .added_to_cart{display:none}\n.layan-tag:empty{display:none}\n.layan-price .woocommerce-Price-currencySymbol{display:none}\n.layan-price bdi::after{content:\"ج.م\"}\n.layan-price bdi{direction:rtl}\n.layan-price .screen-reader-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n.layan-price{display:flex;flex-wrap:wrap;align-items:baseline}\n.layan-price ins{text-decoration:none;order:-1}\n.layan-price del{margin-inline-start:8px;font-size:13px;color:inherit}\n.layan-duo-items{display:contents}\n.layan-news form>.bde-f-text{display:flex;flex:1;min-width:0}\n"
+      }
+     }
+    }
+   },
+   {
+    "id": "layan-act-search",
+    "name": "layan-act-search",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-actions",
+    "name": "layan-actions",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-big-mark",
+    "name": "layan-big-mark",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-btn",
+    "name": "layan-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-cart-tool",
+    "name": "layan-cart-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-cat",
+    "name": "layan-cat",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-cat-label",
+    "name": "layan-cat-label",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-cats",
+    "name": "layan-cats",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-duo",
+    "name": "layan-duo",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-duo-grid",
+    "name": "layan-duo-grid",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-duo-items",
+    "name": "layan-duo-items",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-duo-text",
+    "name": "layan-duo-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-foot-grid",
+    "name": "layan-foot-grid",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-footer",
+    "name": "layan-footer",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-grid4",
+    "name": "layan-grid4",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-hdr",
+    "name": "layan-hdr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-header",
+    "name": "layan-header",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-hero",
+    "name": "layan-hero",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-hero-cta",
+    "name": "layan-hero-cta",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-hero-inner",
+    "name": "layan-hero-inner",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-hero-media",
+    "name": "layan-hero-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-hero-text",
+    "name": "layan-hero-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-hide-m",
+    "name": "layan-hide-m",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-i1",
+    "name": "layan-i1",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-ic",
+    "name": "layan-ic",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-kicker",
+    "name": "layan-kicker",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-lead",
+    "name": "layan-lead",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-legal",
+    "name": "layan-legal",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-logo",
+    "name": "layan-logo",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-menu-btn",
+    "name": "layan-menu-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-nav",
+    "name": "layan-nav",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-news",
+    "name": "layan-news",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-pc",
+    "name": "layan-pc",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-pc-add",
+    "name": "layan-pc-add",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-pc-img",
+    "name": "layan-pc-img",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-pc-media",
+    "name": "layan-pc-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-pc-wish",
+    "name": "layan-pc-wish",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-price",
+    "name": "layan-price",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-root",
+    "name": "layan-root",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-search-tool",
+    "name": "layan-search-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-sec",
+    "name": "layan-sec",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-sec-head",
+    "name": "layan-sec-head",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-serif",
+    "name": "layan-serif",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-services",
+    "name": "layan-services",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-sr",
+    "name": "layan-sr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-svc",
+    "name": "layan-svc",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-tag",
+    "name": "layan-tag",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-topbar",
+    "name": "layan-topbar",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-ulink",
+    "name": "layan-ulink",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-wordmark",
+    "name": "layan-wordmark",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "layan-wrap",
+    "name": "layan-wrap",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "layan-womens"
+   },
+   {
+    "id": "store-scheme-default",
+    "name": "store-scheme-default",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-alt",
+    "name": "store-scheme-alt",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-inverse",
+    "name": "store-scheme-inverse",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-highlight",
+    "name": "store-scheme-highlight",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-media",
+    "name": "store-scheme-media",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "layan-womens",
+   "Glowply"
+  ]
+ },
+ "categories": [
+  {
+   "name": "أحذية",
+   "slug": "%d8%a3%d8%ad%d8%b0%d9%8a%d8%a9",
+   "count": 1,
+   "image": "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img05-288c07.webp"
+  },
+  {
+   "name": "بليزرات",
+   "slug": "%d8%a8%d9%84%d9%8a%d8%b2%d8%b1%d8%a7%d8%aa",
+   "count": 2,
+   "image": "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img03-cff1c4.webp"
+  },
+  {
+   "name": "بناطيل وجينز",
+   "slug": "%d8%a8%d9%86%d8%a7%d8%b7%d9%8a%d9%84-%d9%88%d8%ac%d9%8a%d9%86%d8%b2",
+   "count": 1,
+   "image": null
+  },
+  {
+   "name": "تيشيرتات وبلوزات",
+   "slug": "%d8%aa%d9%8a%d8%b4%d9%8a%d8%b1%d8%aa%d8%a7%d8%aa-%d9%88%d8%a8%d9%84%d9%88%d8%b2%d8%a7%d8%aa",
+   "count": 5,
+   "image": null
+  },
+  {
+   "name": "حقائب",
+   "slug": "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8",
+   "count": 1,
+   "image": "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img04-089e31.webp"
+  }
+ ],
+ "products": [
+  {
+   "name": "بدلة بليزر وبنطلون واسع",
+   "price": "3850",
+   "regular_price": "3850",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a8%d9%84%d9%8a%d8%b2%d8%b1%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img07-b1bcf9.webp"
+   ]
+  },
+  {
+   "name": "تيشيرت أخضر مغسول",
+   "price": "650",
+   "regular_price": "650",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%aa%d9%8a%d8%b4%d9%8a%d8%b1%d8%aa%d8%a7%d8%aa-%d9%88%d8%a8%d9%84%d9%88%d8%b2%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img08-5e7661.webp"
+   ]
+  },
+  {
+   "name": "تيشيرت أوفرسايز أبيض",
+   "price": "590",
+   "regular_price": "590",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%aa%d9%8a%d8%b4%d9%8a%d8%b1%d8%aa%d8%a7%d8%aa-%d9%88%d8%a8%d9%84%d9%88%d8%b2%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img09-0f65f6.webp"
+   ]
+  },
+  {
+   "name": "هودي أوفرسايز كريمي",
+   "price": "1250",
+   "regular_price": "1250",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%aa%d9%8a%d8%b4%d9%8a%d8%b1%d8%aa%d8%a7%d8%aa-%d9%88%d8%a8%d9%84%d9%88%d8%b2%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img10-db7774.webp"
+   ]
+  },
+  {
+   "name": "حقيبة كروس بسلسلة ذهبية",
+   "price": "1950",
+   "regular_price": "1950",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img11-d14bb4.webp"
+   ]
+  },
+  {
+   "name": "صندل كعب عالي أسود",
+   "price": "1450",
+   "regular_price": "1450",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a3%d8%ad%d8%b0%d9%8a%d8%a9"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img12-1d9ad2.webp"
+   ]
+  },
+  {
+   "name": "قميص أوفرسايز زيتي",
+   "price": "1150",
+   "regular_price": "1150",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%aa%d9%8a%d8%b4%d9%8a%d8%b1%d8%aa%d8%a7%d8%aa-%d9%88%d8%a8%d9%84%d9%88%d8%b2%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img13-f0a7e1.webp"
+   ]
+  },
+  {
+   "name": "طقم بليزر قصير بيج",
+   "price": "2560",
+   "regular_price": "3200",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a8%d9%84%d9%8a%d8%b2%d8%b1%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img14-6c943f.webp"
+   ]
+  },
+  {
+   "name": "بلوفر صوف برقبة عالية",
+   "price": "1690",
+   "regular_price": "1690",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%aa%d9%8a%d8%b4%d9%8a%d8%b1%d8%aa%d8%a7%d8%aa-%d9%88%d8%a8%d9%84%d9%88%d8%b2%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img15-1c59ce.webp"
+   ]
+  },
+  {
+   "name": "جينز واسع بخصر عالي",
+   "price": "1350",
+   "regular_price": "1350",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%a8%d9%86%d8%a7%d8%b7%d9%8a%d9%84-%d9%88%d8%ac%d9%8a%d9%86%d8%b2"
+   ],
+   "images": [
+    "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img16-564bee.webp"
+   ]
+  }
+ ],
+ "photos": [
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-150x150.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-300x200.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-300x300.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-600x400.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-1024x683.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-768x512.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img01-1536x1024.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img05-288c07.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img03-cff1c4.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img04-089e31.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img07-b1bcf9.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img08-5e7661.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img09-0f65f6.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img10-db7774.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img11-d14bb4.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img12-1d9ad2.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img13-f0a7e1.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img14-6c943f.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img15-1c59ce.webp",
+  "https://glowplylibrary.com/layan-womens/wp-content/uploads/sites/163/2026/12/layan-womens-img16-564bee.webp"
+ ]
+}

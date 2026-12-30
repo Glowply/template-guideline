@@ -61,6 +61,12 @@ The shop, category and search pages' empty state is store-wide, in glowply-dashb
 - On a store, a category without a photo gets an embedded grey picture (`data:image/svg…`), not an empty image. `{{nophoto}}` covers both.
 - A store without a logo shows its name in `.glogo-name`, which the kit sizes to stay on two lines at 390px.
 
+## Saved copies
+
+`library-copies/<slug>.json` holds everything a store receives when it imports that template: pages, header, footer, blocks, styles, colours and fonts, plus the sample products and the addresses of the photos. `node tools/save-copy.js <slug> …` writes or refreshes one; it only reads the library.
+
+Saved on 2026-12-30: the 17 templates added to the library between 10 and 17 December, which had no source in this repo. They use 12 layouts (Abeer, Atheer, Dar Aloud and Sakina share one; Rawnaq, Nada and Luneva share another). A copy can restore or compare a design. To make a new store type from it, it needs a layout file. Most of their photos have no recorded source, so don't reuse them.
+
 ## The real-store check
 
 [OWNER-RULES.txt](../../OWNER-RULES.txt) rule 7: a theme is judged on a store, not on its demo. Before a new theme or a layout change goes to the owner, run it once per theme (its demos share the layout), from `ship-now/`:

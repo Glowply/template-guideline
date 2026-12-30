@@ -1,0 +1,1678 @@
+{
+ "slug": "toota-kids",
+ "url": "https://glowplylibrary.com/toota-kids/",
+ "saved_at": "2026-12-30T21:52:49.537Z",
+ "home_id": "57",
+ "pages": [
+  {
+   "id": 57,
+   "postData": {
+    "post_title": "الرئيسية",
+    "post_name": "%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"toota-root\",\"toota-hero\"],\"friendlyName\":\"\\u0627\\u0644\\u0648\\u0627\\u062c\\u0647\\u0629\"}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01.webp\",\"lazy_load\":false,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0623\\u0641\\u0631\\u0648\\u0644 \\u062a\\u0631\\u064a\\u0643\\u0648 \\u0628\\u064a\\u0628\\u064a \\u0645\\u0639 \\u0623\\u0644\\u0639\\u0627\\u0628 \\u062e\\u0634\\u0628\\u064a\\u0629 \\u0648\\u0642\\u0648\\u0633 \\u0642\\u0632\\u062d \\u0645\\u0646 \\u0627\\u0644\\u0642\\u0645\\u0627\\u0634\",\"media\":{\"id\":20,\"filename\":\"toota-kids-img01.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01.webp\",\"alt\":\"\\u0623\\u0641\\u0631\\u0648\\u0644 \\u062a\\u0631\\u064a\\u0643\\u0648 \\u0628\\u064a\\u0628\\u064a \\u0645\\u0639 \\u0623\\u0644\\u0639\\u0627\\u0628 \\u062e\\u0634\\u0628\\u064a\\u0629 \\u0648\\u0642\\u0648\\u0633 \\u0642\\u0632\\u062d \\u0645\\u0646 \\u0627\\u0644\\u0642\\u0645\\u0627\\u0634\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":200,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-300x200.webp\",\"orientation\":\"landscape\"},\"large\":{\"height\":684,\"width\":1024,\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-1024x684.webp\",\"orientation\":\"landscape\"},\"medium_large\":{\"height\":513,\"width\":768,\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-768x513.webp\",\"orientation\":\"landscape\"},\"1536x1536\":{\"height\":1026,\"width\":1536,\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-1536x1026.webp\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":401,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-600x401.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01.webp\",\"height\":1282,\"width\":1920,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01.webp 1920w, https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-300x200.webp 300w, https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-1024x684.webp 1024w, https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-768x513.webp 768w, https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-1536x1026.webp 1536w, https:\\/\\/glowplylibrary.com\\/toota-kids\\/wp-content\\/uploads\\/sites\\/170\\/2026\\/12\\/toota-kids-img01-600x401.webp 600w\",\"sizes\":\"(max-width: 1920px) 100vw, 1920px\"}},\"alt\":\"from_media_library\"}}}},\"children\":[]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-wrap\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-hero-text\"]}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0633\\u062a\\u0627\\u064a\\u0644 \\u064a\\u0648\\u0645\\u064a <span class=\\\"toota-squig\\\">\\u0644\\u0644\\u0635\\u063a\\u0627\\u0631<\\/span>\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}},\"meta\":{\"classes\":[\"toota-baloo\"]}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0627\\u0645\\u0627\\u062a \\u0646\\u0627\\u0639\\u0645\\u0629 \\u0648\\u0637\\u0628\\u0642\\u0627\\u062a \\u062f\\u0627\\u0641\\u0626\\u0629 \\u0648\\u0642\\u0637\\u0639 \\u0628\\u0633\\u064a\\u0637\\u0629 \\u062a\\u0639\\u064a\\u0634 \\u0645\\u0639\\u0627\\u0647\\u0645. \\u0645\\u0646 \\u0627\\u0644\\u0623\\u0633\\u0627\\u0633\\u064a\\u0627\\u062a \\u0627\\u0644\\u064a\\u0648\\u0645\\u064a\\u0629 \\u0644\\u0644\\u0645\\u0646\\u0627\\u0633\\u0628\\u0627\\u062a \\u0627\\u0644\\u062e\\u0627\\u0635\\u0629\\u060c \\u0643\\u0644 \\u0642\\u0637\\u0639\\u0629 \\u0645\\u0639\\u0645\\u0648\\u0644\\u0629 \\u0639\\u0634\\u0627\\u0646 \\u0631\\u0627\\u062d\\u062a\\u0647\\u0645 \\u0648\\u0644\\u0639\\u0628\\u0647\\u0645.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0643\\u062a\\u0634\\u0641 \\u0627\\u0644\\u062a\\u0634\\u0643\\u064a\\u0644\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/shop\\/\"}},\"meta\":{\"classes\":[\"toota-btn\"]}}},\"children\":[]}]}]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"toota-root\",\"toota-wrap\"],\"friendlyName\":\"\\u0627\\u0644\\u0623\\u0642\\u0633\\u0627\\u0645 \\u0648\\u0627\\u0644\\u062e\\u062f\\u0645\\u0627\\u062a\"}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\TermLoopBuilder\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":61},\"advanced\":{\"raw_mode\":true},\"query\":{\"load_terms_by_query\":true,\"taxonomy\":\"product_cat\",\"hide_empty\":false,\"limit\":4,\"term_query\":\"return ['taxonomy' => 'product_cat', 'hide_empty' => false, 'orderby' => 'menu_order', 'number' => 4, 'exclude' => [(int) get_option('default_product_cat')]];\"}},\"meta\":{\"classes\":[\"toota-cats\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0623\\u0642\\u0633\\u0627\\u0645\"}]}}}},\"children\":[]},{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-perks\"]}}},\"children\":[{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-perk\"]}}},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<i><svg class=\\\"toota-ic\\\" viewbox=\\\"0 0 24 24\\\"><path d=\\\"M3 6h11v10H3zM14 10h4l3 3v3h-7\\\"><\\/path><circle cx=\\\"7\\\" cy=\\\"18\\\" r=\\\"1.7\\\"><\\/circle><circle cx=\\\"17\\\" cy=\\\"18\\\" r=\\\"1.7\\\"><\\/circle><\\/svg><\\/i>\"}}}},\"children\":[]},{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0634\\u062d\\u0646 \\u0645\\u062c\\u0627\\u0646\\u064a\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0644\\u0644\\u0637\\u0644\\u0628\\u0627\\u062a \\u0641\\u0648\\u0642 1,000 \\u062c.\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-perk\"]}}},\"children\":[{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<i><svg class=\\\"toota-ic\\\" viewbox=\\\"0 0 24 24\\\"><path d=\\\"M4 12a8 8 0 1 0 2.4-5.7\\\"><\\/path><path d=\\\"M4 4v4h4\\\"><\\/path><\\/svg><\\/i>\"}}}},\"children\":[]},{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u0633\\u0647\\u0644\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0633\\u062a\\u0628\\u062f\\u0627\\u0644 \\u0627\\u0644\\u0645\\u0642\\u0627\\u0633 \\u062e\\u0644\\u0627\\u0644 14 \\u064a\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-perk\"]}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<i><svg class=\\\"toota-ic\\\" viewbox=\\\"0 0 24 24\\\"><path d=\\\"M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z\\\"><\\/path><path d=\\\"m9 12 2 2 4-4\\\"><\\/path><\\/svg><\\/i>\"}}}},\"children\":[]},{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0642\\u0637\\u0646 \\u0622\\u0645\\u0646 \\u0644\\u0644\\u0623\\u0637\\u0641\\u0627\\u0644\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062e\\u0627\\u0645\\u0627\\u062a \\u0646\\u0627\\u0639\\u0645\\u0629 \\u0639\\u0644\\u0649 \\u0627\\u0644\\u0628\\u0634\\u0631\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]}]}]},{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"toota-root\",\"toota-shop\"],\"friendlyName\":\"\\u0627\\u062e\\u062a\\u064a\\u0627\\u0631\\u0627\\u062a \\u0645\\u0631\\u062d\\u0629\"}}},\"children\":[{\"id\":137,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-wrap\"]}}},\"children\":[{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-shop-head\"]}}},\"children\":[{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u062e\\u062a\\u064a\\u0627\\u0631\\u0627\\u062a \\u0645\\u0631\\u062d\\u0629 \\u0644\\u0623\\u0628\\u0637\\u0627\\u0644\\u0646\\u0627 \\u0627\\u0644\\u0635\\u063a\\u0627\\u0631\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\",\"attributes\":[{\"name\":\"id\",\"value\":\"shop-h\"}]}},\"meta\":{\"classes\":[\"toota-baloo\"]}}},\"children\":[]},{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-tabs\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"role\",\"value\":\"tablist\"},{\"name\":\"aria-label\",\"value\":\"\\u062a\\u0635\\u0641\\u064a\\u0629 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a\"},{\"name\":\"data-filter\",\"value\":\"\"}]}}}},\"children\":[{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u064a\\u0628\\u064a <b>4<\\/b>\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"aria-selected\",\"value\":\"true\"},{\"name\":\"aria-controls\",\"value\":\"shop-grid-baby\"},{\"name\":\"data-cat\",\"value\":\"baby\"}]}},\"meta\":{\"classes\":[\"toota-on\"]}}},\"children\":[]},{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u0646\\u0627\\u062a <b>4<\\/b>\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"aria-selected\",\"value\":\"false\"},{\"name\":\"aria-controls\",\"value\":\"shop-grid-girls\"},{\"name\":\"data-cat\",\"value\":\"girls\"}]}}}},\"children\":[]},{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0648\\u0644\\u0627\\u062f <b>4<\\/b>\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"aria-selected\",\"value\":\"false\"},{\"name\":\"aria-controls\",\"value\":\"shop-grid-boys\"},{\"name\":\"data-cat\",\"value\":\"boys\"}]}}}},\"children\":[]}]}]},{\"id\":132,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":66},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u0628\\u064a\\u0628\\u064a\",\"value\":\"18\"}]}]]}}}},\"meta\":{\"classes\":[\"toota-grid4\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"shop-grid-baby\"},{\"name\":\"data-panel\",\"value\":\"baby\"}]}}}},\"children\":[]},{\"id\":133,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":69},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u0628\\u0646\\u0627\\u062a\",\"value\":\"16\"}]}]]}}}},\"meta\":{\"classes\":[\"toota-grid4\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"shop-grid-girls\"},{\"name\":\"data-panel\",\"value\":\"girls\"},{\"name\":\"hidden\",\"value\":\"\"}]}}}},\"children\":[]},{\"id\":134,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":72},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u0623\\u0648\\u0644\\u0627\\u062f\",\"value\":\"17\"}]}]]}}}},\"meta\":{\"classes\":[\"toota-grid4\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"shop-grid-boys\"},{\"name\":\"data-panel\",\"value\":\"boys\"},{\"name\":\"hidden\",\"value\":\"\"}]}}}},\"children\":[]},{\"id\":136,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-more\"]}}},\"children\":[{\"id\":135,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0643\\u0644 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/shop\\/\"}},\"meta\":{\"classes\":[\"toota-btn-line\"]}}},\"children\":[]}]}]}]},{\"id\":138,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"toota-root\",\"toota-wrap\",\"toota-sec\",\"toota-best\"],\"friendlyName\":\"\\u0627\\u062e\\u062a\\u064a\\u0627\\u0631\\u0627\\u062a \\u0627\\u0644\\u0623\\u0647\\u0627\\u0644\\u064a\"}}},\"children\":[{\"id\":141,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-sec-head\"]}}},\"children\":[{\"id\":139,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u062e\\u062a\\u064a\\u0627\\u0631\\u0627\\u062a \\u0627\\u0644\\u0623\\u0647\\u0627\\u0644\\u064a\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\",\"attributes\":[{\"name\":\"id\",\"value\":\"best-h\"}]}},\"meta\":{\"classes\":[\"toota-baloo\"]}}},\"children\":[]},{\"id\":140,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0642\\u0637\\u0639 \\u0627\\u0644\\u0644\\u064a \\u0627\\u0644\\u0623\\u0647\\u0627\\u0644\\u064a \\u0628\\u064a\\u0631\\u062c\\u0639\\u0648\\u0644\\u0647\\u0627 \\u0643\\u0644 \\u0645\\u0648\\u0633\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]}]},{\"id\":142,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":77},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"php\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\"},\"php\":\"return ['post_type' => 'product', 'post_status' => 'publish', 'posts_per_page' => 4, 'meta_key' => 'total_sales', 'orderby' => 'meta_value_num', 'order' => 'DESC'];\"}}},\"meta\":{\"classes\":[\"toota-grid4\"]}}},\"children\":[]}]}]},\"_nextNodeId\":143,\"status\":\"exported\"}"
+   }
+  }
+ ],
+ "templates": {
+  "templateIds": [],
+  "headerIds": [
+   {
+    "id": 49,
+    "title": "toota · الهيدر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_header",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-root\",\"toota-hdr\",\"store-scheme-default\"]}}},\"children\":[{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"header\",\"attributes\":[{\"name\":\"id\",\"value\":\"hdr\"}]}},\"meta\":{\"classes\":[\"toota-header\"]}}},\"children\":[{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-wrap\"]}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/\"}},\"meta\":{\"classes\":[\"toota-logo\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"toota\\u060c \\u0627\\u0644\\u0635\\u0641\\u062d\\u0629 \\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\"}]}}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 44 30\\\" aria-hidden=\\\"true\\\"><path d=\\\"M4 28a18 18 0 0 1 36 0\\\"><\\/path><path d=\\\"M13 28a9 9 0 0 1 18 0\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"toota\"}}}},\"children\":[]}]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0642\\u0627\\u0626\\u0645\\u0629\"}]}},\"meta\":{\"classes\":[\"toota-menu-btn\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 7h16M4 12h16M4 17h16\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"toota-ic\"]}}},\"children\":[]}]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"nav\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0623\\u0642\\u0633\\u0627\\u0645\"}]}},\"meta\":{\"classes\":[\"toota-nav\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/\"}}}},\"children\":[]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u0646\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/product-category\\/%d8%a8%d9%86%d8%a7%d8%aa\\/\"}}}},\"children\":[]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0648\\u0644\\u0627\\u062f\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/product-category\\/%d8%a3%d9%88%d9%84%d8%a7%d8%af\\/\"}}}},\"children\":[]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u064a\\u0628\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/product-category\\/%d8%a8%d9%8a%d8%a8%d9%8a\\/\"}}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u062d\\u0630\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/product-category\\/%d8%a3%d8%ad%d8%b0%d9%8a%d8%a9\\/\"}}}},\"children\":[]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0639\\u0631\\u0648\\u0636<span class=\\\"toota-hot\\\">\\u062d\\u0635\\u0631\\u064a<\\/span>\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/product-category\\/%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6\\/\"}}}},\"children\":[]}]},{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-icons\"]}}},\"children\":[{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-act\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0628\\u062d\\u062b\"}]}}}},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"11\\\" cy=\\\"11\\\" r=\\\"7\\\"><\\/circle><path d=\\\"m20 20-3.5-3.5\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"toota-ic\"]}}},\"children\":[]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\SearchFormV2\",\"properties\":{\"content\":{\"content\":{\"value\":\"[breakdance_dynamic field='search_query']\",\"limit_to_post_type\":\"product\",\"placeholder\":\"\\u0627\\u0628\\u062d\\u062b \\u0639\\u0646 \\u0645\\u0646\\u062a\\u062c\"}},\"meta\":{\"classes\":[\"toota-search-tool\"]},\"design\":{\"form\":{\"mode\":\"modal\",\"toggle_style\":\"icon\",\"modal_position\":\"top\"}}}},\"children\":[]}]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/my-account\\/\"}},\"meta\":{\"classes\":[\"toota-hide-m\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u062d\\u0633\\u0627\\u0628\\u064a\"}]}}}},\"children\":[{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"12\\\" cy=\\\"8\\\" r=\\\"4\\\"><\\/circle><path d=\\\"M4 21c0-4 4-6 8-6s8 2 8 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"toota-ic\"]}}},\"children\":[]}]},{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-act\"]}}},\"children\":[{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M5 8h14l-1 13H6L5 8z\\\"><\\/path><path d=\\\"M9 8V6a3 3 0 0 1 6 0v2\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"toota-ic\"]}}},\"children\":[]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\MiniCart\",\"properties\":{\"meta\":{\"classes\":[\"toota-cart-tool\"]},\"content\":{\"content\":{\"link\":{\"hide_subtotal\":true,\"hide_subtotal_when_empty\":true,\"hide_count\":false,\"hide_count_when_empty\":false},\"cart\":{\"primary_button\":\"checkout\",\"continue_shopping_link\":\"shop\",\"open_cart_on_add\":true}}},\"design\":{\"cart\":{\"style\":\"sidebar\",\"sidebar_position\":\"right\"}}}},\"children\":[]}]}]}]}]}]}]},\"_nextNodeId\":124,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "footerIds": [
+   {
+    "id": 53,
+    "title": "toota · الفوتر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_footer",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":141,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-root\",\"toota-ftr\",\"store-scheme-default\"]}}},\"children\":[{\"id\":139,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"footer\"}},\"meta\":{\"classes\":[\"toota-footer\"]}}},\"children\":[{\"id\":138,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-wrap\"]}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-newsbar\"]}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0646\\u0636\\u0645 \\u0644\\u0639\\u0627\\u0626\\u0644\\u0629 toota\"}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0648\\u0636 \\u062d\\u0635\\u0631\\u064a\\u0629 \\u0648\\u062c\\u062f\\u064a\\u062f\\u0646\\u0627 \\u0623\\u0648\\u0644 \\u0628\\u0623\\u0648\\u0644.\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"form\"}}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<label for=\\\"nl\\\" class=\\\"toota-sr\\\">\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a<\\/label><input id=\\\"nl\\\" type=\\\"email\\\" placeholder=\\\"\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\\">\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0634\\u062a\\u0631\\u0627\\u0643\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"}]}}}},\"children\":[]}]}]},{\"id\":134,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-foot-grid\"]}}},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/\"}},\"meta\":{\"classes\":[\"toota-logo\"]}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 44 30\\\" aria-hidden=\\\"true\\\"><path d=\\\"M4 28a18 18 0 0 1 36 0\\\"><\\/path><path d=\\\"M13 28a9 9 0 0 1 18 0\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}}}},\"children\":[]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"toota\"}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u0644\\u0627\\u0628\\u0633 \\u0623\\u0637\\u0641\\u0627\\u0644 \\u0645\\u0631\\u064a\\u062d\\u0629 \\u0648\\u0639\\u0645\\u0644\\u064a\\u0629 \\u0628\\u0623\\u0644\\u0648\\u0627\\u0646 \\u0647\\u0627\\u062f\\u0626\\u0629\\u060c \\u0645\\u0646 \\u0639\\u0645\\u0631 \\u064a\\u0648\\u0645 \\u062d\\u062a\\u0649 14 \\u0633\\u0646\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]}]},{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u0646\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/product-category\\/%d8%a8%d9%86%d8%a7%d8%aa\\/\"}}}},\"children\":[]}]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u0648\\u0644\\u0627\\u062f\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/product-category\\/%d8%a3%d9%88%d9%84%d8%a7%d8%af\\/\"}}}},\"children\":[]}]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0628\\u064a\\u0628\\u064a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/product-category\\/%d8%a8%d9%8a%d8%a8%d9%8a\\/\"}}}},\"children\":[]}]},{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0623\\u062d\\u0630\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/product-category\\/%d8%a3%d8%ad%d8%b0%d9%8a%d8%a9\\/\"}}}},\"children\":[]}]}]}]},{\"id\":133,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u0648\\u0627\\u0628\\u0637 \\u0633\\u0631\\u064a\\u0639\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":132,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/\"}}}},\"children\":[]}]},{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0645\\u062a\\u062c\\u0631\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/shop\\/\"}}}},\"children\":[]}]},{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0633\\u0644\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/cart\\/\"}}}},\"children\":[]}]},{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u062a\\u0645\\u0627\\u0645 \\u0627\\u0644\\u0637\\u0644\\u0628\",\"url\":\"https:\\/\\/glowplylibrary.com\\/toota-kids\\/checkout\\/\"}}}},\"children\":[]}]}]}]}]},{\"id\":137,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-legal\"]}}},\"children\":[{\"id\":135,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u00a9 2026 toota. \\u062c\\u0645\\u064a\\u0639 \\u0627\\u0644\\u062d\\u0642\\u0648\\u0642 \\u0645\\u062d\\u0641\\u0648\\u0638\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]},{\"id\":136,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u062f\\u0641\\u0639 \\u0639\\u0646\\u062f \\u0627\\u0644\\u0627\\u0633\\u062a\\u0644\\u0627\\u0645 \\u00b7 \\u0628\\u0637\\u0627\\u0642\\u0627\\u062a \\u0628\\u0646\\u0643\\u064a\\u0629 \\u00b7 \\u0645\\u062d\\u0627\\u0641\\u0638 \\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]}]},{\"id\":140,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-toast\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"toast\"},{\"name\":\"role\",\"value\":\"status\"},{\"name\":\"aria-live\",\"value\":\"polite\"}]}}}},\"children\":[]},{\"id\":142,\"data\":{\"type\":\"EssentialElements\\\\FJavaScriptCode\",\"properties\":{\"content\":{\"content\":{\"javascript_code\":\"\\/* The prototype's script, adapted to the store:\\n   - the header turns solid once you scroll (home page; other pages are solid from the start in CSS);\\n   - each product's badge takes the prototype's shape: \\u00ab\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0637\\u0644\\u0628\\u0627\\u064b\\u00bb the ribbon, \\u00ab\\u062c\\u062f\\u064a\\u062f\\u00bb the star;\\n     the discount badge is worked out from the product's real old and sale prices;\\n   - the filter tabs show one product loop per category (each tab's number is its products shown);\\n   - adding a product shows the prototype's toast with its name (the bag count is the store's own). *\\/\\n(function(){\\n  var hdr=document.querySelector('.toota-header');\\n  if(hdr){var onScroll=function(){hdr.classList.toggle('toota-solid',window.scrollY>40);};onScroll();window.addEventListener('scroll',onScroll,{passive:true});}\\n\\n  function num(el){return el?parseFloat(el.textContent.replace(\\/[^\\\\d.]\\/g,'')):0;}\\n  document.querySelectorAll('.toota-pc').forEach(function(pc){\\n    var b=pc.querySelector('.toota-b-new');\\n    if(b&&b.textContent.trim()==='\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0637\\u0644\\u0628\\u0627\\u064b'){b.classList.remove('toota-b-new');b.classList.add('toota-b-pop');}\\n    var was=num(pc.querySelector('.toota-price del .amount')),now=num(pc.querySelector('.toota-price ins .amount')),img=pc.querySelector('.toota-pc-img');\\n    if(img&&was>0&&now>0&&now<was){var off=document.createElement('span');off.className='toota-b-off';off.innerHTML='<bdi dir=\\\"ltr\\\">-'+Math.round((1-now\\/was)*100)+'%<\\/bdi>';img.appendChild(off);}\\n  });\\n\\n  document.querySelectorAll('[data-filter]').forEach(function(list){\\n    var tabs=list.querySelectorAll('[role=tab]'),box=list.closest('section')||document,panels=box.querySelectorAll('[data-panel]');\\n    tabs.forEach(function(t){var p=box.querySelector('[data-panel=\\\"'+t.getAttribute('data-cat')+'\\\"]'),c=t.querySelector('b');if(p&&c)c.textContent=p.querySelectorAll('.toota-pc').length;});\\n    list.addEventListener('click',function(e){\\n      var tab=e.target.closest('[role=tab]');if(!tab)return;\\n      tabs.forEach(function(t){var on=t===tab;t.classList.toggle('toota-on',on);t.setAttribute('aria-selected',on?'true':'false');});\\n      var cat=tab.getAttribute('data-cat');\\n      panels.forEach(function(p){var ok=p.getAttribute('data-panel')===cat;p.hidden=!ok;\\n        if(ok)p.querySelectorAll('.toota-pc').forEach(function(it){it.classList.remove('toota-fade');void it.offsetWidth;it.classList.add('toota-fade');});});\\n    });\\n  });\\n\\n  var toast=document.querySelector('.toota-toast'),t;\\n  if(toast&&window.jQuery){window.jQuery(document.body).on('added_to_cart',function(e,frag,hash,btn){\\n    var el=btn&&btn[0],pc=el&&el.closest?el.closest('.toota-pc'):null,h=pc&&pc.querySelector('h3');if(!h)return;\\n    toast.textContent='\\u062a\\u0645\\u062a \\u0625\\u0636\\u0627\\u0641\\u0629 \\\"'+h.textContent.trim()+'\\\" \\u0625\\u0644\\u0649 \\u0627\\u0644\\u0633\\u0644\\u0629';\\n    toast.classList.add('toota-show');clearTimeout(t);t=setTimeout(function(){toast.classList.remove('toota-show');},2200);\\n  });}\\n})();\\n\"}}}},\"children\":[]}]}]},\"_nextNodeId\":143,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "popupIds": [],
+  "blockIds": [
+   {
+    "id": 77,
+    "title": "toota · بطاقة منتج (اختيارات الأهالي)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"toota-pc\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"toota-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"toota-b-new\"]}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-bar\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-add\"]}}},\"children\":[]}]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"toota-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"text_dynamic_meta\":{\"field\":\"product_description\",\"shortcode\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"attributes\":{\"description_type\":\"short\"}}}},\"meta\":{\"classes\":[\"toota-stars\"]}}},\"children\":[]}]}]},\"_nextNodeId\":111,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 72,
+    "title": "toota · بطاقة منتج (أولاد)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"toota-pc\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"toota-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"toota-b-new\"]}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-bar\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-add\"]}}},\"children\":[]}]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"toota-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"text_dynamic_meta\":{\"field\":\"product_description\",\"shortcode\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"attributes\":{\"description_type\":\"short\"}}}},\"meta\":{\"classes\":[\"toota-stars\"]}}},\"children\":[]}]}]},\"_nextNodeId\":111,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 69,
+    "title": "toota · بطاقة منتج (بنات)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"toota-pc\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"toota-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"toota-b-new\"]}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-bar\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-add\"]}}},\"children\":[]}]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"toota-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"text_dynamic_meta\":{\"field\":\"product_description\",\"shortcode\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"attributes\":{\"description_type\":\"short\"}}}},\"meta\":{\"classes\":[\"toota-stars\"]}}},\"children\":[]}]}]},\"_nextNodeId\":111,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 66,
+    "title": "toota · بطاقة منتج (بيبي)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"toota-pc\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-img\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"toota-pc-media\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"toota-b-new\"]}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-bar\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"toota-pc-add\"]}}},\"children\":[]}]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]},\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"toota-price\"]}}},\"children\":[]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"text_dynamic_meta\":{\"field\":\"product_description\",\"shortcode\":\"[breakdance_dynamic field='product_description' params='{\\\"description_type\\\":\\\"short\\\"}']\",\"attributes\":{\"description_type\":\"short\"}}}},\"meta\":{\"classes\":[\"toota-stars\"]}}},\"children\":[]}]}]},\"_nextNodeId\":111,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 61,
+    "title": "toota · بطاقة قسم",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"toota-cat\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"media_dynamic_meta\":{\"field\":\"woocommerce_category_image\",\"shortcode\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"from_media_library\"}}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]},\"_nextNodeId\":103,\"status\":\"exported\"}"
+    }
+   }
+  ]
+ },
+ "settings": {
+  "globalSettings": {
+   "settings": {
+    "colors": {
+     "brand": "{var-store-button}",
+     "brand_hover": "{var-store-button-hover}",
+     "text": "{var-store-text}",
+     "headings": "{var-store-text}",
+     "links": "{var-store-link}",
+     "links_hover": "{var-store-link}",
+     "background": "{var-store-bg}"
+    },
+    "buttons": {
+     "primary": {
+      "background": "{var-store-button}",
+      "background_hover": "{var-store-button-hover}",
+      "typography": {
+       "color": "{var-store-on-button}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "secondary": {
+      "color": "{var-store-border-strong}",
+      "color_hover": "{var-store-button}",
+      "background_hover": "{var-store-button}",
+      "typography": {
+       "color": "{var-store-text}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "outline": true
+     }
+    },
+    "forms": {
+     "fields": {
+      "background": "{var-store-surface}",
+      "focused": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-focus}"
+      },
+      "placeholder": "{var-store-text-muted}",
+      "required": {
+       "color": "{var-store-error}"
+      },
+      "advanced": {
+       "radio_checkbox": {
+        "color": "{var-store-button}"
+       }
+      }
+     },
+     "typography": {
+      "labels": {
+       "color": "{var-store-text}"
+      },
+      "values": {
+       "color": "{var-store-text}"
+      }
+     }
+    },
+    "woocommerce": {
+     "colors": {
+      "brand": "{var-store-button}",
+      "brand_hover": "{var-store-button-hover}",
+      "text": "{var-store-text}",
+      "headings": "{var-store-text}",
+      "borders": "{var-store-border}",
+      "text_on_brand": "{var-store-on-button}"
+     },
+     "other": {
+      "notices": {
+       "success": {
+        "background": "{var-store-success-soft}",
+        "text": "{var-store-success}",
+        "icon": "{var-store-success}",
+        "link": "{var-store-success}"
+       },
+       "error": {
+        "background": "{var-store-error-soft}",
+        "text": "{var-store-error}",
+        "icon": "{var-store-error}",
+        "link": "{var-store-error}"
+       },
+       "info": {
+        "background": "{var-store-surface}",
+        "text": "{var-store-text}",
+        "icon": "{var-store-text}",
+        "link": "{var-store-link}"
+       }
+      },
+      "sale_badge": {
+       "background": "{var-store-accent}",
+       "text": "{var-store-on-accent}",
+       "font_size": {
+        "breakpoint_base": {
+         "number": "{var-store-text-sm}",
+         "unit": "custom",
+         "style": "{var-store-text-sm}"
+        }
+       },
+       "font_weight": "{var-store-font-body-strong}"
+      },
+      "ratings": {
+       "star_color": "{var-store-rating}"
+      },
+      "product_images": {
+       "border_color": "{var-store-border}"
+      },
+      "wrappers": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-border}"
+      },
+      "tables": {
+       "header": "{var-store-surface}",
+       "background": "{var-store-bg}",
+       "border": "{var-store-border}"
+      },
+      "payment_box": {
+       "background": "{var-store-surface}",
+       "border_color": "{var-store-border}"
+      },
+      "widgets": {
+       "chip_background_hover": "{var-store-surface}",
+       "chip_text": "{var-store-text}",
+       "chip_text_hover": "{var-store-link}"
+      },
+      "misc": {
+       "remove_item_from_cart": "{var-store-text-muted}",
+       "select2_active_item": "{var-store-surface}"
+      }
+     },
+     "buttons_links": {
+      "text_links": {
+       "color": "{var-store-link}",
+       "color_hover": "{var-store-link}"
+      },
+      "disabled": {
+       "background": "{var-store-surface}",
+       "text": "{var-store-text-muted}"
+      }
+     },
+     "typography": {
+      "sizes": {
+       "small": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-sm}",
+          "unit": "custom",
+          "style": "{var-store-text-sm}"
+         }
+        }
+       },
+       "standard": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "medium": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "large": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-lg}",
+          "unit": "custom",
+          "style": "{var-store-text-lg}"
+         }
+        }
+       },
+       "extra_large": {
+        "font": "{var-store-font-heading}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-title-md}",
+          "unit": "custom",
+          "style": "{var-store-title-md}"
+         }
+        }
+       }
+      },
+      "weights": {
+       "normal": "400",
+       "medium": "{var-store-font-body-strong}",
+       "heavy": "{var-store-font-body-strong}"
+      }
+     }
+    },
+    "typography": {
+     "heading_font": "{var-store-font-heading}",
+     "body_font": "{var-store-font-body}",
+     "advanced": {
+      "body": {
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontSize": {
+           "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+           }
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-body}",
+            "unit": "custom",
+            "style": "{var-store-leading-body}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "headings": {
+       "all_headings": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontWeight": {
+            "breakpoint_base": "{var-store-font-heading-weight}"
+           },
+           "lineHeight": {
+            "breakpoint_base": {
+             "number": "{var-store-leading-heading}",
+             "unit": "custom",
+             "style": "{var-store-leading-heading}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h1": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-lg}",
+             "unit": "custom",
+             "style": "{var-store-title-lg}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h2": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-md}",
+             "unit": "custom",
+             "style": "{var-store-title-md}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h3": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h4": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h5": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h6": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "base_size": {
+      "breakpoint_base": {
+       "number": 16,
+       "unit": "px",
+       "style": "16px"
+      }
+     },
+     "ratio": {
+      "breakpoint_base": 1.333,
+      "breakpoint_tablet_portrait": 1.25,
+      "breakpoint_phone_landscape": 1.2
+     }
+    }
+   }
+  }
+ },
+ "presets": [],
+ "variables": {
+  "variables": [
+   {
+    "id": "store-bg",
+    "cssVariableName": "store-bg",
+    "label": "store-bg",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text",
+    "cssVariableName": "store-text",
+    "label": "store-text",
+    "value": "#231C19",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-surface",
+    "cssVariableName": "store-surface",
+    "label": "store-surface",
+    "value": "#F4F4F4",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-muted",
+    "cssVariableName": "store-text-muted",
+    "label": "store-text-muted",
+    "value": "#706B6A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border",
+    "cssVariableName": "store-border",
+    "label": "store-border",
+    "value": "#E5E4E3",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border-strong",
+    "cssVariableName": "store-border-strong",
+    "label": "store-border-strong",
+    "value": "#8E8B89",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand",
+    "cssVariableName": "store-brand",
+    "label": "store-brand",
+    "value": "#8C6E62",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-brand",
+    "cssVariableName": "store-on-brand",
+    "label": "store-on-brand",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand-text",
+    "cssVariableName": "store-brand-text",
+    "label": "store-brand-text",
+    "value": "#866A5E",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button",
+    "cssVariableName": "store-button",
+    "label": "store-button",
+    "value": "#737B49",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-button",
+    "cssVariableName": "store-on-button",
+    "label": "store-on-button",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button-hover",
+    "cssVariableName": "store-button-hover",
+    "label": "store-button-hover",
+    "value": "#636A3F",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-accent",
+    "cssVariableName": "store-accent",
+    "label": "store-accent",
+    "value": "#7A70AC",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-accent",
+    "cssVariableName": "store-on-accent",
+    "label": "store-on-accent",
+    "value": "#000000",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-link",
+    "cssVariableName": "store-link",
+    "label": "store-link",
+    "value": "#6C7445",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-focus",
+    "cssVariableName": "store-focus",
+    "label": "store-focus",
+    "value": "#737B49",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success-soft",
+    "cssVariableName": "store-success-soft",
+    "label": "store-success-soft",
+    "value": "#E3EEE9",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success",
+    "cssVariableName": "store-success",
+    "label": "store-success",
+    "value": "#18704A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning-soft",
+    "cssVariableName": "store-warning-soft",
+    "label": "store-warning-soft",
+    "value": "#F0EBE0",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning",
+    "cssVariableName": "store-warning",
+    "label": "store-warning",
+    "value": "#865600",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error-soft",
+    "cssVariableName": "store-error-soft",
+    "label": "store-error-soft",
+    "value": "#F9EAEA",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error",
+    "cssVariableName": "store-error",
+    "label": "store-error",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-sale",
+    "cssVariableName": "store-sale",
+    "label": "store-sale",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-rating",
+    "cssVariableName": "store-rating",
+    "label": "store-rating",
+    "value": "#B7791F",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-shadow",
+    "cssVariableName": "store-shadow",
+    "label": "store-shadow",
+    "value": "rgb(42 36 33 / 0.16)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scrim",
+    "cssVariableName": "store-scrim",
+    "label": "store-scrim",
+    "value": "rgb(17 17 17 / 0.6)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading",
+    "cssVariableName": "store-font-heading",
+    "label": "store-font-heading",
+    "value": "gfont-baloobhaijaan2",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body",
+    "cssVariableName": "store-font-body",
+    "label": "store-font-body",
+    "value": "gfont-tajawal",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-scale",
+    "cssVariableName": "store-font-heading-scale",
+    "label": "store-font-heading-scale",
+    "value": 1.054,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-scale",
+    "cssVariableName": "store-font-body-scale",
+    "label": "store-font-body-scale",
+    "value": 1,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-weight",
+    "cssVariableName": "store-font-heading-weight",
+    "label": "store-font-heading-weight",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-strong",
+    "cssVariableName": "store-font-body-strong",
+    "label": "store-font-body-strong",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-body",
+    "cssVariableName": "store-leading-body",
+    "label": "store-leading-body",
+    "value": {
+     "number": "1.8",
+     "unit": "custom",
+     "style": "1.8"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-ui",
+    "cssVariableName": "store-leading-ui",
+    "label": "store-leading-ui",
+    "value": {
+     "number": "1.45",
+     "unit": "custom",
+     "style": "1.45"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-heading",
+    "cssVariableName": "store-leading-heading",
+    "label": "store-leading-heading",
+    "value": {
+     "number": "1.45",
+     "unit": "custom",
+     "style": "1.45"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-sm",
+    "cssVariableName": "store-text-sm",
+    "label": "store-text-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-base",
+    "cssVariableName": "store-text-base",
+    "label": "store-text-base",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-lg",
+    "cssVariableName": "store-text-lg",
+    "label": "store-text-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-xl",
+    "cssVariableName": "store-text-xl",
+    "label": "store-text-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-field",
+    "cssVariableName": "store-text-field",
+    "label": "store-text-field",
+    "value": {
+     "number": "max(16px, var(--store-text-base))",
+     "unit": "custom",
+     "style": "max(16px, var(--store-text-base))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-sm",
+    "cssVariableName": "store-title-sm",
+    "label": "store-title-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-md",
+    "cssVariableName": "store-title-md",
+    "label": "store-title-md",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-lg",
+    "cssVariableName": "store-title-lg",
+    "label": "store-title-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-xl",
+    "cssVariableName": "store-title-xl",
+    "label": "store-title-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-card-ratio",
+    "cssVariableName": "store-card-ratio",
+    "label": "store-card-ratio",
+    "value": {
+     "number": "1 / 1",
+     "unit": "custom",
+     "style": "1 / 1"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-media-ratio",
+    "cssVariableName": "store-media-ratio",
+    "label": "store-media-ratio",
+    "value": {
+     "number": "1 / 1",
+     "unit": "custom",
+     "style": "1 / 1"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-section-space",
+    "cssVariableName": "store-section-space",
+    "label": "store-section-space",
+    "value": {
+     "number": 72,
+     "unit": "px",
+     "style": "72px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-radius",
+    "cssVariableName": "store-radius",
+    "label": "store-radius",
+    "value": {
+     "number": 14,
+     "unit": "px",
+     "style": "14px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "Glowply"
+  ]
+ },
+ "selectors": {
+  "selectors": [
+   {
+    "id": "toota-proto",
+    "name": "toota-proto",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": {
+     "breakpoint_base": {
+      "custom_css": {
+       "custom_css": "\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAIRsdO_q.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAI5sdO_q.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAI9sdO_q.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAIFsdA.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAIRsdO_q.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAI5sdO_q.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAI9sdO_q.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Baloo Bhaijaan 2';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/baloobhaijaan2/v21/zYX9KUwuEqdVGqM8tPDdAA_Y-_bMAIFsdA.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iura6YBj_oCad4k1nzSBC45I.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iura6YBj_oCad4k1nzGBCw.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l8KiHrRpiYlJ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l8KiHrFpiQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l4qkHrRpiYlJ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l4qkHrFpiQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n/* toota-kids: base. The builder styles body, headings and links globally; the prototype was made\n   against browser defaults, so inside the design's roots those go back to the browser's. */\n.toota-root{font-size:16px;font-weight:400;line-height:normal;text-align:start;--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\nhtml .bde-section.toota-root>.section-container{display:contents}\n:where(.toota-root) :is(h1,h2,h3,h4,h5,h6){font-family:inherit;font-weight:bold;line-height:inherit;color:inherit}\n:where(.toota-root) h1{font-size:2em}:where(.toota-root) h2{font-size:1.5em}:where(.toota-root) h3{font-size:1.17em}:where(.toota-root) h4{font-size:1em}:where(.toota-root) h5{font-size:.83em}:where(.toota-root) h6{font-size:.67em}\n:where(.toota-root) .bde-f-svg-icon2>svg:not([fill]){fill:inherit}\n:where(.toota-root) :is(.bde-term-loop,.bde-post-loop){width:auto;max-width:none}\n.toota-root.toota-root{--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\n\n/* toota-kids: the prototype's stylesheet */\n:root{--brown:#8C6E62;--brown-dk:#6E554B;--ink:#4A3A33;--muted:#85766F;--cream:#FDF5EA;--cream-2:#F8EBDA;--line:#EADFD2;\n --purple:#7A70AC;--purple-dk:#625892;--lilac:#CDBFEA;--olive:#737B49;--olive-lt:#A9AF7E;--sun:#F2B85B;--star:#E6A019}\n:where(.toota-root),:where(.toota-root) *{box-sizing:border-box}\n.toota-root{margin:0;font-family:'Tajawal',sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}\n.toota-root.toota-root{color:var(--ink);background:#fff}\n:where(.toota-root) a{color:inherit;text-decoration:none}\n:where(.toota-root) img{display:block;width:100%;height:100%;object-fit:cover}\n:where(.toota-root) button{font:inherit;color:inherit}\n.toota-baloo{font-family:'Baloo Bhaijaan 2','Tajawal',sans-serif;font-weight:700}\n.toota-ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}\n.toota-wrap{max-width:1320px;margin-inline:auto;padding-inline:40px}\n.toota-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:54px;padding-inline:30px;border:0;border-radius:14px;background:var(--olive);color:#fff;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(80,70,30,.18);transition:background .2s,transform .2s}\n.toota-btn:hover{background:#5F6639;transform:translateY(-2px)}\n.toota-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n:where(.toota-root) a:focus-visible,:where(.toota-root) button:focus-visible,:where(.toota-root) input:focus-visible{outline:3px solid var(--purple);outline-offset:3px}\n.toota-header{position:fixed;top:0;inset-inline:0;z-index:50;color:#fff;transition:background .3s,box-shadow .3s}\n.toota-header.toota-solid{background:var(--brown);box-shadow:0 4px 18px rgba(60,40,30,.15)}\n.toota-header .toota-wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px}\n.toota-logo{display:inline-flex;align-items:center;gap:10px;justify-self:start;font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:700;font-size:30px;direction:ltr}\n.toota-logo svg{width:44px;height:30px;fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round}\n.toota-nav{display:flex;gap:30px;font-size:17px;font-weight:500}\n.toota-nav a{position:relative;padding-block:6px}\n.toota-nav a::after{content:\"\";position:absolute;inset-inline:0;bottom:0;height:2px;border-radius:2px;background:currentColor;transform:scaleX(0);transition:transform .25s}\n.toota-nav a:hover::after{transform:scaleX(1)}\n.toota-nav .toota-hot{position:absolute;top:-16px;inset-inline-start:50%;transform:translateX(50%);background:var(--sun);color:#4A3A1A;font-size:11px;font-weight:700;padding:1px 7px;border-radius:4px;white-space:nowrap}\n.toota-icons{display:flex;justify-content:flex-end;gap:4px}\n.toota-icons a,.toota-menu-btn{position:relative;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:none;border:0;color:inherit;cursor:pointer;transition:background .2s}\n.toota-icons a:hover{background:rgba(255,255,255,.14)}\n.toota-count{position:absolute;top:3px;inset-inline-end:1px;min-width:19px;height:19px;padding-inline:5px;border-radius:10px;background:var(--sun);color:#4A3A1A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}\n.toota-menu-btn{display:none}\n.toota-hero{position:relative;height:clamp(600px,48vw,720px);overflow:hidden;color:#FFF8EE}\n.toota-hero.toota-hero{color:#FFF8EE}\n.toota-hero>img{position:absolute;inset:0;object-position:50% 55%}\n.toota-hero::after{content:\"\";position:absolute;inset:0;background:linear-gradient(to left,rgba(78,58,50,.62),rgba(78,58,50,.38) 55%,rgba(78,58,50,.25))}\n.toota-hero .toota-wrap{position:relative;z-index:1;height:100%;display:flex;align-items:center;padding-top:40px;padding-bottom:120px}\n.toota-hero-text{max-width:620px;display:flex;flex-direction:column;align-items:flex-start;gap:22px}\n.toota-hero h1{margin:0;font-size:68px;line-height:1.15}\n.toota-squig{position:relative;white-space:nowrap}\n.toota-squig::after{content:\"\";position:absolute;inset-inline:-4px;bottom:6px;height:14px;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M2 9 Q 30 2 60 7 T 118 6' fill='none' stroke='%23CDBFEA' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E\") no-repeat center/100% 100%}\n.toota-hero p{margin:0;max-width:520px;font-size:19px;line-height:1.8;color:#F3E9DE}\n.toota-cats{position:relative;z-index:2;margin-top:-130px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}\n.toota-cat{position:relative;display:block;aspect-ratio:1;border-radius:20px;overflow:hidden;background:var(--cream-2);box-shadow:0 10px 30px rgba(74,58,51,.12);transition:transform .35s ease,box-shadow .35s ease}\n.toota-cat:hover{transform:translateY(-6px) rotate(-2deg);box-shadow:0 18px 40px rgba(74,58,51,.2)}\n.toota-cat span{position:absolute;inset-inline:22px;bottom:20px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#fff;color:var(--ink);font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:700;font-size:22px;box-shadow:0 4px 14px rgba(0,0,0,.08)}\n.toota-perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-block:44px 64px}\n.toota-perk{display:flex;align-items:center;gap:16px;padding:22px 24px;border-radius:18px;background:var(--cream)}\n.toota-perk i{flex:none;width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--brown)}\n.toota-perk strong{display:block;font-family:'Baloo Bhaijaan 2',sans-serif;font-size:19px;margin-bottom:2px}\n.toota-perk span{font-size:15px;color:var(--muted)}\n.toota-shop{background:var(--cream);padding-block:72px}\n.toota-shop.toota-shop{background:var(--cream)}\n.toota-shop-head{text-align:center;margin-bottom:34px}\n.toota-shop-head h2,.toota-sec-head h2{margin:0 0 22px;font-size:46px;line-height:1.2}\n.toota-tabs{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}\n.toota-tabs button{display:inline-flex;align-items:center;gap:10px;height:46px;padding-inline:20px 8px;border:1px solid #D6C8BA;border-radius:12px;background:transparent;color:var(--muted);font-size:15px;font-weight:500;cursor:pointer;transition:all .2s}\n.toota-tabs button b{min-width:28px;height:28px;border-radius:50%;background:#EFE4D8;color:var(--ink);font-size:13px;display:flex;align-items:center;justify-content:center}\n.toota-tabs button:hover{border-color:var(--purple);color:var(--purple)}\n.toota-tabs button.toota-on{background:var(--purple);border-color:var(--purple);color:#fff;font-weight:700}\n.toota-tabs button.toota-on b{background:#fff;color:var(--purple)}\n.toota-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}\n:where(.toota-root) [hidden]{display:none!important}\n@keyframes pcIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}\n.toota-pc.toota-fade{animation:pcIn .35s ease both}\n@media (prefers-reduced-motion:reduce){\n .toota-pc.toota-fade{animation:none}\n .toota-cat:hover{transform:none}\n}\n.toota-pc{background:#fff;border-radius:18px;padding:12px 12px 22px;text-align:center;transition:box-shadow .3s}\n.toota-pc:hover{box-shadow:0 14px 34px rgba(74,58,51,.1)}\n.toota-pc-img{position:relative;margin-bottom:18px}\n.toota-pc-media{display:block;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--cream-2)}\n.toota-pc-media img{transition:transform .6s ease}\n.toota-pc:hover .toota-pc-media img{transform:scale(1.05)}\n.toota-pc-bar{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:76%;height:50px;border-radius:14px 14px 0 0;background:#fff;display:flex;align-items:center;justify-content:center}\n.toota-pc-add{display:inline-flex;align-items:center;gap:8px;height:40px;padding-inline:16px;border:0;border-radius:10px;background:none;color:var(--ink);font-size:15px;font-weight:700;cursor:pointer;transition:background .2s,color .2s}\n.toota-pc-add:hover{background:var(--purple);color:#fff}\n.toota-pc h3{margin:0 0 6px;font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:700;font-size:21px;line-height:1.3}\n.toota-price{font-size:17px;color:var(--ink)}\n.toota-price s{margin-inline-start:8px;color:#A99A92;font-size:15px}\n.toota-stars{margin-top:6px;font-size:16px;letter-spacing:2px;color:var(--star)}\n.toota-stars .toota-off{color:#DDD3CB}\n.toota-b-new{position:absolute;top:10px;inset-inline-start:10px;width:58px;height:58px;display:flex;align-items:center;justify-content:center;background:var(--olive-lt);color:#3E4222;font-size:13px;font-weight:700;clip-path:polygon(50% 0,61% 13%,77% 7%,79% 24%,95% 29%,88% 44%,100% 57%,85% 66%,88% 83%,71% 83%,62% 99%,50% 89%,38% 99%,29% 83%,12% 83%,15% 66%,0 57%,12% 44%,5% 29%,21% 24%,23% 7%,39% 13%)}\n.toota-b-pop{position:absolute;top:12px;inset-inline-start:0;height:26px;padding-inline:12px 18px;display:flex;align-items:center;background:var(--sun);color:#4A3A1A;font-size:12px;font-weight:700;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,10px 50%)}\n.toota-b-off{position:absolute;top:10px;inset-inline-end:10px;height:26px;padding-inline:8px;display:flex;align-items:center;background:var(--purple);color:#fff;font-size:13px;font-weight:700}\n.toota-more{display:flex;justify-content:center;margin-top:40px}\n.toota-btn-line{display:inline-flex;align-items:center;height:50px;padding-inline:28px;border:1.5px solid var(--ink);border-radius:14px;font-weight:700;font-size:16px;transition:background .2s,color .2s}\n.toota-btn-line:hover{background:var(--ink);color:#fff}\n.toota-sec{padding-block:72px 80px}\n.toota-sec-head{text-align:center;margin-bottom:34px}\n.toota-sec-head p{margin:-10px 0 0;color:var(--muted);font-size:17px}\n.toota-best .toota-pc{background:var(--cream)}\n.toota-best .toota-pc-bar{background:var(--cream)}\n.toota-footer{background:var(--brown);color:#F3E6DA}\n.toota-newsbar{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-block:44px;border-bottom:1px solid rgba(255,255,255,.15)}\n.toota-newsbar strong{display:block;font-family:'Baloo Bhaijaan 2',sans-serif;font-size:28px;color:#fff}\n.toota-newsbar span{font-size:16px}\n.toota-newsbar form{display:flex;flex:1;max-width:460px;background:#fff;border-radius:14px;padding:6px}\n.toota-newsbar input{flex:1;min-width:0;border:0;background:none;padding-inline:14px;font:inherit;font-size:15px;color:var(--ink);outline:none}\n.toota-newsbar button{height:46px;padding-inline:22px;border:0;border-radius:10px;background:var(--purple);color:#fff;font-weight:700;cursor:pointer}\n.toota-foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;padding-block:48px}\n.toota-foot-grid p{margin:12px 0 0;font-size:15px;line-height:1.8;max-width:360px}\n.toota-foot-grid h4{margin:0 0 16px;font-family:'Baloo Bhaijaan 2',sans-serif;font-size:20px;color:#fff}\n.toota-foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}\n.toota-foot-grid ul a:hover{color:#fff;text-decoration:underline}\n.toota-legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-block:20px;border-top:1px solid rgba(255,255,255,.15);font-size:14px;color:#E2D2C4}\n.toota-toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;z-index:60;background:var(--ink);color:#fff;padding:12px 20px;border-radius:12px;font-weight:500;pointer-events:none;transition:opacity .25s,transform .25s}\n.toota-toast.toota-show{opacity:1;transform:translate(-50%,0)}\n@media (max-width:1080px){\n .toota-nav{gap:20px;font-size:16px}\n}\n@media (max-width:980px){\n .toota-wrap{padding-inline:20px}\n .toota-header .toota-wrap{height:68px}\n .toota-nav,.toota-icons .toota-hide-m{display:none}\n .toota-menu-btn{display:inline-flex;justify-self:start;order:-1}\n .toota-logo{justify-self:center;font-size:26px}\n .toota-logo svg{width:36px;height:24px}\n .toota-hero{height:560px}\n .toota-hero .toota-wrap{align-items:flex-end;padding-top:80px;padding-bottom:120px}\n .toota-hero::after{background:linear-gradient(to top,rgba(70,52,45,.78),rgba(70,52,45,.35) 70%,rgba(70,52,45,.3))}\n .toota-hero h1{font-size:40px}\n .toota-hero p{font-size:16px}\n .toota-hero-text{gap:16px}\n .toota-hero .toota-btn{width:100%}\n .toota-cats{margin-top:-84px;grid-template-columns:1fr 1fr;gap:14px}\n .toota-cat span{inset-inline:12px;height:40px;font-size:17px;bottom:12px}\n .toota-perks{grid-template-columns:1fr;gap:12px;padding-block:28px 44px}\n .toota-perk{padding:16px 18px}\n .toota-shop{padding-block:52px}\n .toota-shop-head h2,.toota-sec-head h2{font-size:32px}\n .toota-tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}\n .toota-tabs::-webkit-scrollbar{display:none}\n .toota-tabs button{flex:none}\n .toota-grid4{grid-template-columns:1fr 1fr;gap:12px}\n .toota-pc{padding:8px 8px 16px;border-radius:14px}\n .toota-pc h3{font-size:17px}\n .toota-price{font-size:15px}\n .toota-pc-bar{width:88%;height:42px}\n .toota-pc-add{font-size:13px;padding-inline:8px;gap:4px}\n .toota-pc-add .toota-ic{width:18px;height:18px}\n .toota-b-new{width:48px;height:48px;font-size:11px}\n .toota-sec{padding-block:52px 56px}\n .toota-foot-grid{grid-template-columns:1fr 1fr;gap:28px}\n .toota-foot-grid>div:first-child{grid-column:1/-1}\n .toota-newsbar form{max-width:none;flex-basis:100%}\n}\n/* toota-kids: added for the build */\n.toota-hdr{display:contents}\n.toota-ftr{display:contents}\nhtml:has(body:not(.home)) .toota-header{position:sticky;background:var(--brown);box-shadow:0 4px 18px rgba(60,40,30,.15)}\n.toota-icons .toota-act{position:relative;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;cursor:pointer;transition:background .2s}\n.toota-icons .toota-act:hover{background:rgba(255,255,255,.14)}\n.toota-search-tool,.toota-cart-tool{position:absolute;inset:0}\n.toota-search-tool .bde-search-form-v2__toggle{position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;border:0;background:none;opacity:0;cursor:pointer}\n.toota-cart-tool .bde-mini-cart-toggle{position:absolute;inset:0;display:block;padding:0;margin:0;border:0;background:none;color:inherit;text-decoration:none}\n.toota-cart-tool .bde-mini-cart-toggle__subtotal,.toota-cart-tool .bde-mini-cart-toggle__icon{display:none}\n.toota-cart-tool .bde-mini-cart-toggle__counter{position:absolute;top:3px;inset-inline-end:1px;min-width:19px;height:19px;margin:0;padding:0 5px;border:0;border-radius:10px;background:var(--sun);color:#4A3A1A;font-size:11px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;transform:none;box-shadow:none}\n.toota-hero>.section-container>img{position:absolute;inset:0;object-position:50% 55%}\n.toota-pc-add.toota-pc-add{display:inline-flex;padding-block:0;margin:0}\n.toota-pc-add.toota-pc-add a.button{display:flex;align-items:center;justify-content:center;gap:inherit;height:100%;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font-size:0;line-height:1;box-shadow:none;cursor:pointer}\n.toota-pc-add.toota-pc-add a.button::before,.toota-pc-add.toota-pc-add a.button.added::before,.toota-pc-add.toota-pc-add a.button.loading::before{content:\"\";display:block;flex:none;position:static;width:22px;height:22px;margin:0;border:0;background:currentColor;-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E\") center/100% 100% no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E\") center/100% 100% no-repeat;animation:none;opacity:1;transform:none;visibility:visible}\n.toota-pc-add.toota-pc-add a.button::after,.toota-pc-add.toota-pc-add a.button.added::after,.toota-pc-add.toota-pc-add a.button.loading::after{content:\"أضف للسلة\";position:static;margin:0;font-family:inherit;font-weight:700;animation:none;vertical-align:baseline}\n.toota-pc-add.toota-pc-add a.button::after{font-size:15px}\n.toota-pc-add.toota-pc-add a.button.loading{opacity:.5}\n.toota-pc-add .added_to_cart{display:none}\n@media (max-width:980px){\n .toota-pc-add.toota-pc-add a.button::after{font-size:13px}\n .toota-pc-add.toota-pc-add a.button::before{width:18px;height:18px}\n}\n.toota-b-new:empty{display:none}\n.toota-price .woocommerce-Price-currencySymbol{display:none}\n.toota-price bdi::after{content:\"ج.م\"}\n.toota-price bdi{direction:rtl}\n.toota-price .screen-reader-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n.toota-price{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center}\n.toota-price ins{text-decoration:none;order:-1}\n.toota-price del{margin-inline-start:8px;color:#A99A92;font-size:15px}\n.toota-stars p{display:contents}\n.toota-newsbar form>.bde-f-text{display:flex;flex:1;min-width:0}\n.toota-logo>.bde-f-svg-icon2{display:contents}\n.toota-logo.toota-logo svg{width:44px;height:30px;fill:none;stroke:currentColor}\n.toota-logo.toota-logo svg path{fill:none}\n@media (max-width:980px){\n .toota-logo.toota-logo svg{width:36px;height:24px}\n}\n.bde-section.toota-wrap.toota-wrap:has(.toota-cats){background:none}\n.bde-section.toota-wrap.toota-wrap.toota-wrap:has(.toota-cats){background:none}\n"
+      }
+     }
+    }
+   },
+   {
+    "id": "toota-act",
+    "name": "toota-act",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-b-new",
+    "name": "toota-b-new",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-baloo",
+    "name": "toota-baloo",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-best",
+    "name": "toota-best",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-btn",
+    "name": "toota-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-btn-line",
+    "name": "toota-btn-line",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-cart-tool",
+    "name": "toota-cart-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-cat",
+    "name": "toota-cat",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-cats",
+    "name": "toota-cats",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-foot-grid",
+    "name": "toota-foot-grid",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-footer",
+    "name": "toota-footer",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-ftr",
+    "name": "toota-ftr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-grid4",
+    "name": "toota-grid4",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-hdr",
+    "name": "toota-hdr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-header",
+    "name": "toota-header",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-hero",
+    "name": "toota-hero",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-hero-text",
+    "name": "toota-hero-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-hide-m",
+    "name": "toota-hide-m",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-hot",
+    "name": "toota-hot",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-ic",
+    "name": "toota-ic",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-icons",
+    "name": "toota-icons",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-legal",
+    "name": "toota-legal",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-logo",
+    "name": "toota-logo",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-menu-btn",
+    "name": "toota-menu-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-more",
+    "name": "toota-more",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-nav",
+    "name": "toota-nav",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-newsbar",
+    "name": "toota-newsbar",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-on",
+    "name": "toota-on",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-pc",
+    "name": "toota-pc",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-pc-add",
+    "name": "toota-pc-add",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-pc-bar",
+    "name": "toota-pc-bar",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-pc-img",
+    "name": "toota-pc-img",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-pc-media",
+    "name": "toota-pc-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-perk",
+    "name": "toota-perk",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-perks",
+    "name": "toota-perks",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-price",
+    "name": "toota-price",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-root",
+    "name": "toota-root",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-search-tool",
+    "name": "toota-search-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-sec",
+    "name": "toota-sec",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-sec-head",
+    "name": "toota-sec-head",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-shop",
+    "name": "toota-shop",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-shop-head",
+    "name": "toota-shop-head",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-squig",
+    "name": "toota-squig",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-sr",
+    "name": "toota-sr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-stars",
+    "name": "toota-stars",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-tabs",
+    "name": "toota-tabs",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-toast",
+    "name": "toota-toast",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "toota-wrap",
+    "name": "toota-wrap",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "toota-kids",
+    "properties": []
+   },
+   {
+    "id": "store-scheme-default",
+    "name": "store-scheme-default",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-alt",
+    "name": "store-scheme-alt",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-inverse",
+    "name": "store-scheme-inverse",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-highlight",
+    "name": "store-scheme-highlight",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-media",
+    "name": "store-scheme-media",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "toota-kids",
+   "Glowply"
+  ]
+ },
+ "categories": [
+  {
+   "name": "أحذية",
+   "slug": "%d8%a3%d8%ad%d8%b0%d9%8a%d8%a9",
+   "count": 1,
+   "image": "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img05-886851.webp"
+  },
+  {
+   "name": "أولاد",
+   "slug": "%d8%a3%d9%88%d9%84%d8%a7%d8%af",
+   "count": 4,
+   "image": "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img03-59c86a.webp"
+  },
+  {
+   "name": "العروض",
+   "slug": "%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6",
+   "count": 4,
+   "image": null
+  },
+  {
+   "name": "بنات",
+   "slug": "%d8%a8%d9%86%d8%a7%d8%aa",
+   "count": 4,
+   "image": "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img02-34b665.webp"
+  },
+  {
+   "name": "بيبي",
+   "slug": "%d8%a8%d9%8a%d8%a8%d9%8a",
+   "count": 4,
+   "image": "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img04-529b86.webp"
+  }
+ ],
+ "products": [
+  {
+   "name": "طقم تريكو ناعم",
+   "price": "690",
+   "regular_price": "890",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 5 من 5\">★★★★★</span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6",
+    "%d8%a8%d9%8a%d8%a8%d9%8a"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img06-8935f4.webp"
+   ]
+  },
+  {
+   "name": "أفرول بوجه كلب",
+   "price": "590",
+   "regular_price": "590",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 4 من 5\">★★★★<span class=\"toota-off\">★</span></span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a8%d9%8a%d8%a8%d9%8a"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img07-fbade7.webp"
+   ]
+  },
+  {
+   "name": "أفرول تريكو رمادي",
+   "price": "590",
+   "regular_price": "590",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 3 من 5\">★★★<span class=\"toota-off\">★★</span></span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a8%d9%8a%d8%a8%d9%8a"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img08-859363.webp"
+   ]
+  },
+  {
+   "name": "كارديجان تريكو وردي",
+   "price": "590",
+   "regular_price": "690",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 5 من 5\">★★★★★</span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6",
+    "%d8%a8%d9%8a%d8%a8%d9%8a"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img09-90ba68.webp"
+   ]
+  },
+  {
+   "name": "فستان تول أزرق",
+   "price": "450",
+   "regular_price": "450",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 5 من 5\">★★★★★</span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a8%d9%86%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img10-6adc32.webp"
+   ]
+  },
+  {
+   "name": "طقم تيشيرت ورد وشورت",
+   "price": "360",
+   "regular_price": "360",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 4 من 5\">★★★★<span class=\"toota-off\">★</span></span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a8%d9%86%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img11-3e9420.webp"
+   ]
+  },
+  {
+   "name": "بلوزة منقّطة",
+   "price": "420",
+   "regular_price": "420",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 5 من 5\">★★★★★</span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a8%d9%86%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img12-0e86c9.webp"
+   ]
+  },
+  {
+   "name": "كوتشي بلاصق",
+   "price": "530",
+   "regular_price": "590",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 4 من 5\">★★★★<span class=\"toota-off\">★</span></span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a3%d8%ad%d8%b0%d9%8a%d8%a9",
+    "%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6",
+    "%d8%a8%d9%86%d8%a7%d8%aa"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img13-551c58.webp"
+   ]
+  },
+  {
+   "name": "طقم تيشيرت مقلّم",
+   "price": "390",
+   "regular_price": "390",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 5 من 5\">★★★★★</span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a3%d9%88%d9%84%d8%a7%d8%af"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img14-4aa077.webp"
+   ]
+  },
+  {
+   "name": "قميص كاروهات",
+   "price": "420",
+   "regular_price": "420",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 4 من 5\">★★★★<span class=\"toota-off\">★</span></span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a3%d9%88%d9%84%d8%a7%d8%af"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img15-ac0722.webp"
+   ]
+  },
+  {
+   "name": "طقم للمناسبات",
+   "price": "710",
+   "regular_price": "890",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 5 من 5\">★★★★★</span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a3%d9%88%d9%84%d8%a7%d8%af",
+    "%d8%a7%d9%84%d8%b9%d8%b1%d9%88%d8%b6"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img16-3abebc.webp"
+   ]
+  },
+  {
+   "name": "طقم تيشيرت ديناصورات",
+   "price": "260",
+   "regular_price": "260",
+   "minor_unit": 0,
+   "short_description": "<p><span role=\"img\" aria-label=\"التقييم 4 من 5\">★★★★<span class=\"toota-off\">★</span></span></p>",
+   "description": "",
+   "categories": [
+    "%d8%a3%d9%88%d9%84%d8%a7%d8%af"
+   ],
+   "images": [
+    "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img17-5dc0b4.webp"
+   ]
+  }
+ ],
+ "photos": [
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img01.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img01-150x150.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img01-300x200.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img01-1024x684.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img01-768x513.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img01-1536x1026.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img01-300x300.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img01-600x401.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img05-886851.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img03-59c86a.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img02-34b665.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img04-529b86.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img06-8935f4.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img07-fbade7.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img08-859363.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img09-90ba68.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img10-6adc32.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img11-3e9420.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img12-0e86c9.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img13-551c58.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img14-4aa077.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img15-ac0722.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img16-3abebc.webp",
+  "https://glowplylibrary.com/toota-kids/wp-content/uploads/sites/170/2026/12/toota-kids-img17-5dc0b4.webp"
+ ]
+}

@@ -1,0 +1,1545 @@
+{
+ "slug": "louz-bags",
+ "url": "https://glowplylibrary.com/louz-bags/",
+ "saved_at": "2026-12-30T21:52:47.418Z",
+ "home_id": "45",
+ "pages": [
+  {
+   "id": 45,
+   "postData": {
+    "post_title": "الرئيسية",
+    "post_name": "%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9",
+    "post_content": "",
+    "post_excerpt": "",
+    "post_status": "publish",
+    "post_type": "page"
+   },
+   "breakdanceData": {
+    "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"louz-root\",\"louz-hero\"],\"friendlyName\":\"\\u0627\\u0644\\u0648\\u0627\\u062c\\u0647\\u0629\"}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-hero-media\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01.webp\",\"lazy_load\":false,\"alt_when_from_url\":\"custom\",\"custom_alt_when_from_url\":\"\\u0645\\u0648\\u062f\\u064a\\u0644 \\u062a\\u0631\\u062a\\u062f\\u064a \\u0628\\u0644\\u064a\\u0632\\u0631 \\u0623\\u0633\\u0648\\u062f \\u0648\\u062a\\u062d\\u0645\\u0644 \\u062d\\u0642\\u064a\\u0628\\u0629 \\u0643\\u062a\\u0641 \\u062c\\u0644\\u062f \\u0639\\u0646\\u0627\\u0628\\u064a \\u0628\\u0633\\u0644\\u0633\\u0644\\u0629 \\u0630\\u0647\\u0628\\u064a\\u0629\",\"media\":{\"id\":20,\"filename\":\"louz-bags-img01.webp\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01.webp\",\"alt\":\"\\u0645\\u0648\\u062f\\u064a\\u0644 \\u062a\\u0631\\u062a\\u062f\\u064a \\u0628\\u0644\\u064a\\u0632\\u0631 \\u0623\\u0633\\u0648\\u062f \\u0648\\u062a\\u062d\\u0645\\u0644 \\u062d\\u0642\\u064a\\u0628\\u0629 \\u0643\\u062a\\u0641 \\u062c\\u0644\\u062f \\u0639\\u0646\\u0627\\u0628\\u064a \\u0628\\u0633\\u0644\\u0633\\u0644\\u0629 \\u0630\\u0647\\u0628\\u064a\\u0629\",\"caption\":\"\",\"mime\":\"image\\/webp\",\"type\":\"image\",\"sizes\":{\"thumbnail\":{\"height\":150,\"width\":150,\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-150x150.webp\",\"orientation\":\"landscape\"},\"medium\":{\"height\":150,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-300x150.webp\",\"orientation\":\"landscape\"},\"large\":{\"height\":512,\"width\":1024,\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-1024x512.webp\",\"orientation\":\"landscape\"},\"medium_large\":{\"height\":384,\"width\":768,\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-768x384.webp\",\"orientation\":\"landscape\"},\"1536x1536\":{\"height\":768,\"width\":1536,\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-1536x768.webp\",\"orientation\":\"landscape\"},\"woocommerce_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-300x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_single\":{\"height\":300,\"width\":600,\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-600x300.webp\",\"orientation\":\"landscape\"},\"woocommerce_gallery_thumbnail\":{\"height\":300,\"width\":300,\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-300x300.webp\",\"orientation\":\"landscape\"},\"full\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01.webp\",\"height\":960,\"width\":1920,\"orientation\":\"landscape\"}},\"attributes\":{\"srcset\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01.webp 1920w, https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-300x150.webp 300w, https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-1024x512.webp 1024w, https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-768x384.webp 768w, https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-1536x768.webp 1536w, https:\\/\\/glowplylibrary.com\\/louz-bags\\/wp-content\\/uploads\\/sites\\/167\\/2026\\/12\\/louz-bags-img01-600x300.webp 600w\",\"sizes\":\"(max-width: 1920px) 100vw, 1920px\"}},\"alt\":\"from_media_library\"}}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-hero-text\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0635\\u064f\\u0646\\u0639\\u062a \\u0644\\u062a\\u062f\\u0648\\u0645\"}},\"settings\":{\"advanced\":{\"tag\":\"h1\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0635\\u0645\\u064a\\u0645\\u0627\\u062a \\u0623\\u0646\\u064a\\u0642\\u0629 \\u062a\\u0643\\u0645\\u0651\\u0644 \\u0625\\u0637\\u0644\\u0627\\u0644\\u062a\\u0643 \\u0643\\u0644 \\u064a\\u0648\\u0645.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-hero-btns\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642\\u064a \\u0627\\u0644\\u062c\\u062f\\u064a\\u062f\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/shop\\/?orderby=date\"}},\"meta\":{\"classes\":[\"louz-hbtn\",\"louz-line\"]}}},\"children\":[]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0643\\u0644 \\u0627\\u0644\\u062d\\u0642\\u0627\\u0626\\u0628\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/shop\\/\"}},\"meta\":{\"classes\":[\"louz-hbtn\",\"louz-solid\"]}}},\"children\":[]}]}]}]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"louz-root\",\"louz-wrap\",\"louz-sec\"],\"friendlyName\":\"\\u062a\\u0633\\u0648\\u0651\\u0642\\u064a \\u062d\\u0633\\u0628 \\u0627\\u0644\\u0641\\u0626\\u0629\"}}},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-sec-head\"]}}},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642\\u064a \\u062d\\u0633\\u0628 \\u0627\\u0644\\u0641\\u0626\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\",\"attributes\":[{\"name\":\"id\",\"value\":\"cats-h\"}]}}}},\"children\":[]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0643\\u0644 \\u0627\\u0644\\u0641\\u0626\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/shop\\/\"}},\"meta\":{\"classes\":[\"louz-ulink\"]}}},\"children\":[]}]},{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\TermLoopBuilder\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":49},\"advanced\":{\"raw_mode\":true},\"query\":{\"load_terms_by_query\":true,\"taxonomy\":\"product_cat\",\"hide_empty\":false,\"limit\":4,\"term_query\":\"return ['taxonomy' => 'product_cat', 'hide_empty' => false, 'orderby' => 'menu_order', 'number' => 4, 'exclude' => [(int) get_option('default_product_cat')]];\"}},\"meta\":{\"classes\":[\"louz-cats\"]}}},\"children\":[]}]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"louz-root\",\"louz-wrap\",\"louz-sec\",\"louz-pt0\"],\"friendlyName\":\"\\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a\"}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-sec-head\",\"louz-tabbed\"]}}},\"children\":[{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-tabs\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"role\",\"value\":\"tablist\"},{\"name\":\"aria-label\",\"value\":\"\\u062a\\u0635\\u0641\\u064a\\u0629 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a\"},{\"name\":\"data-filter\",\"value\":\"\"}]}}}},\"children\":[{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0642\\u0627\\u0626\\u0628 \\u064a\\u062f\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"aria-selected\",\"value\":\"true\"},{\"name\":\"aria-controls\",\"value\":\"shop-grid\"},{\"name\":\"data-cat\",\"value\":\"hand\"}]}},\"meta\":{\"classes\":[\"louz-on\"]}}},\"children\":[]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0642\\u0627\\u0626\\u0628 \\u0643\\u062a\\u0641\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"},{\"name\":\"role\",\"value\":\"tab\"},{\"name\":\"aria-selected\",\"value\":\"false\"},{\"name\":\"aria-controls\",\"value\":\"shop-grid-shoulder\"},{\"name\":\"data-cat\",\"value\":\"shoulder\"}]}}}},\"children\":[]}]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0643\\u0644 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/shop\\/\"}},\"meta\":{\"classes\":[\"louz-ulink\"]}}},\"children\":[]}]},{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":54},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":3,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u062d\\u0642\\u0627\\u0626\\u0628 \\u064a\\u062f\",\"value\":\"16\"}]}]]}}}},\"meta\":{\"classes\":[\"louz-grid3\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"shop-grid\"},{\"name\":\"data-panel\",\"value\":\"hand\"}]}}}},\"children\":[]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":57},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"custom\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":3,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\",\"conditions\":[[{\"ruleSlug\":\"woocommerce-product-categories\",\"operand\":\"is one of\",\"value\":[{\"text\":\"\\u062d\\u0642\\u0627\\u0626\\u0628 \\u0643\\u062a\\u0641\",\"value\":\"17\"}]}]]}}}},\"meta\":{\"classes\":[\"louz-grid3\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"id\",\"value\":\"shop-grid-shoulder\"},{\"name\":\"data-panel\",\"value\":\"shoulder\"},{\"name\":\"hidden\",\"value\":\"\"}]}}}},\"children\":[]}]},{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\Section\",\"properties\":{\"design\":{\"layout_v2\":{\"layout\":\"vertical\"}},\"meta\":{\"classes\":[\"store-scheme-default\",\"louz-root\",\"louz-wrap\",\"louz-sec\",\"louz-pt0\"],\"friendlyName\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0645\\u0628\\u064a\\u0639\\u0627\\u064b\"}}},\"children\":[{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-sec-head\"]}}},\"children\":[{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0623\\u0643\\u062b\\u0631 \\u0645\\u0628\\u064a\\u0639\\u0627\\u064b\"}},\"settings\":{\"advanced\":{\"tag\":\"h2\",\"attributes\":[{\"name\":\"id\",\"value\":\"best-h\"}]}}}},\"children\":[]},{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0627\\u0644\\u0643\\u0644\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/shop\\/?orderby=popularity\"}},\"meta\":{\"classes\":[\"louz-ulink\"]}}},\"children\":[]}]},{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\PostsLoop\",\"properties\":{\"content\":{\"repeated_block\":{\"global_block\":62},\"advanced\":{\"raw_mode\":true},\"query\":{\"query\":{\"active\":\"php\",\"custom\":{\"source\":\"post_types\",\"postTypes\":[\"product\"],\"postsPerPage\":4,\"orderBy\":\"date\",\"order\":\"DESC\",\"date\":\"all\"},\"php\":\"return ['post_type' => 'product', 'post_status' => 'publish', 'posts_per_page' => 4, 'meta_key' => 'total_sales', 'orderby' => 'meta_value_num', 'order' => 'DESC'];\"}}},\"meta\":{\"classes\":[\"louz-grid4\"]}}},\"children\":[]}]}]},\"_nextNodeId\":127,\"status\":\"exported\"}"
+   }
+  }
+ ],
+ "templates": {
+  "templateIds": [],
+  "headerIds": [
+   {
+    "id": 37,
+    "title": "LOUZ · الهيدر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_header",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-root\",\"louz-hdr\",\"store-scheme-default\"]}}},\"children\":[{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"header\",\"attributes\":[{\"name\":\"id\",\"value\":\"hdr\"}]}},\"meta\":{\"classes\":[\"louz-header\"]}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-wrap\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"LOUZ\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/\"}},\"meta\":{\"classes\":[\"louz-logo\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"LOUZ\\u060c \\u0627\\u0644\\u0635\\u0641\\u062d\\u0629 \\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\"}]}}}},\"children\":[]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":[]},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0642\\u0627\\u0626\\u0645\\u0629\"}]}},\"meta\":{\"classes\":[\"louz-menu-btn\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M4 7h16M4 12h16M4 17h16\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"louz-ic\"]}}},\"children\":[]}]},{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"nav\",\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0627\\u0644\\u0623\\u0642\\u0633\\u0627\\u0645\"}]}},\"meta\":{\"classes\":[\"louz-nav\"]}}},\"children\":[{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0645\\u062a\\u062c\\u0631\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/shop\\/\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0648\\u0635\\u0644 \\u062d\\u062f\\u064a\\u062b\\u0627\\u064b<span class=\\\"louz-new\\\">\\u062c\\u062f\\u064a\\u062f<\\/span>\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/shop\\/?orderby=date\"}}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0642\\u0627\\u0626\\u0628 \\u064a\\u062f\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/product-category\\/%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%8a%d8%af\\/\"}}}},\"children\":[]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0642\\u0627\\u0626\\u0628 \\u0643\\u062a\\u0641\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/product-category\\/%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%83%d8%aa%d9%81\\/\"}}}},\"children\":[]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u062d\\u0627\\u0641\\u0638\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/product-category\\/%d9%85%d8%ad%d8%a7%d9%81%d8%b8\\/\"}}}},\"children\":[]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u0643\\u0633\\u0633\\u0648\\u0627\\u0631\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/product-category\\/%d8%a5%d9%83%d8%b3%d8%b3%d9%88%d8%a7%d8%b1%d8%a7%d8%aa\\/\"}}}},\"children\":[]}]},{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-icons\"]}}},\"children\":[{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-act\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u0628\\u062d\\u062b\"}]}}}},\"children\":[{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"11\\\" cy=\\\"11\\\" r=\\\"7\\\"><\\/circle><path d=\\\"m20 20-3.5-3.5\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"louz-ic\"]}}},\"children\":[]},{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\SearchFormV2\",\"properties\":{\"content\":{\"content\":{\"value\":\"[breakdance_dynamic field='search_query']\",\"limit_to_post_type\":\"product\",\"placeholder\":\"\\u0627\\u0628\\u062d\\u062b \\u0639\\u0646 \\u0645\\u0646\\u062a\\u062c\"}},\"meta\":{\"classes\":[\"louz-search-tool\"]},\"design\":{\"form\":{\"mode\":\"modal\",\"toggle_style\":\"icon\",\"modal_position\":\"top\"}}}},\"children\":[]}]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/my-account\\/\"}},\"meta\":{\"classes\":[\"louz-hide-m\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"aria-label\",\"value\":\"\\u062d\\u0633\\u0627\\u0628\\u064a\"}]}}}},\"children\":[{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><circle cx=\\\"12\\\" cy=\\\"8\\\" r=\\\"4\\\"><\\/circle><path d=\\\"M4 21c0-4 4-6 8-6s8 2 8 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"louz-ic\"]}}},\"children\":[]}]},{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-act\"]}}},\"children\":[{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M5 8h14l-1 13H6L5 8z\\\"><\\/path><path d=\\\"M9 8V6a3 3 0 0 1 6 0v2\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"louz-ic\"]}}},\"children\":[]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\MiniCart\",\"properties\":{\"meta\":{\"classes\":[\"louz-cart-tool\"]},\"content\":{\"content\":{\"link\":{\"hide_subtotal\":true,\"hide_subtotal_when_empty\":true,\"hide_count\":false,\"hide_count_when_empty\":false},\"cart\":{\"primary_button\":\"checkout\",\"continue_shopping_link\":\"shop\",\"open_cart_on_add\":true}}},\"design\":{\"cart\":{\"style\":\"sidebar\",\"sidebar_position\":\"right\"}}}},\"children\":[]}]}]}]}]}]}]},\"_nextNodeId\":122,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "footerIds": [
+   {
+    "id": 41,
+    "title": "LOUZ · الفوتر",
+    "settings": {
+     "type": "everywhere",
+     "ruleGroups": [],
+     "disabled": false,
+     "priority": 1
+    },
+    "postType": "breakdance_footer",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":133,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"footer\"}},\"meta\":{\"classes\":[\"louz-root\",\"store-scheme-default\"]}}},\"children\":[{\"id\":132,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-footer\"]}}},\"children\":[{\"id\":131,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-wrap\"]}}},\"children\":[{\"id\":128,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-foot-grid\"]}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-news\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"LOUZ\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/\"}},\"meta\":{\"classes\":[\"louz-logo\"]}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0634\\u062a\\u0631\\u0643\\u064a \\u0644\\u064a\\u0635\\u0644\\u0643 \\u062c\\u062f\\u064a\\u062f\\u0646\\u0627 \\u0648\\u0623\\u0641\\u0643\\u0627\\u0631 \\u0627\\u0644\\u0647\\u062f\\u0627\\u064a\\u0627 \\u0643\\u0644 \\u0645\\u0648\\u0633\\u0645.\"}},\"settings\":{\"advanced\":{\"tag\":\"p\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"form\"}}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"<label for=\\\"nl\\\" class=\\\"louz-sr\\\">\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a<\\/label><input id=\\\"nl\\\" type=\\\"email\\\" placeholder=\\\"\\u0628\\u0631\\u064a\\u062f\\u0643 \\u0627\\u0644\\u0625\\u0644\\u0643\\u062a\\u0631\\u0648\\u0646\\u064a\\\">\"}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0634\\u062a\\u0631\\u0627\\u0643\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"}]}}}},\"children\":[]}]}]},{\"id\":116,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0633\\u0648\\u0651\\u0642\\u064a\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":115,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0642\\u0627\\u0626\\u0628 \\u064a\\u062f\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/product-category\\/%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%8a%d8%af\\/\"}}}},\"children\":[]}]},{\"id\":110,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062d\\u0642\\u0627\\u0626\\u0628 \\u0643\\u062a\\u0641\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/product-category\\/%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%83%d8%aa%d9%81\\/\"}}}},\"children\":[]}]},{\"id\":112,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":111,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0645\\u062d\\u0627\\u0641\\u0638\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/product-category\\/%d9%85%d8%ad%d8%a7%d9%81%d8%b8\\/\"}}}},\"children\":[]}]},{\"id\":114,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":113,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u0643\\u0633\\u0633\\u0648\\u0627\\u0631\\u0627\\u062a\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/product-category\\/%d8%a5%d9%83%d8%b3%d8%b3%d9%88%d8%a7%d8%b1%d8%a7%d8%aa\\/\"}}}},\"children\":[]}]}]}]},{\"id\":127,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":[]},\"children\":[{\"id\":117,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0631\\u0648\\u0627\\u0628\\u0637 \\u0633\\u0631\\u064a\\u0639\\u0629\"}},\"settings\":{\"advanced\":{\"tag\":\"h4\"}}}},\"children\":[]},{\"id\":126,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"ul\"}}}},\"children\":[{\"id\":119,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":118,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0631\\u0626\\u064a\\u0633\\u064a\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/\"}}}},\"children\":[]}]},{\"id\":121,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":120,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0645\\u062a\\u062c\\u0631\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/shop\\/\"}}}},\"children\":[]}]},{\"id\":123,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":122,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0627\\u0644\\u0633\\u0644\\u0629\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/cart\\/\"}}}},\"children\":[]}]},{\"id\":125,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"li\"}}}},\"children\":[{\"id\":124,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0625\\u062a\\u0645\\u0627\\u0645 \\u0627\\u0644\\u0637\\u0644\\u0628\",\"url\":\"https:\\/\\/glowplylibrary.com\\/louz-bags\\/checkout\\/\"}}}},\"children\":[]}]}]}]}]},{\"id\":130,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-legal\"]}}},\"children\":[{\"id\":129,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u00a9 2026 LOUZ. \\u062c\\u0645\\u064a\\u0639 \\u0627\\u0644\\u062d\\u0642\\u0648\\u0642 \\u0645\\u062d\\u0641\\u0648\\u0638\\u0629.\"}},\"settings\":{\"advanced\":{\"tag\":\"span\"}}}},\"children\":[]}]}]}]},{\"id\":134,\"data\":{\"type\":\"EssentialElements\\\\FJavaScriptCode\",\"properties\":{\"content\":{\"content\":{\"javascript_code\":\"\\/* The prototype's script, adapted: the header turns solid on scroll; each filter tab shows its own\\n   product loop; the quick view and the toast are built here (the prototype has them after the footer)\\n   and \\\"\\u0623\\u0636\\u064a\\u0641\\u064a \\u0644\\u0644\\u0633\\u0644\\u0629\\\" adds the real product through the card's own add-to-cart. *\\/\\n(function(){\\n  var hdr=document.getElementById('hdr');\\n  if(hdr){\\n    var onScroll=function(){hdr.classList.toggle('louz-solid',window.scrollY>60);};\\n    onScroll();window.addEventListener('scroll',onScroll,{passive:true});\\n  }\\n  document.querySelectorAll('[data-filter]').forEach(function(list){\\n    var tabs=list.querySelectorAll('[role=tab]');\\n    var box=list.closest('section')||document;\\n    var panels=box.querySelectorAll('[data-panel]');\\n    function show(cat,animate){\\n      panels.forEach(function(p){\\n        var ok=p.getAttribute('data-panel')===cat;p.hidden=!ok;\\n        if(ok&&animate)p.querySelectorAll('.louz-pc').forEach(function(it){it.classList.remove('louz-fade');void it.offsetWidth;it.classList.add('louz-fade');});\\n      });\\n    }\\n    show(tabs[0].getAttribute('data-cat'),false);\\n    list.addEventListener('click',function(e){\\n      var tab=e.target.closest('[role=tab]');if(!tab)return;\\n      tabs.forEach(function(t){var on=t===tab;t.classList.toggle('louz-on',on);t.setAttribute('aria-selected',on?'true':'false');});\\n      show(tab.getAttribute('data-cat'),true);\\n    });\\n  });\\n  var qv=document.createElement('dialog');\\n  qv.className='louz-root louz-qv';qv.id='qv';qv.setAttribute('aria-labelledby','qv-name');\\n  qv.innerHTML='<div class=\\\"louz-qv-in\\\"><div class=\\\"louz-qv-img\\\"><img id=\\\"qv-img\\\" src=\\\"data:,\\\" alt=\\\"\\\"><\\/div><div class=\\\"louz-qv-info\\\"><h3 id=\\\"qv-name\\\"><\\/h3><div class=\\\"louz-price\\\" id=\\\"qv-price\\\"><\\/div><button class=\\\"louz-qv-add\\\" id=\\\"qv-add\\\">\\u0623\\u0636\\u064a\\u0641\\u064a \\u0644\\u0644\\u0633\\u0644\\u0629<\\/button><a href=\\\"#\\\" class=\\\"louz-ulink louz-qv-more\\\">\\u0639\\u0631\\u0636 \\u062a\\u0641\\u0627\\u0635\\u064a\\u0644 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c<\\/a><\\/div><button class=\\\"louz-qv-close\\\" id=\\\"qv-close\\\" aria-label=\\\"\\u0625\\u063a\\u0644\\u0627\\u0642\\\">\\u00d7<\\/button><\\/div>';\\n  var toast=document.createElement('div');\\n  toast.className='louz-root louz-toast';toast.id='toast';toast.setAttribute('role','status');toast.setAttribute('aria-live','polite');\\n  document.body.appendChild(qv);document.body.appendChild(toast);\\n  var t,current='',card=null;\\n  document.addEventListener('click',function(e){\\n    var b=e.target.closest('.louz-qv-btn');if(!b)return;\\n    card=b.closest('.louz-pc');var im=card.querySelector('.louz-pc-img img'),link=card.querySelector('.louz-pc-link');\\n    document.getElementById('qv-img').src=im.currentSrc||im.src;document.getElementById('qv-img').alt=im.alt;\\n    current=card.querySelector('h3').textContent.trim();\\n    document.getElementById('qv-name').textContent=current;\\n    document.getElementById('qv-price').innerHTML=card.querySelector('.louz-price').innerHTML;\\n    qv.querySelector('.louz-qv-more').href=link?link.href:'#';\\n    if(qv.showModal)qv.showModal();\\n  });\\n  document.getElementById('qv-close').addEventListener('click',function(){qv.close();});\\n  qv.addEventListener('click',function(e){if(e.target===qv)qv.close();});\\n  document.getElementById('qv-add').addEventListener('click',function(){\\n    var add=card&&card.querySelector('.louz-pc-cart a.add_to_cart_button');\\n    if(add)add.click();\\n    qv.close();\\n    toast.textContent='\\u062a\\u0645\\u062a \\u0625\\u0636\\u0627\\u0641\\u0629 \\\"'+current+'\\\" \\u0625\\u0644\\u0649 \\u0627\\u0644\\u0633\\u0644\\u0629';toast.classList.add('louz-show');\\n    clearTimeout(t);t=setTimeout(function(){toast.classList.remove('louz-show');},2200);\\n  });\\n})();\\n\"}}}},\"children\":[]}]}]},\"_nextNodeId\":135,\"status\":\"exported\"}"
+    }
+   }
+  ],
+  "popupIds": [],
+  "blockIds": [
+   {
+    "id": 62,
+    "title": "LOUZ · بطاقة منتج (الأكثر مبيعاً)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"louz-pc\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-pc-img\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]}]},{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"louz-price\"]}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0633\\u0631\\u064a\\u0639\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"}]}},\"meta\":{\"classes\":[\"louz-qv-btn\"]}}},\"children\":[]},{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"louz-pc-link\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"tabindex\",\"value\":\"-1\"},{\"name\":\"aria-hidden\",\"value\":\"true\"}]}}}},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0641\\u0627\\u0635\\u064a\\u0644 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\"}}}},\"children\":[]}]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"louz-pc-cart\"]}}},\"children\":[]}]}]},\"_nextNodeId\":109,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 57,
+    "title": "LOUZ · بطاقة منتج (حقائب كتف)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"louz-pc\"]}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-pc-img\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"louz-badge\"]}}},\"children\":[]}]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"louz-price\"]}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0633\\u0631\\u064a\\u0639\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"}]}},\"meta\":{\"classes\":[\"louz-qv-btn\"]}}},\"children\":[]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"louz-pc-link\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"tabindex\",\"value\":\"-1\"},{\"name\":\"aria-hidden\",\"value\":\"true\"}]}}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0641\\u0627\\u0635\\u064a\\u0644 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\"}}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"louz-pc-cart\"]}}},\"children\":[]}]}]},\"_nextNodeId\":110,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 54,
+    "title": "LOUZ · بطاقة منتج (حقائب يد)",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":109,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"article\"}},\"meta\":{\"classes\":[\"louz-pc\"]}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"meta\":{\"classes\":[\"louz-pc-img\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='product_image']\",\"media_dynamic_meta\":{\"field\":\"product_image\",\"shortcode\":\"[breakdance_dynamic field='product_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"custom\",\"custom_alt\":\"[breakdance_dynamic field='product_title']\",\"custom_alt_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}}}},\"children\":[]},{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"text_dynamic_meta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}},\"settings\":{\"advanced\":{\"tag\":\"span\"},\"conditions\":{\"conditions\":[[{\"ruleSlug\":\"dynamic-data\",\"operand\":\"is not empty\",\"ruleDynamic\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"ruleDynamicMeta\":{\"field\":\"post_custom_field\",\"shortcode\":\"[breakdance_dynamic field='post_custom_field' params='{\\\"key\\\":\\\"badge\\\"}']\",\"attributes\":{\"key\":\"badge\"}}}]]}},\"meta\":{\"classes\":[\"louz-badge\"]}}},\"children\":[]}]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_title']\",\"text_dynamic_meta\":{\"field\":\"product_title\",\"shortcode\":\"[breakdance_dynamic field='product_title']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"h3\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='product_price']\",\"text_dynamic_meta\":{\"field\":\"product_price\",\"shortcode\":\"[breakdance_dynamic field='product_price']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"louz-price\"]}}},\"children\":[]},{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\FTextLink\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u0639\\u0631\\u0636 \\u0633\\u0631\\u064a\\u0639\"}},\"settings\":{\"advanced\":{\"tag\":\"button\",\"attributes\":[{\"name\":\"type\",\"value\":\"button\"}]}},\"meta\":{\"classes\":[\"louz-qv-btn\"]}}},\"children\":[]},{\"id\":107,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='post_permalink']\",\"url_dynamic_meta\":{\"field\":\"post_permalink\",\"shortcode\":\"[breakdance_dynamic field='post_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"louz-pc-link\"]},\"settings\":{\"advanced\":{\"attributes\":[{\"name\":\"tabindex\",\"value\":\"-1\"},{\"name\":\"aria-hidden\",\"value\":\"true\"}]}}}},\"children\":[{\"id\":106,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"\\u062a\\u0641\\u0627\\u0635\\u064a\\u0644 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\"}}}},\"children\":[]}]},{\"id\":108,\"data\":{\"type\":\"EssentialElements\\\\Wooloopcartbutton\",\"properties\":{\"meta\":{\"classes\":[\"louz-pc-cart\"]}}},\"children\":[]}]}]},\"_nextNodeId\":110,\"status\":\"exported\"}"
+    }
+   },
+   {
+    "id": 49,
+    "title": "LOUZ · بطاقة فئة",
+    "settings": null,
+    "postType": "breakdance_block",
+    "breakdanceData": {
+     "tree_json_string": "{\"root\":{\"id\":1,\"data\":{\"type\":\"root\",\"properties\":[]},\"children\":[{\"id\":105,\"data\":{\"type\":\"EssentialElements\\\\ContainerLink\",\"properties\":{\"content\":{\"content\":{\"url\":\"[breakdance_dynamic field='term_permalink']\",\"url_dynamic_meta\":{\"field\":\"term_permalink\",\"shortcode\":\"[breakdance_dynamic field='term_permalink']\",\"attributes\":[]}}},\"meta\":{\"classes\":[\"louz-cat\"]}}},\"children\":[{\"id\":100,\"data\":{\"type\":\"EssentialElements\\\\FImage\",\"properties\":{\"content\":{\"image\":{\"from\":\"media_library\",\"media\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"media_dynamic_meta\":{\"field\":\"woocommerce_category_image\",\"shortcode\":\"[breakdance_dynamic field='woocommerce_category_image']\",\"attributes\":[]},\"lazy_load\":true,\"alt\":\"from_media_library\"}}}},\"children\":[]},{\"id\":104,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"louz-cat-text\"]}}},\"children\":[{\"id\":101,\"data\":{\"type\":\"EssentialElements\\\\FText\",\"properties\":{\"content\":{\"content\":{\"text\":\"[breakdance_dynamic field='term_name']\",\"text_dynamic_meta\":{\"field\":\"term_name\",\"shortcode\":\"[breakdance_dynamic field='term_name']\",\"attributes\":[]}}},\"settings\":{\"advanced\":{\"tag\":\"strong\"}}}},\"children\":[]},{\"id\":103,\"data\":{\"type\":\"EssentialElements\\\\Container\",\"properties\":{\"settings\":{\"advanced\":{\"tag\":\"span\"}},\"meta\":{\"classes\":[\"louz-cat-go\"]}}},\"children\":[{\"id\":102,\"data\":{\"type\":\"EssentialElements\\\\FSvgIcon2\",\"properties\":{\"content\":{\"content\":{\"icon\":{\"slug\":\"custom-svg\",\"name\":\"Custom SVG\",\"svgCode\":\"<svg viewBox=\\\"0 0 24 24\\\"><path d=\\\"M19 12H5m6-6-6 6 6 6\\\"><\\/path><\\/svg>\",\"iconSetSlug\":\"custom\"}}},\"meta\":{\"classes\":[\"louz-ic\"]}}},\"children\":[]}]}]}]}]},\"_nextNodeId\":106,\"status\":\"exported\"}"
+    }
+   }
+  ]
+ },
+ "settings": {
+  "globalSettings": {
+   "settings": {
+    "colors": {
+     "brand": "{var-store-button}",
+     "brand_hover": "{var-store-button-hover}",
+     "text": "{var-store-text}",
+     "headings": "{var-store-text}",
+     "links": "{var-store-link}",
+     "links_hover": "{var-store-link}",
+     "background": "{var-store-bg}"
+    },
+    "buttons": {
+     "primary": {
+      "background": "{var-store-button}",
+      "background_hover": "{var-store-button-hover}",
+      "typography": {
+       "color": "{var-store-on-button}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "secondary": {
+      "color": "{var-store-border-strong}",
+      "color_hover": "{var-store-button}",
+      "background_hover": "{var-store-button}",
+      "typography": {
+       "color": "{var-store-text}",
+       "color_hover": "{var-store-on-button}",
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontWeight": {
+           "breakpoint_base": "{var-store-font-body-strong}"
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-ui}",
+            "unit": "custom",
+            "style": "{var-store-leading-ui}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "outline": true
+     }
+    },
+    "forms": {
+     "fields": {
+      "background": "{var-store-surface}",
+      "focused": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-focus}"
+      },
+      "placeholder": "{var-store-text-muted}",
+      "required": {
+       "color": "{var-store-error}"
+      },
+      "advanced": {
+       "radio_checkbox": {
+        "color": "{var-store-button}"
+       }
+      }
+     },
+     "typography": {
+      "labels": {
+       "color": "{var-store-text}"
+      },
+      "values": {
+       "color": "{var-store-text}"
+      }
+     }
+    },
+    "woocommerce": {
+     "colors": {
+      "brand": "{var-store-button}",
+      "brand_hover": "{var-store-button-hover}",
+      "text": "{var-store-text}",
+      "headings": "{var-store-text}",
+      "borders": "{var-store-border}",
+      "text_on_brand": "{var-store-on-button}"
+     },
+     "other": {
+      "notices": {
+       "success": {
+        "background": "{var-store-success-soft}",
+        "text": "{var-store-success}",
+        "icon": "{var-store-success}",
+        "link": "{var-store-success}"
+       },
+       "error": {
+        "background": "{var-store-error-soft}",
+        "text": "{var-store-error}",
+        "icon": "{var-store-error}",
+        "link": "{var-store-error}"
+       },
+       "info": {
+        "background": "{var-store-surface}",
+        "text": "{var-store-text}",
+        "icon": "{var-store-text}",
+        "link": "{var-store-link}"
+       }
+      },
+      "sale_badge": {
+       "background": "{var-store-accent}",
+       "text": "{var-store-on-accent}",
+       "font_size": {
+        "breakpoint_base": {
+         "number": "{var-store-text-sm}",
+         "unit": "custom",
+         "style": "{var-store-text-sm}"
+        }
+       },
+       "font_weight": "{var-store-font-body-strong}"
+      },
+      "ratings": {
+       "star_color": "{var-store-rating}"
+      },
+      "product_images": {
+       "border_color": "{var-store-border}"
+      },
+      "wrappers": {
+       "background": "{var-store-surface}",
+       "border": "{var-store-border}"
+      },
+      "tables": {
+       "header": "{var-store-surface}",
+       "background": "{var-store-bg}",
+       "border": "{var-store-border}"
+      },
+      "payment_box": {
+       "background": "{var-store-surface}",
+       "border_color": "{var-store-border}"
+      },
+      "widgets": {
+       "chip_background_hover": "{var-store-surface}",
+       "chip_text": "{var-store-text}",
+       "chip_text_hover": "{var-store-link}"
+      },
+      "misc": {
+       "remove_item_from_cart": "{var-store-text-muted}",
+       "select2_active_item": "{var-store-surface}"
+      }
+     },
+     "buttons_links": {
+      "text_links": {
+       "color": "{var-store-link}",
+       "color_hover": "{var-store-link}"
+      },
+      "disabled": {
+       "background": "{var-store-surface}",
+       "text": "{var-store-text-muted}"
+      }
+     },
+     "typography": {
+      "sizes": {
+       "small": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-sm}",
+          "unit": "custom",
+          "style": "{var-store-text-sm}"
+         }
+        }
+       },
+       "standard": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "medium": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-base}",
+          "unit": "custom",
+          "style": "{var-store-text-base}"
+         }
+        }
+       },
+       "large": {
+        "font": "{var-store-font-body}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-text-lg}",
+          "unit": "custom",
+          "style": "{var-store-text-lg}"
+         }
+        }
+       },
+       "extra_large": {
+        "font": "{var-store-font-heading}",
+        "size": {
+         "breakpoint_base": {
+          "number": "{var-store-title-md}",
+          "unit": "custom",
+          "style": "{var-store-title-md}"
+         }
+        }
+       }
+      },
+      "weights": {
+       "normal": "400",
+       "medium": "{var-store-font-body-strong}",
+       "heavy": "{var-store-font-body-strong}"
+      }
+     }
+    },
+    "typography": {
+     "heading_font": "{var-store-font-heading}",
+     "body_font": "{var-store-font-body}",
+     "advanced": {
+      "body": {
+       "typography": {
+        "custom": {
+         "customTypography": {
+          "fontSize": {
+           "breakpoint_base": {
+            "number": "{var-store-text-base}",
+            "unit": "custom",
+            "style": "{var-store-text-base}"
+           }
+          },
+          "lineHeight": {
+           "breakpoint_base": {
+            "number": "{var-store-leading-body}",
+            "unit": "custom",
+            "style": "{var-store-leading-body}"
+           }
+          }
+         }
+        }
+       }
+      },
+      "headings": {
+       "all_headings": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontWeight": {
+            "breakpoint_base": "{var-store-font-heading-weight}"
+           },
+           "lineHeight": {
+            "breakpoint_base": {
+             "number": "{var-store-leading-heading}",
+             "unit": "custom",
+             "style": "{var-store-leading-heading}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h1": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-lg}",
+             "unit": "custom",
+             "style": "{var-store-title-lg}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h2": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-md}",
+             "unit": "custom",
+             "style": "{var-store-title-md}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h3": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h4": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h5": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       },
+       "h6": {
+        "typography": {
+         "custom": {
+          "customTypography": {
+           "fontSize": {
+            "breakpoint_base": {
+             "number": "{var-store-title-sm}",
+             "unit": "custom",
+             "style": "{var-store-title-sm}"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "base_size": {
+      "breakpoint_base": {
+       "number": 16,
+       "unit": "px",
+       "style": "16px"
+      }
+     },
+     "ratio": {
+      "breakpoint_base": 1.333,
+      "breakpoint_tablet_portrait": 1.25,
+      "breakpoint_phone_landscape": 1.2
+     }
+    }
+   }
+  }
+ },
+ "presets": [],
+ "variables": {
+  "variables": [
+   {
+    "id": "store-bg",
+    "cssVariableName": "store-bg",
+    "label": "store-bg",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text",
+    "cssVariableName": "store-text",
+    "label": "store-text",
+    "value": "#070606",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-surface",
+    "cssVariableName": "store-surface",
+    "label": "store-surface",
+    "value": "#F3F3F3",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-muted",
+    "cssVariableName": "store-text-muted",
+    "label": "store-text-muted",
+    "value": "#5E5D5D",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border",
+    "cssVariableName": "store-border",
+    "label": "store-border",
+    "value": "#E1E1E1",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-border-strong",
+    "cssVariableName": "store-border-strong",
+    "label": "store-border-strong",
+    "value": "#838383",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand",
+    "cssVariableName": "store-brand",
+    "label": "store-brand",
+    "value": "#1A1716",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-brand",
+    "cssVariableName": "store-on-brand",
+    "label": "store-on-brand",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-brand-text",
+    "cssVariableName": "store-brand-text",
+    "label": "store-brand-text",
+    "value": "#1A1716",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button",
+    "cssVariableName": "store-button",
+    "label": "store-button",
+    "value": "#1A1716",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-button",
+    "cssVariableName": "store-on-button",
+    "label": "store-on-button",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-button-hover",
+    "cssVariableName": "store-button-hover",
+    "label": "store-button-hover",
+    "value": "#3A3737",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-accent",
+    "cssVariableName": "store-accent",
+    "label": "store-accent",
+    "value": "#7A1F2B",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-on-accent",
+    "cssVariableName": "store-on-accent",
+    "label": "store-on-accent",
+    "value": "#FFFFFF",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-link",
+    "cssVariableName": "store-link",
+    "label": "store-link",
+    "value": "#1A1716",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-focus",
+    "cssVariableName": "store-focus",
+    "label": "store-focus",
+    "value": "#1A1716",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success-soft",
+    "cssVariableName": "store-success-soft",
+    "label": "store-success-soft",
+    "value": "#E3EEE9",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-success",
+    "cssVariableName": "store-success",
+    "label": "store-success",
+    "value": "#18704A",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning-soft",
+    "cssVariableName": "store-warning-soft",
+    "label": "store-warning-soft",
+    "value": "#F0EBE0",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-warning",
+    "cssVariableName": "store-warning",
+    "label": "store-warning",
+    "value": "#865600",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error-soft",
+    "cssVariableName": "store-error-soft",
+    "label": "store-error-soft",
+    "value": "#F9EAEA",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-error",
+    "cssVariableName": "store-error",
+    "label": "store-error",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-sale",
+    "cssVariableName": "store-sale",
+    "label": "store-sale",
+    "value": "#C62828",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-rating",
+    "cssVariableName": "store-rating",
+    "label": "store-rating",
+    "value": "#B7791F",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-shadow",
+    "cssVariableName": "store-shadow",
+    "label": "store-shadow",
+    "value": "rgb(19 18 18 / 0.16)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scrim",
+    "cssVariableName": "store-scrim",
+    "label": "store-scrim",
+    "value": "rgb(17 17 17 / 0.6)",
+    "type": "color",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading",
+    "cssVariableName": "store-font-heading",
+    "label": "store-font-heading",
+    "value": "gfont-notokufiarabic",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body",
+    "cssVariableName": "store-font-body",
+    "label": "store-font-body",
+    "value": "gfont-ibmplexsansarabic",
+    "type": "font_family",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-scale",
+    "cssVariableName": "store-font-heading-scale",
+    "label": "store-font-heading-scale",
+    "value": 0.872,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-scale",
+    "cssVariableName": "store-font-body-scale",
+    "label": "store-font-body-scale",
+    "value": 1.033,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-heading-weight",
+    "cssVariableName": "store-font-heading-weight",
+    "label": "store-font-heading-weight",
+    "value": 700,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-font-body-strong",
+    "cssVariableName": "store-font-body-strong",
+    "label": "store-font-body-strong",
+    "value": 500,
+    "type": "number",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-body",
+    "cssVariableName": "store-leading-body",
+    "label": "store-leading-body",
+    "value": {
+     "number": "1.8",
+     "unit": "custom",
+     "style": "1.8"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-ui",
+    "cssVariableName": "store-leading-ui",
+    "label": "store-leading-ui",
+    "value": {
+     "number": "1.45",
+     "unit": "custom",
+     "style": "1.45"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-leading-heading",
+    "cssVariableName": "store-leading-heading",
+    "label": "store-leading-heading",
+    "value": {
+     "number": "1.55",
+     "unit": "custom",
+     "style": "1.55"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-sm",
+    "cssVariableName": "store-text-sm",
+    "label": "store-text-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 0.875 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-base",
+    "cssVariableName": "store-text-base",
+    "label": "store-text-base",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-lg",
+    "cssVariableName": "store-text-lg",
+    "label": "store-text-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.125 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-xl",
+    "cssVariableName": "store-text-xl",
+    "label": "store-text-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * 1.375 * var(--store-font-body-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-text-field",
+    "cssVariableName": "store-text-field",
+    "label": "store-text-field",
+    "value": {
+     "number": "max(16px, var(--store-text-base))",
+     "unit": "custom",
+     "style": "max(16px, var(--store-text-base))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-sm",
+    "cssVariableName": "store-title-sm",
+    "label": "store-title-sm",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-md",
+    "cssVariableName": "store-title-md",
+    "label": "store-title-md",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-lg",
+    "cssVariableName": "store-title-lg",
+    "label": "store-title-lg",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-title-xl",
+    "cssVariableName": "store-title-xl",
+    "label": "store-title-xl",
+    "value": {
+     "number": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))",
+     "unit": "custom",
+     "style": "calc(var(--bde-base-font-size) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--bde-font-size-ratio) * var(--store-font-heading-scale))"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-card-ratio",
+    "cssVariableName": "store-card-ratio",
+    "label": "store-card-ratio",
+    "value": {
+     "number": "3 / 4",
+     "unit": "custom",
+     "style": "3 / 4"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-media-ratio",
+    "cssVariableName": "store-media-ratio",
+    "label": "store-media-ratio",
+    "value": {
+     "number": "3 / 4",
+     "unit": "custom",
+     "style": "3 / 4"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-section-space",
+    "cssVariableName": "store-section-space",
+    "label": "store-section-space",
+    "value": {
+     "number": 88,
+     "unit": "px",
+     "style": "88px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-radius",
+    "cssVariableName": "store-radius",
+    "label": "store-radius",
+    "value": {
+     "number": 0,
+     "unit": "px",
+     "style": "0px"
+    },
+    "type": "unit",
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "Glowply"
+  ]
+ },
+ "selectors": {
+  "selectors": [
+   {
+    "id": "louz-proto",
+    "name": "louz-proto",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": {
+     "breakpoint_base": {
+      "custom_css": {
+       "custom_css": "\n\n@font-face {\n  font-family: 'Cormorant Garamond';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06KnnOiss4.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n\n@font-face {\n  font-family: 'Cormorant Garamond';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06KnDOiss4.woff2) format('woff2');\n  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;\n}\n\n@font-face {\n  font-family: 'Cormorant Garamond';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06KnvOiss4.woff2) format('woff2');\n  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;\n}\n\n@font-face {\n  font-family: 'Cormorant Garamond';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06KnrOiss4.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Cormorant Garamond';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06KnTOig.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys43PWrfQ.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ysw3PWrfQ.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ysz3PWrfQ.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys93PU.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CRXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CZXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CaXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CUXMQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCRXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCZXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCaXMR5Kw.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCUXMQ.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrOYFFlKp.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrJ8FFlKp.woff2) format('woff2');\n  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrI0FFlKp.woff2) format('woff2');\n  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrO0FFlKp.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 300;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrOMFFg.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrOYFFlKp.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrJ8FFlKp.woff2) format('woff2');\n  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrI0FFlKp.woff2) format('woff2');\n  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrO0FFlKp.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrOMFFg.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrOYFFlKp.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrJ8FFlKp.woff2) format('woff2');\n  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrI0FFlKp.woff2) format('woff2');\n  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrO0FFlKp.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n@font-face {\n  font-family: 'Noto Kufi Arabic';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/notokufiarabic/v27/CSRk4ydQnPyaDxEXLFF6LZVLKrodrOMFFg.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}\n\n/* louz-bags: base. The builder styles body, headings and links globally; the prototype was made\n   against browser defaults, so inside the design's roots those go back to the browser's. */\n.louz-root{font-size:16px;font-weight:400;line-height:normal;text-align:start;--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\nhtml .bde-section.louz-root>.section-container{display:contents}\n:where(.louz-root) :is(h1,h2,h3,h4,h5,h6){font-family:inherit;font-weight:bold;line-height:inherit;color:inherit}\n:where(.louz-root) h1{font-size:2em}:where(.louz-root) h2{font-size:1.5em}:where(.louz-root) h3{font-size:1.17em}:where(.louz-root) h4{font-size:1em}:where(.louz-root) h5{font-size:.83em}:where(.louz-root) h6{font-size:.67em}\n:where(.louz-root) .bde-f-svg-icon2>svg:not([fill]){fill:inherit}\n:where(.louz-root) :is(.bde-term-loop,.bde-post-loop){width:auto;max-width:none}\n.louz-root.louz-root{--bde-links-color:currentColor;--bde-links-color-hover:currentColor}\n\n/* louz-bags: the prototype's stylesheet */\n:root{--ink:#1A1716;--muted:#6F6863;--line:#E6E2DD;--card:#E3E3E3;--cream:#F4EFE8;--wine:#7A1F2B;--dark:#1E1B1A}\n:where(.louz-root),:where(.louz-root) *{box-sizing:border-box}\n.louz-root{margin:0;font-family:'IBM Plex Sans Arabic',sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}\n.louz-root.louz-root{color:var(--ink);background:#fff}\n:where(.louz-root) a{color:inherit;text-decoration:none}\n:where(.louz-root) img{display:block;width:100%;height:100%;object-fit:cover}\n:where(.louz-root) button{font:inherit;color:inherit}\n.louz-kufi{font-family:'Noto Kufi Arabic',sans-serif}\n.louz-ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}\n.louz-wrap{max-width:1440px;margin-inline:auto;padding-inline:40px}\n.louz-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n:where(.louz-root) a:focus-visible,:where(.louz-root) button:focus-visible,:where(.louz-root) input:focus-visible{outline:2px solid currentColor;outline-offset:3px}\n.louz-ulink{font-size:16px;border-bottom:1px solid currentColor;padding-bottom:3px;transition:opacity .2s}\n.louz-ulink:hover{opacity:.65}\n.louz-header{position:sticky;top:0;z-index:50;margin-bottom:-96px;color:#fff;transition:background .3s,color .3s,box-shadow .3s}\n.louz-header.louz-solid{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}\n.louz-header .louz-wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:96px}\n.louz-logo{justify-self:start;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:44px;letter-spacing:.06em;direction:ltr;line-height:1}\n.louz-nav{display:flex;gap:40px;font-size:15px;font-weight:500}\n.louz-nav a{position:relative;padding-block:8px}\n.louz-nav a::after{content:\"\";position:absolute;inset-inline:0;bottom:2px;height:1px;background:currentColor;transform:scaleX(0);transition:transform .25s}\n.louz-nav a:hover::after{transform:scaleX(1)}\n.louz-nav .louz-new{position:absolute;top:-20px;inset-inline-start:50%;transform:translateX(50%);background:var(--wine);color:#fff;font-size:11px;padding:2px 8px;border-radius:2px;white-space:nowrap}\n.louz-nav .louz-new::after{content:\"\";position:absolute;bottom:-4px;left:50%;margin-left:-4px;border:4px solid transparent;border-bottom:0;border-top-color:var(--wine)}\n.louz-icons{display:flex;justify-content:flex-end;gap:8px}\n.louz-icons a,.louz-menu-btn{position:relative;width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;background:none;border:0;color:inherit;cursor:pointer}\n.louz-icons .louz-ic{width:26px;height:26px}\n.louz-count{position:absolute;top:5px;inset-inline-end:3px;min-width:18px;height:18px;padding-inline:4px;border-radius:9px;background:var(--wine);color:#fff;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center}\n.louz-menu-btn{display:none}\n.louz-hero{position:relative;height:clamp(600px,52vw,820px);overflow:hidden;background:#BBA89A;color:#fff}\n.louz-hero.louz-hero{background:#BBA89A;color:#fff}\n.louz-hero-media{position:absolute;inset:0}\n.louz-hero-media img{object-position:30% 40%}\n.louz-hero-media::after{content:\"\";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,14,12,.38),rgba(20,14,12,0) 26%),linear-gradient(to left,rgba(40,28,22,.5),rgba(40,28,22,.22) 42%,rgba(40,28,22,0) 66%)}\n.louz-hero-text{position:absolute;inset-inline-start:max(40px,calc((100vw - 1440px)/2 + 56px));top:56%;transform:translateY(-50%);width:min(560px,44vw);text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}\n.louz-hero h1{margin:0;font-family:'Noto Kufi Arabic',sans-serif;font-weight:300;font-size:clamp(52px,5.4vw,80px);line-height:1.25}\n.louz-hero p{margin:0;font-size:20px;line-height:1.7;color:#F6EFE9}\n.louz-hero-btns{display:flex;gap:16px;margin-top:22px}\n.louz-hbtn{display:inline-flex;align-items:center;justify-content:center;min-width:190px;height:58px;padding-inline:28px;font-size:16px;font-weight:500;border:1px solid #fff;transition:background .25s,color .25s}\n.louz-hbtn.louz-line{color:#fff}\n.louz-hbtn.louz-line:hover{background:#fff;color:var(--ink)}\n.louz-hbtn.louz-solid{background:#fff;color:var(--ink)}\n.louz-hbtn.louz-solid:hover{background:transparent;color:#fff}\n.louz-sec{padding-block:88px}\n.louz-sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:36px}\n.louz-sec-head h2{margin:0;font-family:'Noto Kufi Arabic',sans-serif;font-weight:400;font-size:36px;line-height:1.3}\n.louz-cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}\n.louz-cat{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;background:var(--card);color:#fff}\n.louz-cat img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}\n.louz-cat::after{content:\"\";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,14,12,.62),rgba(20,14,12,.12) 42%,rgba(20,14,12,0) 60%)}\n.louz-cat:hover img{transform:scale(1.06)}\n.louz-cat-text{position:absolute;z-index:1;inset-inline:28px;bottom:28px;display:flex;align-items:center;justify-content:space-between;gap:12px}\n.louz-cat-text strong{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-weight:400;font-size:26px;line-height:1.3}\n.louz-cat-go{flex:none;width:48px;height:48px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:background .25s,color .25s,border-color .25s}\n.louz-cat-go .louz-ic{width:20px;height:20px}\n.louz-cat:hover .louz-cat-go{background:#fff;color:var(--ink);border-color:#fff}\n.louz-tabs{display:flex;gap:36px}\n.louz-tabs button{border:0;background:none;padding:0 0 6px;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:26px;font-weight:600;color:#A8A29D;border-bottom:2px solid transparent;cursor:pointer;transition:color .2s,border-color .2s}\n.louz-tabs button:hover{color:var(--ink)}\n.louz-tabs button.louz-on{color:var(--ink);border-color:var(--ink)}\n.louz-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 40px}\n.louz-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 40px}\n:where(.louz-root) [hidden]{display:none!important}\n@keyframes pcIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}\n.louz-pc.louz-fade{animation:pcIn .35s ease both}\n.louz-pc{display:flex;flex-direction:column}\n.louz-pc-img{position:relative;aspect-ratio:3/4;background:var(--card);overflow:hidden;margin-bottom:20px}\n.louz-pc-img img{transition:transform .7s ease}\n.louz-pc:hover .louz-pc-img img{transform:scale(1.04)}\n.louz-badge{position:absolute;top:14px;inset-inline-start:14px;background:var(--ink);color:#fff;font-size:12px;font-weight:500;padding:4px 10px}\n.louz-pc h3{margin:0 0 8px;font-size:18px;font-weight:600}\n.louz-price{font-size:19px;margin-bottom:28px}\n.louz-qv-btn{margin-top:auto;height:52px;border:1px solid var(--ink);background:#fff;font-size:17px;cursor:pointer;transition:background .25s,color .25s}\n.louz-qv-btn:hover{background:var(--ink);color:#fff}\n.louz-footer{background:var(--dark);color:#EDE8E3;padding-top:72px}\n.louz-foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:48px}\n.louz-foot-grid .louz-logo{display:inline-block;font-size:40px;margin-bottom:16px}\n.louz-foot-grid h4{margin:0 0 20px;font-size:17px;font-weight:600;color:#fff}\n.louz-foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:14px;font-size:15px;color:#BDB6B0}\n.louz-foot-grid ul a:hover{color:#fff}\n.louz-news p{margin:0 0 18px;font-size:15px;line-height:1.8;color:#BDB6B0;max-width:380px}\n.louz-news form{display:flex;max-width:440px;border:1px solid #514A46}\n.louz-news input{flex:1;min-width:0;height:54px;border:0;background:transparent;color:#fff;padding-inline:18px;font:inherit;font-size:15px;outline:none}\n.louz-news input::placeholder{color:#8F8781}\n.louz-news button{height:54px;padding-inline:26px;border:0;background:#fff;color:var(--ink);font-size:15px;font-weight:600;cursor:pointer}\n.louz-legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:64px;padding-block:24px;border-top:1px solid #3A3431;font-size:14px;color:#9A928C}\n.louz-qv{border:0;padding:0;width:min(940px,calc(100vw - 32px));max-height:calc(100vh - 32px);background:#fff;color:var(--ink)}\n.louz-qv::backdrop{background:rgba(20,16,14,.55)}\n.louz-qv-in{display:grid;grid-template-columns:1fr 1fr;position:relative}\n.louz-qv-img{aspect-ratio:3/4;background:var(--card)}\n.louz-qv-info{padding:48px 40px;display:flex;flex-direction:column;justify-content:center;gap:16px}\n.louz-qv-info h3{margin:0;font-family:'Noto Kufi Arabic',sans-serif;font-weight:400;font-size:28px;line-height:1.4}\n.louz-qv-info .louz-price{margin:0;font-size:22px}\n.louz-qv-info p{margin:0;color:var(--muted);line-height:1.9;font-size:16px}\n.louz-qv-add{height:56px;border:0;background:var(--ink);color:#fff;font-size:17px;font-weight:500;cursor:pointer;margin-top:12px;transition:background .2s}\n.louz-qv-add:hover{background:#3A3431}\n.louz-qv-more{align-self:flex-start;margin-top:6px;font-size:15px}\n.louz-qv-close{position:absolute;top:12px;inset-inline-end:12px;width:44px;height:44px;border:0;background:#fff;border-radius:50%;cursor:pointer;font-size:26px;line-height:1}\n.louz-toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;z-index:80;background:var(--ink);color:#fff;padding:14px 22px;font-size:15px;pointer-events:none;transition:opacity .25s,transform .25s}\n.louz-toast.louz-show{opacity:1;transform:translate(-50%,0)}\n@media (prefers-reduced-motion:reduce){\n .louz-pc.louz-fade{animation:none}\n .louz-cat img,.louz-pc-img img{transition:none}\n}\n@media (max-width:1180px){\n .louz-nav{gap:26px}\n .louz-grid4,.louz-grid3{gap:40px 24px}\n}\n@media (max-width:980px){\n .louz-wrap{padding-inline:20px}\n .louz-header{margin-bottom:-68px}\n .louz-header .louz-wrap{height:68px}\n .louz-nav,.louz-icons .louz-hide-m{display:none}\n .louz-menu-btn{display:inline-flex;justify-self:start;order:-1}\n .louz-logo{justify-self:center;font-size:34px}\n .louz-hero{height:auto;display:flex;flex-direction:column;background:var(--dark)}\n .louz-hero.louz-hero{background:var(--dark)}\n .louz-hero-media{position:relative;height:480px}\n .louz-hero-media img{object-position:24% 45%}\n .louz-hero-media::after{background:linear-gradient(to bottom,rgba(20,14,12,.45),rgba(20,14,12,0) 30%)}\n .louz-hero-text{position:static;transform:none;width:auto;padding:40px 20px 48px;gap:14px}\n .louz-hero h1{font-size:46px}\n .louz-hero p{font-size:17px}\n .louz-hero-btns{width:100%;gap:10px;margin-top:12px}\n .louz-hbtn{flex:1;min-width:0;height:54px;padding-inline:12px;font-size:15px}\n .louz-sec{padding-block:56px}\n .louz-sec-head{margin-bottom:24px}\n .louz-sec-head h2{font-size:28px}\n .louz-cats{grid-template-columns:1fr 1fr;gap:12px}\n .louz-cat-text{inset-inline:14px;bottom:14px}\n .louz-cat-text strong{font-size:19px}\n .louz-cat-go{display:none}\n .louz-sec-head.louz-tabbed{flex-wrap:wrap}\n .louz-tabs{gap:22px}\n .louz-tabs button{font-size:20px}\n .louz-grid4{grid-template-columns:1fr 1fr;gap:32px 12px}\n .louz-grid3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;scrollbar-width:none}\n .louz-grid3::-webkit-scrollbar{display:none}\n .louz-grid3 .louz-pc{flex:0 0 72%;scroll-snap-align:start}\n .louz-pc h3{font-size:15px}\n .louz-price{font-size:16px;margin-bottom:16px}\n .louz-qv-btn{height:46px;font-size:15px}\n .louz-pc-img{margin-bottom:14px}\n .louz-foot-grid{grid-template-columns:1fr 1fr;gap:32px}\n .louz-news{grid-column:1/-1}\n .louz-qv-in{grid-template-columns:1fr}\n .louz-qv-img{aspect-ratio:4/3}\n .louz-qv-info{padding:24px 20px 28px}\n .louz-qv-info h3{font-size:22px}\n}\n/* louz-bags: added for the build */\n.louz-hdr{display:contents}\n.louz-act{position:relative;width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center}\n.louz-search-tool,.louz-cart-tool{position:absolute;inset:0}\n.louz-search-tool .bde-search-form-v2__toggle{position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;border:0;background:none;opacity:0;cursor:pointer}\n.louz-cart-tool .bde-mini-cart-toggle{position:absolute;inset:0;display:block;padding:0;margin:0;border:0;background:none;color:inherit;text-decoration:none}\n.louz-cart-tool .bde-mini-cart-toggle__subtotal,.louz-cart-tool .bde-mini-cart-toggle__icon{display:none}\n.louz-cart-tool .bde-mini-cart-toggle__counter{position:absolute;top:5px;inset-inline-end:3px;min-width:18px;height:18px;margin:0;padding:0 4px;border:0;border-radius:9px;background:var(--wine);color:#fff;font-size:11px;font-weight:600;line-height:1;display:flex;align-items:center;justify-content:center;transform:none;box-shadow:none}\n.louz-pt0.louz-pt0{padding-top:0}\n.louz-pc-link,.louz-pc-cart{display:none}\n.louz-badge:empty{display:none}\n.louz-price .woocommerce-Price-currencySymbol{display:none}\n.louz-price bdi::after{content:\"ج.م\"}\n.louz-price bdi{direction:rtl}\n.louz-price .screen-reader-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n.louz-price ins{text-decoration:none}\n.louz-news form>.bde-f-text{display:flex;flex:1;min-width:0}\nhtml:has(body:not(.home)) .louz-header{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line);margin-bottom:0}\n"
+      }
+     }
+    }
+   },
+   {
+    "id": "louz-act",
+    "name": "louz-act",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-badge",
+    "name": "louz-badge",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-cart-tool",
+    "name": "louz-cart-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-cat",
+    "name": "louz-cat",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-cat-go",
+    "name": "louz-cat-go",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-cat-text",
+    "name": "louz-cat-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-cats",
+    "name": "louz-cats",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-foot-grid",
+    "name": "louz-foot-grid",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-footer",
+    "name": "louz-footer",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-grid3",
+    "name": "louz-grid3",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-grid4",
+    "name": "louz-grid4",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-hbtn",
+    "name": "louz-hbtn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-hdr",
+    "name": "louz-hdr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-header",
+    "name": "louz-header",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-hero",
+    "name": "louz-hero",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-hero-btns",
+    "name": "louz-hero-btns",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-hero-media",
+    "name": "louz-hero-media",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-hero-text",
+    "name": "louz-hero-text",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-hide-m",
+    "name": "louz-hide-m",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-ic",
+    "name": "louz-ic",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-icons",
+    "name": "louz-icons",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-legal",
+    "name": "louz-legal",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-line",
+    "name": "louz-line",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-logo",
+    "name": "louz-logo",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-menu-btn",
+    "name": "louz-menu-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-nav",
+    "name": "louz-nav",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-new",
+    "name": "louz-new",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-news",
+    "name": "louz-news",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-on",
+    "name": "louz-on",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-pc",
+    "name": "louz-pc",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-pc-cart",
+    "name": "louz-pc-cart",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-pc-img",
+    "name": "louz-pc-img",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-pc-link",
+    "name": "louz-pc-link",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-price",
+    "name": "louz-price",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-pt0",
+    "name": "louz-pt0",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-qv-btn",
+    "name": "louz-qv-btn",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-root",
+    "name": "louz-root",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-search-tool",
+    "name": "louz-search-tool",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-sec",
+    "name": "louz-sec",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-sec-head",
+    "name": "louz-sec-head",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-solid",
+    "name": "louz-solid",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-sr",
+    "name": "louz-sr",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-tabbed",
+    "name": "louz-tabbed",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-tabs",
+    "name": "louz-tabs",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-ulink",
+    "name": "louz-ulink",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "louz-wrap",
+    "name": "louz-wrap",
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "louz-bags",
+    "properties": []
+   },
+   {
+    "id": "store-scheme-default",
+    "name": "store-scheme-default",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-alt",
+    "name": "store-scheme-alt",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-inverse",
+    "name": "store-scheme-inverse",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-highlight",
+    "name": "store-scheme-highlight",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   },
+   {
+    "id": "store-scheme-media",
+    "name": "store-scheme-media",
+    "properties": null,
+    "type": "class",
+    "children": [],
+    "locked": false,
+    "collection": "Glowply"
+   }
+  ],
+  "collections": [
+   "louz-bags",
+   "Glowply"
+  ]
+ },
+ "categories": [
+  {
+   "name": "حقائب توت",
+   "slug": "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d8%aa%d9%88%d8%aa",
+   "count": 2,
+   "image": "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img05-288c07.webp"
+  },
+  {
+   "name": "حقائب كتف",
+   "slug": "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%83%d8%aa%d9%81",
+   "count": 3,
+   "image": "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img03-2462db.webp"
+  },
+  {
+   "name": "حقائب يد",
+   "slug": "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%8a%d8%af",
+   "count": 3,
+   "image": "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img02-32c807.webp"
+  }
+ ],
+ "products": [
+  {
+   "name": "حقيبة يد عنابي بقفل ذهبي",
+   "price": "2650",
+   "regular_price": "2650",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%8a%d8%af"
+   ],
+   "images": [
+    "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img06-a173ee.webp"
+   ]
+  },
+  {
+   "name": "حقيبة توت شامواه بأجنحة",
+   "price": "2350",
+   "regular_price": "2350",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d8%aa%d9%88%d8%aa",
+    "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%8a%d8%af"
+   ],
+   "images": [
+    "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img07-797101.webp"
+   ]
+  },
+  {
+   "name": "حقيبة توت كانفاس مقلّمة",
+   "price": "890",
+   "regular_price": "890",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d8%aa%d9%88%d8%aa",
+    "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%8a%d8%af"
+   ],
+   "images": [
+    "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img08-268ec7.webp"
+   ]
+  },
+  {
+   "name": "حقيبة كتف جلد بشراشيب",
+   "price": "2450",
+   "regular_price": "2450",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%83%d8%aa%d9%81"
+   ],
+   "images": [
+    "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img09-75b263.webp"
+   ]
+  },
+  {
+   "name": "حقيبة هلال شامواه",
+   "price": "1950",
+   "regular_price": "1950",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%83%d8%aa%d9%81"
+   ],
+   "images": [
+    "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img10-ee5d03.webp"
+   ]
+  },
+  {
+   "name": "حقيبة هوبو بعقدة",
+   "price": "1750",
+   "regular_price": "1750",
+   "minor_unit": 0,
+   "short_description": "",
+   "description": "",
+   "categories": [
+    "%d8%ad%d9%82%d8%a7%d8%a6%d8%a8-%d9%83%d8%aa%d9%81"
+   ],
+   "images": [
+    "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img11-1cbc04.webp"
+   ]
+  }
+ ],
+ "photos": [
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img01.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img01-150x150.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img01-300x150.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img01-1024x512.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img01-768x384.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img01-1536x768.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img01-300x300.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img01-600x300.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img05-288c07.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img03-2462db.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img02-32c807.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img06-a173ee.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img07-797101.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img08-268ec7.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img09-75b263.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img10-ee5d03.webp",
+  "https://glowplylibrary.com/louz-bags/wp-content/uploads/sites/167/2026/12/louz-bags-img11-1cbc04.webp"
+ ]
+}
