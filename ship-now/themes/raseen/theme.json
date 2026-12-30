@@ -1,0 +1,51 @@
+{
+  "name": "رصين",
+  "name_en": "Raseen",
+  "kit": true,
+  "mood": "Composed menswear in greys. One giant Alexandria word fills the light grey hero beside a man's photo that melts into the grey; the header shares the same grey, so the top of the page is one sheet. A black band right under it lists the categories as wide rows (small photo, name, link). Square corners, underlined text buttons on the products, one muted accent. The closing band says what to wear to work, in the evening and at the weekend.",
+  "fonts": {
+    "heading": "gfont-alexandria",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Portrait (2:3), one person from the head to the hips in the middle, plain white or light grey wall (it blends into the grey). Import at 1600.",
+    "looks": "Portrait (2:3 or 4:5), one full outfit being worn, any background. Import at 1600."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_word": "The giant word: ONE word, three to seven letters. It is set as large as the space beside the photo allows.",
+    "hero_line": "The rest of the headline, read straight after the word, three to five words.",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "cats_link": "Link word at the end of every category row, one word.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "sale_title": "Sale row's heading.",
+    "looks_title": "Outfit band: heading.",
+    "look_1_title": "Outfit band: first occasion, one or two words.",
+    "look_1_text": "Outfit band: what to wear for it, one or two short sentences.",
+    "look_2_title": "Outfit band: second occasion.",
+    "look_2_text": "Outfit band: what to wear for it.",
+    "look_3_title": "Outfit band: third occasion.",
+    "look_3_text": "Outfit band: what to wear for it.",
+    "looks_button": "Outfit band: button to /shop/.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "raseen",
+    "radius": "0px",
+    "title_size": "22px",
+    "title_weight": 600,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [44, 24], "sale": [80, 44] }
+  }
+}

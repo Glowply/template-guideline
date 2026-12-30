@@ -1,0 +1,67 @@
+{
+  "theme": "raseen",
+  "slug": "raseen-menswear",
+  "title": "Raseen",
+  "picker": { "name": "رصين · ملابس رجالي", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#161616", "button": "#1C1C1C", "footer": "#0E0E0E", "accent": "#D9CBB4", "surface": "#E4E4E1" },
+    { "name": "Navy / كحلي", "text": "#141A26", "button": "#1F2E4D", "footer": "#0D1320", "accent": "#C9D3E3", "surface": "#E4E8EE" },
+    { "name": "Forest / أخضر غامق", "text": "#161C18", "button": "#274034", "footer": "#0F1713", "accent": "#CFDCC8", "surface": "#E4E9E2" },
+    { "name": "Burgundy / نبيتي", "text": "#1F1416", "button": "#5C1F2B", "footer": "#190D10", "accent": "#E3CCC8", "surface": "#ECE5E3" }
+  ],
+  "photos": {
+    "hero": { "pexels": 10228195, "width": 1600, "alt": "راجل لابس بالطو بني فوق قميص أبيض وبيظبط كم إيده", "credit": "Ruslan Alekso" },
+    "looks": { "pexels": 15396619, "width": 1600, "alt": "راجل بنضارة لابس بالطو جملي ولبس أسود قدام بوابة قديمة", "credit": "pouria zeynali" },
+    "cat_suits": { "pixabay": 2911328, "width": 1200, "alt": "راجل ساند على حيطة ببدلة كحلي وقميص أبيض", "credit": "RoyalAnwar" },
+    "cat_shirts": { "pexels": 6616673, "width": 1200, "alt": "اتنين لابسين قمصان بيج ورمادي مفتوحة فوق تيشيرت", "credit": "cottonbro studio" },
+    "cat_trousers": { "pixabay": 9044163, "width": 1200, "alt": "بنطلون أسود بتنية فوق جزمة جلد هافان", "credit": "Gifennse" },
+    "p_suit": { "pixabay": 2619784, "width": 1600, "alt": "راجل بيقفل زرار بدلة زرقا مع كرافتة سودا", "credit": "StockSnap" },
+    "p_coat": { "pexels": 17050928, "width": 1600, "alt": "راجل لابس بالطو جملي طويل فوق قميص أبيض", "credit": "Tran Nhu Tuan" },
+    "p_bandcollar": { "pexels": 19456413, "width": 1600, "alt": "راجل لابس قميص فاتح بكم قصير وياقة واقفة", "credit": "Jonathan Borba" },
+    "p_campshirt": { "pexels": 17251247, "width": 1600, "alt": "قميص بيج بياقة مفتوحة فوق تيشيرت أسود", "credit": "Bùi Hoàng Long" },
+    "p_dotshirt": { "pixabay": 2650677, "width": 1600, "alt": "راجل لابس قميص أزرق بنقط صغيرة وكمه متشمر", "credit": "Engin_Akyurt" },
+    "p_trousers": { "pixabay": 9044152, "width": 1600, "alt": "بنطلون قماش أسود مع جزمة جلد بني", "credit": "Gifennse" }
+  },
+  "categories": [
+    { "slug": "suits-coats", "name": "بدل وبالطوهات", "photo": "cat_suits" },
+    { "slug": "shirts", "name": "قمصان", "photo": "cat_shirts" },
+    { "slug": "trousers", "name": "بناطيل", "photo": "cat_trousers" }
+  ],
+  "products": [
+    { "name": "بدلة قطعتين، أزرق غامق", "price": 5200, "sale": null, "category": "suits-coats", "photo": "p_suit", "featured": true, "description": "جاكيت بزرارين وبنطلون من نفس القماش. القميص والكرافتة مش مع البدلة." },
+    { "name": "بالطو طويل بزرار واحد، جملي", "price": 3900, "sale": 3250, "category": "suits-coats", "photo": "p_coat", "featured": true, "description": "بالطو لحد الركبة بياقة عريضة. خده أوسع سنة لو هتلبسه فوق جاكيت بدلة." },
+    { "name": "قميص بياقة واقفة وكم قصير، أبيض", "price": 780, "sale": null, "category": "shirts", "photo": "p_bandcollar", "featured": true, "description": "ياقة واقفة من غير كرافتة، وقصة مريحة عند الوسط. يتلبس بره البنطلون أو جواه." },
+    { "name": "قميص بياقة مفتوحة، بيج", "price": 820, "sale": 650, "category": "shirts", "photo": "p_campshirt", "featured": false, "description": "كم قصير وياقة مفتوحة، يتلبس لوحده أو فوق تيشيرت سادة." },
+    { "name": "قميص بنقط صغيرة، أزرق", "price": 850, "sale": 690, "category": "shirts", "photo": "p_dotshirt", "featured": true, "description": "نقط بيضا صغيرة على أزرق هادي، وجيب على الصدر بزرار. الكم يتشمر ويتثبت بزرار من الجنب." },
+    { "name": "بنطلون قماش بتنية، أسود", "price": 1100, "sale": 890, "category": "trousers", "photo": "p_trousers", "featured": false, "description": "بنطلون قماش بقصة مستقيمة وتنية عند الرجل. يمشي مع الجزمة الجلد والكوتشي السادة." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على قميص أو بدلة",
+    "hero_word": "كلاسيك",
+    "hero_line": "من الشغل لآخر السهرة",
+    "hero_lead": "بدل وبالطوهات وقمصان بألوان هادية، كل قطعة تتلبس مع التانية.",
+    "hero_button": "شوف التشكيلة",
+    "cats_link": "تسوّق",
+    "featured_title": "أساس الدولاب",
+    "see_all": "كل القطع",
+    "sale_title": "بسعر مخفض",
+    "looks_title": "تلبس إيه فين؟",
+    "look_1_title": "الشغل",
+    "look_1_text": "قميص أبيض وبنطلون أسود، وحزام من لون الجزمة.",
+    "look_2_title": "السهرة",
+    "look_2_text": "بدلة غامقة وقميص سادة، وبالطو طويل لو الجو برد.",
+    "look_3_title": "الويك إند",
+    "look_3_text": "قميص مفتوح فوق تيشيرت سادة، وبنطلون بقصة مريحة.",
+    "looks_button": "كوّن لبستك",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار المقاس، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "ابعتلنا طولك ووزنك ونرشّحلك المقاس.",
+    "trust_3_title": "المقاس مش مظبوط؟",
+    "trust_3_text": "كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "يتلبس معاها",
+    "footer_line": "ملابس رجالي للشغل والخروج، ونساعدك تختار المقاس قبل ما تطلب.",
+    "empty_title": "التشكيلة في الطريق",
+    "empty_state": "بنجهّز أول قطع. ارجع شوفنا قريب."
+  }
+}
