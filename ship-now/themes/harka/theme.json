@@ -1,0 +1,62 @@
+{
+  "name": "حركة",
+  "name_en": "Harka",
+  "kit": true,
+  "mood": "From the library's December template nabd-sportswear: a framed light photo with a bold two-line headline, tiles with a dark label straight under it, centred rows of four with the add button on the photo, a two-photo band, a how-to-wear-it pair and one wide dark photo. White, warm light grey, near-black and one rust red.",
+  "fonts": {
+    "heading": "gfont-readexpro",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero": "Wide (3:2 or wider): one person in the clothes in the left half, plain light background on the right, the headline sits there. Import at 1920.",
+    "band_1": "Portrait (4:5): people wearing the clothes, plain background.",
+    "band_2": "Portrait (4:5): a shirt or T-shirt being measured with a tape, close up, no face needed.",
+    "outfit": "Wide (7:5): one full outfit on a person.",
+    "piece_1": "Portrait (5:6): the outfit's first piece, close.",
+    "piece_2": "Portrait (5:6): the outfit's second piece, close.",
+    "closing": "Wide (3:1 works): clothes on a rack or a street scene, nothing important on the right. Import at 1920."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "strip": "One honest line on the dark strip under the header.",
+    "hero_title": "The headline, four to six words, breaks over two lines.",
+    "hero_lead": "One or two sentences under the headline.",
+    "hero_button": "Button to /shop/.",
+    "featured_title": "Featured products' heading.",
+    "featured_text": "One short line under it.",
+    "see_all": "Button to /shop/ under both product rows.",
+    "size_title": "Heading of the two-photo band: help with choosing a size.",
+    "size_text": "One sentence under it.",
+    "size_1": "First step, one short line.",
+    "size_2": "Second step, one short line.",
+    "size_3": "Third step, one short line.",
+    "size_button": "Button to /shop/.",
+    "sale_title": "Sale row's heading.",
+    "sale_text": "One short line under it, no dates.",
+    "look_title": "Heading of the outfit band.",
+    "look_text": "One short line under it.",
+    "piece_1_title": "Name of the outfit's first piece.",
+    "piece_1_text": "What it goes with, one line.",
+    "piece_2_title": "Name of the outfit's second piece.",
+    "piece_2_text": "What it goes with, one line.",
+    "look_button": "Button to /shop/.",
+    "closing_title": "Headline on the wide dark photo.",
+    "closing_text": "One sentence under it.",
+    "closing_button": "Button to /shop/.",
+    "help_title": "Footer: title above the two help lines.",
+    "help_whatsapp": "Footer: help on WhatsApp, one honest line.",
+    "help_returns": "Footer: returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "harka",
+    "radius": "4px",
+    "title_size": "26px",
+    "title_weight": 700,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [0, 0], "sale": [72, 52] }
+  }
+}
