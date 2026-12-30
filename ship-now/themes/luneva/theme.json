@@ -1,0 +1,48 @@
+{
+  "name": "لونيفا",
+  "name_en": "Luneva",
+  "kit": true,
+  "mood": "A dressing table seen from above. Everything is centred: the store name, a dark satin hero with a large headline, round category tiles that sit half on the satin and half on the warm cream page, square product cards with outlined pill buttons, a centred footer. Its own band is a five-photo mosaic with a tall round-ended centre and a tip for choosing a shade in daylight. Readex Pro over Tajawal, circles and 14px corners, dusty rose-brown on cream.",
+  "fonts": {
+    "heading": "gfont-readexpro",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero": "Landscape (3:2), a dark, plain texture such as satin or velvet, no product and no writing: the headline sits in the middle, under a shade of the Footer colour. Import at 1920.",
+    "mosaic_1": "Landscape or square: products or colour, warm. Right column, top. Import at 1000.",
+    "mosaic_2": "Landscape or square, right column, bottom. Import at 1000.",
+    "mosaic_3": "Portrait (2:3), the subject in the middle: the tall centre, its ends are round, so keep the top and bottom empty. Import at 1200.",
+    "mosaic_4": "Landscape or square, left column, top. Import at 1000.",
+    "mosaic_5": "Landscape or square, left column, bottom. Import at 1000."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline, two to four short words: it is set very large and centred.",
+    "hero_lead": "One sentence under it: what the store sells.",
+    "hero_button": "Button to /shop/.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ under the headings of the product rows.",
+    "shade_title": "Heading above the mosaic: the tip in a few words.",
+    "shade_text": "The tip itself, two or three short sentences the customer can try at home. No skin or health claims.",
+    "shade_button": "Button to /shop/ under the mosaic.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "luneva",
+    "radius": "14px",
+    "title_size": "20px",
+    "title_weight": 600,
+    "first_row": [4, 3, 2],
+    "bands": { "cats": [40, 22], "sale": [64, 40] }
+  }
+}
