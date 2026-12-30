@@ -1,0 +1,66 @@
+{
+  "theme": "nabd",
+  "slug": "nabd-active",
+  "title": "Nabd",
+  "picker": { "name": "نبض · كاجوال وهوديز", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#1F1B1A", "button": "#C8432B", "footer": "#141212", "accent": "#F6CDBD", "surface": "#F3EEE9" },
+    { "name": "Blue / أزرق", "text": "#161C26", "button": "#2C55B8", "footer": "#10141C", "accent": "#C9DAF8", "surface": "#EBF0F6" },
+    { "name": "Olive / زيتوني", "text": "#1E2117", "button": "#5C6B2E", "footer": "#16190F", "accent": "#DDE5B8", "surface": "#F0F1E7" },
+    { "name": "Purple / موف", "text": "#1F1A26", "button": "#6A3FA0", "footer": "#15111B", "accent": "#E0D1F4", "surface": "#F1EDF6" }
+  ],
+  "photos": {
+    "hero": { "pexels": 6311646, "width": 1600, "alt": "بنت لابسة هودي رمادي واسع وماسكة رباط الكابيشون", "credit": "Monstera Production" },
+    "fit_1": { "pexels": 6995865, "width": 1200, "alt": "بنت لابسة هودي رمادي واسع والكابيشون على راسها", "credit": "Alena Shekhovtcova" },
+    "fit_2": { "pixabay": 2557448, "width": 1200, "alt": "شاب من ضهره لابس تيشيرت أبيض على المقاس", "credit": "StockSnap" },
+    "cat_hoodies": { "pexels": 6311544, "width": 1200, "alt": "شاب وبنت لابسين طقم هودي وبنطلون رمادي", "credit": "Monstera Production" },
+    "cat_tops": { "pixabay": 5869755, "width": 1200, "alt": "شاب لابس تيشيرت أسود سادة وبيضحك", "credit": "itayverchik" },
+    "cat_pants": { "pixabay": 5400673, "width": 1200, "alt": "بنطلون واسع مسطردة بأستك ورباط", "credit": "Engin_Akyurt" },
+    "p_blackhoodie": { "pexels": 6311552, "width": 1600, "alt": "بنت لابسة هودي أسود وإيديها في جيوبها", "credit": "Monstera Production" },
+    "p_whitehoodie": { "pexels": 8217415, "width": 1600, "alt": "هودي أبيض من الضهر والكابيشون مرفوع", "credit": "MART PRODUCTION" },
+    "p_sagehoodie": { "pexels": 8217424, "width": 1600, "alt": "شاب قاعد في البيت لابس هودي أخضر هادي وماسك كوباية", "credit": "MART PRODUCTION" },
+    "p_sweatshirt": { "pixabay": 4261521, "width": 1600, "alt": "شاب لابس سويت شيرت أسود برقبة مدورة", "credit": "unpetitvoyou" },
+    "p_tee": { "pexels": 6311612, "width": 1600, "alt": "بنت لابسة تيشيرت طوبي سادة وبنطلون رمادي", "credit": "Monstera Production" },
+    "p_joggers": { "pixabay": 5173125, "width": 1600, "alt": "بنطلون جوجر رمادي برباط وأساور عند الرجل", "credit": "Engin_Akyurt" }
+  },
+  "categories": [
+    { "slug": "hoodies", "name": "هوديز", "photo": "cat_hoodies" },
+    { "slug": "tops", "name": "تيشيرتات", "photo": "cat_tops" },
+    { "slug": "pants", "name": "بناطيل", "photo": "cat_pants" }
+  ],
+  "products": [
+    { "name": "هودي بجيب قدام، أسود", "price": 890, "sale": null, "category": "hoodies", "photo": "p_blackhoodie", "featured": true, "description": "هودي سادة بجيب كبير قدام وأساور مطاط. لو بتحبه واسع، خد مقاس أكبر." },
+    { "name": "هودي سادة بكابيشون، أبيض", "price": 850, "sale": 690, "category": "hoodies", "photo": "p_whitehoodie", "featured": true, "description": "هودي سادة من غير طباعة، بكابيشون وأساور مطاط. اغسله مقلوب على البارد." },
+    { "name": "هودي واسع برباط، أخضر هادي", "price": 890, "sale": null, "category": "hoodies", "photo": "p_sagehoodie", "featured": true, "description": "قصة واسعة وكتف نازل، ورباط من نفس اللون. يتلبس فوق تيشيرت وتحت جاكيت." },
+    { "name": "سويت شيرت برقبة مدورة، أسود", "price": 720, "sale": 590, "category": "hoodies", "photo": "p_sweatshirt", "featured": false, "description": "سويت شيرت سادة برقبة مدورة وأساور مطاط، من غير كابيشون ولا طباعة." },
+    { "name": "تيشيرت سادة بكم قصير، طوبي", "price": 320, "sale": null, "category": "tops", "photo": "p_tee", "featured": true, "description": "تيشيرت سادة برقبة مدورة، يتلبس لوحده أو تحت الهودي." },
+    { "name": "بنطلون جوجر برباط، رمادي", "price": 650, "sale": 520, "category": "pants", "photo": "p_joggers", "featured": false, "description": "جوجر بوسط أستك ورباط، وضيق عند الرجل. الجيوب على الجنبين." }
+  ],
+  "text": {
+    "strip": "بتحبه واسع؟ ابعتلنا مقاسك على واتساب ونرشّحلك",
+    "search_placeholder": "دوّر على هودي",
+    "hero_title": "خليك على راحتك",
+    "hero_lead": "هوديز وتيشيرتات وبناطيل سادة، للمشوار السريع ولقعدة البيت.",
+    "hero_button": "شوف كل القطع",
+    "featured_title": "البس وانزل",
+    "see_all": "كل القطع",
+    "sale_title": "المريّح بسعر أقل",
+    "fit_title": "واسع ولا مظبوط؟",
+    "fit_1_title": "واسع",
+    "fit_1_text": "خد مقاس أكبر من اللي بتلبسه. الكتف هينزل شوية والكم هيبقى أطول.",
+    "fit_2_title": "مظبوط",
+    "fit_2_text": "خد مقاسك العادي. خياطة الكتف تيجي على حرف كتفك.",
+    "fit_help": "لسه محتار؟ قيس عرض قطعة بتحبها من تحت الباط للباط، وابعتلنا الرقم على واتساب.",
+    "fit_button": "اختار قطعتك",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار المقاس واللون، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "قولّنا بتحب لبسك واسع ولا مظبوط ونرشّحلك المقاس.",
+    "trust_3_title": "مطلعش على مقاسك؟",
+    "trust_3_text": "كلمنا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "كمّل اللبسة",
+    "footer_line": "هوديز وتيشيرتات وبناطيل كاجوال، ونساعدك تختار المقاس قبل ما تطلب.",
+    "empty_title": "القطع في الطريق",
+    "empty_state": "بنجهّز أول مجموعة. ارجع شوفنا قريب."
+  }
+}

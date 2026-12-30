@@ -1,0 +1,50 @@
+{
+  "name": "نبض",
+  "name_en": "Nabd",
+  "kit": true,
+  "mood": "Soft, warm and layered, like a paper collage. A light rounded frame holds the hero: the photo melts into it as if it were cut out, with a heavy Cairo headline beside it. Category tiles with a thick white cut-paper edge lie over the frame's bottom edge, and solid Footer-colour name plates lie over the tiles. The sale row sits beside a solid Button-colour panel; a band with two photos explains loose or regular fit. 22px corners, solid product buttons, coral red with a black footer.",
+  "fonts": {
+    "heading": "gfont-cairo",
+    "body": "gfont-almarai"
+  },
+  "photos": {
+    "hero": "Wide (3:2), one person from the head to the hips in the middle, plain light wall behind (it blends into the frame). Import at 1600.",
+    "fit_1": "Portrait or square: a loose piece being worn, plain background. Import at 1200.",
+    "fit_2": "Portrait or square: a regular-fit piece being worn, subject in the middle. Import at 1200."
+  },
+  "text": {
+    "strip": "Announcement strip, one static line, nothing time-limited.",
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_title": "The headline, two to four short words, set very large on two lines.",
+    "hero_lead": "One sentence under the headline.",
+    "hero_button": "Button to /shop/.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside the featured row and on the sale panel.",
+    "sale_title": "Heading on the coloured panel beside the sale row, three to five words.",
+    "fit_title": "Fit band: heading.",
+    "fit_1_title": "Fit band: name of the first fit, one word; also the plate on the first photo.",
+    "fit_1_text": "Fit band: how to choose the size for it, one or two short sentences.",
+    "fit_2_title": "Fit band: name of the second fit, one word; also the plate on the second photo.",
+    "fit_2_text": "Fit band: how to choose the size for it, one or two short sentences.",
+    "fit_help": "Fit band: help on WhatsApp, one sentence.",
+    "fit_button": "Fit band: button to /shop/.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "nabd",
+    "radius": "22px",
+    "title_size": "24px",
+    "title_weight": 800,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [0, 0], "sale": [0, 0] }
+  }
+}
