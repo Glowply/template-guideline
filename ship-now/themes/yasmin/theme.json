@@ -1,0 +1,56 @@
+{
+  "name": "ياسمين",
+  "name_en": "Yasmin",
+  "kit": true,
+  "mood": "From the library's December template layan-womens: a thin dark line at the top, a wide photo with the person on the left and a two-line serif headline on the plain wall to the right; tall category photos with a white name plate and an arrow; four square-cornered products a row; a warm grey band with a headline beside two tall photos; a very large store name across the foot. Markazi Text, near-black and stone, no rounded corners.",
+  "fonts": {
+    "heading": "gfont-markazitext",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Wide (3:2 or wider), one or two people from the waist up in the left half, plain sky or wall on the right where the text sits. Import at 1920.",
+    "day": "Upright, one person in a daytime dress, head in the top quarter. Shown 4:5. Import at 1200.",
+    "evening": "Upright, one person in an occasion dress, head in the top quarter. Shown 4:5. Import at 1200."
+  },
+  "text": {
+    "strip": "Thin dark line above the header: one practical sentence, no offers.",
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_kicker": "Three to five words above the headline.",
+    "hero_title_1": "Hero headline, first line, two or three short words.",
+    "hero_title_2": "Hero headline, second line, two or three short words.",
+    "hero_lead": "One or two sentences: what the store sells and how it helps with sizes.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading.",
+    "cats_link": "Link to /shop/ beside the category heading.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "duo_kicker": "Grey band, a few words above the headline.",
+    "duo_title_1": "Grey band headline, first line, two or three words.",
+    "duo_title_2": "Grey band headline, second line, two or three words.",
+    "duo_text": "Grey band, one or two sentences of real advice.",
+    "duo_link": "Grey band, link to /shop/.",
+    "day_title": "Name under the first tall photo.",
+    "day_text": "One line of advice under it.",
+    "evening_title": "Name under the second tall photo.",
+    "evening_text": "One line of advice under it.",
+    "sale_title": "Sale row's heading.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "yasmin",
+    "radius": "0px",
+    "title_size": "30px",
+    "title_weight": 500,
+    "first_row": [4, 4, 2],
+    "bands": { "cats": [64, 40], "sale": [64, 40] }
+  }
+}

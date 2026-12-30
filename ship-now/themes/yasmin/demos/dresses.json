@@ -1,0 +1,72 @@
+{
+  "theme": "yasmin",
+  "slug": "yasmin-dresses",
+  "title": "Yasmin",
+  "picker": { "name": "ياسمين · فساتين", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#1A1715", "button": "#1E1B18", "footer": "#161412", "accent": "#C8C1B8", "surface": "#F3F1ED" },
+    { "name": "Plum / برقوقي", "text": "#1F161B", "button": "#5E2A45", "footer": "#22121A", "accent": "#D9C2CC", "surface": "#F3ECEF" },
+    { "name": "Pine / أخضر غامق", "text": "#141B18", "button": "#24493C", "footer": "#12211B", "accent": "#BDD0C5", "surface": "#EBF1ED" },
+    { "name": "Clay / طيني", "text": "#211812", "button": "#8A4B32", "footer": "#241710", "accent": "#E3C7B5", "surface": "#F5EDE6" }
+  ],
+  "photos": {
+    "hero": { "pexels": 9880855, "width": 1920, "alt": "اتنين بحجاب، واحدة بعباية سودا والتانية بفستان أبيض طويل، والسما وراهم", "credit": "cottonbro studio" },
+    "day": { "pexels": 8526140, "width": 1200, "alt": "واحدة بحجاب أبيض وفستان طويل مشجّر واقفة جنب باب إزاز أبيض", "credit": "Pavel Danilyuk" },
+    "evening": { "pexels": 27856781, "width": 1200, "alt": "واحدة بحجاب وفستان مناسبات بيج لامع وماسكة ورد", "credit": "Rahime Gül" },
+    "cat_day": { "pexels": 27945418, "width": 1200, "alt": "فستان طويل لبني بورد أصفر وحزام رباط مع حجاب أخضر غامق", "credit": "Malbus Pak" },
+    "cat_evening": { "pexels": 15752105, "width": 1200, "alt": "فستان مناسبات أسود بتطريز على الياقة والوسط", "credit": "Worod Fashion" },
+    "cat_abaya": { "pexels": 35344027, "width": 1200, "alt": "عباية كحلي واسعة بتطريز فاتح على الكم", "credit": "Malbus PVT Ltd" },
+    "p_polka": { "pexels": 12208802, "width": 1600, "alt": "فستان وردي منقّط بياقة قميص وحزام رباط", "credit": "Kelvin Agustinus" },
+    "p_floral": { "pexels": 14666959, "width": 1600, "alt": "فستان طوبي مشجّر بورد أبيض وكم طويل مع حجاب أبيض", "credit": "Irgi Nur Fadil" },
+    "p_beads": { "pexels": 36626959, "width": 1600, "alt": "فستان مناسبات بيج مطرّز بالخرز بكم طويل", "credit": "Febi Patra Taluli" },
+    "p_burgundy": { "pexels": 36211841, "width": 1600, "alt": "فستان نبيتي دانتيل بكم طويل مع حجاب من نفس اللون", "credit": "Rizky Sabriansyah" },
+    "p_black": { "pexels": 13838842, "width": 1600, "alt": "عباية سودا طويلة بأكمام شيفون واسعة", "credit": "Rehman Yousaf" },
+    "p_lilac": { "pexels": 32388357, "width": 1600, "alt": "عباية موف فاتح بتطريز خفيف مع طرحة من نفس اللون", "credit": "M Zass" }
+  },
+  "categories": [
+    { "slug": "abayas", "name": "عبايات", "photo": "cat_abaya" },
+    { "slug": "occasion-dresses", "name": "فساتين مناسبات", "photo": "cat_evening" },
+    { "slug": "day-dresses", "name": "فساتين يومية", "photo": "cat_day" }
+  ],
+  "products": [
+    { "name": "فستان منقّط بحزام، وردي", "price": 950, "sale": null, "category": "day-dresses", "photo": "p_polka", "featured": true, "description": "ياقة قميص وحزام رباط يظبط الوسط زي ما تحبي. قصّته واسعة من تحت ومريحة في الحركة." },
+    { "name": "فستان مطرّز بالخرز، بيج", "price": 3400, "sale": null, "category": "occasion-dresses", "photo": "p_beads", "featured": true, "description": "ياقة عالية وكم طويل، والتطريز على الصدر والأكمام. مش محتاج إكسسوار كتير." },
+    { "name": "عباية بتطريز خفيف، موف", "price": 1650, "sale": 1390, "category": "abayas", "photo": "p_lilac", "featured": true, "description": "عباية واسعة بتطريز على الصدر وطرف الكم، ومعاها طرحة من نفس اللون." },
+    { "name": "عباية بأكمام شيفون، سودا", "price": 1450, "sale": 1190, "category": "abayas", "photo": "p_black", "featured": true, "description": "عباية طويلة بأكمام شيفون واسعة وتطريز على الجنب. تنفع للخروج وللعزومات." },
+    { "name": "فستان مشجّر، طوبي", "price": 890, "sale": 720, "category": "day-dresses", "photo": "p_floral", "featured": false, "description": "وردة بيضا على طوبي، بكم طويل وأساور ضيقة. يتلبس مع طرحة أوف وايت أو بيج." },
+    { "name": "فستان دانتيل، نبيتي", "price": 2600, "sale": 2150, "category": "occasion-dresses", "photo": "p_burgundy", "featured": false, "description": "دانتيل نبيتي بكم طويل وكتف بارز بسيط. البسيه بطرحة من نفس اللون أو أفتح درجة." }
+  ],
+  "text": {
+    "strip": "محتارة في المقاس؟ ابعتي لنا قياساتك على واتساب ونختار معاكي.",
+    "search_placeholder": "دوّري على فستان",
+    "hero_kicker": "قصّات واسعة وأكمام طويلة",
+    "hero_title_1": "فساتين محتشمة",
+    "hero_title_2": "للشغل وللفرح",
+    "hero_lead": "فساتين يومية وفساتين مناسبات وعبايات. اختاري القطعة، ولو محتارة في المقاس اسألينا قبل ما تطلبي.",
+    "hero_button": "شوفي الفساتين",
+    "cats_title": "حسب المشوار",
+    "cats_link": "كل الأقسام",
+    "featured_title": "اخترناها لك",
+    "see_all": "عرض الكل",
+    "duo_kicker": "قبل ما تختاري الخامة",
+    "duo_title_1": "النهار له قماشة",
+    "duo_title_2": "والمناسبة لها قماشة",
+    "duo_text": "القطن والفسكوز خفاف في الشغل والمشاوير. الستان والتطريز بيبانوا أحلى في إضاءة القاعات.",
+    "duo_link": "شوفي كل الفساتين",
+    "day_title": "للنهار",
+    "day_text": "نقشة ورد على لون فاتح، وجزمة مريحة.",
+    "evening_title": "للمناسبات",
+    "evening_text": "لون واحد سادة، وقماشة فيها لمعة هادية.",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري المقاس واللون، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألينا عن المقاس أو الخامة قبل ما تشتري.",
+    "trust_3_title": "المقاس مش مظبوط؟",
+    "trust_3_text": "كلمينا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "ممكن يعجبك كمان",
+    "footer_line": "فساتين محتشمة وعبايات لليوم العادي وللمناسبات، نساعدك تختاري المقاس قبل ما تطلبي.",
+    "empty_title": "الفساتين في الطريق",
+    "empty_state": "بنجهّز أول مجموعة. ارجعي شوفينا قريب."
+  }
+}
