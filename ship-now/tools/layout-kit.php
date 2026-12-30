@@ -187,7 +187,7 @@ $css = <<<'CSS'
 .{{p}}-cat-img[src*="placeholder"] { opacity: 0; }
 .{{p}}-cat-img[src^="data:image/svg"] { opacity: 0; }
 .{{p}}-trust { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; width: 100%; direction: rtl; text-align: start; }
-.{{p}}-trust-item { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; row-gap: 2px; align-items: start; }
+.{{p}}-trust-item { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; row-gap: 2px; align-items: start; align-content: start; }
 .{{p}}-trust-icon { grid-row: span 2; width: 26px; height: 26px; margin-top: 2px; color: {{B}}; }
 .{{p}}-trust-icon .bde-f-svg-icon2 { width: 100%; height: 100%; }
 .{{p}}-trust-title { margin: 0; color: {{T}}; font-size: 17px; line-height: 1.6; font-weight: 700; }
@@ -203,7 +203,7 @@ $css = <<<'CSS'
 {{card}} .woocommerce-loop-product__title { margin: 14px 0 4px; color: {{T}}; font-size: 16px; line-height: 1.6; font-weight: 500; text-align: #ALIGN; }
 {{card}} .price { margin-bottom: 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: #START; gap: 2px 8px; color: {{T}}; font-size: 17px; line-height: 1.5; font-weight: 700; }
 {{card}} .price del { opacity: 0.6; font-size: 14px; font-weight: 400; }
-{{card}} .price ins { text-decoration: none; }
+{{card}} .price ins { margin: 0; text-decoration: none; }
 {{card}} .bde-woo-product-footer { margin-top: auto; padding-top: 14px; }
 {{card}} .button { width: 100%; justify-content: center; padding: 11px 12px; border: 1px solid {{B}}; border-radius: {{r}}; background: #FILL; color: #LABEL; font-size: 15px; font-weight: 700; }
 {{card}} .button:hover { border-color: {{F}}; background: {{F}}; color: #FFFFFF; }
@@ -385,7 +385,8 @@ $productHtml = strtr(<<<'HTML'
 .{{p}}-pdp-price { color: {{T}}; font-size: 24px; font-weight: 700; }
 .{{p}}-pdp-price .price { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .{{p}}-pdp-price .price del { opacity: 0.6; font-size: 17px; font-weight: 400; }
-.{{p}}-pdp-price .price ins { text-decoration: none; }
+.{{p}}-pdp .{{p}}-pdp-info .{{p}}-pdp-price .price ins { margin: 0; text-decoration: none; }
+.{{p}}-pdp-info .{{p}}-pdp-title { text-align: start; }
 .{{p}}-pdp-excerpt { color: {{T}}; font-size: 16px; line-height: 1.8; }
 .{{p}}-pdp-cart { width: 100%; --bde-button-border-radius: {{r}}; }
 .{{p}}-pdp-cart .button { border-radius: {{r}}; padding: 14px 36px; font-weight: 700; }

@@ -327,6 +327,10 @@ async function shoot(cdp, contextId, url, width, file, allowLatin, storeName) {
     const found = await page.eval(checkJs(allowLatin, storeName));
     const { cssContentSize } = await cdp.send('Page.getLayoutMetrics', {}, page.sessionId);
     const height = Math.min(Math.ceil(cssContentSize.height), 16000);
+    // A page exactly as tall as the window comes out shifted sideways in the picture, with a blank
+    // strip on the left. One pixel less window avoids it.
+    const windowHeight = mobile ? 844 : 900;
+    if (height <= windowHeight) await cdp.send('Emulation.setDeviceMetricsOverride', { width, height: height - 1, deviceScaleFactor: 1, mobile }, page.sessionId);
     const shot = await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 78, captureBeyondViewport: true, clip: { x: 0, y: 0, width, height, scale: 1 } }, page.sessionId);
     fs.writeFileSync(file, Buffer.from(shot.data, 'base64'));
     return { ...found, width, height, file };
