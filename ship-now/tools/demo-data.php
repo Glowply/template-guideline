@@ -52,12 +52,28 @@ foreach ($demo['photos'] as $role => $p) {
         $source = "Pexels $id";
         $url = "https://images.pexels.com/photos/$id/pexels-photo-$id.jpeg?auto=compress&cs=tinysrgb&w=" . (int) $p['width'];
     }
+    // A rerun (say after one photo failed) keeps the photos it already imported.
+    $credit = "$source, {$p['credit']}";
+    $have = get_posts(['post_type' => 'attachment', 'post_status' => 'inherit', 'title' => $p['alt'], 'numberposts' => 1,
+        'fields' => 'ids', 'meta_key' => '_glowply_photo_credit', 'meta_value' => $credit]);
+    if ($have) {
+        $out['photos'][$role] = $have[0];
+        continue;
+    }
     $r = $import->execute(['url' => $url, 'alt' => $p['alt'], 'title' => $p['alt']]);
+    for ($try = 0; $try < 2 && is_wp_error($r) && strpos($r->get_error_message(), '429') !== false; $try++) {
+        sleep(8); // Pixabay limits quick downloads.
+        $r = $import->execute(['url' => $url, 'alt' => $p['alt'], 'title' => $p['alt']]);
+    }
+    if (is_wp_error($r) && !empty($p['pexels']) && strpos($r->get_error_message(), '404') !== false) {
+        // A few Pexels photos are stored as PNG only.
+        $r = $import->execute(['url' => str_replace('.jpeg?', '.png?', $url), 'alt' => $p['alt'], 'title' => $p['alt']]);
+    }
     if (is_wp_error($r)) {
         $out['errors'][] = [$role, $r->get_error_message()];
         continue;
     }
-    update_post_meta($r['id'], '_glowply_photo_credit', "$source, {$p['credit']}");
+    update_post_meta($r['id'], '_glowply_photo_credit', $credit);
     $out['photos'][$role] = $r['id'];
 }
 if ($out['errors']) {

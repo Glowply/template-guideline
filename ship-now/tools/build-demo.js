@@ -16,6 +16,9 @@
  *   check             export list, palette, classes
  *   command feed      add the demo to the template feed, deactivated (main site)
  *
+ * data, layout and empty print several commands: run them all, in order. Add --keep-code or
+ * --code-from=<blog id> to send code that several demos share only once (see evalWith).
+ *
  * A demo file holds content only; the layout lives in themes/<theme>/layout.php.
  * Paths are relative to ship-now/.
  */
@@ -116,8 +119,31 @@ function globalSettings({ demo, theme }) {
 const b64 = (s) => Buffer.from(s, 'utf8').toString('base64');
 // Raw deflate + base64, read back with gzinflate(): keeps the layout command about a quarter of the size.
 const packed = (s) => zlib.deflateRawSync(Buffer.from(s, 'utf8'), { level: 9 }).toString('base64');
-const phpFile = (file) => fs.readFileSync(file, 'utf8').replace(/^<\?php\s*/, '');
-const evalWith = (url, data, php) => `--url=${url} --user=glowply eval '$demo = json_decode(gzinflate(base64_decode("${packed(JSON.stringify(data))}")), true); eval(gzinflate(base64_decode("${packed(php)}")));'`;
+// Whole-line comments and indentation are left out to keep the printed command short.
+const phpFile = (file) => fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n').replace(/^<\?php\s*/, '')
+  .replace(/^\/\*\*[\s\S]*?\*\/\s*/, '').replace(/^[ \t]*\/\/.*\n/gm, '').replace(/^[ \t]+/gm, '');
+// The printed commands are copied by hand into the library's WP-CLI tool, and one wrong character
+// in a long one breaks it. So the payload is printed as short parts, each checked when it arrives
+// (send a damaged part again), then a last command that runs only when every part matches.
+// The parts wait in options on the demo's own subsite, and the last command removes them.
+//
+// `own` is this demo's or theme's code, `shared` the code every demo runs. To send the shared code
+// once for several demos: print the first with --keep-code (its subsite keeps the code), the others
+// with --code-from=<that subsite's blog id>, and finish with `command <first demo> forget-code`.
+const PART = 2400;
+const md5 = (s) => require('crypto').createHash('md5').update(s).digest('hex');
+const codeName = (shared) => `glowply_build_code_${md5(shared).slice(0, 12)}`;
+const evalWith = (url, data, own, shared, opts) => {
+  const on = `--url=${url} --user=glowply eval`;
+  const from = shared ? opts.codeFrom : 0;
+  const all = packed([JSON.stringify(data), own, from ? '' : shared].join('\0'));
+  const parts = all.match(new RegExp(`.{1,${PART}}`, 'g'));
+  const lines = parts.map((p, i) => `${on} '$p = "${p}"; if (md5($p) !== "${md5(p)}") { WP_CLI::error("Part ${i + 1} was damaged while copying. Send it again."); } update_option("glowply_build_part_${i + 1}", $p, false); echo "part ${i + 1} of ${parts.length} ok";'`);
+  const read = from ? ` $k = (string) get_blog_option(${from}, "${codeName(shared)}", ""); if (md5($k) !== "${md5(shared)}") { WP_CLI::error("Blog ${from} does not hold this code. Nothing ran."); }` : '';
+  const keep = shared && opts.keepCode ? ` update_option("${codeName(shared)}", $k, false);` : '';
+  lines.push(`${on} '$s = ""; foreach (range(1, ${parts.length}) as $i) { $s .= get_option("glowply_build_part_" . $i, ""); } if (md5($s) !== "${md5(all)}") { WP_CLI::error("A part is missing or old. Nothing ran."); } list($d, $c, $k) = explode(chr(0), gzinflate(base64_decode($s)), 3);${read} foreach (range(1, ${parts.length}) as $i) { delete_option("glowply_build_part_" . $i); }${keep} $demo = json_decode($d, true); eval($c . $k);'`);
+  return lines.join('\n\n');
+};
 
 const STOCK_KEYS = path.join(require('os').homedir(), '.glowply', 'stock-keys.env');
 
@@ -141,23 +167,25 @@ async function withPixabayUrls(photos) {
   return out;
 }
 
-async function command(ctx, step) {
+async function command(ctx, step, opts) {
   const { demo, themeDir, url } = ctx;
   switch (step) {
     case 'create':
       return `site create --slug=${demo.slug} --title="${demo.title}" --private --porcelain`;
     case 'data':
-      return evalWith(url, { global_settings: globalSettings(ctx), photos: await withPixabayUrls(demo.photos), categories: demo.categories, products: demo.products }, phpFile(path.join(ROOT, 'tools', 'demo-data.php')));
+      return evalWith(url, { global_settings: globalSettings(ctx), photos: await withPixabayUrls(demo.photos), categories: demo.categories, products: demo.products }, '', phpFile(path.join(ROOT, 'tools', 'demo-data.php')), opts);
     case 'layout':
-      return evalWith(url, { text: demo.text }, phpFile(path.join(themeDir, 'layout.php')));
+      return evalWith(url, { text: demo.text }, phpFile(path.join(themeDir, 'layout.php')), ctx.theme.kit ? phpFile(path.join(ROOT, 'tools', 'layout-kit.php')) : '', opts);
     case 'empty':
-      return evalWith(url, { text: demo.text, empty: ctx.theme.empty_states }, phpFile(path.join(ROOT, 'tools', 'empty-states.php')));
+      return evalWith(url, { text: demo.text, empty: ctx.theme.empty_states }, '', phpFile(path.join(ROOT, 'tools', 'empty-states.php')), opts);
+    case 'forget-code':
+      return `--url=${url} --user=glowply eval 'global $wpdb; foreach ($wpdb->get_col($wpdb->prepare("SELECT option_name FROM {$wpdb->options} WHERE option_name LIKE %s", "glowply_build_%")) as $n) { delete_option($n); echo $n . " removed\\n"; } echo "done";'`;
     case 'feed': {
       const entry = { name: demo.picker.name, url, active: false, categories: demo.picker.categories || ['ecommerce'] };
       return `--user=glowply eval '$e = json_decode(base64_decode("${b64(JSON.stringify(entry))}"), true); $r = wp_get_ability("glowply/add-website")->execute($e); echo wp_json_encode(is_wp_error($r) ? ["error" => $r->get_error_message()] : $r, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);'`;
     }
     default:
-      throw new Error('step must be create, data, layout, empty or feed');
+      throw new Error('step must be create, data, layout, empty, feed or forget-code');
   }
 }
 
@@ -182,13 +210,17 @@ async function check({ url, demo }) {
 }
 
 async function main() {
-  const [cmd, demoPath, step] = process.argv.slice(2);
+  const args = process.argv.slice(2);
+  const [cmd, demoPath, step] = args.filter((a) => !a.startsWith('--'));
+  const from = args.find((a) => a.startsWith('--code-from='));
+  const opts = { keepCode: args.includes('--keep-code'), codeFrom: from ? Number(from.split('=')[1]) : 0 };
+  if (from && !(opts.codeFrom > 1)) throw new Error('--code-from needs the blog id of the subsite that kept the code');
   if (!cmd || !demoPath) { console.log(fs.readFileSync(__filename, 'utf8').split('*/')[0]); process.exit(1); }
   const ctx = load(demoPath);
   const bad = problems(ctx);
   if (cmd === 'check-file') { console.log(bad.length ? bad.map((x) => `- ${x}`).join('\n') : 'ok'); process.exit(bad.length ? 1 : 0); }
   if (bad.length && cmd === 'command') { console.error(`Fix the demo file first:\n${bad.map((x) => `- ${x}`).join('\n')}`); process.exit(1); }
-  if (cmd === 'command') { process.stdout.write(await command(ctx, step)); return; }
+  if (cmd === 'command') { process.stdout.write(await command(ctx, step, opts)); return; }
   if (cmd === 'setup') { const r = await post(ctx.url, 'breakdance_get_design_set'); console.log(`setup: HTTP ${r.status}`); return; }
   if (cmd === 'check') { console.log(JSON.stringify(await check(ctx), null, 2)); return; }
   throw new Error(`unknown command ${cmd}`);

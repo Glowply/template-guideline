@@ -1,0 +1,202 @@
+{
+  "theme": "shattour",
+  "slug": "shattour-party",
+  "title": "Shattour",
+  "picker": {
+    "name": "شطّور · مستلزمات حفلات",
+    "categories": [
+      "ecommerce",
+      "toys"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#2B1B30",
+      "button": "#C2366B",
+      "footer": "#2E1B3A",
+      "accent": "#FFD25E",
+      "surface": "#FBE7EE"
+    },
+    {
+      "name": "Sky / سماوي",
+      "text": "#1B2733",
+      "button": "#1F6FA8",
+      "footer": "#172A3D",
+      "accent": "#FFC7A6",
+      "surface": "#E4F1FA"
+    },
+    {
+      "name": "Mint / نعناعي",
+      "text": "#1C2B27",
+      "button": "#1F7A66",
+      "footer": "#173530",
+      "accent": "#FFD9A0",
+      "surface": "#E3F5EF"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "pixabay": 2599183,
+      "alt": "بوكيه بلالين منقّطة بألوان كتير قدام حيطة طوب أبيض",
+      "credit": "StockSnap"
+    },
+    "story": {
+      "pexels": 8014832,
+      "width": 1200,
+      "alt": "كوبايات ورق وردي وكب كيك على أطباق حفلات جنب بلالين فاتحة",
+      "credit": "Cup of Couple"
+    },
+    "cat_balloons": {
+      "pexels": 3905850,
+      "width": 1200,
+      "alt": "بوكيه بلالين بألوان فاتحة على خلفية بيضا",
+      "credit": "Polina Tankilevitch"
+    },
+    "cat_table": {
+      "pexels": 8015154,
+      "width": 1200,
+      "alt": "أطباق وكوبايات وشفاطات ورق وردي وسط كونفيتي",
+      "credit": "Cup of Couple"
+    },
+    "cat_decor": {
+      "pixabay": 4957960,
+      "alt": "زينة شراشيب ورق ملوّنة متعلّقة فوق بلالين",
+      "credit": "fotografiekb"
+    },
+    "p_pinkballoons": {
+      "pexels": 4684169,
+      "width": 1200,
+      "alt": "بلالين وردي وأبيض ماسكاها إيد بشريطة وردي",
+      "credit": "cottonbro studio"
+    },
+    "p_mintballoons": {
+      "pexels": 29736854,
+      "width": 1600,
+      "alt": "بلالين تركواز وأصفر وأبيض مجمّعة على خلفية بيضا",
+      "credit": "Inho Son"
+    },
+    "p_cups": {
+      "pexels": 8015145,
+      "width": 1200,
+      "alt": "كوبايات ورق وردي لامعة على كونفيتي دهبي ووردي",
+      "credit": "Cup of Couple"
+    },
+    "p_set": {
+      "pexels": 14017542,
+      "width": 1200,
+      "alt": "أطباق وكوبايات وشنط ورق وردي فاتح على ترابيزة حفلة",
+      "credit": "Luis Quintero"
+    },
+    "p_hats": {
+      "pexels": 30653175,
+      "width": 1200,
+      "alt": "طراطير حفلات لامعة بألوان كتير على ترابيزة",
+      "credit": "Evoking Ephemerality"
+    },
+    "p_drops": {
+      "pixabay": 2264273,
+      "alt": "زينة ورق على شكل نقط مية بدرجات الأزرق والأبيض",
+      "credit": "syunke"
+    }
+  },
+  "categories": [
+    {
+      "slug": "balloons",
+      "name": "بلالين",
+      "photo": "cat_balloons"
+    },
+    {
+      "slug": "tableware",
+      "name": "أطباق وكوبايات",
+      "photo": "cat_table"
+    },
+    {
+      "slug": "decorations",
+      "name": "زينة",
+      "photo": "cat_decor"
+    }
+  ],
+  "products": [
+    {
+      "name": "بوكيه بلالين وردي وأبيض، 12 بلونة",
+      "price": 220,
+      "sale": null,
+      "category": "balloons",
+      "photo": "p_pinkballoons",
+      "featured": true,
+      "description": "بلالين وردي وأبيض وشفافة بنقط، ومعاها شريطة وردي للربط. بتوصل من غير نفخ."
+    },
+    {
+      "name": "مجموعة بلالين تركواز وأصفر، 10 بلالين",
+      "price": 180,
+      "sale": 150,
+      "category": "balloons",
+      "photo": "p_mintballoons",
+      "featured": true,
+      "description": "مقاسات مختلفة من التركواز والأصفر والأبيض، تتجمّع مع بعض في ركن أو على الحيطة. بتوصل من غير نفخ."
+    },
+    {
+      "name": "كوبايات ورق وردي لامعة، 10 كوبايات",
+      "price": 95,
+      "sale": null,
+      "category": "tableware",
+      "photo": "p_cups",
+      "featured": true,
+      "description": "كوبايات ورق بلمعة وردي للعصير والمشروبات الساقعة."
+    },
+    {
+      "name": "طقم سفرة وردي للحفلات",
+      "price": 390,
+      "sale": null,
+      "category": "tableware",
+      "photo": "p_set",
+      "featured": true,
+      "description": "أطباق وكوبايات ورق وشنط صغيرة للتوزيعات، كلهم بنفس النقشة الوردي الفاتح."
+    },
+    {
+      "name": "طراطير حفلات لامعة، 6 قطع",
+      "price": 160,
+      "sale": 130,
+      "category": "decorations",
+      "photo": "p_hats",
+      "featured": false,
+      "description": "طراطير بألوان مختلفة بشراشيب ورق من فوق وتحت."
+    },
+    {
+      "name": "زينة نقط مية ورق بدرجات الأزرق",
+      "price": 140,
+      "sale": null,
+      "category": "decorations",
+      "photo": "p_drops",
+      "featured": false,
+      "description": "خيوط متعلّق فيها نقط ورق أزرق وأبيض ورمادي، تتعلّق ورا ترابيزة التورتة أو على الحيطة."
+    }
+  ],
+  "text": {
+    "strip": "بلالين وزينة وأطباق حفلات لكل مناسبة",
+    "search_placeholder": "الحفلة لونها إيه؟",
+    "hero_eyebrow": "مستلزمات حفلات",
+    "hero_title": "حفلتك أحلى وأنت مجهّزها",
+    "hero_lead": "بلالين وزينة وأطباق وكوبايات بألوان تمشي مع بعض، لأعياد الميلاد والتجمّعات والسبوع.",
+    "hero_button": "جهّز حفلتك",
+    "cats_title": "ابدأ من هنا",
+    "cats_sub": "بلالين، سفرة، وزينة للمكان",
+    "featured_title": "حاجات تنوّر الحفلة",
+    "see_all": "كل المستلزمات",
+    "story_eyebrow": "عن المتجر",
+    "story_title": "بنرتّبها باللون عشان تختار أسرع",
+    "story_body": "بنختار البلالين والأطباق والزينة بدرجات قريبة من بعض، فتعرف تجمّع حفلة كاملة من لون واحد أو لونين. ومكتوب في وصف كل منتج عدد القطع اللي جواه.",
+    "story_button": "اختار ألوانك",
+    "sale_tag": "تخفيضات",
+    "sale_title": "مستلزمات سعرها نزل",
+    "trust_1_title": "اطلب بسهولة",
+    "trust_1_text": "اختار الكمية اللي تكفي ضيوفك، وكمّل الطلب في خطوات قليلة.",
+    "trust_2_title": "محتاج رأي؟",
+    "trust_2_text": "ابعتلنا على واتساب عدد الضيوف واللون، ونساعدك تختار.",
+    "trust_3_title": "سياسة الاسترجاع",
+    "trust_3_text": "قبل ما تطلب، اقرا شروط الاسترجاع والاستبدال في المتجر.",
+    "footer_line": "بلالين وزينة وأطباق وكوبايات للحفلات والمناسبات في البيت.",
+    "empty_title": "لسه بننفخ البلالين",
+    "empty_state": "المستلزمات هتظهر هنا، عدّي علينا تاني."
+  }
+}

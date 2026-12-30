@@ -1,0 +1,206 @@
+{
+  "theme": "lamaa",
+  "slug": "lamaa-homewear",
+  "title": "Lamaa",
+  "picker": {
+    "name": "لمعة · ملابس بيت",
+    "categories": [
+      "ecommerce",
+      "fashion"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#171D22",
+      "button": "#33505F",
+      "footer": "#152027",
+      "accent": "#E6DACA",
+      "surface": "#F2EEE8"
+    },
+    {
+      "name": "Berry / توتي",
+      "text": "#221A1D",
+      "button": "#73304A",
+      "footer": "#26151C",
+      "accent": "#EAD7DE",
+      "surface": "#F5EDF0"
+    },
+    {
+      "name": "Cocoa / كاكاو",
+      "text": "#231B17",
+      "button": "#7A5240",
+      "footer": "#261A15",
+      "accent": "#EBDCD0",
+      "surface": "#F5EEE8"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "pexels": 10520144,
+      "width": 1920,
+      "alt": "روب بيج بحزام متعلّق على شماعة في أوضة بلون أخضر غامق",
+      "credit": "Sami Abdullah"
+    },
+    "collection": {
+      "pexels": 10130828,
+      "width": 1600,
+      "alt": "روب بيج مطوي بحزام مربوط على سرير في ضوء هادي",
+      "credit": "Ron Lach"
+    },
+    "cat_robes": {
+      "pexels": 27135366,
+      "width": 1200,
+      "alt": "روبين رمادي فاتح متعلّقين على ستاند خشب في الشمس",
+      "credit": "مآمثلي آحد"
+    },
+    "cat_pyjamas": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "A women's long-sleeve satin pyjama set, button-up shirt and long trousers in deep burgundy with thin cream piping, neatly folded together on a rumpled cream linen bed sheet, seen from a slightly high angle, soft warm window light from the side, dark moody shadows, quiet bedroom, the folded set centred and filling most of the frame, no people. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab88a34/u7ev0AwScm10OIZyxqgrE_8d3dfcba60e64f30b3dcebf8a508dd4c.jpg",
+      "alt": "بيجامة ساتان نبيتي بحرف كريمي مطوية على سرير كتان",
+      "credit": "fal.ai"
+    },
+    "cat_slippers": {
+      "pexels": 12969102,
+      "width": 1200,
+      "alt": "شبشب بيت فرو بيج بشريطين متقاطعين على أرض بيضا",
+      "credit": "Atlantic Ambience"
+    },
+    "p_waffle": {
+      "pexels": 7946298,
+      "width": 1200,
+      "alt": "روب وافل أوف وايت متعلّق على حيطة بيج جنب ورد مجفف",
+      "credit": "Eriks Abzinovs"
+    },
+    "p_printed": {
+      "pexels": 6842099,
+      "width": 1200,
+      "alt": "روب بيج بنقشة فروع متعلّق على فرع خشب في ضوء الشمس",
+      "credit": "furkanfdemir"
+    },
+    "p_striped": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "A women's cotton pyjama set, long-sleeve button-up shirt and long trousers in soft beige with fine white stripes, hanging on a plain wooden hanger against a warm greige plaster wall, soft side daylight with gentle shadows, the whole set visible and centred, no people. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab88a34/wNDzh9LAzWowpJ8HoLYbA_b1fc61b3725c4d0b89834bddba09c969.jpg",
+      "alt": "بيجامة بيج مخططة أبيض بزراير متعلّقة على شماعة خشب",
+      "credit": "fal.ai"
+    },
+    "p_white": {
+      "pexels": 7445013,
+      "width": 1200,
+      "alt": "بيجامة بيضا بزراير مطوية على سرير بملايات زرقا وجنبها ماسك نوم",
+      "credit": "KATRIN BOLOVTSOVA"
+    },
+    "p_brown": {
+      "pexels": 10867967,
+      "width": 1200,
+      "alt": "شبشب فرو بني بشريطين متقاطعين جنب كتاب وفنجان على ملاية بيضا",
+      "credit": "Татьяна"
+    },
+    "p_suede": {
+      "pexels": 30979631,
+      "width": 1200,
+      "alt": "شبشب بيت شمواه بني مقفول من قدام جنب فنجان قهوة",
+      "credit": "Karen Laårk Boshoff"
+    }
+  },
+  "categories": [
+    {
+      "slug": "robes",
+      "name": "أرواب",
+      "photo": "cat_robes"
+    },
+    {
+      "slug": "pyjamas",
+      "name": "بيجامات",
+      "photo": "cat_pyjamas"
+    },
+    {
+      "slug": "slippers",
+      "name": "شباشب بيت",
+      "photo": "cat_slippers"
+    }
+  ],
+  "products": [
+    {
+      "name": "روب وافل أوف وايت",
+      "price": 950,
+      "sale": null,
+      "category": "robes",
+      "photo": "p_waffle",
+      "featured": true,
+      "description": "روب طويل بنقشة وافل وحزام من نفس القماش، تلبسيه بعد الدش أو فوق البيجامة."
+    },
+    {
+      "name": "روب بيج بنقشة فروع",
+      "price": 1100,
+      "sale": 920,
+      "category": "robes",
+      "photo": "p_printed",
+      "featured": true,
+      "description": "روب واسع بأكمام عريضة ونقشة فروع مطبوعة وحزام على الوسط."
+    },
+    {
+      "name": "بيجامة مخططة بيج وأبيض",
+      "price": 820,
+      "sale": null,
+      "category": "pyjamas",
+      "photo": "p_striped",
+      "featured": true,
+      "description": "قميص بزراير وياقة وجيب، وبنطلون طويل بنفس الخطوط الرفيعة."
+    },
+    {
+      "name": "بيجامة بيضا بزراير",
+      "price": 780,
+      "sale": null,
+      "category": "pyjamas",
+      "photo": "p_white",
+      "featured": true,
+      "description": "بيجامة سادة بيضا بقميص بزراير وياقة. ماسك النوم اللي في الصورة مش ضمن المنتج."
+    },
+    {
+      "name": "شبشب فرو بني متقاطع",
+      "price": 380,
+      "sale": 320,
+      "category": "slippers",
+      "photo": "p_brown",
+      "featured": false,
+      "description": "شبشب بيت فرو بشريطين متقاطعين ونعل خفيف، مفتوح من قدام."
+    },
+    {
+      "name": "شبشب شمواه بني مقفول",
+      "price": 460,
+      "sale": null,
+      "category": "slippers",
+      "photo": "p_suede",
+      "featured": false,
+      "description": "شبشب بيت بوش شمواه مقفول من قدام وبطانة فرو من جوه."
+    }
+  ],
+  "text": {
+    "strip": "أرواب وبيجامات وشباشب لوقتك في البيت",
+    "hero_eyebrow": "ملابس البيت",
+    "hero_title": "البيت له أناقته",
+    "hero_lead": "أرواب وبيجامات وشباشب بألوان هادية، من أول قهوة الصبح لحد وقت النوم.",
+    "hero_button": "تسوّقي التشكيلة",
+    "cats_eyebrow": "اختاري القسم",
+    "cats_title": "هتلبسي إيه النهارده في البيت؟",
+    "collection_eyebrow": "من التشكيلة",
+    "collection_title": "قطع مريحة وشكلها حلو",
+    "see_all": "كل المنتجات",
+    "quote": "أحلى جزء في اليوم لما ترجعي وتغيّري هدومك.",
+    "quote_sub": "اختاري القطعة اللي مستنياكي في البيت.",
+    "quote_button": "شوفي كل القطع",
+    "sale_eyebrow": "سعر أقل",
+    "sale_title": "قطع عليها تخفيض",
+    "trust_1_title": "اطلبي على مهلك",
+    "trust_1_text": "اختاري القطعة والمقاس، وضيفيها للسلة وأكّدي طلبك.",
+    "trust_2_title": "محتارة في المقاس؟",
+    "trust_2_text": "ابعتيلنا على واتساب ونساعدك تختاري قبل الطلب.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "بيمشوا حسب سياسة المتجر، اقريها قبل ما تطلبي.",
+    "footer_line": "أرواب وبيجامات وشباشب بيت بألوان هادية.",
+    "empty_title": "بنرتّب الدولاب",
+    "empty_state": "القطع هتظهر هنا، ابقي زورينا تاني."
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "theme": "nesma",
+  "slug": "nesma-wedding",
+  "title": "Nesma",
+  "picker": {
+    "name": "نسمة · مستلزمات خطوبة وأفراح",
+    "categories": [
+      "ecommerce",
+      "handmade"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#23272F",
+      "button": "#55698A",
+      "footer": "#28303E",
+      "accent": "#DCE4F0",
+      "surface": "#F3F0EB"
+    },
+    {
+      "name": "Blush / وردي",
+      "text": "#2B2326",
+      "button": "#9A5865",
+      "footer": "#3A2A2E",
+      "accent": "#F3DCE0",
+      "surface": "#F8EFEC"
+    },
+    {
+      "name": "Sage / مريمي",
+      "text": "#212620",
+      "button": "#56704F",
+      "footer": "#28332A",
+      "accent": "#DCE8D6",
+      "surface": "#EFF5EC"
+    },
+    {
+      "name": "Champagne / شمبانيا",
+      "text": "#2A2520",
+      "button": "#8C6B3F",
+      "footer": "#342B21",
+      "accent": "#EFE0C4",
+      "surface": "#F7F1E6"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "pixabay": 1236640,
+      "alt": "علبة دبل بيج مفتوحة فيها دبلتين دهب على قماش أبيض",
+      "credit": "betsisman"
+    },
+    "story": {
+      "pixabay": 2582794,
+      "alt": "كروت دعوات فاتحة مع شرايط زرقا وقماش شيفون ومقص على رخام",
+      "credit": "StockSnap"
+    },
+    "cat_invites": {
+      "pexels": 11650086,
+      "width": 1200,
+      "alt": "كروت وأظرف بيضا مع ورد وشرايط على خلفية خضرا فاتحة",
+      "credit": "Micheile Henderson"
+    },
+    "cat_favors": {
+      "pexels": 36521859,
+      "width": 1200,
+      "alt": "توزيعات صغيرة ملفوفة ومربوطة بشريطة زيتي في طبق",
+      "credit": "Letícia Alvares"
+    },
+    "cat_rings": {
+      "pexels": 26771095,
+      "width": 1200,
+      "alt": "علبتين دبل إزاز بإطار دهبي وحشو ساتان أبيض على صينية",
+      "credit": "Neda Kekil"
+    },
+    "p_seal": {
+      "pexels": 11503483,
+      "width": 1200,
+      "alt": "دعوة بيج منقوشة بظرف مقفول بختم شمع وجنبها ورد",
+      "credit": "Diana Light"
+    },
+    "p_laser": {
+      "pixabay": 1760024,
+      "alt": "دعوات بيضا مفرّغة بنقشة ورد وعلبة توزيعات بنفس الشكل",
+      "credit": "mcmike"
+    },
+    "p_olive": {
+      "pexels": 35985227,
+      "width": 1200,
+      "alt": "توزيعات بيضا مربوطة بشريطة زيتي مرصوصة على طبق",
+      "credit": "Jonathan Borba"
+    },
+    "p_blackbow": {
+      "pexels": 30478690,
+      "width": 1200,
+      "alt": "علب توزيعات كريمي بشريطة ستان سودا على ترابيزة",
+      "credit": "Abirama Mahardhika"
+    },
+    "p_hex": {
+      "pexels": 26771099,
+      "width": 1200,
+      "alt": "علبتين دبل سداسية إزاز وحروف دهبي جواهم ساتان أبيض",
+      "credit": "Neda Kekil"
+    },
+    "p_glass": {
+      "pexels": 41106176,
+      "width": 1200,
+      "alt": "علبة إزاز مستطيلة بإطار نحاسي فيها ورد أبيض ودبلتين",
+      "credit": "Andrey Isev"
+    }
+  },
+  "categories": [
+    {
+      "slug": "invitations",
+      "name": "دعوات",
+      "photo": "cat_invites"
+    },
+    {
+      "slug": "favors",
+      "name": "توزيعات",
+      "photo": "cat_favors"
+    },
+    {
+      "slug": "ring-boxes",
+      "name": "علب دبل",
+      "photo": "cat_rings"
+    }
+  ],
+  "products": [
+    {
+      "name": "دعوات فرح بظرف وختم شمع، 20 دعوة",
+      "price": 1400,
+      "sale": null,
+      "category": "invitations",
+      "photo": "p_seal",
+      "featured": true,
+      "description": "دعوة بيج بإطار منقوش، وظرف بيتقفل بختم شمع. الأسامي والميعاد بيتكتبوا حسب طلبكم."
+    },
+    {
+      "name": "طقم دعوة وعلبة توزيعات مفرّغين",
+      "price": 160,
+      "sale": 130,
+      "category": "invitations",
+      "photo": "p_laser",
+      "featured": true,
+      "description": "دعوة بيضا مفرّغة بنقشة ورد ومربوطة بشريطة، ومعاها علبة توزيعات صغيرة بنفس النقشة."
+    },
+    {
+      "name": "توزيعات بشريطة زيتي، 12 قطعة",
+      "price": 540,
+      "sale": null,
+      "category": "favors",
+      "photo": "p_olive",
+      "featured": true,
+      "description": "لفّات بيضا صغيرة مربوطة كل واحدة بشريطة زيتي، تترص على طبق أو تتوزّع على الترابيزات."
+    },
+    {
+      "name": "علب توزيعات كريمي بشريطة سودا، 10 علب",
+      "price": 650,
+      "sale": 560,
+      "category": "favors",
+      "photo": "p_blackbow",
+      "featured": false,
+      "description": "علب كرتون كريمي مربوطة بشريطة ستان سودا. العلب بتوصل فاضية وتحطوا فيها اللي تحبوه."
+    },
+    {
+      "name": "علبة دبل سداسية إزاز",
+      "price": 480,
+      "sale": null,
+      "category": "ring-boxes",
+      "photo": "p_hex",
+      "featured": true,
+      "description": "علبة إزاز سداسية بحروف دهبي وحشو ساتان أبيض للدبلة. السعر للعلبة الواحدة، والدبلة مش ضمن المنتج."
+    },
+    {
+      "name": "علبة دبل إزاز بإطار نحاسي",
+      "price": 420,
+      "sale": null,
+      "category": "ring-boxes",
+      "photo": "p_glass",
+      "featured": true,
+      "description": "علبة إزاز مستطيلة بغطا بيتفتح وإطار نحاسي، تحطوا جواها ورد طبيعي أو مجفف. الورد والدبل مش ضمن المنتج."
+    }
+  ],
+  "text": {
+    "strip": "دعوات وتوزيعات وعلب دبل للخطوبة وكتب الكتاب والفرح",
+    "hero_eyebrow": "للخطوبة والفرح",
+    "hero_title": "تفاصيل فرحكم تبدأ من هنا",
+    "hero_lead": "دعوات وتوزيعات وعلب دبل بألوان هادية تمشي مع بعض، اختاروا منها اللي يشبه ليلتكم.",
+    "hero_button": "شوفوا التشكيلة",
+    "cats_title": "ناقصكم إيه للفرح؟",
+    "featured_title": "اختيارات للعرسان",
+    "see_all": "كل المنتجات",
+    "story_eyebrow": "عن المتجر",
+    "story_title": "من الدعوة للتوزيعات، شكل واحد",
+    "story_body": "بنختار الورق والشرايط والعلب بألوان تليق على بعضها، عشان التوزيعات تبقى من نفس روح الدعوة. ومكتوب في وصف كل منتج بيوصل فيه إيه بالظبط، ولو محتاجين لون معيّن اسألونا قبل الطلب.",
+    "story_button": "اتفرّجوا على المنتجات",
+    "sale_title": "حاجات سعرها نزل",
+    "trust_1_title": "الطلب بسيط",
+    "trust_1_text": "اختاروا المنتج والكمية، واكتبوا بياناتكم وأكّدوا الطلب.",
+    "trust_2_title": "اسألونا على واتساب",
+    "trust_2_text": "محتاجين كمية أو لون مختلف؟ ابعتولنا قبل ما تطلبوا.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "حسب السياسة المكتوبة في المتجر، اقروها قبل الطلب.",
+    "footer_line": "دعوات وتوزيعات وعلب دبل للخطوبة وكتب الكتاب والفرح.",
+    "empty_title": "التشكيلة لسه بتتجهّز",
+    "empty_state": "المنتجات هتظهر هنا، ابقوا زورونا تاني."
+  }
+}
