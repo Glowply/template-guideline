@@ -1,0 +1,65 @@
+{
+  "theme": "talla",
+  "slug": "talla-abaya",
+  "title": "Talla",
+  "picker": { "name": "تالا · عبايات وطرح", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#1D1712", "button": "#7B5536", "footer": "#3B2C22", "accent": "#E6CC9C", "surface": "#F2EADF" },
+    { "name": "Burgundy / نبيتي", "text": "#22151A", "button": "#7C2B3E", "footer": "#3A1620", "accent": "#EBC4C4", "surface": "#F7ECEA" },
+    { "name": "Olive / زيتوني", "text": "#1B1E16", "button": "#5C6636", "footer": "#2A3020", "accent": "#D9DDB0", "surface": "#F1F2E6" },
+    { "name": "Navy / كحلي", "text": "#151A24", "button": "#2F4A73", "footer": "#18243A", "accent": "#E3CFA6", "surface": "#EEF1F5" }
+  ],
+  "photos": {
+    "hero": { "pexels": 40242004, "width": 1200, "alt": "ست مبتسمة لابسة عباية وطرحة بينك فاتح على خلفية طوبي", "credit": "M ZASS" },
+    "story": { "pexels": 29188567, "width": 1600, "alt": "ست لابسة عباية رمادي بتبص على نفسها في مراية طويلة", "credit": "Qalanjos Fashions -Online Abaya Store" },
+    "cat_abaya": { "pexels": 29188569, "width": 1200, "alt": "عباية نبيتي بتطريز دهبي وطرحة نفس اللون", "credit": "Qalanjos Fashions -Online Abaya Store" },
+    "cat_kimono": { "pexels": 29273203, "width": 1200, "alt": "كيمونو بيج مفتوح مطرز على الأطراف والكم", "credit": "Qalanjos Fashions -Online Abaya Store" },
+    "cat_scarf": { "pexels": 9218389, "width": 1200, "alt": "ست لابسة طرحة كشميري ملفوفة حوالين الرقبة", "credit": "PNW Production" },
+    "p_sage": { "pexels": 29188546, "width": 1600, "alt": "عباية أخضر سيج بورد مطرز كحلي على الصدر والكم", "credit": "Qalanjos Fashions -Online Abaya Store" },
+    "p_beige": { "pexels": 29188565, "width": 1600, "alt": "عباية بيج فاتح بتطريز دهبي على الصدر", "credit": "Qalanjos Fashions -Online Abaya Store" },
+    "p_black": { "pexels": 17867867, "width": 1600, "alt": "كيمونو أسود بورد مطرز ورباط في الوسط فوق فستان فاتح", "credit": "Qalanjos Fashions -Online Abaya Store" },
+    "p_navy": { "pexels": 29273199, "width": 1600, "alt": "كيمونو كحلي مفتوح بتطريز فاتح على الكم والديل", "credit": "Qalanjos Fashions -Online Abaya Store" },
+    "p_rose": { "pexels": 9218390, "width": 1600, "alt": "طرحة كشميري سادة قريبة من الكاميرا", "credit": "PNW Production" },
+    "p_mauve": { "pexels": 37155275, "width": 1600, "alt": "ست مغمضة لابسة طرحة موف غامق", "credit": "M ZASS" }
+  },
+  "categories": [
+    { "slug": "abayas", "name": "عبايات", "photo": "cat_abaya" },
+    { "slug": "kimonos", "name": "كيمونو", "photo": "cat_kimono" },
+    { "slug": "scarves", "name": "طرح", "photo": "cat_scarf" }
+  ],
+  "products": [
+    { "name": "عباية بورد مطرز، سيج", "price": 1950, "sale": 1690, "category": "abayas", "photo": "p_sage", "featured": true, "description": "عباية واسعة من تحت، بورد مطرز كحلي على الصدر والكم. لون هادي ينفع الصبح وبالليل." },
+    { "name": "عباية بتطريز دهبي، بيج", "price": 2200, "sale": null, "category": "abayas", "photo": "p_beige", "featured": true, "description": "بيج فاتح بتطريز دهبي على الصدر وطبقة خفيفة مفتوحة من فوق. للمناسبات والعزومات." },
+    { "name": "كيمونو برباط مطرز، أسود", "price": 1750, "sale": null, "category": "kimonos", "photo": "p_black", "featured": true, "description": "كيمونو مفتوح برباط في الوسط وورد مطرز على الصدر والكم. البسيه فوق فستان سادة." },
+    { "name": "كيمونو مفتوح، كحلي", "price": 1650, "sale": 1390, "category": "kimonos", "photo": "p_navy", "featured": false, "description": "مفتوح من قدام وتطريزه على الكم والديل. واسع ومريح في المشي." },
+    { "name": "طرحة سادة، كشميري", "price": 320, "sale": null, "category": "scarves", "photo": "p_rose", "featured": true, "description": "طرحة سادة بطول يكفي لفّتين. لونها قريب من البشرة ويمشي مع البيج والبني." },
+    { "name": "طرحة سادة، موف غامق", "price": 350, "sale": 280, "category": "scarves", "photo": "p_mauve", "featured": false, "description": "موف غامق ينفع مع الأسود والرمادي. اغسليها بمية باردة وانشريها في الضل." }
+  ],
+  "text": {
+    "search_placeholder": "دوّري على عباية",
+    "hero_word": "أناقتك",
+    "hero_lead": "عبايات وكيمونو وطرح بقصّات واسعة وألوان هادية، للبيت والشغل والمناسبات.",
+    "hero_button": "شوفي المجموعة",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري المقاس واللون، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألينا عن الطول أو الخامة قبل ما تشتري.",
+    "trust_3_title": "المقاس مش مظبوط؟",
+    "trust_3_text": "كلمينا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "cats_title": "بتدوّري على إيه؟",
+    "cats_lead": "اختاري القسم وابدئي منه.",
+    "story_title": "واسعة، ومظبوطة عليكي",
+    "story_text": "العباية الحلوة طولها لحد الكعب وكمّها مش بيضايق في الحركة. قيسي من الكتف للأرض وابعتيلنا الرقم على واتساب، ونقولك على المقاس.",
+    "story_chip_1": "للشغل",
+    "story_chip_2": "للزيارات",
+    "story_chip_3": "للمناسبات",
+    "story_button": "اختاري عبايتك",
+    "featured_title": "اخترنالك",
+    "see_all": "شوفي الكل",
+    "sale_title": "عليها خصم",
+    "related_title": "ممكن يعجبك كمان",
+    "footer_line": "عبايات وكيمونو وطرح، نساعدك تختاري الطول والمقاس قبل ما تطلبي.",
+    "empty_title": "المجموعة في الطريق",
+    "empty_state": "بنجهّز أول قطع. ارجعي شوفينا قريب."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "تالا",
+  "name_en": "Talla",
+  "kit": true,
+  "mood": "From the library's December template talla-fashion: a dark rounded panel with one very large sand-coloured word, and an upright portrait photo that covers the word's foot and is cut off by a floating dark strip of three facts; small centred category tiles with a white name pill inside the photo; a rounded dark band, half text and half photo; cards with pill buttons. Markazi Text over IBM Plex Sans Arabic, browns and sand on white, 20px corners.",
+  "fonts": {
+    "heading": "gfont-markazitext",
+    "body": "gfont-ibmplexsansarabic"
+  },
+  "photos": {
+    "hero": "Portrait (2:3 or 3:4), one woman from the waist or knees up, head near the top, on a plain warm background; the bottom fifth is covered by the facts strip. Import at 1200.",
+    "story": "Any shape, the subject in the middle: a mirror, a rail, a scene. Shown almost square on desktop and 4:3 on phones. Import at 1600."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_word": "One word, up to seven letters, set very large behind the photo. The photo covers its lower edge, so choose a word without dots under its letters (no ب, ي or ج in the middle).",
+    "hero_lead": "One or two short sentences beside the photo.",
+    "hero_button": "Button to /shop/.",
+    "trust_1_title": "Facts strip: ordering, title.",
+    "trust_1_text": "Facts strip: ordering, one honest line.",
+    "trust_2_title": "Facts strip: help on WhatsApp, title.",
+    "trust_2_text": "Facts strip: help on WhatsApp, one honest line.",
+    "trust_3_title": "Facts strip: returns, title.",
+    "trust_3_text": "Facts strip: returns per the store's policy, no promises.",
+    "cats_title": "Category tiles' heading, centred.",
+    "cats_lead": "One line under it.",
+    "story_title": "Dark band, headline.",
+    "story_text": "Dark band, two or three sentences.",
+    "story_chip_1": "Dark band, first small label.",
+    "story_chip_2": "Dark band, second small label.",
+    "story_chip_3": "Dark band, third small label.",
+    "story_button": "Dark band, button to /shop/.",
+    "featured_title": "Featured products' heading.",
+    "see_all": "Link to /shop/ beside product rows.",
+    "sale_title": "Sale row's heading.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "talla",
+    "radius": "20px",
+    "title_size": "30px",
+    "title_weight": 700,
+    "first_row": [4, 2, 2],
+    "bands": { "cats": [88, 52], "sale": [80, 48] }
+  }
+}
