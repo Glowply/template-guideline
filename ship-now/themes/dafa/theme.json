@@ -1,0 +1,62 @@
+{
+  "name": "دفا",
+  "name_en": "Dafa",
+  "kit": true,
+  "mood": "From the library's December template khazana-fashion: a hero split in half, a photo beside a powder-blue panel with three one-word lines; centred thin headings; square-cornered category photos with the name at the foot; six small products in a row with an outlined button under them; a mosaic of one large, two small and one wide photo tile with short advice; four larger products on sale. Readex Pro and Tajawal, ink, linen white and powder blue.",
+  "fonts": {
+    "heading": "gfont-readexpro",
+    "body": "gfont-tajawal"
+  },
+  "photos": {
+    "hero": "Wide (3:2), a made bed or another calm corner of the house, the subject in the middle; shown almost square, in the left half. Import at 1600.",
+    "summer": "Upright or square, light bedding, the subject in the lower half; white text over the bottom. Import at 1400.",
+    "winter": "Upright or square, a blanket close up; white text over the bottom. Import at 1200.",
+    "bath": "Wide or square, towels in the middle; white text over the bottom. Import at 1200.",
+    "mattress": "Wide (3:2 or wider), a bed seen from the side or above, the subject in the left half; white text on the right. Import at 1400."
+  },
+  "text": {
+    "search_placeholder": "Placeholder of the header search.",
+    "hero_kicker": "Two or three words above the headline: what the store sells.",
+    "hero_word_1": "Headline, first line: one word and a full stop.",
+    "hero_word_2": "Headline, second line: one word and a full stop.",
+    "hero_word_3": "Headline, third line: one word and a full stop.",
+    "hero_lead": "One or two sentences: what the store sells and how it helps.",
+    "hero_button": "Button to /shop/.",
+    "cats_title": "Category tiles' heading, centred.",
+    "cats_text": "One short line under it.",
+    "tile_link": "Small link text on category tiles, one word; an arrow is added.",
+    "featured_title": "Featured products' heading, centred.",
+    "see_all": "Outlined button to /shop/ under the featured products.",
+    "summer_title_1": "Large tile, first line, one or two words.",
+    "summer_title_2": "Large tile, second line, two or three words.",
+    "summer_text": "Large tile, one line of advice.",
+    "winter_title": "First small tile, two or three words.",
+    "winter_text": "First small tile, up to six words.",
+    "bath_title": "Second small tile, two or three words.",
+    "bath_text": "Second small tile, up to six words.",
+    "size_title": "Wide tile: how to choose the size, three or four words.",
+    "size_text": "Wide tile, one or two sentences on what to measure.",
+    "size_button": "Wide tile, button to /shop/.",
+    "sale_title": "Sale row's heading, centred.",
+    "trust_1_title": "Ordering, title.",
+    "trust_1_text": "Ordering, one honest line.",
+    "trust_2_title": "Help on WhatsApp, title.",
+    "trust_2_text": "Help on WhatsApp, one honest line.",
+    "trust_3_title": "Returns, title.",
+    "trust_3_text": "Returns per the store's policy, one line, no promises.",
+    "related_title": "Heading above related products on the product page.",
+    "footer_line": "One line about the store in the footer, editable by the merchant.",
+    "footer_shop": "Footer, heading of the first list of links, one word.",
+    "footer_order": "Footer, heading of the second list of links, one word.",
+    "empty_title": "Visitors see this in a product row while the store has no products: a short headline.",
+    "empty_state": "One line under it for visitors: an invitation, no dates or promises."
+  },
+  "empty_states": {
+    "prefix": "dafa",
+    "radius": "0px",
+    "title_size": "24px",
+    "title_weight": 400,
+    "first_row": [6, 3, 2],
+    "bands": { "cats": [68, 40], "sale": [68, 40] }
+  }
+}
