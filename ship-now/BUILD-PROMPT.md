@@ -21,6 +21,8 @@ Work in Arabic, right to left, phone first. Write all copy in Egyptian Arabic fo
 
 ## Steps
 
+**Before step 1, check the category** ([OWNER-RULES.txt](../OWNER-RULES.txt) rules 9 and 10): it still needs a design by the number on the Store categories page, and the layout you're about to use isn't used in that category yet. If either fails, stop and say so.
+
 1. **Check the block list, then read the brief.** We don't build smoking or underwear/lingerie templates ([OWNER-RULES.txt](../OWNER-RULES.txt) rule 8): stop and say so. Ask only questions that block the build. Pick sensible defaults for the rest and list them in your report.
 2. **Create the subsite:** `site create --slug=<design-slug> --title="<English name>" --private --porcelain`.
 3. **Trigger Breakdance's subsite setup before anything else.** POST `action=breakdance_get_design_set` to `https://glowplylibrary.com/<slug>/wp-admin/admin-ajax.php`. Any admin request runs the one-time setup; if it runs mid-build, the first proof showed colours and classes can be lost.
