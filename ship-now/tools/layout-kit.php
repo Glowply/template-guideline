@@ -10,6 +10,7 @@
  *   background    page colour (optional, white by default)
  *   card_ratio    product photo in every grid    gallery_ratio  product page photo
  *   card_align    'start' or 'center'            card_button 'fill' or 'outline'
+ *   center_rows   true: a home row with few products stands in the middle (follows card_align when left out)
  *   heading       [desktop px, phone px, weight] of the section headings
  *   shop_columns  [desktop, tablet, phone] of the shop and related products
  *   header        'row' (logo, links, search, cart) or 'center' (links, logo, search, cart)
@@ -195,7 +196,7 @@ $css = <<<'CSS'
 .{{p}}-products { width: 100%; }
 {{grid}} { --bde-woo-products-list-gap: 32px 20px; --bde-button-border-radius: {{r}}; }
 {{card}} { position: relative; }
-{{card}} .bde-woo-product-image { position: relative; border-radius: {{r}}; overflow: hidden; background: {{S}}; }
+{{card}} .bde-woo-product-image { position: relative; border-radius: {{r}}; overflow: hidden; background: {{S}}; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 {{card}} .bde-woo-product-image img { display: block; width: 100%; aspect-ratio: #CARD; object-fit: cover; transition: transform 0.4s ease; }
 {{card}}:hover .bde-woo-product-image img { transform: scale(1.03); }
 {{card}} .bde-woo-product-image img[src*="placeholder"] { opacity: 0; }
@@ -219,6 +220,7 @@ $css = <<<'CSS'
 .{{p}}-page-slot .breakdance-woocommerce .cart-empty { padding: 20px 52px 20px 20px; text-align: right; }
 .{{p}}-page-slot .breakdance-woocommerce .cart-empty::before { left: auto; right: 20px; }
 .{{p}}-page-slot .shop_table th { overflow-wrap: normal; word-break: normal; }
+.{{p}}-page-slot .shop_table .woocommerce-Price-amount { white-space: nowrap; }
 .{{p}}-page-slot .product-thumbnail img { border-radius: {{r}}; background: {{S}}; }
 .{{p}}-page-slot img[src*="placeholder"] { opacity: 0; }
 {{tablet}} {
@@ -245,6 +247,23 @@ $css = <<<'CSS'
 CSS;
 $css = strtr($css, ['#H' => $h, '#PH' => $hp, '#W' => $hw, '#CARD' => $k['card_ratio'], '#ALIGN' => $k['card_align'], '#START' => $start,
     '#1' => $c1, '#2' => $c2, '#3' => $c3, '#FILL' => $k['card_button'] === 'fill' ? '{{B}}' : 'transparent', '#LABEL' => $k['card_button'] === 'fill' ? '#FFFFFF' : '{{T}}']);
+// Under centred headings a row with fewer products than columns stands in the middle, cards at their usual size.
+// (On tablets three products keep the row's own columns: some rows have only two there.)
+if ($k['center_rows'] ?? $k['card_align'] === 'center') {
+    $css .= strtr(<<<'CSS'
+
+#ROW:not(:has(li.product:nth-child(2))) { grid-template-columns: minmax(0, 1fr); max-width: calc(100% / var(--bde-woo-products-list-products-per-row)); margin-inline: auto; }
+#ROW:has(li.product:nth-child(2)):not(:has(li.product:nth-child(3))) { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: calc(200% / var(--bde-woo-products-list-products-per-row)); margin-inline: auto; }
+#ROW:has(li.product:nth-child(3)):not(:has(li.product:nth-child(4))) { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: calc(300% / var(--bde-woo-products-list-products-per-row)); margin-inline: auto; }
+{{tablet}} {
+#ROW:has(li.product:nth-child(3)):not(:has(li.product:nth-child(4))) { grid-template-columns: repeat(var(--bde-woo-products-list-products-per-row), minmax(0, 1fr)); max-width: 100%; }
+}
+{{phone}} {
+#ROW li.product:only-child { grid-column: auto; width: 100%; }
+#ROW li.product:last-child:nth-child(odd):not(:first-child) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 6px); }
+}
+CSS, ['#ROW' => '.{{p}}-products.breakdance-woocommerce:not(.{{p}}-shop-grid) ul.products']);
+}
 if ($k['titlebar'] === 'band') {
     $css .= "\n.{{p}}-titlebar { padding: 32px; border-radius: {{r}}; background: {{S}}; }\n{{phone}} {\n.{{p}}-titlebar { padding: 20px 18px; }\n}";
 }

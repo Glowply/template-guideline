@@ -5,7 +5,7 @@
 $kit = [
     'prefix' => 'dafa', 'title' => 'Dafa', 'width' => 1280, 'radius' => 0,
     'card_ratio' => '3 / 4', 'gallery_ratio' => '1 / 1', 'card_button' => 'fill',
-    'heading' => [30, 25, 400], 'header' => 'center',
+    'heading' => [30, 25, 400], 'header' => 'center', 'center_rows' => true,
     'photos' => ['hero', 'summer', 'winter', 'bath', 'mattress'],
     'rows' => [['featured', 6, [6, 3, 2]], ['sale', 4, [4, 4, 2]]],
     'home' => [
@@ -184,6 +184,7 @@ HTML,
 .dafa-header .dafa-search input { text-overflow: ellipsis; }
 .dafa-block { gap: 24px; }
 .dafa-h2 { font-size: 32px; text-align: center; }
+body:has(.dafa-band-sale .dafa-band-hide) .dafa-bento { margin-bottom: 68px; }
 .dafa-btn { min-height: 48px; padding: 11px 30px; font-size: 16px; font-weight: 500; }
 {{grid}} { --bde-woo-products-list-gap: 30px 18px; }
 {{card}} .bde-woo-product-image { margin: 0; }
@@ -209,6 +210,7 @@ HTML,
 .dafa-header .dafa-header-row { min-height: 0; }
 .dafa-block { gap: 18px; }
 .dafa-h2 { font-size: 26px; }
+body:has(.dafa-band-sale .dafa-band-hide) .dafa-bento { margin-bottom: 40px; }
 {{grid}} { --bde-woo-products-list-gap: 26px 12px; }
 .dafa-new.breakdance-woocommerce { --bde-woo-products-list-gap: 26px 12px; }
 {{card}} .woocommerce-loop-product__title { margin-top: 10px; font-size: 15px; }

@@ -218,12 +218,14 @@ body .rawnaq-trust-item { align-content: start; }
 .rawnaq-header {{field}}field:focus { border-color: {{B}}; }
 .rawnaq-header .rawnaq-nav-link { font-weight: 700; }
 body .rawnaq-titlebar { padding: 32px; border-radius: 28px; background: {{S}}; }
+body:has(.rawnaq-band-sale .rawnaq-band-hide) .rawnaq-shower { margin-bottom: 48px; }
 {{phone}} {
 body {{card}} { padding: 6px 6px 8px; border-radius: {{r}}; }
 body {{card}} .bde-woo-product-image { border-radius: 12px; }
 body {{card}} .onsale { top: 6px; right: 6px; border-radius: 9px; }
 body {{card}} .button { border-radius: 11px; }
 body .rawnaq-titlebar { padding: 20px; border-radius: 22px; }
+body:has(.rawnaq-band-sale .rawnaq-band-hide) .rawnaq-shower { margin-bottom: 32px; }
 }
 CSS,
 ];

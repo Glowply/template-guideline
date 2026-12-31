@@ -110,6 +110,7 @@ HTML],
 .toota-header { border-bottom: 0; }
 .toota-h2 { text-align: center; }
 .toota-related-head .toota-h2 { text-align: start; }
+body:has(.toota-band-sale .toota-band-hide) .toota-gift { margin-bottom: 76px; }
 .toota-row { align-items: center; gap: 36px; }
 .toota-more { align-self: center; padding: 13px 36px; border: 1.5px solid {{B}}; border-radius: {{r}}; font-size: 17px; font-weight: 700; text-decoration: none; transition: background 0.2s, color 0.2s; }
 .toota-more:hover { background: {{B}}; color: #FFFFFF; }
@@ -130,6 +131,7 @@ HTML],
 {{card}} .woocommerce-loop-product__title { margin: 40px 0 4px; font-size: 19px; line-height: 1.5; font-weight: 700; }
 {{phone}} {
 .toota-row { gap: 24px; }
+body:has(.toota-band-sale .toota-band-hide) .toota-gift { margin-bottom: 52px; }
 .toota-more { padding: 11px 28px; font-size: 16px; }
 .toota-btn { padding: 13px 28px; font-size: 17px; }
 .toota-trust { gap: 12px; }

@@ -164,6 +164,7 @@ HTML],
 {{card}} .bde-woo-product-footer .button { padding: 7px 16px; font-size: 13px; }
 .naqsh-deal.naqsh-band { margin-top: 48px; margin-bottom: 48px; padding-top: 0; padding-bottom: 24px; }
 .naqsh-deal {{card}}:last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 6px); margin-inline: auto; }
+.naqsh-deal {{card}}:first-child:last-child { grid-column: auto; width: 100%; }
 }
 CSS,
 ];
