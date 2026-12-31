@@ -1,6 +1,7 @@
 {
   "theme": "nesma",
   "slug": "nesma-beauty-unslop",
+  "same_photos_as": ["nesma-beauty"],
   "title": "Nesma unslop",
   "picker": {
     "name": "نسمة · عناية بالبشرة ومكياج (unslop)",

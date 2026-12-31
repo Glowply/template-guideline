@@ -1,6 +1,7 @@
 {
   "theme": "attar",
   "slug": "attar-beauty",
+  "same_photos_as": ["nesma-beauty", "nesma-beauty-unslop"],
   "title": "Attar",
   "picker": { "name": "عطّار · عناية بالبشرة ومكياج", "categories": ["ecommerce", "skincare"] },
   "palettes": [

@@ -1,0 +1,220 @@
+{
+  "theme": "khotwa",
+  "slug": "khotwa-coffee",
+  "same_photos_as": [
+    "forn-coffee"
+  ],
+  "title": "Khotwa",
+  "picker": {
+    "name": "خطوة · قهوة",
+    "categories": [
+      "ecommerce",
+      "dessert"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#241A15",
+      "button": "#6F4128",
+      "footer": "#1E1510",
+      "accent": "#E2C6A3",
+      "surface": "#F4ECE2"
+    },
+    {
+      "name": "Cardamom / حبهان",
+      "text": "#1B211A",
+      "button": "#4F6B3A",
+      "footer": "#18201A",
+      "accent": "#D3DFB8",
+      "surface": "#EEF2E6"
+    },
+    {
+      "name": "Ink / أزرق",
+      "text": "#161C26",
+      "button": "#2F5A7A",
+      "footer": "#121A24",
+      "accent": "#C9DCEB",
+      "surface": "#EDF2F6"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "pexels": 129207,
+      "width": 2200,
+      "crop": [
+        0.085,
+        0.31,
+        0.83,
+        0.62
+      ],
+      "alt": "فنجان إسبريسو أبيض على طبقه فوق ترابيزة خشب سودا",
+      "credit": "Nao Triponez"
+    },
+    "guide": {
+      "pixabay": 7263953,
+      "crop": [
+        0,
+        0.3,
+        1,
+        0.667
+      ],
+      "alt": "كنكة منقوشة بورد على ترابيزة خشب جنب الشباك",
+      "credit": "lishuang111"
+    },
+    "cat_turkish": {
+      "pexels": 11289689,
+      "width": 1200,
+      "alt": "بن مطحون في سلطانية صغيرة جنب كنكة فيها قهوة وحبوب بن متفرقة",
+      "credit": "hello aesthe"
+    },
+    "cat_beans": {
+      "pexels": 20708717,
+      "width": 1200,
+      "alt": "سلطانية خشب مليانة حبوب بن محمّصة على مفرش كتان",
+      "credit": "K"
+    },
+    "cat_tools": {
+      "pexels": 11283553,
+      "width": 1200,
+      "alt": "كنكة نحاس ومعالق بن وفناجين بيضا على ترابيزة خشب فاتحة",
+      "credit": "hello aesthe"
+    },
+    "p_turkish": {
+      "pexels": 6621337,
+      "width": 1200,
+      "alt": "بن مطحون في سلطانية فخار رمادي فيها معلقة خشب",
+      "credit": "Monstera Production"
+    },
+    "p_mahwag": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square food product photo: a small heap of finely ground Turkish coffee in a shallow plain white ceramic bowl, with a small plain brass measuring scoop resting against the side of the bowl, and about eight whole green cardamom pods scattered on the surface next to the bowl. Three-quarter view from slightly above, the bowl centred with even margins on all sides. Light grey-white marble tabletop, soft diffused window daylight from the left, gentle natural shadows, warm neutral tones, shallow depth of field, sharp focus on the coffee. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33be5/uFhdJcP6oJ4o0bXGkezwi_vU30AFpS.jpg",
+      "alt": "بن مطحون في طبق أبيض جنبه حبهان أخضر",
+      "credit": "fal.ai"
+    },
+    "p_espresso": {
+      "pexels": 36719062,
+      "width": 1200,
+      "alt": "حبوب بن غامقة وبن مطحون في طبق أبيض",
+      "credit": "Nataliia Filipova"
+    },
+    "p_single": {
+      "pexels": 7937408,
+      "width": 1200,
+      "alt": "حبوب بن محمّصة في سلطانية إزاز شفافة",
+      "credit": "Nicola Barts"
+    },
+    "p_cezve": {
+      "pexels": 20122594,
+      "width": 1200,
+      "alt": "كنكة نحاس مطروق بإيد طويلة جنب فنجان نحاس",
+      "credit": "Boris Hamer"
+    },
+    "p_cups": {
+      "ai": "google/nano-banana-2.1",
+      "prompt": "Square product photo of a set of six small plain white porcelain Turkish coffee cups, each standing on its own matching plain white saucer, with a thin gold rim on the cups and saucers and no other pattern or decoration, arranged in two neat rows of three on a light grey-white marble tabletop. The cups are empty and clean. Three-quarter view from slightly above, the set centred with even margins on all sides. Soft diffused window daylight from the left, gentle natural shadows, warm neutral tones, sharp focus. No logos, no text, no brand marks, no recognisable brand design. Photorealistic.",
+      "url": "https://v3b.fal.media/files/b/0ab33be5/Zk2FGVa9gs8DK2q7oQbW1_n0Q4coDS.jpg",
+      "alt": "ست فناجين بور أبيض بأطباقهم على رخامة فاتحة",
+      "credit": "fal.ai"
+    }
+  },
+  "categories": [
+    {
+      "slug": "turkish-coffee",
+      "name": "قهوة تركي",
+      "photo": "cat_turkish"
+    },
+    {
+      "slug": "coffee-beans",
+      "name": "حبوب القهوة",
+      "photo": "cat_beans"
+    },
+    {
+      "slug": "coffee-tools",
+      "name": "أدوات القهوة",
+      "photo": "cat_tools"
+    }
+  ],
+  "products": [
+    {
+      "name": "بن تركي سادة - ربع كيلو",
+      "price": 220,
+      "sale": null,
+      "category": "turkish-coffee",
+      "photo": "p_turkish",
+      "featured": true,
+      "description": "بن محمّص وسط ومطحون ناعم للكنكة، من غير أي إضافات."
+    },
+    {
+      "name": "بن تركي محوّج - ربع كيلو",
+      "price": 240,
+      "sale": 210,
+      "category": "turkish-coffee",
+      "photo": "p_mahwag",
+      "featured": false,
+      "description": "بن مطحون ناعم ومتحوّج بالحبهان، لفنجان ريحته مميزة."
+    },
+    {
+      "name": "خلطة إسبريسو - ربع كيلو",
+      "price": 380,
+      "sale": null,
+      "category": "coffee-beans",
+      "photo": "p_espresso",
+      "featured": true,
+      "description": "حبوب بتحميص غامق، مناسبة للإسبريسو واللاتيه والكابتشينو."
+    },
+    {
+      "name": "بن محصول واحد - ربع كيلو",
+      "price": 520,
+      "sale": 460,
+      "category": "coffee-beans",
+      "photo": "p_single",
+      "featured": false,
+      "description": "حبوب من محصول واحد بتحميص أفتح، للقهوة المقطّرة والفرنش بريس."
+    },
+    {
+      "name": "كنكة نحاس مطروق",
+      "price": 450,
+      "sale": 390,
+      "category": "coffee-tools",
+      "photo": "p_cezve",
+      "featured": true,
+      "description": "كنكة نحاس مطروق بإيد طويلة، لعمل القهوة التركي على النار."
+    },
+    {
+      "name": "طقم ست فناجين قهوة",
+      "price": 600,
+      "sale": null,
+      "category": "coffee-tools",
+      "photo": "p_cups",
+      "featured": true,
+      "description": "ست فناجين بور أبيض بأطباقهم وحرف دهبي، لقهوة الضيوف."
+    }
+  ],
+  "text": {
+    "strip": "بن تركي وإسبريسو وأدوات القهوة في مكان واحد",
+    "search_placeholder": "بتدوّر على أي بن؟",
+    "hero_title": "قهوتك على مزاجك",
+    "hero_lead": "بن تركي سادة ومحوّج، وحبوب للإسبريسو، وكنك وفناجين. اختار اللي يناسب طريقتك.",
+    "hero_button": "شوف البن",
+    "cats_title": "بتشرب قهوتك إزاي؟",
+    "featured_title": "ترشيحاتنا ليك",
+    "see_all": "كل الأصناف",
+    "guide_title": "فنجان تركي بوش",
+    "guide_1": "حط فنجان مية ساقعة في الكنكة، وعليه معلقة بن مليانة وسكر على ذوقك.",
+    "guide_2": "قلّب كويس قبل النار، وبعدها سيبها على نار هادية من غير تقليب.",
+    "guide_3": "أول ما الوش يطلع ارفعها قبل ما تغلي، وصبّ بالراحة.",
+    "guide_button": "اختار البن",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار الصنف والكمية، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "محتار بين السادة والمحوّج، أو محتاج كمية لمكتب؟ اسألنا.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "حسب السياسة المكتوبة في المتجر، اقراها قبل ما تطلب.",
+    "related_title": "يمشي مع قهوتك",
+    "footer_line": "بن تركي وإسبريسو وأدوات القهوة، ونساعدك تختار اللي على مزاجك.",
+    "empty_title": "القهوة على النار",
+    "empty_state": "لسه بنجهّز الأصناف، ارجعلنا تاني."
+  }
+}

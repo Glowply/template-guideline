@@ -6,6 +6,14 @@
  *   node tools/build-demo.js command <demo.json> <step>     print the WP-CLI command for a step
  *   node tools/build-demo.js setup <demo.json>              run Breakdance's one-time setup on the subsite
  *   node tools/build-demo.js check <demo.json>              read what the subsite exports to stores
+ *   node tools/build-demo.js run <demo.json> [step …]       do the steps from this computer, over SSH
+ *
+ * `run` with no step does create, setup, data, layout, empty, check and feed, and stops at the first
+ * step that fails. With steps it does only those (`run <demo> data layout`). Two more steps run only
+ * when they are named: `thumb` takes the picker's picture of the home page and puts it on the feed
+ * entry; `on` runs the whole page check (page-check.js) and switches the entry on only if it is clean;
+ * `off` switches it off. The site and everything in it stay.
+ * It needs the library's SSH login (user@host) in ~/.glowply/library-ssh.txt, and that computer's key.
  *
  * Steps, in order (run each printed command with the library's wp-cli tool):
  *   command create    create the subsite (main site)
@@ -36,6 +44,14 @@ function load(demoPath) {
   const themeDir = path.join(ROOT, 'themes', demo.theme || '');
   const theme = JSON.parse(fs.readFileSync(path.join(themeDir, 'theme.json'), 'utf8'));
   return { demo, theme, themeDir, url: `${LIBRARY}/${demo.slug}/` };
+}
+
+/** Every demo file but this one and those it shares its photos with on purpose (`same_photos_as`, in either file). */
+function otherDemos(demo) {
+  const themes = path.join(ROOT, 'themes');
+  return fs.readdirSync(themes).map((t) => path.join(themes, t, 'demos')).filter((d) => fs.existsSync(d))
+    .flatMap((d) => fs.readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(d, f), 'utf8'))))
+    .filter((o) => o.slug !== demo.slug && !(demo.same_photos_as || []).includes(o.slug) && !(o.same_photos_as || []).includes(demo.slug));
 }
 
 /** HSL lightness in %, the measure BUILD-PROMPT's colour rules use. */
@@ -84,6 +100,19 @@ function problems({ demo, theme }) {
       p.push(`photos.${role}.crop: [left, top, width, height], each 0-1 of the photo, inside it`);
     }
   }
+
+  // PHOTOS.md section 3: no photo in two demos, unless this one names the other in `same_photos_as`.
+  const idOf = (ph) => (ph.pixabay ? `pixabay ${ph.pixabay}` : ph.pexels ? `pexels ${ph.pexels}` : ph.ai ? ph.prompt : '');
+  const mine = new Map(Object.entries(photos).map(([role, ph]) => [idOf(ph), role]));
+  for (const other of otherDemos(demo)) {
+    for (const ph of Object.values(other.photos || {})) if (idOf(ph) && mine.has(idOf(ph))) p.push(`photos.${mine.get(idOf(ph))}: ${other.slug} already uses this photo`);
+  }
+
+  // Owner rule 8, the block list.
+  const { BLOCKED } = require('./next-templates.js');
+  // «دخان» alone is allowed: incense smoke is no tobacco.
+  const words = JSON.stringify([demo.picker, demo.text, demo.categories, demo.products, Object.values(photos).map((ph) => ph.alt)]).replace(/دخان/g, '');
+  if (BLOCKED.test(words)) p.push(`"${words.match(BLOCKED)[0]}" is on the owner's block list (OWNER-RULES.txt rule 8)`);
 
   const cats = demo.categories || [];
   if (cats.length !== 3) p.push('categories: three');
@@ -138,6 +167,7 @@ const PART = 2400;
 const md5 = (s) => require('crypto').createHash('md5').update(s).digest('hex');
 const codeName = (shared) => `glowply_build_code_${md5(shared).slice(0, 12)}`;
 const evalWith = (url, data, own, shared, opts) => {
+  if (opts.direct) return { url, php: `<?php\n$demo = json_decode(base64_decode("${b64(JSON.stringify(data))}"), true);\n${own}\n${shared}` };
   const on = `--url=${url} --user=glowply eval`;
   const from = shared ? opts.codeFrom : 0;
   const all = packed([JSON.stringify(data), own, from ? '' : shared].join('\0'));
@@ -213,6 +243,115 @@ async function check({ url, demo }) {
   };
 }
 
+const SSH_FILE = path.join(require('os').homedir(), '.glowply', 'library-ssh.txt');
+
+/** Runs one WP-CLI command on the library server; `php` goes in on stdin (for `eval-file -`). */
+function wp(args, php) {
+  const login = fs.readFileSync(SSH_FILE, 'utf8').trim();
+  if (!/^[\w.-]+@[\w.-]+$/.test(login)) throw new Error(`${SSH_FILE}: one line, user@host`);
+  const r = require('child_process').spawnSync('ssh', ['-o', 'BatchMode=yes', '-o', 'ConnectTimeout=20', '-o', 'ServerAliveInterval=20', login, `cd ~/public_html && wp ${args}`], { input: php || '', encoding: 'utf8', timeout: 540000, maxBuffer: 32 << 20 });
+  if (r.error) throw r.error;
+  if (r.status !== 0) throw new Error(`wp exit ${r.status}: ${(r.stderr || r.stdout || '').trim().slice(-1500)}`);
+  return r.stdout.trim();
+}
+
+const RUN_STEPS = ['create', 'setup', 'data', 'layout', 'empty', 'check', 'feed'];
+const ASKED_STEPS = ['thumb', 'on', 'off'];
+
+/** Runs PHP on the main site as the library's user and reads the JSON it prints. `$d` is `data`. */
+function mainSite(data, php) {
+  const out = wp(`--url=${LIBRARY} --user=glowply eval-file -`, `<?php\n$d = json_decode(base64_decode("${b64(JSON.stringify(data))}"), true);\n${php}`);
+  const r = JSON.parse(out.slice(out.indexOf('{')));
+  if (r.error) throw new Error(r.error);
+  return r;
+}
+
+/** Owner rule 2: the home page, logged out, full page at 1440, as the picker's picture of this demo. */
+async function thumb({ url, demo }) {
+  const { pageCheck } = require('./page-check.js');
+  const { dir } = await pageCheck(demo, ['home']);
+  const name = `screencapture-glowplylibrary-${demo.slug}.jpg`;
+  const login = fs.readFileSync(SSH_FILE, 'utf8').trim();
+  const sent = require('child_process').spawnSync('scp', ['-q', '-o', 'BatchMode=yes', path.join(dir, 'home-1440.jpg'), `${login}:${name}`], { encoding: 'utf8', timeout: 120000 });
+  if (sent.status !== 0) throw new Error(`thumb: the picture was not sent: ${sent.stderr}`);
+  try {
+    const id = wp(`--url=${LIBRARY} --user=glowply media import ~/${name} --porcelain`);
+    if (!/^\d+$/.test(id)) throw new Error(`thumb: ${id.slice(-300)}`);
+    return mainSite({ url, id: Number(id) }, `
+$m = new Glowply_Websites_Manager(); $image = wp_get_attachment_url($d['id']); $done = '';
+foreach (['inactive', 'active'] as $list) {
+    $entries = $list === 'active' ? $m->read_active() : $m->read_inactive();
+    foreach ($entries as $i => $e) {
+        if (untrailingslashit(strtolower($e['url'] ?? '')) !== untrailingslashit(strtolower($d['url']))) { continue; }
+        $entries[$i]['meta']['thumbnailUrl'] = $image;
+        $done = ($list === 'active' ? $m->write_active($entries) : $m->write_inactive($entries)) ? $list : '';
+        break 2;
+    }
+}
+echo wp_json_encode($done ? ['picture' => $image, 'entry' => $done] : ['error' => 'thumb: no feed entry for ' . $d['url']], JSON_UNESCAPED_SLASHES);`);
+  } finally {
+    require('child_process').spawnSync('ssh', ['-o', 'BatchMode=yes', login, `rm -f ~/${name}`], { timeout: 60000 });
+  }
+}
+
+/** Switches the feed entry on, after the whole page check came back clean and the entry has its picture. */
+async function switchOn({ url, demo }) {
+  // Owner rule 10: one layout per design in a picker type.
+  const { readDesigns } = require('./next-templates.js');
+  const layoutOf = new Map(require('./layout-list.js').readRecord().layouts.flatMap((l) => l.designs.map((d) => [d.slug, l.id])));
+  const designs = readDesigns();
+  const types = (designs.find((d) => d.slug === demo.slug) || { types: [] }).types;
+  const twin = designs.find((d) => d.on && d.slug !== demo.slug && layoutOf.get(d.slug) === demo.theme && d.types.some((t) => types.includes(t)));
+  if (twin) throw new Error(`on: not switched on, ${twin.slug} has the same layout in the same store type (rule 10)`);
+
+  const { pageCheck } = require('./page-check.js');
+  const { results, ok } = await pageCheck(demo);
+  if (!ok) throw new Error(`on: not switched on, the page check found:\n${results.filter((r) => r.bad.length).map((r) => `${r.name} @${r.width}: ${r.bad.join(' | ')}`).join('\n')}`);
+  return setActive(url, true);
+}
+
+/** Switches a feed entry on or off. On needs the entry's picture. */
+function setActive(url, on) {
+  return mainSite({ url, on }, `
+$find = static fn() => current(array_filter(wp_get_ability('glowply/list-websites')->execute([])['entries'], static fn($e) => untrailingslashit($e['url']) === untrailingslashit($d['url'])));
+$e = $find();
+if (!$e || ($d['on'] && !$e['thumbnailUrl'])) { echo wp_json_encode(['error' => $e ? 'on: the entry has no picture yet, run thumb first' : 'not in the feed yet, run feed first']); return; }
+$r = wp_get_ability('glowply/set-websites-active')->execute(['urls' => [$e['url']], 'active' => $d['on']]);
+echo wp_json_encode(is_wp_error($r) ? ['error' => $r->get_error_message()] : ['on' => $find()['active'], 'name' => $e['name']], JSON_UNESCAPED_UNICODE);`);
+}
+
+async function run(ctx, steps) {
+  for (const step of steps) if (![...RUN_STEPS, ...ASKED_STEPS].includes(step)) throw new Error(`run: no step "${step}" (${[...RUN_STEPS, ...ASKED_STEPS].join(', ')})`);
+  for (const step of steps.length ? steps : RUN_STEPS) {
+    const t = Date.now();
+    let out;
+    if (step === 'setup') {
+      const r = await post(ctx.url, 'breakdance_get_design_set');
+      if (r.status !== 200) throw new Error(`setup: HTTP ${r.status}`);
+      out = 'HTTP 200';
+    } else if (step === 'check') {
+      out = JSON.stringify(await check(ctx));
+    } else if (step === 'thumb') {
+      out = JSON.stringify(await thumb(ctx));
+    } else if (step === 'on') {
+      out = JSON.stringify(await switchOn(ctx));
+    } else if (step === 'off') {
+      out = JSON.stringify(setActive(ctx.url, false));
+    } else {
+      const c = await command(ctx, step, { direct: true });
+      out = typeof c === 'string' ? wp(c) : wp(`--url=${c.url} --user=glowply eval-file -`, c.php);
+      // The build steps answer in JSON and say what went wrong in it, with exit code 0.
+      if (step !== 'create') {
+        let j;
+        try { j = JSON.parse(out.slice(out.indexOf('{'))); } catch (e) { throw new Error(`${step}: no JSON in the answer: ${out.slice(-600)}`); }
+        const bad = j.error || (Array.isArray(j.errors) && j.errors.length && j.errors) || (j.heavy && Object.keys(j.heavy).length && { heavy: j.heavy });
+        if (bad) throw new Error(`${step}: ${JSON.stringify(bad).slice(0, 1500)}`);
+      } else if (!/^\d+$/.test(out)) throw new Error(`create: ${out.slice(-400)}`);
+    }
+    console.log(`${ctx.demo.slug} ${step} ${((Date.now() - t) / 1000).toFixed(0)}s ${out.replace(/\s+/g, ' ').slice(0, 700)}`);
+  }
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const [cmd, demoPath, step] = args.filter((a) => !a.startsWith('--'));
@@ -226,6 +365,7 @@ async function main() {
   if (bad.length && cmd === 'command') { console.error(`Fix the demo file first:\n${bad.map((x) => `- ${x}`).join('\n')}`); process.exit(1); }
   if (cmd === 'command') { process.stdout.write(await command(ctx, step, opts)); return; }
   if (cmd === 'setup') { const r = await post(ctx.url, 'breakdance_get_design_set'); console.log(`setup: HTTP ${r.status}`); return; }
+  if (cmd === 'run') { if (bad.length) { console.error(`Fix the demo file first:\n${bad.map((x) => `- ${x}`).join('\n')}`); process.exit(1); } await run(ctx, args.filter((a) => !a.startsWith('--')).slice(2)); return; }
   if (cmd === 'check') { console.log(JSON.stringify(await check(ctx), null, 2)); return; }
   throw new Error(`unknown command ${cmd}`);
 }

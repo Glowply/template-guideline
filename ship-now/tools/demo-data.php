@@ -6,7 +6,8 @@
  *   global_settings  the merged set-global-settings payload (palettes + theme fonts)
  *   photos           role => {pixabay + url | pexels + width | ai + prompt + url, alt, credit, crop}
  *                    crop (optional) [left, top, width, height], each 0-1 of the photo: keep only that
- *                    part, for a small object in a wide photo. `width` is the whole photo's, before the crop
+ *                    part, for a small object in a wide photo. `width` is the whole photo's, before the crop;
+ *                    on an AI photo it is optional, for one that is over 500 KB (it is made smaller here)
  *                    (build-demo.js looks up a Pixabay photo's url; an AI photo's url is its fal.ai file)
  *   categories       [{slug, name, photo}]
  *   products         [{name, price, sale, category, photo, featured, description}]
@@ -65,7 +66,7 @@ foreach ($demo['photos'] as $role => $p) {
         $was = (string) get_post_meta($have[0], '_glowply_photo_key', true);
         $file = get_attached_file($have[0]);
         $heavy = get_post_mime_type($have[0]) === 'image/png' || ($file && file_exists($file) && filesize($file) > 500 * 1024);
-        if (!empty($p['ai']) || ($was !== '' ? $was === $key : !$heavy)) {
+        if ((!empty($p['ai']) && empty($p['width'])) || ($was !== '' ? $was === $key : !$heavy)) {
             $out['photos'][$role] = $have[0];
             continue;
         }
@@ -104,6 +105,19 @@ foreach ($demo['photos'] as $role => $p) {
         }
         if (is_wp_error($done)) {
             $out['errors'][] = [$role, 'crop: ' . $done->get_error_message()];
+            continue;
+        }
+        wp_update_attachment_metadata($r['id'], wp_generate_attachment_metadata($r['id'], $file));
+    }
+    if (!empty($p['ai']) && !empty($p['width'])) {
+        // An AI photo comes in one size: `width` makes a heavy one smaller here (Pexels sends the size asked for).
+        require_once ABSPATH . 'wp-admin/includes/image.php';
+        $file = get_attached_file($r['id']);
+        $edit = wp_get_image_editor($file);
+        $done = is_wp_error($edit) ? $edit : $edit->resize((int) $p['width'], null);
+        $done = is_wp_error($done) && $done->get_error_code() !== 'error_getting_dimensions' ? $done : $edit->save($file);
+        if (is_wp_error($done)) {
+            $out['errors'][] = [$role, 'width: ' . $done->get_error_message()];
             continue;
         }
         wp_update_attachment_metadata($r['id'], wp_generate_attachment_metadata($r['id'], $file));

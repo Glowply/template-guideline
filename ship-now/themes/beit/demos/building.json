@@ -1,0 +1,220 @@
+{
+  "theme": "beit",
+  "slug": "beit-building",
+  "same_photos_as": [
+    "souq-building"
+  ],
+  "title": "Beit",
+  "picker": {
+    "name": "بيت · تشطيبات ومواد بناء",
+    "categories": [
+      "ecommerce",
+      "tools"
+    ]
+  },
+  "palettes": [
+    {
+      "text": "#1F2326",
+      "button": "#2F6470",
+      "footer": "#15232A",
+      "accent": "#EBC9A8",
+      "surface": "#ECF0F1"
+    },
+    {
+      "name": "Terracotta / طوبي",
+      "text": "#271C18",
+      "button": "#A14E33",
+      "footer": "#2A1A14",
+      "accent": "#F0D3BD",
+      "surface": "#F6EEE9"
+    },
+    {
+      "name": "Charcoal / فحمي",
+      "text": "#1E1F21",
+      "button": "#55524C",
+      "footer": "#1B1B1C",
+      "accent": "#E6D9BF",
+      "surface": "#F1EFEA"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "pixabay": 6900982,
+      "alt": "حمام أبيض بسيراميك كبير ووحدة حوض خشب ومراية بإضاءة",
+      "credit": "23555986"
+    },
+    "care": {
+      "pixabay": 3535011,
+      "crop": [
+        0,
+        0.2,
+        1,
+        0.625
+      ],
+      "alt": "بلاطة بورسلين رمادي مايل للبيج بعروق خفيفة",
+      "credit": "Annagiang"
+    },
+    "cat_tiles": {
+      "pexels": 4249689,
+      "width": 1200,
+      "alt": "عينات رخام وسيراميك بألوان فاتحة على ورق ملوّن هادي",
+      "credit": "Edward Jenner"
+    },
+    "cat_plumbing": {
+      "pexels": 34295403,
+      "width": 1200,
+      "alt": "خلاط كروم على حوض ستانلس مدوّر ورخامة غامقة",
+      "credit": "Zulfugar Karimov"
+    },
+    "cat_paint": {
+      "pexels": 5641407,
+      "width": 1200,
+      "alt": "علب دهان وفرش ورولة في صينية سودا",
+      "credit": "Nataliya Vaitkevich"
+    },
+    "p_marble": {
+      "pexels": 4250577,
+      "width": 1600,
+      "alt": "قطع رخام فاتحة على سطح رخام أبيض وجنبها ورقة خضرا",
+      "credit": "Edward Jenner"
+    },
+    "p_granite": {
+      "pexels": 7828186,
+      "width": 1600,
+      "alt": "قطع جرانيت رمادي وأسود واقفة على خلفية بيج",
+      "credit": "Mikhail Nilov"
+    },
+    "p_kitchen": {
+      "pexels": 6253786,
+      "width": 1600,
+      "alt": "خلاط مطبخ أسود بزنبرك ودش سحب على حوض ستانلس",
+      "credit": "Andrea Davis"
+    },
+    "p_basin": {
+      "pexels": 40991751,
+      "width": 1600,
+      "alt": "حوض حمام أبيض عليه خلاط كروم",
+      "credit": "Butwhosamy"
+    },
+    "p_roller": {
+      "pexels": 9222200,
+      "width": 1600,
+      "alt": "طقم دهان أزرق: صينية ورولة بيضا وجردل",
+      "credit": "cottonbro studio"
+    },
+    "p_bucket": {
+      "pexels": 6764260,
+      "width": 1600,
+      "alt": "فرشة دهان حمرا في جردل دهان رمادي",
+      "credit": "Pavel Danilyuk"
+    }
+  },
+  "categories": [
+    {
+      "slug": "tiles",
+      "name": "سيراميك ورخام",
+      "photo": "cat_tiles"
+    },
+    {
+      "slug": "plumbing",
+      "name": "خلاطات وأحواض",
+      "photo": "cat_plumbing"
+    },
+    {
+      "slug": "paint",
+      "name": "دهانات",
+      "photo": "cat_paint"
+    }
+  ],
+  "products": [
+    {
+      "name": "رخام فاتح للحيطان والأرضيات، المتر",
+      "price": 620,
+      "sale": null,
+      "category": "tiles",
+      "photo": "p_marble",
+      "featured": true,
+      "description": "درجات أبيض وكريمي بعروق خفيفة. السعر للمتر المربع، واطلب عينة قبل ما تأكّد الكمية."
+    },
+    {
+      "name": "جرانيت رمادي وأسود للمطابخ، المتر",
+      "price": 1450,
+      "sale": 1290,
+      "category": "tiles",
+      "photo": "p_granite",
+      "featured": true,
+      "description": "درجات من الرمادي المنقّط للأسود، تنفع رخامة مطبخ أو سلم. السعر للمتر المربع من غير تركيب."
+    },
+    {
+      "name": "خلاط مطبخ أسود بزنبرك",
+      "price": 2100,
+      "sale": null,
+      "category": "plumbing",
+      "photo": "p_kitchen",
+      "featured": true,
+      "description": "خلاط أسود مط برقبة زنبرك ودش بيتسحب، بيتركّب على فتحة واحدة."
+    },
+    {
+      "name": "حوض حمام أبيض",
+      "price": 1750,
+      "sale": 1590,
+      "category": "plumbing",
+      "photo": "p_basin",
+      "featured": true,
+      "description": "حوض أبيض بحرف مستقيم ومكان لخلاط بفتحة واحدة. الخلاط مش ضمن المنتج."
+    },
+    {
+      "name": "طقم رولة وصينية دهان",
+      "price": 240,
+      "sale": null,
+      "category": "paint",
+      "photo": "p_roller",
+      "featured": false,
+      "description": "رولة بيد طويلة وصينية بلاستيك وجردل صغير، لدهان الحيطان والأسقف."
+    },
+    {
+      "name": "دهان حيطان رمادي مزرق، 3 لتر",
+      "price": 480,
+      "sale": null,
+      "category": "paint",
+      "photo": "p_bucket",
+      "featured": false,
+      "description": "دهان داخلي بدرجة رمادي مايل للأزرق. الفرشة مش ضمن المنتج."
+    }
+  ],
+  "text": {
+    "strip": "سيراميك ورخام وخلاطات ودهانات لتشطيب البيت",
+    "search_placeholder": "بتشطّب المطبخ ولا الحمام؟",
+    "hero_eyebrow": "تشطيبات البيت",
+    "hero_title": "شطّب بيتك حتة حتة",
+    "hero_lead": "سيراميك ورخام وخلاطات وأحواض ودهانات، اختار الخامة واللون واحسب الكمية على مهلك.",
+    "hero_button": "تسوّق الخامات",
+    "rooms_eyebrow": "تسوّق حسب الخامة",
+    "rooms_title": "هتبدأ بأنهي خامة؟",
+    "see_all": "شوف الكل",
+    "featured_eyebrow": "مختارات",
+    "featured_title": "خامات للمطبخ والحمام",
+    "care_eyebrow": "قبل ما تشتري",
+    "care_title": "احسبها صح من الأول",
+    "care_lead": "تلات حاجات راجعها قبل ما تطلب الخامة.",
+    "care_1_title": "السيراميك والرخام",
+    "care_1_text": "اطلب كمية زيادة شوية للقص والكسر، واتأكد إن الكراتين كلها من نفس درجة اللون.",
+    "care_2_title": "الخلاطات والأحواض",
+    "care_2_text": "عدّ فتحات الحوض وقيس المسافة بينهم، واقفل محبس المية قبل أي تركيب.",
+    "care_3_title": "الدهانات",
+    "care_3_text": "اضرب طول الحيطة في ارتفاعها واطرح الأبواب والشبابيك، وجرّب اللون على حتة صغيرة الأول.",
+    "sale_eyebrow": "تخفيضات",
+    "sale_title": "خامات سعرها نزل",
+    "sale_text": "جرانيت وأحواض بسعر أقل من سعرها الأصلي.",
+    "sale_button": "تصفّح كل الخامات",
+    "trust_1_title": "اطلب بالمتر أو بالقطعة",
+    "trust_1_text": "السعر ووحدة البيع مكتوبين في وصف كل منتج.",
+    "trust_2_title": "مش متأكد من الكمية؟",
+    "trust_2_text": "ابعتلنا المقاسات على واتساب ونحسبها معاك.",
+    "trust_3_title": "الاسترجاع والاستبدال",
+    "trust_3_text": "راجع سياسة المتجر قبل طلب الكميات المقصوصة.",
+    "footer_line": "متجر لخامات التشطيب: سيراميك ورخام وخلاطات وأحواض ودهانات.",
+    "empty_title": "بننزّل البضاعة",
+    "empty_state": "الخامات هتظهر هنا أول ما تتضاف للمتجر."
+  }
+}

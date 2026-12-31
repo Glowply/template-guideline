@@ -1,6 +1,7 @@
 {
   "theme": "masaa",
   "slug": "masaa-candles",
+  "same_photos_as": ["beit-candles"],
   "title": "Masaa",
   "picker": {
     "name": "مسا · شموع وديكور يدوي",

@@ -69,11 +69,14 @@ function sendCommand(record) {
     + `echo count(get_option("gwm_layout_records")["layouts"]), " layouts saved";'`;
 }
 
-const record = readRecord();
-if (process.argv[2] === 'command') {
-  console.log(sendCommand(record));
-} else {
-  const designs = record.layouts.flatMap((layout) => layout.designs);
-  for (const layout of record.layouts) console.log(`${layout.name_en}: ${layout.designs.map((d) => d.slug + (d.demo_file ? '' : ' (no demo file)')).join(', ')}`);
-  console.log(`\n${record.layouts.length} layouts, ${designs.filter((d) => d.demo_file).length} demo files, ${designs.length} designs, ${record.saved_copies.length} saved copies`);
+if (require.main === module) {
+  const record = readRecord();
+  if (process.argv[2] === 'command') {
+    console.log(sendCommand(record));
+  } else {
+    const designs = record.layouts.flatMap((layout) => layout.designs);
+    for (const layout of record.layouts) console.log(`${layout.name_en}: ${layout.designs.map((d) => d.slug + (d.demo_file ? '' : ' (no demo file)')).join(', ')}`);
+    console.log(`\n${record.layouts.length} layouts, ${designs.filter((d) => d.demo_file).length} demo files, ${designs.length} designs, ${record.saved_copies.length} saved copies`);
+  }
 }
+module.exports = { readRecord };
