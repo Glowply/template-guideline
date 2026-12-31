@@ -113,6 +113,7 @@ $cards = <<<'HTML'
 .shaare-products.breakdance-woocommerce ul.products li.product:hover .bde-woo-product-image img { transform: scale(1.04); }
 .shaare-products.breakdance-woocommerce ul.products li.product .onsale { top: 10px; right: 10px; left: auto; z-index: 2; margin: 0; padding: 4px 10px; min-height: 0; min-width: 0; border-radius: 0; background: var(--bde-palette-footer); color: #FFFFFF; font-size: 12px; font-weight: 700; line-height: 1.5; }
 .shaare-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { margin: 14px 0 8px; color: var(--bde-palette-text); font-size: 15px; line-height: 1.6; font-weight: 500; }
+.shaare-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .shaare-products.breakdance-woocommerce ul.products li.product .price { display: inline-flex; flex-wrap: wrap; align-items: baseline; align-self: flex-start; width: fit-content; max-width: 100%; gap: 2px 8px; padding: 2px 10px; background: var(--bde-palette-accent); color: var(--bde-palette-text); font-size: 19px; line-height: 1.5; font-weight: 700; }
 .shaare-products.breakdance-woocommerce ul.products li.product .price del { opacity: 0.6; font-size: 14px; font-weight: 400; }
 .shaare-products.breakdance-woocommerce ul.products li.product .price ins { text-decoration: none; }

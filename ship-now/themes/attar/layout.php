@@ -87,6 +87,7 @@ $s .bde-woo-product-image { padding: 7px; border: 1px solid rgba(0, 0, 0, 0.22);
 $s:hover .bde-woo-product-image { border-color: rgba(0, 0, 0, 0.55); box-shadow: 0 18px 26px -18px rgba(0, 0, 0, 0.45); }
 $s .bde-woo-product-image img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
 $s .woocommerce-loop-product__title { color: var(--bde-palette-text); font-size: 22px; line-height: 1.35; font-weight: 700; }
+$s h2.woocommerce-loop-product__title { text-align: start; }
 $s .woocommerce-product-details__short-description { color: var(--bde-palette-text); opacity: 0.78; font-size: 14px; line-height: 1.7; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 $s .price { color: var(--bde-palette-text); font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
 $s .price del { opacity: 0.7; font-weight: 400; margin-inline: 8px; }

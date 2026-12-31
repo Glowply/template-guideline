@@ -223,6 +223,7 @@ HTML,
 .beit-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .beit-products.breakdance-woocommerce ul.products li.product .onsale { border-radius: 14px; background: var(--bde-palette-accent); color: var(--bde-palette-text); font-weight: 700; }
 .beit-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { margin: 14px 0 4px; color: var(--bde-palette-text); font-size: 16px; line-height: 1.6; font-weight: 500; }
+.beit-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .beit-products.breakdance-woocommerce ul.products li.product .price { flex-wrap: wrap; align-items: baseline; gap: 2px 10px; color: var(--bde-palette-text); font-size: 17px; font-weight: 700; }
 .beit-products.breakdance-woocommerce ul.products li.product .price del { opacity: 0.55; font-size: 14px; font-weight: 400; }
 .beit-products.breakdance-woocommerce ul.products li.product .bde-woo-product-footer { margin-top: auto; padding-top: 12px; }

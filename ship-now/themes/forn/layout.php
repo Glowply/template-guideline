@@ -211,6 +211,7 @@ HTML,
 .forn-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image { border-radius: 14px; overflow: hidden; background: var(--bde-palette-surface); }
 .forn-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
 .forn-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { order: 1; margin: 12px 0 4px; color: var(--bde-palette-text); font-size: 16px; line-height: 1.5; font-weight: 700; }
+.forn-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .forn-products.breakdance-woocommerce ul.products li.product .woocommerce-product-details__short-description { order: 2; margin: 0 0 8px; color: var(--bde-palette-text); opacity: 0.7; font-size: 14px; line-height: 1.6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .forn-products.breakdance-woocommerce ul.products li.product .woocommerce-product-details__short-description p { display: inline; margin: 0; }
 .forn-products.breakdance-woocommerce ul.products li.product .price { order: 3; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; color: var(--bde-palette-text); font-size: 17px; font-weight: 700; }

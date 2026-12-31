@@ -245,6 +245,7 @@ HTML,
 .masaa-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .masaa-products.breakdance-woocommerce ul.products li.product .onsale { border-radius: 8px; background: var(--bde-palette-accent); color: var(--bde-palette-text); font-weight: 500; }
 .masaa-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin: 16px 0 4px; color: var(--bde-palette-text); font-family: var(--bde-body-font-family); font-size: 16px; line-height: 1.5; font-weight: 500; }
+.masaa-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .masaa-products.breakdance-woocommerce ul.products li.product .price { flex-wrap: wrap; align-items: baseline; gap: 2px 12px; color: var(--bde-palette-text); font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .masaa-products.breakdance-woocommerce ul.products li.product .price .amount { font-family: var(--bde-body-font-family); }
 .masaa-products.breakdance-woocommerce ul.products li.product .price bdi { font-family: var(--bde-body-font-family); }

@@ -240,6 +240,7 @@ HTML,
 .shattour-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image { border-radius: 18px; overflow: hidden; background: var(--bde-palette-surface); }
 .shattour-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
 .shattour-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { margin: 12px 4px 4px; color: var(--bde-palette-text); font-size: 16px; line-height: 1.5; font-weight: 700; }
+.shattour-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .shattour-products.breakdance-woocommerce ul.products li.product .price { flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin: 0 4px; color: var(--bde-palette-text); font-size: 16px; font-weight: 700; }
 .shattour-products.breakdance-woocommerce ul.products li.product .price del { opacity: 0.55; font-size: 14px; font-weight: 400; }
 .shattour-products.breakdance-woocommerce ul.products li.product .bde-woo-product-footer { margin-top: auto; padding-top: 12px; }

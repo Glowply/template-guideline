@@ -120,6 +120,7 @@ $cards = <<<'HTML'
 .gahez-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image img[src*="/images/placeholder"] { opacity: 0; }
 .gahez-products.breakdance-woocommerce ul.products li.product .onsale { top: 10px; right: 10px; left: auto; z-index: 2; margin: 0; padding: 3px 12px; min-height: 0; min-width: 0; border-radius: 999px; background: var(--bde-palette-accent); color: var(--bde-palette-text); font-size: 12px; font-weight: 700; line-height: 1.6; }
 .gahez-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { margin: 12px 0 4px; color: var(--bde-palette-text); font-size: 15px; line-height: 1.6; font-weight: 500; }
+.gahez-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .gahez-products.breakdance-woocommerce ul.products li.product .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; color: var(--bde-palette-text); font-size: 17px; line-height: 1.5; font-weight: 700; }
 .gahez-products.breakdance-woocommerce ul.products li.product .price del { opacity: 0.55; font-size: 14px; font-weight: 400; }
 .gahez-products.breakdance-woocommerce ul.products li.product .price ins { text-decoration: none; }

@@ -218,6 +218,7 @@ HTML,
 .souq-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image { border-radius: 8px; overflow: hidden; background: var(--bde-palette-surface); }
 .souq-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
 .souq-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { margin: 10px 0 6px; color: var(--bde-palette-text); font-size: 14px; line-height: 1.5; font-weight: 500; }
+.souq-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .souq-products.breakdance-woocommerce ul.products li.product .price { flex-wrap: wrap; align-items: baseline; gap: 2px 8px; color: var(--bde-palette-text); font-size: 16px; font-weight: 700; }
 .souq-products.breakdance-woocommerce ul.products li.product .price del { opacity: 0.55; font-size: 13px; font-weight: 400; }
 .souq-products.breakdance-woocommerce ul.products li.product .bde-woo-product-footer { margin-top: auto; padding-top: 10px; }

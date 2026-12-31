@@ -169,6 +169,7 @@ HTML,
 .nesma-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image { border-radius: 12px; overflow: hidden; }
 .nesma-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; }
 .nesma-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { font-size: 15px; font-weight: 500; color: var(--bde-palette-text); }
+.nesma-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .nesma-products.breakdance-woocommerce ul.products li.product .price { color: var(--bde-palette-text); font-weight: 600; }
 </style>
 HTML,
@@ -366,6 +367,7 @@ $html($ppid, <<<'HTML'
 .nesma-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.8; }
 .nesma-related { margin-top: 24px; }
 .nesma-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
+.nesma-related.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 @media (max-width: 767px) {
 .nesma-pdp-wrap { padding: 16px 16px 40px; }
 .nesma-pdp > .product { grid-template-columns: minmax(0, 1fr); gap: 20px; }
@@ -388,6 +390,7 @@ $html($sid, <<<'HTML'
 .nesma-shop { display: flex; flex-direction: column; gap: 20px; width: 100%; max-width: 1200px; margin-inline: auto; padding: 28px 24px 56px; direction: rtl; text-align: start; }
 .nesma-shop-title { margin: 0; color: var(--bde-palette-text); font-size: 30px; font-weight: 700; }
 .nesma-shop-grid.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 4; --bde-woo-products-list-gap: 32px 20px; }
+.nesma-shop-grid.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .nesma-shop-grid.breakdance-woocommerce ul.products li.product .bde-woo-product-image { border-radius: 12px; overflow: hidden; }
 .nesma-shop-grid.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; }
 @media (max-width: 1023px) {

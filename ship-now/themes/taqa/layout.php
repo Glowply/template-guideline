@@ -233,6 +233,7 @@ HTML,
 .taqa-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
 .taqa-products.breakdance-woocommerce ul.products li.product .onsale { border-radius: 0; background: var(--bde-palette-accent); color: var(--bde-palette-text); font-size: 12px; font-weight: 700; clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); }
 .taqa-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { margin: 12px 0 4px; color: var(--bde-palette-text); font-size: 15px; line-height: 1.5; font-weight: 700; }
+.taqa-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .taqa-products.breakdance-woocommerce ul.products li.product .price { flex-wrap: wrap; align-items: baseline; gap: 2px 8px; color: var(--bde-palette-text); font-size: 17px; font-weight: 700; }
 .taqa-products.breakdance-woocommerce ul.products li.product .price del { opacity: 0.55; font-size: 13px; font-weight: 400; }
 .taqa-products.breakdance-woocommerce ul.products li.product .bde-woo-product-footer { margin-top: auto; padding-top: 12px; }
@@ -267,6 +268,7 @@ HTML,
 .taqa-bundles.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
 .taqa-bundles.breakdance-woocommerce ul.products li.product .onsale { border-radius: 0; background: var(--bde-palette-accent); color: var(--bde-palette-text); font-size: 12px; font-weight: 700; clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); }
 .taqa-bundles.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { grid-column: 2; margin: 4px 0 6px; color: var(--bde-palette-text); font-size: 18px; line-height: 1.5; font-weight: 700; }
+.taqa-bundles.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .taqa-bundles.breakdance-woocommerce ul.products li.product .price { grid-column: 2; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; color: var(--bde-palette-text); font-size: 20px; font-weight: 700; }
 .taqa-bundles.breakdance-woocommerce ul.products li.product .price del { opacity: 0.55; font-size: 14px; font-weight: 400; }
 .taqa-bundles.breakdance-woocommerce ul.products li.product .bde-woo-product-footer { grid-column: 2; align-self: end; padding-top: 14px; }

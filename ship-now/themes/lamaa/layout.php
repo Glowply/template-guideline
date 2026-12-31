@@ -191,6 +191,7 @@ HTML,
 .lamaa-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image { border-radius: 2px; overflow: hidden; }
 .lamaa-products.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
 .lamaa-products.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { color: var(--bde-palette-text); font-size: 20px; line-height: 1.35; font-weight: 400; }
+.lamaa-products.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .lamaa-products.breakdance-woocommerce ul.products li.product .price { color: var(--bde-palette-text); font-size: 15px; font-weight: 500; }
 @media (max-width: 767px) {
 .lamaa-collection { grid-template-columns: minmax(0, 1fr); gap: 24px; }
@@ -385,6 +386,7 @@ $html($ppid, <<<'HTML'
 .lamaa-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.8; }
 .lamaa-related { margin-top: 32px; }
 .lamaa-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
+.lamaa-related.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .lamaa-related.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
 @media (max-width: 767px) {
 .lamaa-pdp-wrap { padding: 16px 16px 48px; }
@@ -415,6 +417,7 @@ $html($sid, <<<'HTML'
 .lamaa-shop-grid.breakdance-woocommerce ul.products li.product .bde-woo-product-image { border-radius: 2px; overflow: hidden; }
 .lamaa-shop-grid.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
 .lamaa-shop-grid.breakdance-woocommerce ul.products li.product .woocommerce-loop-product__title { color: var(--bde-palette-text); font-size: 20px; line-height: 1.35; font-weight: 400; }
+.lamaa-shop-grid.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 @media (max-width: 1023px) {
 .lamaa-shop-grid.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 3; }
 }
