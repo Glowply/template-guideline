@@ -2,7 +2,7 @@
 
 What the scheduled task `glowply-template-builder` does in one run. The owner asked for it on 2026-12-31: when the Store categories page needs a template, one is built, checked, switched on in the picker and pushed to GitHub, with nobody asked ([OWNER-RULES.txt](../OWNER-RULES.txt) rule 11). Nobody looks at the design before merchants do, so the checks here are the only review it gets. When one can't be passed, leave the design switched off and say so: a missing template costs little, a bad one is seen by every new merchant.
 
-The daily task `glowply-store-categories-daily` places the stores, adds the new store categories, matches the designs to them and then starts this one. This one also starts by itself in the afternoon, in case the first start didn't happen.
+The daily task `glowply-store-categories-daily` places the stores, adds the new store categories, and matches the designs to them, at about 9 AM. This one starts by itself at 10 AM, and again at 2 PM in case the first was missed. The daily task can't start it: a run can't start another one without a person's approval.
 
 Read before the first build of a run: [OWNER-RULES.txt](../OWNER-RULES.txt), [themes/README.md](themes/README.md) and [PHOTOS.md](PHOTOS.md). Run the commands with the Bash tool from `ship-now/`.
 

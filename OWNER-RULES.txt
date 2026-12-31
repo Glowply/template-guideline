@@ -10,8 +10,9 @@ glowplylibrary.com. Newest first.
    and adds it to the demo library, also automatically add new categories it
    proposes and push and deploy on its own, I need the whole process to be
    automatic".
-   - The daily "Glowply store categories" task starts the "Glowply template
-     builder" task. The builder's guide is ship-now/AUTO-BUILD.md.
+   - The daily "Glowply store categories" task (about 9 AM) works out what is
+     missing. The "Glowply template builder" task (10 AM, and 2 PM in case the first
+     was missed) builds it. The builder's guide is ship-now/AUTO-BUILD.md.
    - For what that task builds, this replaces rule 6 (it switches a design on once
      every check in the guide has passed) and the waiting in rule 1 (it pushes this
      repo by itself).
@@ -125,6 +126,12 @@ glowplylibrary.com. Newest first.
    Library subsites, feed entries, pages, templates and media stay forever.
    Retiring a template means deactivating its feed entry, nothing else. Stores
    built from a template still load its images from the library.
+   - Only the owner can make an exception, by naming the templates. Before deleting,
+     check that no store and no other library site uses them, and say what is lost.
+     The demo file stays here, with "deleted" and the date.
+   - 2026-12-31, the owner: "Delete the eight". Gone: lamaa-homewear, nesma-wedding,
+     shattour-party, forn-coffee, souq-building, abeer-fragrances, abeer-luxury and
+     abeer-musk. No store used them.
 
 5. EVERY LIBRARY SITE IS LIVE.
    No WooCommerce coming-soon mode and no Breakdance maintenance mode. A new

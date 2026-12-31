@@ -13,7 +13,8 @@
  * What counts:
  * - a layout: a folder in themes/ with a layout.php;
  * - a design on it: each file in themes/<theme>/demos/, plus the slugs in theme.json's
- *   "hand_built" (designs built on the layout before demo files existed);
+ *   "hand_built" (designs built on the layout before demo files existed). A demo file with
+ *   "deleted" is left out: its site is gone, the file stays so it can be built again;
  * - a saved copy: each file in library-copies/.
  */
 const fs = require('fs');
@@ -31,7 +32,8 @@ function readLayout(id) {
   const dir = path.join(ROOT, 'themes', id);
   const theme = readJson(path.join(dir, 'theme.json'));
   const demosDir = path.join(dir, 'demos');
-  const designs = jsonFiles(demosDir).map((file) => ({ slug: readJson(path.join(demosDir, file)).slug, demo_file: true }));
+  const demos = jsonFiles(demosDir).map((file) => readJson(path.join(demosDir, file))).filter((demo) => !demo.deleted);
+  const designs = demos.map((demo) => ({ slug: demo.slug, demo_file: true }));
   for (const slug of theme.hand_built || []) designs.push({ slug, demo_file: false });
   return { id, name: theme.name, name_en: theme.name_en, designs };
 }

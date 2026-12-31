@@ -1,6 +1,7 @@
 {
   "theme": "forn",
   "slug": "forn-coffee",
+  "deleted": "2026-12-31",
   "title": "Forn",
   "picker": { "name": "فرن · قهوة", "categories": ["ecommerce", "dessert"] },
   "palettes": [
