@@ -484,6 +484,7 @@ $html($ppid, <<<'HTML'
 .souq-pdp-price .price del { opacity: 0.55; font-size: 17px; font-weight: 400; }
 .souq-pdp-excerpt { color: var(--bde-palette-text); font-size: 15px; line-height: 1.8; }
 .souq-related { margin-top: 24px; }
+.souq-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .souq-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 5; }
 @media (max-width: 1023px) {
 .souq-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 3; }

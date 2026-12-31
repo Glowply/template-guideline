@@ -365,6 +365,7 @@ $html($ppid, <<<'HTML'
 .nesma-pdp-price { color: var(--bde-palette-text); font-size: 22px; font-weight: 600; }
 .nesma-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.8; }
 .nesma-related { margin-top: 24px; }
+.nesma-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 @media (max-width: 767px) {
 .nesma-pdp-wrap { padding: 16px 16px 40px; }
 .nesma-pdp > .product { grid-template-columns: minmax(0, 1fr); gap: 20px; }

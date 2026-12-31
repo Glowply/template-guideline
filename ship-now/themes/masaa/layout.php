@@ -554,6 +554,7 @@ $html($ppid, <<<'HTML'
 .masaa-pdp-price .price del { opacity: 0.6; font-size: 17px; font-weight: 400; }
 .masaa-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.8; }
 .masaa-related { margin-top: 32px; }
+.masaa-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .masaa-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 4; }
 @media (max-width: 1023px) {
 .masaa-pdp > .product { gap: 28px; }

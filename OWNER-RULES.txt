@@ -132,6 +132,8 @@ glowplylibrary.com. Newest first.
    - 2026-12-31, the owner: "Delete the eight". Gone: lamaa-homewear, nesma-wedding,
      shattour-party, forn-coffee, souq-building, abeer-fragrances, abeer-luxury and
      abeer-musk. No store used them.
+   - 2026-12-31, the owner: "Delete the faulty pottery copy for good". Gone:
+     attar-pottery, a first try that came out doubled. No store could pick it.
 
 5. EVERY LIBRARY SITE IS LIVE.
    No WooCommerce coming-soon mode and no Breakdance maintenance mode. A new

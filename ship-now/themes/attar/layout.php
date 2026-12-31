@@ -485,6 +485,7 @@ $html($ppid, <<<'HTML'
 .attar-pdp-price { color: var(--bde-palette-text); font-size: 22px; font-weight: 600; padding-bottom: 16px; border-bottom: 1px solid rgba(0, 0, 0, 0.14); }
 .attar-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.85; }
 .attar-related { margin-top: 32px; }
+.attar-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 @media (max-width: 767px) {
 .attar-pdp-wrap { padding: 16px 16px 44px; }
 .attar-pdp > .product { grid-template-columns: minmax(0, 1fr); gap: 22px; }

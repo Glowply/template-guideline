@@ -524,6 +524,7 @@ $html($ppid, <<<'HTML'
 .beit-pdp-price .price del { opacity: 0.55; font-size: 17px; font-weight: 400; }
 .beit-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.8; }
 .beit-related { margin-top: 32px; }
+.beit-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .beit-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 4; }
 @media (max-width: 1023px) {
 .beit-pdp > .product { gap: 28px; }

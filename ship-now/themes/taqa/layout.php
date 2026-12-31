@@ -521,6 +521,7 @@ $html($ppid, <<<'HTML'
 .taqa-pdp-price .price del { opacity: 0.55; font-size: 18px; font-weight: 400; }
 .taqa-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.8; }
 .taqa-related { margin-top: 24px; }
+.taqa-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .taqa-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 4; }
 @media (max-width: 1023px) {
 .taqa-pdp > .product { gap: 28px; }

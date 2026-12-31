@@ -18,7 +18,6 @@ How to choose the photos for a theme or a demo. Written 2026-11-11. [BUILD-PROMP
 - **Neutral backgrounds.** White, cream, grey, wood, linen, stone. They work with every alternative palette; a strong colour cast fights two of them.
 - **The product is clear.** Real-looking products that fit the category, in focus, not tiny in a busy scene.
 - **Local fit.** Dress, homes, food and settings an Egyptian shopper relates to.
-- **Skin tones.** When people appear in a photo, choose light or medium skin tones. Do not choose photos featuring people with dark skin tones.
 - **Fits the slot.** Check the theme's `theme.json` (`photos`) for each slot's shape and where the subject must sit (section 4).
 - **Product photos look like one catalogue.** All six on similar backgrounds, at a similar distance.
 

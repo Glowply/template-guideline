@@ -384,6 +384,7 @@ $html($ppid, <<<'HTML'
 .lamaa-pdp-price { color: var(--bde-palette-text); font-size: 20px; font-weight: 500; }
 .lamaa-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.8; }
 .lamaa-related { margin-top: 32px; }
+.lamaa-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .lamaa-related.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
 @media (max-width: 767px) {
 .lamaa-pdp-wrap { padding: 16px 16px 48px; }

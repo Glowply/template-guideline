@@ -504,6 +504,7 @@ $html($ppid, <<<'HTML'
 .shaare-pdp-cart { width: 100%; }
 .shaare-pdp-tabs { width: 100%; }
 .shaare-related { margin-top: 32px; }
+.shaare-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .shaare-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 4; }
 @media (max-width: 1023px) {
 .shaare-pdp > .product { gap: 32px; }
