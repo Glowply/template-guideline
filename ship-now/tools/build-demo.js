@@ -179,7 +179,7 @@ async function command(ctx, step, opts) {
     case 'empty':
       return evalWith(url, { text: demo.text, empty: ctx.theme.empty_states }, '', phpFile(path.join(ROOT, 'tools', 'empty-states.php')), opts);
     case 'forget-code':
-      return `--url=${url} --user=glowply eval 'global $wpdb; foreach ($wpdb->get_col($wpdb->prepare("SELECT option_name FROM {$wpdb->options} WHERE option_name LIKE %s", "glowply_build_%")) as $n) { delete_option($n); echo $n . " removed\\n"; } echo "done";'`;
+      return `--url=${url} --user=glowply eval 'global $wpdb; foreach ($wpdb->get_col($wpdb->prepare("SELECT option_name FROM {$wpdb->options} WHERE option_name LIKE %s", $wpdb->esc_like("glowply_build_") . "%")) as $n) { delete_option($n); echo $n . " removed\\n"; } echo "done";'`;
     case 'feed': {
       const entry = { name: demo.picker.name, url, active: false, categories: demo.picker.categories || ['ecommerce'] };
       return `--user=glowply eval '$e = json_decode(base64_decode("${b64(JSON.stringify(entry))}"), true); $r = wp_get_ability("glowply/add-website")->execute($e); echo wp_json_encode(is_wp_error($r) ? ["error" => $r->get_error_message()] : $r, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);'`;
