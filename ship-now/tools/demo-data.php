@@ -52,13 +52,21 @@ foreach ($demo['photos'] as $role => $p) {
         $source = "Pexels $id";
         $url = "https://images.pexels.com/photos/$id/pexels-photo-$id.jpeg?auto=compress&cs=tinysrgb&w=" . (int) $p['width'];
     }
-    // A rerun (say after one photo failed) keeps the photos it already imported.
+    // A rerun (say after one photo failed) keeps the photos it already imported, unless the
+    // demo file now asks for another size. Photos from before the size was noted down are
+    // replaced only when they are too heavy: over 500 KB, or a PNG file.
     $credit = "$source, {$p['credit']}";
+    $key = $source . ' w' . (int) ($p['width'] ?? 0);
     $have = get_posts(['post_type' => 'attachment', 'post_status' => 'inherit', 'title' => $p['alt'], 'numberposts' => 1,
         'fields' => 'ids', 'meta_key' => '_glowply_photo_credit', 'meta_value' => $credit]);
     if ($have) {
-        $out['photos'][$role] = $have[0];
-        continue;
+        $was = (string) get_post_meta($have[0], '_glowply_photo_key', true);
+        $file = get_attached_file($have[0]);
+        $heavy = get_post_mime_type($have[0]) === 'image/png' || ($file && file_exists($file) && filesize($file) > 500 * 1024);
+        if (!empty($p['ai']) || ($was !== '' ? $was === $key : !$heavy)) {
+            $out['photos'][$role] = $have[0];
+            continue;
+        }
     }
     $r = $import->execute(['url' => $url, 'alt' => $p['alt'], 'title' => $p['alt']]);
     for ($try = 0; $try < 2 && is_wp_error($r) && strpos($r->get_error_message(), '429') !== false; $try++) {
@@ -66,14 +74,19 @@ foreach ($demo['photos'] as $role => $p) {
         $r = $import->execute(['url' => $url, 'alt' => $p['alt'], 'title' => $p['alt']]);
     }
     if (is_wp_error($r) && !empty($p['pexels']) && strpos($r->get_error_message(), '404') !== false) {
-        // A few Pexels photos are stored as PNG only.
-        $r = $import->execute(['url' => str_replace('.jpeg?', '.png?', $url), 'alt' => $p['alt'], 'title' => $p['alt']]);
+        // A few Pexels photos are stored as PNG only; fm=jpg makes Pexels send a JPEG, a tenth of the size.
+        $r = $import->execute(['url' => str_replace('.jpeg?', '.png?', $url) . '&fm=jpg', 'alt' => $p['alt'], 'title' => $p['alt']]);
     }
     if (is_wp_error($r)) {
         $out['errors'][] = [$role, $r->get_error_message()];
         continue;
     }
     update_post_meta($r['id'], '_glowply_photo_credit', $credit);
+    update_post_meta($r['id'], '_glowply_photo_key', $key);
+    $file = get_attached_file($r['id']);
+    if ($file && file_exists($file) && filesize($file) > 500 * 1024) {
+        $out['heavy'][$role] = round(filesize($file) / 1024) . ' KB: ask for a smaller width in the demo file';
+    }
     $out['photos'][$role] = $r['id'];
 }
 if ($out['errors']) {

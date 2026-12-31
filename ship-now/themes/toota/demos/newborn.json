@@ -10,13 +10,13 @@
     { "name": "Mint / نعناعي", "text": "#26352F", "button": "#38705E", "footer": "#233F36", "accent": "#F6CFC0", "surface": "#EBF5EF" }
   ],
   "photos": {
-    "hero": { "pexels": 16681603, "width": 1920, "alt": "هدوم مواليد بيج وأبيض متطبقة وفوقها سالوبيت بورد صغير", "credit": "Aljona Ovtšinnikova" },
+    "hero": { "pexels": 16681603, "width": 1250, "alt": "هدوم مواليد بيج وأبيض متطبقة وفوقها سالوبيت بورد صغير", "credit": "Aljona Ovtšinnikova" },
     "gift": { "pexels": 4886896, "width": 1600, "alt": "لعبة فيل تريكو جنب بطاطين أطفال متطبقة على كرسي خوص", "credit": "kaboompics" },
     "cat_clothes": { "pexels": 34121886, "width": 1200, "alt": "تلات سالوبيتات مواليد كحلي ونبيتي ومسطردة على أرضية بيضا", "credit": "Fernanda Neitzel" },
     "cat_blankets": { "pexels": 4964298, "width": 1200, "alt": "بطاطين أطفال متطبقة وفوقها لعبة فيل رمادي", "credit": "kaboompics" },
     "cat_gifts": { "pexels": 7566261, "width": 1200, "alt": "طواقي وشرابات وتيتينات مواليد على خلفية رمادي", "credit": "Abel García" },
     "p_stripes": { "pexels": 34121887, "width": 1600, "alt": "طقم مواليد مخطط أبيض وأسود بشورت وطاقية وكوتشي", "credit": "Fernanda Neitzel" },
-    "p_romper": { "pexels": 28259755, "width": 1600, "alt": "سالوبيت بني بزراير ورسومات حيوانات على شماعة", "credit": "Ruxanda Scutelnic" },
+    "p_romper": { "pexels": 28259755, "width": 1200, "alt": "سالوبيت بني بزراير ورسومات حيوانات على شماعة", "credit": "Ruxanda Scutelnic" },
     "p_elephant": { "pexels": 4886918, "width": 1600, "alt": "بطانية رمادي برسمة فيلة في سبت خوص", "credit": "kaboompics" },
     "p_pink": { "pexels": 4887115, "width": 1600, "alt": "بطانية بمبي ناعمة متطبقة فوق سبت خوص", "credit": "kaboompics" },
     "p_bunny": { "pexels": 4886897, "width": 1600, "alt": "أرنوب قماش أبيض قاعد على بطاطين متطبقة", "credit": "kaboompics" },

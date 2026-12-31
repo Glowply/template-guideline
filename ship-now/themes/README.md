@@ -55,7 +55,10 @@ The shop, category and search pages' empty state is store-wide, in glowply-dashb
 
 `tools/layout-kit.php` builds what every store page needs (header, footer, product page, shop page, cart, checkout and account pages, product cards, trust row), so a new theme only describes what makes it different. A theme that uses it has `"kit": true` in theme.json, and a short `layout.php` that sets `$kit`: the header type, card shape, radius, home sections and its own CSS. The options and shared classes are listed at the top of the kit; `khotwa` is the example to copy.
 
-- A second `layout` run on a demo that is already built only refreshes its styles and product-row settings (`{"restyled": …}`). Changed text or structure needs the builder, or a new subsite.
+- A second `layout` run on a demo that is already built only refreshes its styles, the page's own photos and its product-row settings (`{"restyled": …}`). A changed text needs the builder or `ability run breakdance/edit-post` on that one element; changed structure needs a new subsite.
+- To swap a photo on a built demo, change its id or `width` in the demo file, then run `data` and, for a photo that's on the page itself, `layout`. `data` imports a photo again only when its size in the file changed, or when the one it has is over 500 KB or a PNG; a photo that is still too heavy is listed under `heavy`. The old file stays in the subsite's media.
+- A removed css rule stays live after a restyle: to undo one, write a rule that replaces it.
+- To rename a product, rename it on the subsite first (`wp post update <id> --post_title=…`): `data` finds products by name, and would add a second one.
 - A change to the kit reaches a built demo only when its `layout` step runs again.
 - Product photos on cards load as 300×300 squares, on the library and on stores, and a template can't change that setting on a store. Keep cards near square and about 300px wide or less, and choose product photos whose subject sits in the middle.
 - On a store, a category without a photo gets an embedded grey picture (`data:image/svg…`), not an empty image. `{{nophoto}}` covers both.

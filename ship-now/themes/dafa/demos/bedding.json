@@ -23,7 +23,7 @@
     "p_knit": { "pexels": 6707630, "width": 1600, "alt": "بطانية تريكو وردي بغرز كبيرة على كرسي", "credit": "Mikhail Nilov" },
     "p_throw": { "pexels": 18777743, "width": 1600, "alt": "مفرش تريكو بيج بشراشيب على سرير أبيض", "credit": "Q W" },
     "p_towels": { "pexels": 4210372, "width": 1600, "alt": "أربع فوط بيج مطبقة على كرسي أبيض صغير", "credit": "Kaboompics" },
-    "p_stripe": { "pexels": 6127439, "width": 1600, "alt": "فوطتين مقلمين أبيض وبرتقالي فاتح على سلة خوص", "credit": "Rachel Claire" }
+    "p_stripe": { "pexels": 6127439, "width": 1200, "alt": "فوطتين مقلمين أبيض وبرتقالي فاتح على سلة خوص", "credit": "Rachel Claire" }
   },
   "categories": [
     { "slug": "sheets", "name": "ملايات وأطقم سرير", "photo": "cat_sheets" },

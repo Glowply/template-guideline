@@ -27,7 +27,7 @@
  *
  * Builds: the empty-state block, the home page, header, footer, product and shop
  * templates, and the cart, checkout and account pages as builder pages. Run again on a
- * finished demo, it only refreshes the styles and the product rows' settings.
+ * finished demo, it only refreshes the styles, the page's own photos and the product rows' settings.
  *
  * Shared classes a theme can use: -block, -head, -h2, -more, -btn, -btn-light,
  * -products. Category tiles are the theme's own: a loop with class -cat-grid (needed
@@ -51,8 +51,8 @@ if (empty($build['photos'])) {
     echo wp_json_encode(['error' => 'Run the data step first: no photos saved.']);
     return;
 }
-// On a subsite that already has its layout, only the styles and the product rows' settings are
-// refreshed: a second full run would add a second home page, header and templates.
+// On a subsite that already has its layout, only the styles, the page's own photos and the product rows'
+// settings are refreshed: a second full run would add a second home page, header and templates.
 $restyle = (bool) get_posts(['post_type' => 'breakdance_header', 'post_status' => 'any', 'numberposts' => 1, 'fields' => 'ids']);
 $k = $kit + ['background' => '', 'card_align' => 'start', 'card_button' => 'outline', 'heading' => [32, 24, 700], 'shop_columns' => [4, 3, 2],
     'header' => 'row', 'titlebar' => 'plain', 'footer' => '', 'css' => ''];
@@ -425,6 +425,18 @@ $rowOps = function ($pid, $empty) use ($all, $set, $k) {
     }
     return $ops;
 };
+// The page's own photos, in the theme's order. The category tiles' image is in the loop's own block, not in this list.
+$photoOps = function ($pid) use ($all, $set, $k, $build, &$warnings) {
+    $ops = [];
+    $images = $all($pid, 'FImage');
+    if (count($images) !== count($k['photos'])) { $warnings[] = ['photos', count($images) . ' images on the page, ' . count($k['photos']) . ' roles in the theme']; }
+    foreach (array_slice($images, 0, count($k['photos'])) as $i => $id) {
+        $image = ['from' => 'media_library', 'media' => ['id' => $build['photos'][$k['photos'][$i]]], 'alt' => 'from_media_library'];
+        if ($i === 0) { $image['lazy_load'] = false; }
+        $ops[] = $set($id, ['content' => ['image' => $image]]);
+    }
+    return $ops;
+};
 if ($restyle) {
     $sheet = '';
     foreach (array_merge(array_column($k['home'], 6), [$headerHtml, $footerHtml, $productHtml]) as $markup) {
@@ -432,7 +444,7 @@ if ($restyle) {
     }
     $r = $run('breakdance/insert-stylesheet', ['stylesheet' => $whole($fill($sheet))]);
     $home = (int) get_option('page_on_front');
-    $edit($home, $rowOps($home, 0));
+    $edit($home, array_merge($photoOps($home), $rowOps($home, 0)));
     echo wp_json_encode(['restyled' => $home, 'warnings' => array_merge($warnings, $r['warnings'] ?? [])], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     return;
 }
@@ -475,15 +487,7 @@ foreach ($k['home'] as [$bg, $top, $bottom, $ptop, $pbottom, $full]) {
 $ids = array_column($edit($pid, $ops)['results'], 'element_id');
 $out['sections'] = $ids;
 foreach ($k['home'] as $i => $s) { $html($pid, $shared[$s[6]] ?? $s[6], $ids[$i]); }
-$ops = [];
-$images = $all($pid, 'FImage'); // the category tiles' image is in the loop's own block, not in this list
-if (count($images) !== count($k['photos'])) { $warnings[] = ['photos', count($images) . ' images on the page, ' . count($k['photos']) . ' roles in the theme']; }
-foreach (array_slice($images, 0, count($k['photos'])) as $i => $id) {
-    $image = ['from' => 'media_library', 'media' => ['id' => $build['photos'][$k['photos'][$i]]], 'alt' => 'from_media_library'];
-    if ($i === 0) { $image['lazy_load'] = false; }
-    $ops[] = $set($id, ['content' => ['image' => $image]]);
-}
-$ops = array_merge($ops, $rowOps($pid, $blockId));
+$ops = array_merge($photoOps($pid), $rowOps($pid, $blockId));
 // WooCommerce's default category («غير مصنف») is left out, whatever its id is on the store.
 $terms = "return [\n    'taxonomy' => 'product_cat',\n    'hide_empty' => true,\n    'exclude' => [(int) get_option('default_product_cat')],\n    'number' => 6,\n    'orderby' => 'name',\n    'order' => 'ASC',\n];";
 foreach ($all($pid, 'TermLoopBuilder') as $id) {

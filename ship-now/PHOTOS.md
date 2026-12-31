@@ -63,7 +63,7 @@ How to choose the photos for a theme or a demo. Written 2026-11-11. [BUILD-PROMP
 
 - **Resolution:** at least 1280px on the long side. Pixabay's API files stop at 1280px, which is enough everywhere except a full-width hero on a large screen. For Lamaa's hero, a landscape Pixabay photo (1280 wide) is acceptable, and a Pexels photo at 1920 is better.
 - **Format:** JPEG. Skip PNG files: they're large and uncompressed.
-- **Weight:** check the attachment after import. Over 500 KB, pick another photo.
+- **Weight:** 500 KB at most. The `data` step lists heavier photos under `heavy`: ask Pexels for a smaller `width` (1200 to 1300 is enough for a product or half a hero), or pick another photo. Pixabay has only the one size. A Pexels photo stored as PNG comes in as JPEG.
 - **Crops:** every slot is cropped to its shape, so check that nothing important sits at an edge.
 - A new theme adds its slots to this table.
 

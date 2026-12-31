@@ -12,18 +12,18 @@
   "photos": {
     "hero": { "pixabay": 5259680, "alt": "قماش ساتان بني غامق بطيّات ملفوفة", "credit": "дмитрий1511" },
     "mosaic_1": { "pexels": 7256120, "width": 1200, "alt": "روج وبودرة وفاونديشن وفرش مترتبين على خلفية خوخي", "credit": "DS stories" },
-    "mosaic_2": { "pixabay": 7014582, "alt": "فرشتين ميكب وحواليهم بودرة وردي طايرة", "credit": "MurrrPhoto" },
+    "mosaic_2": { "pixabay": 7191855, "alt": "فرشة ميكب كبيرة وحواليها بودرة وردي طايرة على خلفية سودا", "credit": "saidbenchidmia2" },
     "mosaic_3": { "pexels": 7670768, "width": 1200, "alt": "علبة بودرة وأنبوبة بغطا دهبي على طبق مدوّر بيج", "credit": "alleksana" },
     "mosaic_4": { "pixabay": 1063136, "alt": "باليت بلاشر بدرجات وردي وطوبي", "credit": "sjajolika" },
     "mosaic_5": { "pixabay": 7512332, "alt": "إيدين ماسكة فرشة صغيرة وباليت", "credit": "OlgaVolkovitskaia" },
     "cat_face": { "pexels": 7256060, "width": 1000, "alt": "فاونديشن وكونسيلر وبودرة قدام حيطة خوخي", "credit": "DS stories" },
     "cat_lips": { "pixabay": 9965340, "alt": "مسحة روج أحمر غامق على ورق أبيض", "credit": "Solarselle77" },
     "cat_eyes": { "pixabay": 1768790, "alt": "ظلال عيون وفرش ومكبس رموش على خلفية بيضا", "credit": "kinkates" },
-    "p_lipstick": { "pexels": 7664873, "width": 1400, "alt": "روج نود مفتوح وغطاه الأسود على قماش بيج", "credit": "solod_sha Content creator" },
+    "p_lipstick": { "pexels": 7664873, "width": 1200, "alt": "روج نود مفتوح وغطاه الأسود على قماش بيج", "credit": "solod_sha Content creator" },
     "p_lipset": { "pexels": 7256118, "width": 1400, "alt": "روجين، وردي وطوبي، ومعاهم قلم شفايف على خلفية خوخي", "credit": "DS stories" },
     "p_highlighter": { "pexels": 4938498, "width": 1400, "alt": "علبة هايلايتر بودرة مفتوحة بلون شمبانيا", "credit": "kaboompics" },
     "p_quad": { "pixabay": 8664712, "alt": "باليت ظلال عيون بأربع درجات ترابية", "credit": "payalshah76" },
-    "p_brush": { "pixabay": 10116976, "alt": "فرشة بودرة بإيد بيج على طبق أبيض في نور الشمس", "credit": "Yana126" },
+    "p_brush": { "pexels": 7256155, "width": 1400, "alt": "تلات فرش ميكب بإيد بيضا وجنبهم علبة بودرة حبيبات على خلفية وردي", "credit": "DS stories" },
     "p_faceset": { "pexels": 7256102, "width": 1400, "alt": "زجاجة فاونديشن وأنبوبة كونسيلر وعلبة بودرة على خلفية خوخي", "credit": "DS stories" }
   },
   "categories": [
@@ -35,7 +35,7 @@
     { "name": "طقم فاونديشن وكونسيلر وبودرة", "price": 890, "sale": 740, "category": "face", "photo": "p_faceset", "featured": false, "description": "تلات حاجات من درجة واحدة: فاونديشن سايل، كونسيلر بفرشة، وبودرة بمراية. ابعتيلنا على واتساب لو محتارة في الدرجة." },
     { "name": "طقم روجين وقلم شفايف", "price": 520, "sale": 430, "category": "lips", "photo": "p_lipset", "featured": false, "description": "وردي للنهار وطوبي للسهرة، ومعاهم قلم تحديد. ارسمي الحدود الأول وبعدين حطّي الروج." },
     { "name": "باليت ظلال ترابية، 4 درجات", "price": 340, "sale": 285, "category": "eyes", "photo": "p_quad", "featured": true, "description": "أربع درجات مطفية بين البيج والبني والخوخي، في علبة صغيرة بغطا شفاف." },
-    { "name": "فرشة بودرة بإيد بيج", "price": 210, "sale": null, "category": "face", "photo": "p_brush", "featured": true, "description": "شعر كثيف وناعم للبودرة والبلاشر. اغسليها كل أسبوع وسيبيها تنشف نايمة على فوطة." },
+    { "name": "طقم 3 فرش بإيد بيضا", "price": 320, "sale": null, "category": "face", "photo": "p_brush", "featured": true, "description": "واحدة للبودرة، وواحدة للبلاشر، وواحدة صغيرة للعيون. اغسليهم كل أسبوع وسيبيهم ينشفوا نايمين على فوطة." },
     { "name": "هايلايتر بودرة، شمبانيا", "price": 380, "sale": null, "category": "face", "photo": "p_highlighter", "featured": true, "description": "بودرة مضغوطة بلمعة هادية. مسحة خفيفة على أعلى الخد بفرشة صغيرة تكفي." },
     { "name": "روج مطفي، نود وردي", "price": 260, "sale": null, "category": "lips", "photo": "p_lipstick", "featured": true, "description": "نود مايل للوردي بملمس مطفي. لو شفايفك ناشفة، حطّي مرطّب قبله بخمس دقايق." }
   ],

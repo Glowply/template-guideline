@@ -20,7 +20,7 @@
     "p_shirtdress": { "pexels": 4428388, "width": 1600, "alt": "قميص طويل لبني مقلم بحزام أبيض مفرود على الأرض", "credit": "Engin Akyurt" },
     "p_coat": { "pexels": 14577586, "width": 1600, "alt": "بالطو وردي فاتح مفرود جنبه جينز وشنطة", "credit": "Pegah Sharifi" },
     "p_shirt": { "pixabay": 4792226, "width": 1600, "alt": "راجل لابس قميص أبيض بكم طويل وبنطلون بيج", "credit": "Engin_Akyurt" },
-    "p_sweater": { "pexels": 8159428, "width": 1600, "alt": "بلوفر رجالي أزرق مفرود جنبه جزمة بني", "credit": "Nyara Aquino" },
+    "p_sweater": { "pexels": 8159428, "width": 1000, "alt": "بلوفر رجالي أزرق مفرود جنبه جزمة بني", "credit": "Nyara Aquino" },
     "p_raincoat": { "pixabay": 5206355, "width": 1600, "alt": "جاكيت مطر أصفر للأطفال مبطن مقلم وجنبه جينز صغير", "credit": "MockupLab" },
     "p_booties": { "pixabay": 2047596, "width": 1600, "alt": "لكلوك تريكو وردي فوق هدوم بيبي مطبقة", "credit": "TerriC" }
   },
