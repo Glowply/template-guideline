@@ -60,6 +60,88 @@ How to choose the photos for a theme or a demo. Written 2026-11-11. [BUILD-PROMP
 | «خطوة» Khotwa | hero | wide, 3:2 | Very dark all round, one shoe or pair in the middle, the bottom quarter empty: the headline sits there. Pexels at 1920. |
 | «خطوة» Khotwa | guide | square or 4:5 | Shoes being worn, cropped below the face. |
 | «خطوة» Khotwa | categories, products | any | Tiles crop wide or square, cards load as 300×300 squares, so keep the shoe in the middle. |
+| «رونق» Rawnaq | hero | portrait (2:3) | Bottles or jars on a shelf or tray, warm and calm, the products in the lower two thirds. Import at 1400. |
+| «رونق» Rawnaq | side_1 | landscape (3:2) | Dark or mid-tone, the subject away from the bottom third (the banner's title sits there under a shade). Import at 1200. |
+| «رونق» Rawnaq | side_2 | landscape (3:2) | Same rules as side_1, a different product. Import at 1200. |
+| «رونق» Rawnaq | products | any | Cards crop to 1:1, so keep the product in the middle. |
+| «لونيفا» Luneva | hero | landscape (3:2) | A dark, plain texture such as satin or velvet, no product and no writing: the headline sits in the middle, under a shade of the Footer colour. Import at 1920. |
+| «لونيفا» Luneva | mosaic_1 | landscape or square | Products or colour, warm. Right column, top. Import at 1000. |
+| «لونيفا» Luneva | mosaic_2 | landscape or square | Right column, bottom. Import at 1000. |
+| «لونيفا» Luneva | mosaic_3 | portrait (2:3) | The subject in the middle: the tall centre, its ends are round, so keep the top and bottom empty. Import at 1200. |
+| «لونيفا» Luneva | mosaic_4 | landscape or square | Left column, top. Import at 1000. |
+| «لونيفا» Luneva | mosaic_5 | landscape or square | Left column, bottom. Import at 1000. |
+| «لونيفا» Luneva | products | any | Cards crop to 1:1, so keep the product in the middle. |
+| «ندى» Nada | hero | landscape or square | Plain bottles in soft light with a little green, the products near the centre and nothing important in the corners (they are cut round). Import at 1800. |
+| «ندى» Nada | step_1 | portrait or square | The subject in the middle: washing. Import at 1000. |
+| «ندى» Nada | step_2 | portrait or square | The subject in the middle: a toner bottle. Import at 1000. |
+| «ندى» Nada | step_3 | portrait or square | The subject in the middle: serum, hands with a dropper. Import at 1000. |
+| «ندى» Nada | step_4 | portrait or square | The subject in the middle: cream or lotion on a hand. Import at 1000. |
+| «ندى» Nada | products | any | Cards crop to 4:5, so keep the product in the middle. |
+| «لوز» Louz | hero_main | portrait (2:3) | The bag held or worn, the bag a little below the middle, no face. Shown full height at the right edge. Import at 1600. |
+| «لوز» Louz | hero_side | portrait (2:3) | A second bag photo in similar light, cropped to a narrow 1:2 strip: keep the bag left of the middle. Import at 1200. |
+| «لوز» Louz | products | any | Cards crop to 4:5, so keep the product in the middle. |
+| «نقش» Naqsh | hero | portrait (2:3) | Dark and even in tone, the piece worn (hand, neck or ear) and right of the middle, no face. It fades into the Footer colour on its right edge on a desktop and at the bottom on a phone. Import at 1600. |
+| «نقش» Naqsh | care | portrait or square | One piece lying on light fabric, near the middle. Import at 1400. |
+| «نقش» Naqsh | products | any | Cards crop to 1:1, so keep the product in the middle. |
+| «ليان» Layan | hero | landscape (3:2) | One person right of the middle, a calm wall or curtain on the left where the headline goes. Import at 2000. |
+| «ليان» Layan | style_1 | any | The styling band's piece worn one way. Shown square from the top of the photo: head at the top, room on both sides. Import at 1400. |
+| «ليان» Layan | style_2 | any | The same kind of piece worn another way. Shown square: keep the person inside the photo's middle square, or a little left of it. Import at 1400. |
+| «ليان» Layan | products | any | Cards crop to 4:5, so keep the product in the middle. |
+| «خزانة» Khazana | hero | portrait (2:3) or square | One person or outfit in the lower two thirds, plain sky or wall behind. Fills the left half on desktop, the top on phones. Import at 1600. |
+| «خزانة» Khazana | banner_1 | any shape | The subject a little left of the middle (cropped tall on desktop, wide on phones). Import at 1600. |
+| «خزانة» Khazana | banner_2 | wide (3:2) | Folded clothes or fabric, fills the whole frame. Import at 1600. |
+| «خزانة» Khazana | banner_3 | portrait or square | Shelves, a rack, one outfit. Import at 1200. |
+| «خزانة» Khazana | products | any | Cards crop to 1:1, so keep the product in the middle. |
+| «نبض» Nabd | hero | wide (3:2) | One person from the head to the hips in the middle, plain light wall behind (it blends into the frame). Import at 1600. |
+| «نبض» Nabd | fit_1 | portrait or square | A loose piece being worn, plain background. Import at 1200. |
+| «نبض» Nabd | fit_2 | portrait or square | A regular-fit piece being worn, subject in the middle. Import at 1200. |
+| «نبض» Nabd | products | any | Cards crop to 5:6, so keep the product in the middle. |
+| «رصين» Raseen | hero | portrait (2:3) | One person from the head to the hips in the middle, plain white or light grey wall (it blends into the grey). Import at 1600. |
+| «رصين» Raseen | looks | portrait (2:3 or 4:5) | One full outfit being worn, any background. Import at 1600. |
+| «رصين» Raseen | products | any | Cards crop to 4:5, so keep the product in the middle. |
+| «عبير» Abeer | hero | portrait (2:3) | One object in the lower half, plain background: it stands inside the hero circle. Import at 1000. |
+| «عبير» Abeer | hero_small | any | A close-up that survives a portrait 5:6 crop from its centre, lighter or darker than the hero photo, which it overlaps. Import at 800. |
+| «عبير» Abeer | story | any | Square crop from the centre, one object or a small group, not too dark: it sits on the dark band. Import at 1200. |
+| «عبير» Abeer | products | any | Cards crop to 1:1, so keep the product in the middle. |
+| «هالة» Hala | hero | tall portrait (1:2 on desktop, a wide 2:1 strip from its middle on phones) | One hand or product in the middle. Import at 1000. |
+| «هالة» Hala | banner_1 | any | Square crop from the centre, any light: it is darkened to under half and white text sits on its lower half. Import at 1000. |
+| «هالة» Hala | banner_2 | any | Same as banner_1, a different subject. Import at 1000. |
+| «هالة» Hala | products | any | Cards crop to 1:1, so keep the product in the middle. |
+| «أساس» Asas | hero | any | Very wide and very light (white or pale wall): the clothes on the left half, the right half empty for the text. On phones the left part shows above the text. Import at 1920. |
+| «أساس» Asas | products | any | Cards crop to 4:5, so keep the product in the middle. |
+| «تالا» Talla | hero | portrait (2:3 or 3:4) | One woman from the waist or knees up, head near the top, on a plain warm background; the bottom fifth is covered by the facts strip. Import at 1200. |
+| «تالا» Talla | story | any shape | The subject in the middle: a mirror, a rail, a scene. Shown almost square on desktop and 4:3 on phones. Import at 1600. |
+| «تالا» Talla | products | any | Cards crop to 4:5, so keep the product in the middle. |
+| «توتة» Toota | hero | any | Flat-lay or close-up of baby clothes filling the whole frame, no child's face; a tall photo works best, because desktop shows its middle band and phones almost all of it. Import at 1920. |
+| «توتة» Toota | gift | wide (3:2) or square | A gift, a toy or folded blankets, the subject in the middle. Import at 1600. |
+| «توتة» Toota | products | any | Cards crop to 1:1, so keep the product in the middle. |
+| «مدينة» Madina | hero | upright (2:3 or 3:4) | One person head to foot in the middle, in dark or strong colours, on a plain pale background: the pale background disappears and the giant word shows behind the person. Any other photo stays a full upright photo in front of the word. Import at 1600. |
+| «مدينة» Madina | feature | upright or square | One person in one-colour clothes on a plain grey or beige background, room on every side. Import at 1600. |
+| «مدينة» Madina | products | any | Cards crop to 4:5, so keep the product in the middle. |
+| «ياسمين» Yasmin | hero | wide (3:2 or wider) | One or two people from the waist up in the left half, plain sky or wall on the right where the text sits. Import at 1920. |
+| «ياسمين» Yasmin | day | upright | One person in a daytime dress, head in the top quarter. Shown 4:5. Import at 1200. |
+| «ياسمين» Yasmin | evening | upright | One person in an occasion dress, head in the top quarter. Shown 4:5. Import at 1200. |
+| «ياسمين» Yasmin | products | any | Cards crop to 4:5, so keep the product in the middle. |
+| «دفا» Dafa | hero | wide (3:2) | A made bed or another calm corner of the house, the subject in the middle; shown almost square, in the left half. Import at 1600. |
+| «دفا» Dafa | summer | upright or square | Light bedding, the subject in the lower half; white text over the bottom. Import at 1400. |
+| «دفا» Dafa | winter | upright or square | A blanket close up; white text over the bottom. Import at 1200. |
+| «دفا» Dafa | bath | wide or square | Towels in the middle; white text over the bottom. Import at 1200. |
+| «دفا» Dafa | mattress | wide (3:2 or wider) | A bed seen from the side or above, the subject in the left half; white text on the right. Import at 1400. |
+| «دفا» Dafa | products | any | Cards crop to 3:4, so keep the product in the middle. |
+| «مشية» Mashya | hero | wide (3:2) | One pair of shoes, dark and warm, the shoes in the middle or left; the right edge fades into the footer colour. Import at 1920. |
+| «مشية» Mashya | products | any | Cards crop to 1:1, so keep the product in the middle. |
+| «صدى» Sada | hero | wide (3:2) | One bag held or worn, in the left half, no face needed; the right half plain, the headline sits there. Import at 1920. |
+| «صدى» Sada | products | any | Cards crop to 3:4, so keep the product in the middle. |
+| «حركة» Harka | hero | wide (3:2 or wider) | One person in the clothes in the left half, plain light background on the right, the headline sits there. Import at 1920. |
+| «حركة» Harka | band_1 | portrait (4:5) | People wearing the clothes, plain background. |
+| «حركة» Harka | band_2 | portrait (4:5) | A shirt or T-shirt being measured with a tape, close up, no face needed. |
+| «حركة» Harka | outfit | wide (7:5) | One full outfit on a person. |
+| «حركة» Harka | piece_1 | portrait (5:6) | The outfit's first piece, close. |
+| «حركة» Harka | piece_2 | portrait (5:6) | The outfit's second piece, close. |
+| «حركة» Harka | closing | wide (3:1 works) | Clothes on a rack or a street scene, nothing important on the right. Import at 1920. |
+| «حركة» Harka | products | any | Cards crop to 5:6, so keep the product in the middle. |
+| «خرز» Kharaz | hero | wide (3:2) | One piece worn or held, in the middle of the left half, plain dark background; it fills the left side on computers and the top on phones. Import at 1920. |
+| «خرز» Kharaz | products | any | Cards crop to 1:1, so keep the product in the middle. |
 
 - **Resolution:** at least 1280px on the long side. Pixabay's API files stop at 1280px, which is enough everywhere except a full-width hero on a large screen. For Lamaa's hero, a landscape Pixabay photo (1280 wide) is acceptable, and a Pexels photo at 1920 is better.
 - **Format:** JPEG. Skip PNG files: they're large and uncompressed.
