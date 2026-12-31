@@ -2,6 +2,7 @@
   "name": "لمعة",
   "name_en": "Lamaa",
   "mood": "Luxe and editorial, deep tones. Full-bleed photo hero with a dark overlay, centred-logo header, collection photo beside products, quote band on the Footer colour, sharp corners.",
+  "hand_built": ["lamaa-perfume"],
   "fonts": {
     "heading": "gfont-markazitext",
     "body": "gfont-ibmplexsansarabic"

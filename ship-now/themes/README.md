@@ -70,6 +70,17 @@ The shop, category and search pages' empty state is store-wide, in glowply-dashb
 
 Saved on 2026-12-30: the 17 templates added to the library between 10 and 17 December, which had no source in this repo. They use 12 layouts (Abeer, Atheer, Dar Aloud and Sakina share one; Rawnaq, Nada and Luneva share another). A copy can restore or compare a design. To make a new store type from it, it needs a layout file. Most of their photos have no recorded source, so don't reuse them.
 
+## The layout list
+
+The Overview page of Glowply Websites (on the library's main site, from glowply-websites-manager 1.13.0) shows which layout each design is built on. The library can't see these files, so send it the list after adding a theme, a demo file or a saved copy, once the design is in the feed:
+
+```
+node tools/layout-list.js            # check the list
+node tools/layout-list.js command    # print the command, then run it with the library's wp-cli tool
+```
+
+It replaces one option on the main site (`gwm_layout_records`) and nothing else. A design built by hand before demo files existed is named in its theme.json under `hand_built`.
+
 ## The real-store check
 
 [OWNER-RULES.txt](../../OWNER-RULES.txt) rule 7: a theme is judged on a store, not on its demo. Before a new theme or a layout change goes to the owner, run it once per theme (its demos share the layout), from `ship-now/`:

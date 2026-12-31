@@ -2,6 +2,7 @@
   "name": "نسمة",
   "name_en": "Nesma",
   "mood": "Soft, airy, calm. Split hero with the photo beside the headline, rounded corners (12px), light Surface bands, a story block about the store, bordered trust cards, footer on the Footer colour.",
+  "hand_built": ["nesma-fashion"],
   "fonts": {
     "heading": "gfont-readexpro",
     "body": "gfont-tajawal"
