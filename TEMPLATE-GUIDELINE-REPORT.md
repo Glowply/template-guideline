@@ -175,7 +175,7 @@ The full plan, with what's left and in what order, is in the [Template Library E
 
 **Order of work:** finish «لمعة», then each remaining design with its first demo, then the rest of the Phase 1 demos, then the switch-over, then Phase 2. A design is about one long session plus your review. A demo is mostly photo hunting and copy, and demos can run in parallel sessions.
 
-**Switch-over:** new demos go into the feed deactivated as they pass checks. When Phase 1 is complete, one call deactivates the 28 old templates (plus supa, samba and elements) and another activates the 22 new ones. Reversing the two calls undoes it. Old subsites are deactivated, never deleted, because live stores still load their photos from them.
+**Switch-over:** new demos go into the feed deactivated as they pass checks. When Phase 1 is complete, one call deactivates the 28 old templates (plus supa, samba and elements) and another activates the 22 new ones. Reversing the two calls undoes it. Old subsites are deactivated, never deleted, because live stores still load their photos from them. On 2026-12-31 the owner had the 30 old entries deleted from the Glowply Websites list; their subsites stay online. The list as it was is saved on the library main site in the `gwm_backup_20261231_before_delete_old` option.
 
 **Left out for now:** dark designs, food ordering features (delivery areas, time slots, minimum order), digital code delivery, and EasyOrders' dropshipping extras.
 
