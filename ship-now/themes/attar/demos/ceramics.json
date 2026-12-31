@@ -1,0 +1,61 @@
+{
+  "theme": "attar",
+  "slug": "attar-ceramics",
+  "auto": "2026-12-31",
+  "for": "gifts-handmade",
+  "title": "Attar",
+  "picker": { "name": "عطّار · فخار وخزف يدوي", "categories": ["ecommerce", "handmade"] },
+  "palettes": [
+    { "text": "#1F2823", "button": "#2C6350", "footer": "#1C382E", "accent": "#F4CF7A", "surface": "#ECE4D4" },
+    { "name": "Terracotta / فخاري", "text": "#2B1A13", "button": "#A8472A", "footer": "#3B1D14", "accent": "#F3C9A8", "surface": "#F1E4D8" },
+    { "name": "Cobalt / أزرق زهري", "text": "#161E33", "button": "#2B4C8C", "footer": "#16264A", "accent": "#F2D49B", "surface": "#E4E8F0" }
+  ],
+  "photos": {
+    "hero": { "pexels": 11889250, "width": 1600, "alt": "فازة خزف خضرا لامعة واقفة على خلفية فاتحة", "credit": "Andreea Ch" },
+    "story": { "pexels": 11889254, "width": 1600, "alt": "طبق خزف أبيض عليه ورق شجر مرسوم بخط رمادي من قريب", "credit": "Andreea Ch" },
+    "cat_plates": { "pexels": 11889260, "width": 1200, "alt": "أربع أطباق خزف حمرا بحرف فاتح فوق بعض", "credit": "Andreea Ch" },
+    "cat_bowls": { "pexels": 11889330, "width": 1200, "alt": "سلطانية فخار بيضا عليها بقع صفرا", "credit": "Andreea Ch" },
+    "cat_vases": { "pexels": 11889304, "width": 1200, "alt": "فازة خزف بنفسجي بودنين وجنبها فرع شجر", "credit": "Andreea Ch" },
+    "p_vase": { "pexels": 11889250, "width": 1300, "crop": [0, 0.26, 1, 0.667], "alt": "فازة خزف خضرا برقبة قصيرة ولمعة خفيفة", "credit": "Andreea Ch" },
+    "p_cups": { "pexels": 11889246, "width": 1500, "crop": [0.08, 0.267, 0.84, 0.56], "alt": "كوبايتين فخار بني وبيج فوق بعض", "credit": "Andreea Ch" },
+    "p_wreath": { "pexels": 11889296, "width": 1300, "crop": [0, 0.18, 1, 0.667], "alt": "طبق فخار برتقالي عليه إكليل ورق شجر أسود", "credit": "Andreea Ch" },
+    "p_bowl": { "pexels": 11889259, "width": 1300, "crop": [0, 0.333, 1, 0.667], "alt": "سلطانية خزف خضرا فيها لون نحاسي", "credit": "Andreea Ch" },
+    "p_leaf": { "pexels": 11889249, "width": 1400, "crop": [0, 0.295, 0.9, 0.6], "alt": "طبق خزف أبيض بحرف بني وعليه تلات ورقات مرسومين", "credit": "Andreea Ch" },
+    "p_yellow": { "pexels": 11889248, "width": 1300, "crop": [0, 0.29, 1, 0.667], "alt": "طبق خزف أصفر بخط غامق مايل", "credit": "Andreea Ch" }
+  },
+  "categories": [
+    { "slug": "plates", "name": "أطباق", "photo": "cat_plates" },
+    { "slug": "bowls-cups", "name": "سلاطين وكوبايات", "photo": "cat_bowls" },
+    { "slug": "vases", "name": "فازات", "photo": "cat_vases" }
+  ],
+  "products": [
+    { "name": "كوبايتين فخار بني وبيج", "price": 260, "sale": 220, "category": "bowls-cups", "photo": "p_cups", "featured": true, "description": "كوبايتين من غير إيد بيركبوا فوق بعض، نصهم مطلي ونصهم بلون الطين." },
+    { "name": "طبق فخار بإكليل ورق", "price": 240, "sale": 200, "category": "plates", "photo": "p_wreath", "featured": true, "description": "طبق بلون الفخار ومرسوم عليه إكليل ورق أسود. ينفع للتقديم أو يتعلّق على الحيطة." },
+    { "name": "سلطانية خزف خضرا", "price": 220, "sale": null, "category": "bowls-cups", "photo": "p_bowl", "featured": true, "description": "سلطانية صغيرة طلاها أخضر داخل فيه لون نحاسي. للمكسرات أو الشوربة." },
+    { "name": "فازة خزف خضرا", "price": 480, "sale": null, "category": "vases", "photo": "p_vase", "featured": true, "description": "فازة برقبة قصيرة وطلا أخضر لامع. حلوة لوحدها أو بفرع واحد." },
+    { "name": "طبق أبيض بتلات ورقات", "price": 210, "sale": 175, "category": "plates", "photo": "p_leaf", "featured": false, "description": "طبق أبيض بحرف بني، والورق مرسوم عليه بخط رفيع." },
+    { "name": "طبق أصفر بخط", "price": 190, "sale": 160, "category": "plates", "photo": "p_yellow", "featured": false, "description": "طبق صغير أصفر وعليه خط غامق مايل. للحلويات أو المفاتيح جنب الباب." }
+  ],
+  "text": {
+    "strip": "أطباق وسلاطين وفازات معمولة بالإيد",
+    "hero_title": "فخار معمول على مهل",
+    "hero_lead": "أطباق وسلاطين وكوبايات وفازات بألوان وطلا مختلف. هدية لحد بتحبه، أو حاجة حلوة لبيتك.",
+    "hero_button": "شوف القطع",
+    "cats_title": "من الرف",
+    "featured_title": "قطع اخترناها",
+    "see_all": "شوف الكل",
+    "story_title": "مفيش قطعة زي التانية",
+    "story_body": "الشغل اليدوي بيبان في التفاصيل: حرف مش مستقيم أوي، ولون أغمق سنة في حتة. اغسل القطعة بإيدك بإسفنجة ناعمة، وبلاش تنقلها من السخن للساقع مرة واحدة.",
+    "story_button": "شوف كل القطع",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار القطعة، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "عايز طقم أو لون معيّن لهدية؟ اسألنا قبل ما تطلب.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "حسب السياسة المكتوبة في المتجر، اقراها قبل ما تطلب.",
+    "footer_line": "أطباق وسلاطين وكوبايات وفازات من الفخار والخزف، معمولة بالإيد.",
+    "empty_title": "القطع لسه في الفرن",
+    "empty_state": "بنجهّز أول مجموعة. ارجع شوفنا قريب."
+  }
+}

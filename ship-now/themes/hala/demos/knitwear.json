@@ -1,0 +1,67 @@
+{
+  "theme": "hala",
+  "slug": "hala-knitwear",
+  "auto": "2026-12-31",
+  "for": "womens-clothing",
+  "title": "Hala",
+  "picker": { "name": "هالة · تريكو حريمي", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#271B15", "button": "#7E4427", "footer": "#38231A", "accent": "#F5DEC4", "surface": "#F3EEE7" },
+    { "name": "Burgundy / نبيتي", "text": "#26161A", "button": "#7E2236", "footer": "#38131C", "accent": "#F6D9DA", "surface": "#F5EEED" },
+    { "name": "Forest / أخضر غامق", "text": "#17201A", "button": "#3B5A46", "footer": "#1E3126", "accent": "#EFE4BE", "surface": "#EEF1EA" }
+  ],
+  "photos": {
+    "hero": { "pexels": 5710038, "width": 1000, "alt": "بنت بقميص أبيض شايلة بلوفرات تريكو مطبّقة فوق بعض", "credit": "Arina Krasnikova" },
+    "banner_1": { "pexels": 10296683, "width": 1200, "alt": "حزام كارديجان كريمي مربوط، والكارديجان مفرود على قماش فاتح", "credit": "Aljona Ovtšinnikova" },
+    "banner_2": { "pexels": 5788366, "width": 1200, "alt": "تلات بلوفرات بيج بغرز مختلفة فوق بعض من قريب", "credit": "Pavel Danilyuk" },
+    "cat_pullover": { "pexels": 5710046, "width": 1200, "alt": "بلوفرات تريكو رمادي وبني محروق مطبّقة على كرسي", "credit": "Arina Krasnikova" },
+    "cat_cardigan": { "pexels": 9323857, "width": 1200, "alt": "كارديجان بيج بضفاير مفرود على ملاية بيضا وعليه ورد أصفر", "credit": "Anastasiya Podkorytova" },
+    "cat_highneck": { "pexels": 6995886, "width": 1400, "crop": [0, 0.17, 1, 0.45], "alt": "إيدين بتظبط رقبة بلوفر هاي كول جملي", "credit": "Alena Shekhovtcova" },
+    "p_camel": { "pexels": 6996083, "width": 1300, "crop": [0, 0, 1, 0.667], "alt": "بلوفر هاي كول جملي بأساور مضلّعة طويلة", "credit": "Alena Shekhovtcova" },
+    "p_rib": { "pexels": 14641423, "width": 1300, "crop": [0, 0.07, 1, 0.667], "alt": "بلوفر مضلّع بني فاتح مفرود على ملاية بيضا", "credit": "Nati" },
+    "p_red": { "pexels": 36129313, "width": 1300, "crop": [0, 0.2, 1, 0.75], "alt": "كارديجان أحمر بزراير متعلّق على شماعة خشب", "credit": "Polina Chistyakova" },
+    "p_flowers": { "pexels": 5807046, "width": 1300, "crop": [0, 0.1, 1, 0.667], "alt": "كارديجان بيج عليه ورد وورق شجر بارزين بالتريكو", "credit": "Ksenia Chernaya" },
+    "p_belt": { "pexels": 10296685, "width": 1500, "crop": [0.08, 0.31, 0.92, 0.69], "alt": "كارديجان كريمي بغرزة عريضة وحزام مربوط على الوسط", "credit": "Aljona Ovtšinnikova" },
+    "p_cream": { "pexels": 3034782, "width": 1300, "crop": [0, 0.333, 1, 0.667], "alt": "بلوفر هاي كول أوف وايت بضفاير وتخريم على الأكمام", "credit": "Patrick Porto" }
+  },
+  "categories": [
+    { "slug": "pullovers", "name": "بلوفرات", "photo": "cat_pullover" },
+    { "slug": "cardigans", "name": "كارديجان", "photo": "cat_cardigan" },
+    { "slug": "high-necks", "name": "هاي كول", "photo": "cat_highneck" }
+  ],
+  "products": [
+    { "name": "هاي كول جملي بأساور طويلة", "price": 890, "sale": 760, "category": "high-necks", "photo": "p_camel", "featured": true, "description": "بلوفر واسع سنة برقبة عالية بتتني، وأساور مضلّعة طويلة. لونه بيمشي مع الجينز والبني." },
+    { "name": "بلوفر مضلّع بني فاتح", "price": 780, "sale": 650, "category": "pullovers", "photo": "p_rib", "featured": true, "description": "غرزة مضلّعة سميكة ورقبة مدوّرة واسعة. البسيه لوحده أو فوق قميص." },
+    { "name": "كارديجان أحمر بزراير", "price": 950, "sale": null, "category": "cardigans", "photo": "p_red", "featured": true, "description": "كارديجان قصير بفتحة V وأربع زراير، بأكمام واسعة سنة وأسورة مضلّعة." },
+    { "name": "كارديجان كريمي بحزام", "price": 1250, "sale": null, "category": "cardigans", "photo": "p_belt", "featured": true, "description": "غرزة عريضة وحزام من نفس التريكو بيتربط على الوسط، من غير زراير." },
+    { "name": "كارديجان بورد بارز", "price": 1150, "sale": 960, "category": "cardigans", "photo": "p_flowers", "featured": false, "description": "كارديجان بيج بفتحة V، والورد والورق معمولين بارزين من نفس الخيط." },
+    { "name": "هاي كول أوف وايت بضفاير", "price": 920, "sale": 790, "category": "high-necks", "photo": "p_cream", "featured": false, "description": "رقبة عالية وضفاير بالطول، وتخريم خفيف على الأكمام. البسي تحته توب سادة." }
+  ],
+  "text": {
+    "search_placeholder": "دوّري على بلوفر أو كارديجان",
+    "hero_pill": "تريكو حريمي",
+    "hero_title": "تريكو يدفّيكي ويليق عليكي",
+    "hero_lead": "بلوفرات وكارديجان وهاي كول بألوان هادية تمشي مع لبسك.",
+    "hero_button": "شوفي التريكو",
+    "banner_1_kick": "بيتربط على الوسط",
+    "banner_1_title": "كارديجان بحزام",
+    "banner_1_link": "شوفي الكارديجان",
+    "banner_2_kick": "من قريب",
+    "banner_2_title": "ضفاير وضلوع وغرز بارزة",
+    "banner_2_link": "شوفي الموديلات",
+    "cats_title": "بتدوّري على إيه؟",
+    "see_all": "عرض الكل",
+    "featured_title": "مختارات الشتا",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري الموديل والمقاس، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "محتارة في المقاس؟ ابعتيلنا مقاس بلوفر بتحبي لبسته ونقارنه لك.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "حسب السياسة المكتوبة في المتجر، اقريها قبل ما تطلبي.",
+    "related_title": "يمشي معاه كمان",
+    "footer_line": "بلوفرات وكارديجان وهاي كول حريمي، ونساعدك في المقاس قبل ما تطلبي.",
+    "empty_title": "التريكو لسه بيتجهّز",
+    "empty_state": "الموديلات هتظهر هنا، ابقي زورينا تاني."
+  }
+}

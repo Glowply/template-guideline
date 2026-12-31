@@ -1,0 +1,65 @@
+{
+  "theme": "khotwa",
+  "slug": "khotwa-rings",
+  "auto": "2026-12-31",
+  "for": "accessories-jewelry",
+  "title": "Khotwa",
+  "picker": { "name": "خطوة · خواتم فضة", "categories": ["ecommerce", "jewelry"] },
+  "palettes": [
+    { "text": "#14181F", "button": "#2E4260", "footer": "#0C0E12", "accent": "#D3DCE8", "surface": "#EEF0F3" },
+    { "name": "Ruby / ياقوتي", "text": "#21131A", "button": "#8A1F3A", "footer": "#1A0A10", "accent": "#F1CDD5", "surface": "#F6EEF0" },
+    { "name": "Emerald / زمردي", "text": "#111E1A", "button": "#1F5C4A", "footer": "#0A1814", "accent": "#CBE6DB", "surface": "#EBF3EF" }
+  ],
+  "photos": {
+    "hero": { "pexels": 32792086, "width": 2200, "crop": [0, 0.27, 1, 0.6], "alt": "خاتم فضة بفص أخضر كبير وحواليه فصوص بيضا على خلفية سودا", "credit": "Kartik Malviya" },
+    "guide": { "pexels": 28142817, "width": 1600, "alt": "إيد لابسة خاتم رفيع بفص صغير على ورق شجر غامق", "credit": "Ivan Georgiev" },
+    "cat_solitaire": { "pexels": 7163729, "width": 1200, "alt": "خاتم بفص مربع وحواليه فصوص صغيرة على خلفية سودا", "credit": "Parcerografo For" },
+    "cat_stones": { "pexels": 3266703, "width": 1200, "alt": "خاتم بفص موف فاتح وحواليه فصوص على شكل وردة", "credit": "Dima Valkov" },
+    "cat_bands": { "pexels": 39326365, "width": 1200, "alt": "تلات خواتم عريضة منقوشة جنب بعض على خشب أسود", "credit": "MYSH Jewelry" },
+    "p_green": { "pexels": 32792086, "width": 2000, "crop": [0.15, 0.3, 0.6, 0.6], "alt": "خاتم فضة بفص أخضر مربع وفصوص بيضا على الجوانب", "credit": "Kartik Malviya" },
+    "p_solitaire": { "pexels": 32792084, "width": 2000, "crop": [0.2, 0.2, 0.6, 0.6], "alt": "خاتم سوليتير فضة بفص أبيض مدوّر", "credit": "Kartik Malviya" },
+    "p_enamel": { "pexels": 32792083, "width": 2000, "crop": [0.19, 0.23, 0.6, 0.6], "alt": "خاتم فضة عريض عليه مينا أزرق وتركواز", "credit": "Kartik Malviya" },
+    "p_three": { "pexels": 32792085, "width": 2000, "crop": [0.2, 0.21, 0.6, 0.6], "alt": "خاتم فضة بفص أبيض كبير وفصين صغيرين على الجنبين", "credit": "Kartik Malviya" },
+    "p_pink": { "pexels": 32792081, "width": 2000, "crop": [0.2, 0.23, 0.6, 0.6], "alt": "خاتم فضة رفيع بفص بيضاوي وردي فاتح", "credit": "Kartik Malviya" },
+    "p_band": { "pexels": 32792082, "width": 2000, "crop": [0.2, 0.25, 0.6, 0.6], "alt": "خاتم فضة عريض بشريط أسود وشريط دهبي", "credit": "Kartik Malviya" }
+  },
+  "categories": [
+    { "slug": "solitaire", "name": "سوليتير", "photo": "cat_solitaire" },
+    { "slug": "coloured-stones", "name": "فصوص ملوّنة", "photo": "cat_stones" },
+    { "slug": "wide-bands", "name": "خواتم عريضة", "photo": "cat_bands" }
+  ],
+  "products": [
+    { "name": "خاتم فضة بفص أخضر", "price": 1850, "sale": null, "category": "coloured-stones", "photo": "p_green", "featured": true, "description": "فص أخضر مربع كبير، وحواليه صفّين فصوص بيضا صغيرة. خاتم للمناسبات بيبان لوحده." },
+    { "name": "خاتم سوليتير فضة", "price": 1250, "sale": null, "category": "solitaire", "photo": "p_solitaire", "featured": true, "description": "فص أبيض مدوّر على دبلة رفيعة. بسيط، وينفع كل يوم." },
+    { "name": "خاتم فضة بالمينا الزرقا", "price": 1350, "sale": null, "category": "wide-bands", "photo": "p_enamel", "featured": true, "description": "خاتم عريض عليه نقش مينا أزرق وتركواز، وفي النص صف فصوص صغيرة." },
+    { "name": "خاتم فضة بتلات فصوص", "price": 1450, "sale": 1290, "category": "solitaire", "photo": "p_three", "featured": true, "description": "فص أبيض كبير في النص، وعلى كل جنب فص صغير على شكل نقطة." },
+    { "name": "خاتم فضة بفص وردي", "price": 1150, "sale": 980, "category": "coloured-stones", "photo": "p_pink", "featured": false, "description": "فص بيضاوي وردي فاتح على خاتم رفيع مرصوص بفصوص صغيرة." },
+    { "name": "خاتم فضة عريض بخط دهبي", "price": 1400, "sale": 1190, "category": "wide-bands", "photo": "p_band", "featured": false, "description": "خاتم عريض فيه شريط أسود وشريط دهبي. للرجالة والبنات اللي بيحبوا الخاتم التقيل." }
+  ],
+  "text": {
+    "strip": "خواتم فضة بفصوص وسادة، ونساعدك تعرف مقاسك",
+    "search_placeholder": "بتدوّر على أي خاتم؟",
+    "hero_title": "خاتم على مقاسك",
+    "hero_lead": "خواتم فضة بفصوص ملوّنة وسوليتير وعريضة، ليك أو هدية لحد غالي عليك.",
+    "hero_button": "شوف الخواتم",
+    "cats_title": "اختار الشكل",
+    "featured_title": "خواتم اخترناها لك",
+    "see_all": "كل الخواتم",
+    "guide_title": "اعرف مقاس صباعك",
+    "guide_1": "لفّ شريط ورق رفيع حوالين صباعك، وعلّم المكان اللي طرفه بيقابله.",
+    "guide_2": "افرد الشريط وقيس من أوله لحد العلامة بالمسطرة، بالمليمتر.",
+    "guide_3": "ابعتلنا الرقم على واتساب نقولك مقاسك. ولو طلعت بين مقاسين، خد الأكبر.",
+    "guide_button": "اختار خاتمك",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار الخاتم والمقاس، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "مش متأكد من المقاس أو من لون الفص؟ اسألنا قبل ما تطلب.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "حسب السياسة المكتوبة في المتجر، اقراها قبل ما تطلب.",
+    "related_title": "خواتم تانية ممكن تعجبك",
+    "footer_line": "خواتم فضة بفصوص وسوليتير وعريضة، ونساعدك تختار مقاسك قبل ما تطلب.",
+    "empty_title": "الخواتم بتتلمّع",
+    "empty_state": "لسه بنجهّز المجموعة، ارجعلنا تاني."
+  }
+}
