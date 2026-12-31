@@ -3,6 +3,36 @@ Set by the owner. They apply to every session that works in template-guideline o
 glowplylibrary.com. Newest first.
 
 ------------------------------------------------------------
+2026-12-31
+------------------------------------------------------------
+9. BUILD TO THE NUMBER ON THE STORE CATEGORIES PAGE, AND STOP THERE.
+   glowply.com admin, Analytics, Store categories, "Template gap", period "All
+   time". The Suggested column says how many templates each category should have.
+   That number is the target: keep building until a category has it, and don't
+   build past it.
+   - It is one template for every 4 stores, rounded up, in categories with 3 or
+     more stores. It grows as stores sign up, so read the page before every batch
+     instead of using a number from an older plan.
+   - A category with no number (fewer than 3 stores) gets no new template.
+   - Look at "Not matched to a category yet" first. Those templates exist but
+     aren't counted, so until they are matched the page asks for too many. Count
+     them yourself before you decide what to build.
+   - A template for a category also counts for the category above it.
+   - The block list (smoking products, underwear and lingerie) wins over the number.
+   - When a category is over its number, build nothing there and tell the owner.
+     Only the owner decides whether one is switched off (rules 4 and 6).
+
+10. IN ONE CATEGORY, EVERY DESIGN HAS ITS OWN LAYOUT.
+   Merchants compare the designs of a category side by side. Two on the same layout
+   look like one design in different colours.
+   - Category here means the store type merchants pick by: the "categories" of the
+     template's feed entry, without "ecommerce".
+   - A layout can be used again in another category, but only once in each.
+   - Before you build a demo, list the layouts its category already uses and pick
+     one that isn't there. If none of the others suits it, make a new layout.
+   - This counts designs that are switched on, and any that wait for sign-off.
+
+------------------------------------------------------------
 2026-11-23
 ------------------------------------------------------------
 7. JUDGE EVERY THEME ON A REAL STORE, NOT ON ITS DEMO.
