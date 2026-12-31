@@ -102,6 +102,7 @@ How to choose the photos for a theme or a demo. Written 2026-11-11. [BUILD-PROMP
 | «عبير» Abeer | hero | portrait (2:3) | One object in the lower half, plain background: it stands inside the hero circle. Import at 1000. |
 | «عبير» Abeer | hero_small | any | A close-up that survives a portrait 5:6 crop from its centre, lighter or darker than the hero photo, which it overlaps. Import at 800. |
 | «عبير» Abeer | story | any | Square crop from the centre, one object or a small group, not too dark: it sits on the dark band. Import at 1200. |
+| «عبير» Abeer | category tiles | wide (5:3) | One object or a small group with space above it: the last of three tiles is a wide strip on phones and shows the lower part of the photo. Import at 1200, or about 1000 left after a `crop`. |
 | «عبير» Abeer | products | any | Cards crop to 1:1, so keep the product in the middle. |
 | «هالة» Hala | hero | tall portrait (1:2 on desktop, a wide 2:1 strip from its middle on phones) | One hand or product in the middle. Import at 1000. |
 | «هالة» Hala | banner_1 | any | Square crop from the centre, any light: it is darkened to under half and white text sits on its lower half. Import at 1000. |
@@ -146,7 +147,7 @@ How to choose the photos for a theme or a demo. Written 2026-11-11. [BUILD-PROMP
 - **Resolution:** at least 1280px on the long side. Pixabay's API files stop at 1280px, which is enough everywhere except a full-width hero on a large screen. For Lamaa's hero, a landscape Pixabay photo (1280 wide) is acceptable, and a Pexels photo at 1920 is better.
 - **Format:** JPEG. Skip PNG files: they're large and uncompressed.
 - **Weight:** 500 KB at most. The `data` step lists heavier photos under `heavy`: ask Pexels for a smaller `width` (1200 to 1300 is enough for a product or half a hero), or pick another photo. Pixabay has only the one size. A Pexels photo stored as PNG comes in as JPEG.
-- **Crops:** every slot is cropped to its shape, so check that nothing important sits at an edge.
+- **Crops:** every slot is cropped to its shape, so check that nothing important sits at an edge. When the object is small in a good photo, cut the photo in the demo file (`crop`, see themes/README.md): Pexels doesn't cut a part for you.
 - A new theme adds its slots to this table.
 
 ## 5. Alt text

@@ -79,6 +79,10 @@ function problems({ demo, theme }) {
     }
     if (!/\p{Script=Arabic}/u.test(ph.alt || '')) p.push(`photos.${role}.alt: Arabic alt text`);
     if (!ph.credit) p.push(`photos.${role}.credit: the photographer`);
+    const c = ph.crop;
+    if (c !== undefined && !(Array.isArray(c) && c.length === 4 && c.every((n) => n >= 0 && n <= 1) && c[2] > 0 && c[3] > 0 && c[0] + c[2] <= 1.0001 && c[1] + c[3] <= 1.0001)) {
+      p.push(`photos.${role}.crop: [left, top, width, height], each 0-1 of the photo, inside it`);
+    }
   }
 
   const cats = demo.categories || [];

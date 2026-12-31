@@ -4,7 +4,9 @@
  * subsite through WP-CLI (`eval`), with `$demo` already set by build-demo.js:
  *
  *   global_settings  the merged set-global-settings payload (palettes + theme fonts)
- *   photos           role => {pixabay + url | pexels + width | ai + prompt + url, alt, credit}
+ *   photos           role => {pixabay + url | pexels + width | ai + prompt + url, alt, credit, crop}
+ *                    crop (optional) [left, top, width, height], each 0-1 of the photo: keep only that
+ *                    part, for a small object in a wide photo. `width` is the whole photo's, before the crop
  *                    (build-demo.js looks up a Pixabay photo's url; an AI photo's url is its fal.ai file)
  *   categories       [{slug, name, photo}]
  *   products         [{name, price, sale, category, photo, featured, description}]
@@ -56,7 +58,7 @@ foreach ($demo['photos'] as $role => $p) {
     // demo file now asks for another size. Photos from before the size was noted down are
     // replaced only when they are too heavy: over 500 KB, or a PNG file.
     $credit = "$source, {$p['credit']}";
-    $key = $source . ' w' . (int) ($p['width'] ?? 0);
+    $key = $source . ' w' . (int) ($p['width'] ?? 0) . (empty($p['crop']) ? '' : ' ' . implode(' ', $p['crop']));
     $have = get_posts(['post_type' => 'attachment', 'post_status' => 'inherit', 'title' => $p['alt'], 'numberposts' => 1,
         'fields' => 'ids', 'meta_key' => '_glowply_photo_credit', 'meta_value' => $credit]);
     if ($have) {
@@ -68,6 +70,12 @@ foreach ($demo['photos'] as $role => $p) {
             continue;
         }
     }
+    if (!empty($p['crop'])) {
+        // The import hands back the file it already has for the same address, which may be cut already:
+        // the crop goes in the address, so another crop starts from the whole photo again.
+        $url .= (strpos($url, '?') === false ? '?' : '&') . 'v=' . substr(md5(implode(' ', $p['crop'])), 0, 8);
+        add_filter('intermediate_image_sizes_advanced', '__return_empty_array'); // The sizes are made after the crop.
+    }
     $r = $import->execute(['url' => $url, 'alt' => $p['alt'], 'title' => $p['alt']]);
     for ($try = 0; $try < 2 && is_wp_error($r) && strpos($r->get_error_message(), '429') !== false; $try++) {
         sleep(8); // Pixabay limits quick downloads.
@@ -77,9 +85,28 @@ foreach ($demo['photos'] as $role => $p) {
         // A few Pexels photos are stored as PNG only; fm=jpg makes Pexels send a JPEG, a tenth of the size.
         $r = $import->execute(['url' => str_replace('.jpeg?', '.png?', $url) . '&fm=jpg', 'alt' => $p['alt'], 'title' => $p['alt']]);
     }
+    remove_filter('intermediate_image_sizes_advanced', '__return_empty_array');
     if (is_wp_error($r)) {
         $out['errors'][] = [$role, $r->get_error_message()];
         continue;
+    }
+    if (!empty($p['crop'])) {
+        require_once ABSPATH . 'wp-admin/includes/image.php';
+        $file = get_attached_file($r['id']);
+        $edit = wp_get_image_editor($file);
+        $done = $edit;
+        if (!is_wp_error($edit)) {
+            $size = $edit->get_size();
+            [$x, $y, $w, $h] = array_map('floatval', $p['crop']);
+            $done = $edit->crop((int) round($x * $size['width']), (int) round($y * $size['height']),
+                (int) round($w * $size['width']), (int) round($h * $size['height']));
+            $done = is_wp_error($done) ? $done : $edit->save($file);
+        }
+        if (is_wp_error($done)) {
+            $out['errors'][] = [$role, 'crop: ' . $done->get_error_message()];
+            continue;
+        }
+        wp_update_attachment_metadata($r['id'], wp_generate_attachment_metadata($r['id'], $file));
     }
     update_post_meta($r['id'], '_glowply_photo_credit', $credit);
     update_post_meta($r['id'], '_glowply_photo_key', $key);
