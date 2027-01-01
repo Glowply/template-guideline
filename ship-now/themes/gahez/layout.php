@@ -340,8 +340,9 @@ $html($hid, <<<'HTML'
 .gahez-search .bde-search-form-v2__form .bde-search-form-v2__button:hover { background: var(--bde-palette-footer); color: #FFFFFF; }
 .gahez-cart { flex-shrink: 0; }
 .gahez-cart img[src*="woocommerce-placeholder"] { opacity: 0; }
-.gahez-cart .bde-mini-cart-toggle { padding-left: 0; padding-right: 0; }
+.gahez-cart .bde-mini-cart-toggle { gap: 8px; padding-left: 0; padding-right: 0; }
 .gahez-cart .bde-mini-cart-toggle__counter { margin: 0; }
+.gahez-cart .bde-mini-cart-toggle__subtotal { margin: 0; }
 @media (max-width: 767px) {
 .gahez-header-row { flex-wrap: wrap; gap: 10px 12px; padding: 10px 16px 12px; }
 .gahez-logo-slot { order: 1; max-width: 120px; }

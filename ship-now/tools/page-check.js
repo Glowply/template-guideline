@@ -5,13 +5,13 @@
  *   node tools/page-check.js themes/toota/demos/party.json            all of it
  *   node tools/page-check.js themes/toota/demos/party.json home       only home | shop | product | cart | palettes
  *
- * Opens home, shop, the first product and the cart at 1440 and 390, and the home page in every
+ * Opens home, shop, a product (one on sale, if there is one) and the cart at 1440 and 390, and the home page in every
  * alternative palette at 1440. Full-page pictures and a report go to real-store/runs/pages-<slug>/
  * (not committed). Exit code 1 when a page has a problem a script can see: not HTTP 200, sideways
  * scroll, text cut off, a photo that did not load, a placeholder photo, English words, an empty
- * section, button text too pale to read, or product names (or the related products heading) on the
- * left of a right-to-left page. Look at the pictures too: a script can't tell whether a page looks
- * good, or whether a photo's subject got cut.
+ * section, button text too pale to read, product names (or the related products heading) on the left
+ * of a right-to-left page, or a basket icon or an old price that touches what's next to it. Look at
+ * the pictures too: a script can't tell whether a page looks good, or whether a photo's subject got cut.
  *
  * Two tabs at a time, one Chrome. PAGE_LIMIT=<seconds> (default 240) is how long it may take in all.
  */
@@ -74,6 +74,26 @@ const LEFT_JS = `(() => {
   return [...new Set(out)];
 })()`;
 
+/** No space between the basket icon and its total or count, or between the old price and the new one. */
+const TIGHT_JS = `(() => {
+  const out = [];
+  const text = (el) => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect(); };
+  const touch = (a, b) => {
+    const gap = Math.max(a.left, b.left) - Math.min(a.right, b.right);
+    return a.width > 1 && b.width > 1 && Math.min(a.bottom, b.bottom) > Math.max(a.top, b.top) && gap > -3 && gap < 3;
+  };
+  for (const t of document.querySelectorAll('.bde-mini-cart-toggle')) {
+    const part = (n) => t.querySelector('.bde-mini-cart-toggle__' + n), icon = part('icon'), total = part('subtotal'), count = part('counter');
+    if (icon && total && touch(icon.getBoundingClientRect(), text(total))) out.push('basket icon and total');
+    if (icon && count && touch(icon.getBoundingClientRect(), count.getBoundingClientRect())) out.push('basket icon and count');
+  }
+  for (const d of document.querySelectorAll('del')) {
+    const n = d.parentElement.querySelector(':scope > ins');
+    if (n && touch(text(d), text(n))) out.push('old and new price ' + d.innerText.trim() + ' ' + n.innerText.trim());
+  }
+  return [...new Set(out)];
+})()`;
+
 async function look(cdp, job, dir, allow) {
   const page = await newPage(cdp);
   const say = (bad, height) => ({ name: job.name, width: job.width, height, bad });
@@ -84,7 +104,7 @@ async function look(cdp, job, dir, allow) {
     await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: phone }, page.sessionId);
     if (!job.url) {
       await page.goto(`${job.base}shop/`);
-      job.url = await page.eval(`(document.querySelector('li.product a[href*="/product/"]') || {}).href || ''`);
+      job.url = await page.eval(`(document.querySelector('li.product:has(del) a[href*="/product/"]') || document.querySelector('li.product a[href*="/product/"]') || {}).href || ''`);
       if (!job.url) return say(['no product on the shop page'], 0);
     }
     await page.goto(job.url);
@@ -98,6 +118,7 @@ async function look(cdp, job, dir, allow) {
     const f = await page.eval(checkJs(allow, ''));
     const pale = await page.eval(PALE_JS);
     const left = await page.eval(LEFT_JS);
+    const tight = await page.eval(TIGHT_JS);
     const { cssContentSize } = await cdp.send('Page.getLayoutMetrics', {}, page.sessionId);
     const height = Math.min(Math.ceil(cssContentSize.height), 16000);
     const shot = await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 82, captureBeyondViewport: true, clip: { x: 0, y: 0, width: job.width, height, scale: 1 } }, page.sessionId);
@@ -113,6 +134,7 @@ async function look(cdp, job, dir, allow) {
     f.empty.forEach((e) => bad.push(`empty section ${e.el}, ${e.height}`));
     pale.forEach((p) => bad.push(`pale button text: ${p}`));
     if (left.length) bad.push(`on the left, should be on the right (${left.length}): ${left.slice(0, 3).join(' | ')}`);
+    if (tight.length) bad.push(`no space between (${tight.length}): ${tight.slice(0, 4).join(' | ')}`);
     return say(bad, height);
   } catch (e) {
     return say([`could not be opened: ${e.message}`], 0);
@@ -156,4 +178,4 @@ if (require.main === module) {
     process.exit(ok ? 0 : 1);
   }).catch((e) => { console.error(e.message); process.exit(1); });
 }
-module.exports = { pageCheck };
+module.exports = { pageCheck, TIGHT_JS };

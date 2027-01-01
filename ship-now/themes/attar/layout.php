@@ -402,6 +402,9 @@ $html($hid, <<<'HTML'
 .attar-nav-link:hover { color: var(--bde-palette-button); text-decoration: underline; text-underline-offset: 6px; }
 .attar-header-tools { display: flex; align-items: center; gap: 12px; }
 .attar-search { width: 240px; }
+.attar-cart .bde-mini-cart-toggle { gap: 8px; }
+.attar-cart .bde-mini-cart-toggle__counter { margin: 0; }
+.attar-cart .bde-mini-cart-toggle__subtotal { margin: 0; }
 @media (max-width: 767px) {
 .attar-header-row { flex-wrap: wrap; gap: 10px 16px; padding: 10px 16px; }
 .attar-header-tools { display: contents; }
@@ -484,6 +487,7 @@ $html($ppid, <<<'HTML'
 .attar-pdp-info { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
 .attar-pdp-title { margin: 0; color: var(--bde-palette-text); font-size: 44px; line-height: 1.3; font-weight: 700; }
 .attar-pdp-price { color: var(--bde-palette-text); font-size: 22px; font-weight: 600; padding-bottom: 16px; border-bottom: 1px solid rgba(0, 0, 0, 0.14); }
+.attar-pdp-price .price { flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .attar-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.85; }
 .attar-related { margin-top: 32px; }
 .attar-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }

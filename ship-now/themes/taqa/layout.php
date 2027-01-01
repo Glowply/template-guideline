@@ -427,6 +427,9 @@ $html($hid, <<<'HTML'
 .taqa-search .bde-search-form-v2__form .bde-search-form-v2__field:focus { border-color: var(--bde-palette-text); }
 .taqa-search .bde-search-form-v2__form .bde-search-form-v2__button { top: 4px; bottom: 4px; left: 4px; right: auto; padding: 0 12px; border-radius: 4px; background: var(--bde-palette-button); color: #FFFFFF; font-size: 15px; }
 .taqa-search .bde-search-form-v2__form .bde-search-form-v2__button:hover { background: var(--bde-palette-footer); color: #FFFFFF; }
+.taqa-cart .bde-mini-cart-toggle { gap: 8px; }
+.taqa-cart .bde-mini-cart-toggle__counter { margin: 0; }
+.taqa-cart .bde-mini-cart-toggle__subtotal { margin: 0; }
 @media (max-width: 767px) {
 .taqa-header-row { flex-wrap: wrap; gap: 8px 16px; padding: 10px 20px; }
 .taqa-logo-slot .glogo-img { max-height: 44px; }

@@ -380,6 +380,9 @@ $html($hid, <<<'HTML'
 .souq-catnav-link { display: flex; padding: 11px 0; text-decoration: none; }
 .souq-catnav-name { color: var(--bde-palette-text); font-size: 14px; font-weight: 500; white-space: nowrap; }
 .souq-catnav-link:hover .souq-catnav-name { color: var(--bde-palette-button); }
+.souq-cart .bde-mini-cart-toggle { gap: 8px; }
+.souq-cart .bde-mini-cart-toggle__counter { margin: 0; }
+.souq-cart .bde-mini-cart-toggle__subtotal { margin: 0; }
 @media (max-width: 767px) {
 .souq-header-row { flex-wrap: wrap; gap: 10px 14px; padding: 10px 20px; }
 .souq-logo-slot { order: 1; }

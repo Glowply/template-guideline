@@ -436,8 +436,9 @@ $html($hid, <<<'HTML'
 .masaa-search .bde-search-form-v2__form .bde-search-form-v2__button:hover { background: var(--bde-palette-button); color: #FFFFFF; }
 .masaa-cart { flex-shrink: 0; }
 .masaa-cart img[src*="woocommerce-placeholder"] { opacity: 0; }
-.masaa-cart .bde-mini-cart-toggle { padding-left: 0; padding-right: 0; }
+.masaa-cart .bde-mini-cart-toggle { gap: 8px; padding-left: 0; padding-right: 0; }
 .masaa-cart .bde-mini-cart-toggle__counter { margin: 0; }
+.masaa-cart .bde-mini-cart-toggle__subtotal { margin: 0; }
 @media (max-width: 1023px) {
 .masaa-header-row { gap: 20px; }
 .masaa-nav { gap: 20px; }

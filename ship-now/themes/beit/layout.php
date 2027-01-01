@@ -419,6 +419,9 @@ $html($hid, <<<'HTML'
 .beit-search .bde-search-form-v2__form .bde-search-form-v2__field:focus { border-color: var(--bde-palette-text); }
 .beit-search .bde-search-form-v2__form .bde-search-form-v2__button { top: 4px; bottom: 4px; left: 4px; right: auto; padding: 0 12px; border-radius: 10px; background: transparent; color: var(--bde-palette-text); font-size: 16px; }
 .beit-search .bde-search-form-v2__form .bde-search-form-v2__button:hover { background: var(--bde-palette-button); color: #FFFFFF; }
+.beit-cart .bde-mini-cart-toggle { gap: 8px; }
+.beit-cart .bde-mini-cart-toggle__counter { margin: 0; }
+.beit-cart .bde-mini-cart-toggle__subtotal { margin: 0; }
 @media (max-width: 1023px) {
 .beit-header-row { gap: 20px; }
 .beit-nav { gap: 22px; }

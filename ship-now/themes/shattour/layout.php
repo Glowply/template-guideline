@@ -401,6 +401,9 @@ $html($hid, <<<'HTML'
 .shattour-search .bde-search-form-v2__form .bde-search-form-v2__button { top: 4px; bottom: 4px; left: 4px; right: auto; padding: 0 12px; border-radius: 999px; background: var(--bde-palette-button); color: #FFFFFF; font-size: 15px; }
 .shattour-search .bde-search-form-v2__form .bde-search-form-v2__button:hover { background: var(--bde-palette-footer); color: #FFFFFF; }
 .shattour-header-dots { width: 100%; height: 8px; background-image: radial-gradient(circle, var(--bde-palette-accent) 4px, transparent 4.5px) !important; background-size: 20px 8px !important; background-position: center !important; }
+.shattour-cart .bde-mini-cart-toggle { gap: 8px; }
+.shattour-cart .bde-mini-cart-toggle__counter { margin: 0; }
+.shattour-cart .bde-mini-cart-toggle__subtotal { margin: 0; }
 @media (max-width: 767px) {
 .shattour-header-row { flex-wrap: wrap; gap: 10px 12px; padding: 10px 16px; }
 .shattour-logo-slot .glogo-img { max-height: 44px; }

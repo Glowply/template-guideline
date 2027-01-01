@@ -397,6 +397,9 @@ $html($hid, <<<'HTML'
 .shaare-search .bde-search-form-v2__form .bde-search-form-v2__button { top: 0; bottom: 0; left: 0; right: auto; padding: 0 14px; border-radius: 0; background: var(--bde-palette-text); color: #FFFFFF; font-size: 16px; }
 .shaare-search .bde-search-form-v2__form .bde-search-form-v2__button:hover { background: var(--bde-palette-button); color: #FFFFFF; }
 .shaare-cart { flex-shrink: 0; }
+.shaare-cart .bde-mini-cart-toggle { gap: 8px; }
+.shaare-cart .bde-mini-cart-toggle__counter { margin: 0; }
+.shaare-cart .bde-mini-cart-toggle__subtotal { margin: 0; }
 @media (max-width: 767px) {
 .shaare-header-row { flex-wrap: wrap; gap: 10px 12px; padding: 10px 16px 0; }
 .shaare-logo-slot { order: 1; max-width: 110px; }

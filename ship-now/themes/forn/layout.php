@@ -442,6 +442,9 @@ $html($hid, <<<'HTML'
 .forn-header-tools { display: flex; align-items: center; gap: 14px; }
 .forn-search { width: 260px; }
 .forn-search .bde-search-form-v2__form .bde-search-form-v2__field { border-radius: 14px; }
+.forn-cart .bde-mini-cart-toggle { gap: 8px; }
+.forn-cart .bde-mini-cart-toggle__counter { margin: 0; }
+.forn-cart .bde-mini-cart-toggle__subtotal { margin: 0; }
 @media (max-width: 767px) {
 .forn-header-row { flex-wrap: wrap; gap: 10px 16px; padding: 10px 16px; }
 .forn-logo-slot .glogo-img { max-height: 44px; }
