@@ -552,6 +552,8 @@ $html($ppid, <<<'HTML'
 .forn-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
 .forn-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
 .forn-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
+.forn-pdp-tabs .bde-accordion__button { text-align: start; }
+.forn-pdp-tabs .bde-accordion .bde-accordion__panel-content { text-align: start; }
 @media (max-width: 1023px) {
 .forn-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 3; }
 }

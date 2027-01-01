@@ -397,6 +397,8 @@ $html($ppid, <<<'HTML'
 .lamaa-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
 .lamaa-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
 .lamaa-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
+.lamaa-pdp-tabs .bde-accordion__button { text-align: start; }
+.lamaa-pdp-tabs .bde-accordion .bde-accordion__panel-content { text-align: start; }
 @media (max-width: 767px) {
 .lamaa-pdp-wrap { padding: 16px 16px 48px; }
 .lamaa-pdp > .product { grid-template-columns: minmax(0, 1fr); gap: 20px; }

@@ -562,6 +562,8 @@ $html($ppid, <<<'HTML'
 .masaa-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
 .masaa-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
 .masaa-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
+.masaa-pdp-tabs .bde-accordion__button { text-align: start; }
+.masaa-pdp-tabs .bde-accordion .bde-accordion__panel-content { text-align: start; }
 @media (max-width: 1023px) {
 .masaa-pdp > .product { gap: 28px; }
 .masaa-pdp-info { padding: 24px; }

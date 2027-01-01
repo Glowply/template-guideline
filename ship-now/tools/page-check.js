@@ -9,9 +9,10 @@
  * alternative palette at 1440. Full-page pictures and a report go to real-store/runs/pages-<slug>/
  * (not committed). Exit code 1 when a page has a problem a script can see: not HTTP 200, sideways
  * scroll, text cut off, a photo that did not load, a placeholder photo, English words, an empty
- * section, button text too pale to read, product names (or the related products heading) on the left
- * of a right-to-left page, or a basket icon, an old price or an add to cart button that touches
- * what's next to it. Look at the pictures too: a script can't tell whether a page looks good, or whether a photo's subject got cut.
+ * section, button text too pale to read, product names, the related products heading or the
+ * description and reviews labels on the left of a right-to-left page, or a basket icon, an old price
+ * or an add to cart button that touches what's next to it. Look at the pictures too: a script can't
+ * tell whether a page looks good, or whether a photo's subject got cut.
  *
  * Two tabs at a time, one Chrome. PAGE_LIMIT=<seconds> (default 240) is how long it may take in all.
  */
@@ -66,10 +67,15 @@ const PALE_JS = `(() => {
 /** Product names and the related products heading on the left of a right-to-left page: the builder's own styles do that. */
 const LEFT_JS = `(() => {
   const out = [];
-  for (const el of document.querySelectorAll('.woocommerce-loop-product__title, section.related > h2, .bde-wooproducttitle')) {
+  for (const el of document.querySelectorAll('.woocommerce-loop-product__title, section.related > h2, .bde-wooproducttitle, .bde-accordion__title')) {
     const cs = getComputedStyle(el), box = el.getBoundingClientRect(), r = document.createRange();
     r.selectNodeContents(el);
     if (box.width > 1 && cs.direction === 'rtl' && cs.textAlign === 'left' && box.right - r.getBoundingClientRect().right > 8) out.push(el.innerText.trim().slice(0, 40));
+  }
+  // The text under such a label is closed, so its place can't be measured: its alignment can.
+  for (const el of document.querySelectorAll('.bde-accordion__panel-content')) {
+    const cs = getComputedStyle(el);
+    if (cs.direction === 'rtl' && cs.textAlign === 'left') out.push('text under ' + el.closest('.bde-accordion__content-wrapper').querySelector('.bde-accordion__title').textContent.trim());
   }
   return [...new Set(out)];
 })()`;
@@ -186,4 +192,4 @@ if (require.main === module) {
     process.exit(ok ? 0 : 1);
   }).catch((e) => { console.error(e.message); process.exit(1); });
 }
-module.exports = { pageCheck, TIGHT_JS };
+module.exports = { pageCheck, LEFT_JS, TIGHT_JS };

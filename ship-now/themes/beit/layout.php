@@ -534,6 +534,8 @@ $html($ppid, <<<'HTML'
 .beit-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
 .beit-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
 .beit-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
+.beit-pdp-tabs .bde-accordion__button { text-align: start; }
+.beit-pdp-tabs .bde-accordion .bde-accordion__panel-content { text-align: start; }
 @media (max-width: 1023px) {
 .beit-pdp > .product { gap: 28px; }
 .beit-pdp-info { padding: 24px; }

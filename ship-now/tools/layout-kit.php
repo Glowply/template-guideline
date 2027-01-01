@@ -416,6 +416,8 @@ $productHtml = strtr(<<<'HTML'
 .{{p}}-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
 .{{p}}-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
 .{{p}}-pdp-tabs { width: 100%; }
+.{{p}}-pdp-tabs .bde-accordion__button { text-align: start; }
+.{{p}}-pdp-tabs .bde-accordion .bde-accordion__panel-content { text-align: start; }
 .{{p}}-pdp .onsale { border-radius: {{r}}; background: {{A}}; color: {{T}}; font-weight: 700; }
 .{{p}}-related-head { margin-top: 36px; }
 .{{p}}-page:not(:has(li.product)) .{{p}}-related-head { display: none; }
