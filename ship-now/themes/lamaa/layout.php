@@ -385,6 +385,7 @@ $html($ppid, <<<'HTML'
 .lamaa-thumbs .swiper-slide-thumb-active { opacity: 1; outline: 1px solid var(--bde-palette-text); outline-offset: -1px; }
 .lamaa-pdp-info { position: sticky; top: 24px; display: flex; flex-direction: column; gap: 18px; min-width: 0; }
 .lamaa-pdp-title { margin: 0; color: var(--bde-palette-text); font-size: 46px; line-height: 1.3; font-weight: 400; }
+.lamaa-pdp-info .lamaa-pdp-title { text-align: start; }
 .lamaa-pdp-price { color: var(--bde-palette-text); font-size: 20px; font-weight: 500; }
 .lamaa-pdp-price .price { flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .lamaa-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.8; }
@@ -393,6 +394,9 @@ $html($ppid, <<<'HTML'
 .lamaa-related.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .lamaa-related.breakdance-woocommerce ul.products li.product .price { flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
 .lamaa-related.breakdance-woocommerce ul.products li.product .bde-woo-product-image img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
+.lamaa-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.lamaa-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.lamaa-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
 @media (max-width: 767px) {
 .lamaa-pdp-wrap { padding: 16px 16px 48px; }
 .lamaa-pdp > .product { grid-template-columns: minmax(0, 1fr); gap: 20px; }

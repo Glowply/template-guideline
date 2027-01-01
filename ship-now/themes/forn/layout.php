@@ -541,6 +541,7 @@ $html($ppid, <<<'HTML'
 .forn-thumbs .swiper-slide-thumb-active { opacity: 1; outline: 2px solid var(--bde-palette-text); outline-offset: -2px; }
 .forn-pdp-info { display: flex; flex-direction: column; gap: 16px; min-width: 0; padding: 28px; border-radius: 14px; background: var(--bde-palette-surface); }
 .forn-pdp-title { margin: 0; color: var(--bde-palette-text); font-size: 30px; line-height: 1.4; font-weight: 700; }
+.forn-pdp-info .forn-pdp-title { text-align: start; }
 .forn-pdp-price { color: var(--bde-palette-text); font-size: 24px; font-weight: 700; }
 .forn-pdp-price .price { flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .forn-pdp-price .price del { opacity: 0.55; font-size: 17px; font-weight: 400; }
@@ -548,6 +549,9 @@ $html($ppid, <<<'HTML'
 .forn-related { margin-top: 24px; }
 .forn-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .forn-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 4; }
+.forn-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.forn-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.forn-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
 @media (max-width: 1023px) {
 .forn-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 3; }
 }

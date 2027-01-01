@@ -507,6 +507,7 @@ $html($ppid, <<<'HTML'
 .shattour-thumbs .swiper-slide-thumb-active { border-color: var(--bde-palette-button); opacity: 1; }
 .shattour-pdp-info { display: flex; flex-direction: column; gap: 16px; min-width: 0; padding-top: 8px; }
 .shattour-pdp-title { margin: 0; color: var(--bde-palette-text); font-size: 32px; line-height: 1.45; font-weight: 700; }
+.shattour-pdp-info .shattour-pdp-title { text-align: start; }
 .shattour-pdp-price { color: var(--bde-palette-text); font-size: 24px; font-weight: 700; }
 .shattour-pdp-price .price { flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .shattour-pdp-price .price del { opacity: 0.55; font-size: 17px; font-weight: 400; }
@@ -519,6 +520,9 @@ $html($ppid, <<<'HTML'
 .shattour-pdp-wrap:not(:has(li.product)) .shattour-related-head { display: none; }
 .shattour-related section.related > h2 { display: none; }
 .shattour-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 4; }
+.shattour-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.shattour-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.shattour-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
 @media (max-width: 1023px) {
 .shattour-pdp > .product { gap: 32px; }
 .shattour-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 3; }

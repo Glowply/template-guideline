@@ -366,6 +366,7 @@ $html($ppid, <<<'HTML'
 .nesma-thumbs .swiper-slide-thumb-active { opacity: 1; outline: 2px solid var(--bde-palette-text); outline-offset: -2px; }
 .nesma-pdp-info { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .nesma-pdp-title { margin: 0; color: var(--bde-palette-text); font-size: 30px; line-height: 1.35; font-weight: 700; }
+.nesma-pdp-info .nesma-pdp-title { text-align: start; }
 .nesma-pdp-price { color: var(--bde-palette-text); font-size: 22px; font-weight: 600; }
 .nesma-pdp-price .price { flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .nesma-pdp-excerpt { color: var(--bde-palette-text); font-size: 16px; line-height: 1.8; }
@@ -373,6 +374,9 @@ $html($ppid, <<<'HTML'
 .nesma-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .nesma-related.breakdance-woocommerce ul.products li.product h2.woocommerce-loop-product__title { text-align: start; }
 .nesma-related.breakdance-woocommerce ul.products li.product .price { flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.nesma-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.nesma-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.nesma-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
 @media (max-width: 767px) {
 .nesma-pdp-wrap { padding: 16px 16px 40px; }
 .nesma-pdp > .product { grid-template-columns: minmax(0, 1fr); gap: 20px; }

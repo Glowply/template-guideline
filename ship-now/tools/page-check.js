@@ -10,8 +10,8 @@
  * (not committed). Exit code 1 when a page has a problem a script can see: not HTTP 200, sideways
  * scroll, text cut off, a photo that did not load, a placeholder photo, English words, an empty
  * section, button text too pale to read, product names (or the related products heading) on the left
- * of a right-to-left page, or a basket icon or an old price that touches what's next to it. Look at
- * the pictures too: a script can't tell whether a page looks good, or whether a photo's subject got cut.
+ * of a right-to-left page, or a basket icon, an old price or an add to cart button that touches
+ * what's next to it. Look at the pictures too: a script can't tell whether a page looks good, or whether a photo's subject got cut.
  *
  * Two tabs at a time, one Chrome. PAGE_LIMIT=<seconds> (default 240) is how long it may take in all.
  */
@@ -66,7 +66,7 @@ const PALE_JS = `(() => {
 /** Product names and the related products heading on the left of a right-to-left page: the builder's own styles do that. */
 const LEFT_JS = `(() => {
   const out = [];
-  for (const el of document.querySelectorAll('.woocommerce-loop-product__title, section.related > h2')) {
+  for (const el of document.querySelectorAll('.woocommerce-loop-product__title, section.related > h2, .bde-wooproducttitle')) {
     const cs = getComputedStyle(el), box = el.getBoundingClientRect(), r = document.createRange();
     r.selectNodeContents(el);
     if (box.width > 1 && cs.direction === 'rtl' && cs.textAlign === 'left' && box.right - r.getBoundingClientRect().right > 8) out.push(el.innerText.trim().slice(0, 40));
@@ -74,7 +74,7 @@ const LEFT_JS = `(() => {
   return [...new Set(out)];
 })()`;
 
-/** No space between the basket icon and its total or count, or between the old price and the new one. */
+/** No space between the basket icon and its total or count, the old price and the new one, or the quantity box and the add to cart button. */
 const TIGHT_JS = `(() => {
   const out = [];
   const text = (el) => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect(); };
@@ -90,6 +90,14 @@ const TIGHT_JS = `(() => {
   for (const d of document.querySelectorAll('del')) {
     const n = d.parentElement.querySelector(':scope > ins');
     if (n && touch(text(d), text(n))) out.push('old and new price ' + d.innerText.trim() + ' ' + n.innerText.trim());
+  }
+  for (const f of document.querySelectorAll('form.cart')) {
+    const box = f.querySelector('.quantity'), button = f.querySelector('.single_add_to_cart_button');
+    if (!box || !button) continue;
+    const a = box.getBoundingClientRect(), b = button.getBoundingClientRect();
+    if (a.width < 2 || b.width < 2) continue;
+    const gap = Math.max(Math.max(a.left, b.left) - Math.min(a.right, b.right), Math.max(a.top, b.top) - Math.min(a.bottom, b.bottom));
+    if (gap < 3) out.push('quantity box and add to cart button');
   }
   return [...new Set(out)];
 })()`;

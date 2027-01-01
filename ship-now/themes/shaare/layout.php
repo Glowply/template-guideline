@@ -500,6 +500,7 @@ $html($ppid, <<<'HTML'
 .shaare-thumbs .swiper-slide-thumb-active { opacity: 1; border-color: var(--bde-palette-text); }
 .shaare-pdp-info { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; min-width: 0; }
 .shaare-pdp-title { margin: 0; color: var(--bde-palette-text); font-size: 40px; line-height: 1.5; font-weight: 700; }
+.shaare-pdp-info .shaare-pdp-title { text-align: start; }
 .shaare-pdp-price { color: var(--bde-palette-text); font-size: 26px; font-weight: 700; }
 .shaare-pdp-price .price { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 4px 14px; background: var(--bde-palette-accent); color: var(--bde-palette-text); line-height: 1.5; }
 .shaare-pdp-price .price del { opacity: 0.6; font-size: 18px; font-weight: 400; }
@@ -510,6 +511,9 @@ $html($ppid, <<<'HTML'
 .shaare-related { margin-top: 32px; }
 .shaare-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .shaare-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 4; }
+.shaare-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.shaare-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.shaare-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
 @media (max-width: 1023px) {
 .shaare-pdp > .product { gap: 32px; }
 .shaare-pdp-title { font-size: 32px; }

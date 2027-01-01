@@ -483,6 +483,7 @@ $html($ppid, <<<'HTML'
 .souq-thumbs .swiper-slide-thumb-active { opacity: 1; border-color: var(--bde-palette-text); }
 .souq-pdp-info { display: flex; flex-direction: column; gap: 16px; min-width: 0; padding: 24px; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 8px; }
 .souq-pdp-title { margin: 0; color: var(--bde-palette-text); font-size: 28px; line-height: 1.4; font-weight: 700; }
+.souq-pdp-info .souq-pdp-title { text-align: start; }
 .souq-pdp-price { color: var(--bde-palette-text); font-size: 24px; font-weight: 700; }
 .souq-pdp-price .price { flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .souq-pdp-price .price del { opacity: 0.55; font-size: 17px; font-weight: 400; }
@@ -490,6 +491,9 @@ $html($ppid, <<<'HTML'
 .souq-related { margin-top: 24px; }
 .souq-related.breakdance-woocommerce section.related.products > h2 { text-align: start; }
 .souq-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 5; }
+.souq-pdp-cart form.cart:not(.variations_form) { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.souq-pdp-cart .woocommerce-variation-add-to-cart { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.souq-pdp-cart .single_add_to_cart_button { flex: 1 1 200px; max-width: 360px; justify-content: center; }
 @media (max-width: 1023px) {
 .souq-related.breakdance-woocommerce { --bde-woo-products-list-products-per-row: 3; }
 }
