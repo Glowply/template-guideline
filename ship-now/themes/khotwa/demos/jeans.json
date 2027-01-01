@@ -1,0 +1,65 @@
+{
+  "theme": "khotwa",
+  "slug": "khotwa-jeans",
+  "auto": "2027-01-01",
+  "for": "womens-clothing",
+  "title": "Khotwa",
+  "picker": { "name": "خطوة · جينز حريمي", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#121A26", "button": "#1F4E86", "footer": "#0D1522", "accent": "#F2C798", "surface": "#EDF1F6" },
+    { "name": "Black / أسود", "text": "#161719", "button": "#26282C", "footer": "#0F1012", "accent": "#D9E1EA", "surface": "#EFF1F3" },
+    { "name": "Copper / نحاسي", "text": "#22170F", "button": "#97481E", "footer": "#1D130C", "accent": "#C6D9EC", "surface": "#F6F0EA" }
+  ],
+  "photos": {
+    "hero": { "pexels": 6764128, "width": 1750, "crop": [0, 0.17, 1, 0.8], "alt": "بنطلونات جينز بدرجات أزرق مختلفة مطبّقة فوق بعض", "credit": "cottonbro studio" },
+    "guide": { "pexels": 8788785, "width": 1600, "alt": "بنت لابسة جينز فاتح وبتقيس محيط الأرداف بالمازورة", "credit": "Darina Belonogova" },
+    "cat_slim": { "pixabay": 2593347, "crop": [0, 0.03, 1, 0.8], "alt": "بنت لابسة جينز سكيني أزرق وقميص أبيض", "credit": "StockSnap" },
+    "cat_flare": { "pexels": 39078904, "width": 1200, "alt": "رجل بنطلون جينز شارلستون كحلي عليها نقشة بيضا", "credit": "Sunannya Das" },
+    "cat_wide": { "pexels": 36123560, "width": 1300, "crop": [0, 0.08, 1, 0.8], "alt": "بنت قاعدة على كرسي خشب عالي ولابسة جينز واسع فاتح", "credit": "Letícia Alvares" },
+    "p_flare": { "pixabay": 4483383, "crop": [0, 0.04, 1, 0.667], "alt": "جينز شارلستون كحلي بوسط عالي على خلفية بيضا", "credit": "Engin_Akyurt" },
+    "p_wide": { "pixabay": 4195519, "crop": [0, 0.15, 1, 0.667], "alt": "جينز واسع أزرق فاتح من قدام على خلفية بيضا", "credit": "Engin_Akyurt" },
+    "p_slim": { "pixabay": 2405033, "crop": [0, 0.02, 1, 0.69], "alt": "جينز سكيني كحلي من الجنب على خلفية بيضا", "credit": "Engin_Akyurt" },
+    "p_black": { "pixabay": 4102779, "crop": [0, 0.03, 1, 0.667], "alt": "جينز أسود بوسط عالي من قدام على خلفية بيضا", "credit": "Engin_Akyurt" },
+    "p_light": { "pixabay": 2405034, "crop": [0, 0.01, 1, 0.667], "alt": "جينز فاتح عليه تقطيعات صغيرة من الجنب على خلفية بيضا", "credit": "Engin_Akyurt" },
+    "p_tie": { "pexels": 19995459, "width": 1400, "crop": [0, 0, 1, 0.667], "alt": "بنطلون جينز خفيف واسع بأستك ورباط على الوسط", "credit": "Engin Akyurt" }
+  },
+  "categories": [
+    { "slug": "slim-jeans", "name": "سكيني وستريت", "photo": "cat_slim" },
+    { "slug": "flared-jeans", "name": "شارلستون", "photo": "cat_flare" },
+    { "slug": "wide-jeans", "name": "واسع", "photo": "cat_wide" }
+  ],
+  "products": [
+    { "name": "جينز شارلستون كحلي", "price": 980, "sale": null, "category": "flared-jeans", "photo": "p_flare", "featured": true, "description": "وسط عالي وماسك لحد الركبة، وبعدها بيوسع لحد تحت. كحلي سادة من غير غسيل ولا تقطيع." },
+    { "name": "جينز واسع أزرق فاتح", "price": 920, "sale": null, "category": "wide-jeans", "photo": "p_wide", "featured": true, "description": "رجل واسعة من فوق لتحت، وقماشة خفيفة. بيمشي مع توب مظبوط أو قميص داخل البنطلون." },
+    { "name": "جينز سكيني كحلي", "price": 850, "sale": null, "category": "slim-jeans", "photo": "p_slim", "featured": true, "description": "ماسك على الرجل كلها لحد الكاحل، وجيوبه من ورا عليها خياطة باينة." },
+    { "name": "جينز أسود وسط عالي", "price": 950, "sale": 820, "category": "flared-jeans", "photo": "p_black", "featured": true, "description": "أسود سادة بزرار معدن، وبيوسع سنة من تحت الركبة. ينفع للشغل وللخروج." },
+    { "name": "جينز ستريت فاتح بتقطيعات", "price": 890, "sale": 760, "category": "slim-jeans", "photo": "p_light", "featured": false, "description": "قصة مستقيمة وغسلة فاتحة، وعليه تقطيعات صغيرة من قدام وعلى الجيب." },
+    { "name": "جينز خفيف برباط", "price": 780, "sale": 650, "category": "wide-jeans", "photo": "p_tie", "featured": false, "description": "وسط أستك برباط، وقماشة جينز رفيعة واسعة. مريح للمشاوير الطويلة وأيام الحر." }
+  ],
+  "text": {
+    "strip": "سكيني وشارلستون وواسع، ونساعدك تعرفي مقاسك قبل ما تطلبي",
+    "search_placeholder": "بتدوّري على أي جينز؟",
+    "hero_title": "الجينز اللي على مقاسك",
+    "hero_lead": "بنطلونات جينز حريمي بقصّات وغسلات مختلفة، من السكيني للواسع.",
+    "hero_button": "شوفي الجينز",
+    "cats_title": "اختاري القصّة",
+    "featured_title": "جينز تلبسيه كل يوم",
+    "see_all": "كل الجينز",
+    "guide_title": "قيسي نفسك في دقيقتين",
+    "guide_1": "لفّي المازورة على أرفع حتة في وسطك، من غير ما تشدّيها.",
+    "guide_2": "قيسي أعرض حتة في الأرداف، وخلّي المازورة مفرودة من كل ناحية.",
+    "guide_3": "ابعتيلنا الرقمين على واتساب نقولك المقاس. ولو بين مقاسين، قوليلنا بتحبيه ماسك ولا واسع.",
+    "guide_button": "اختاري الجينز",
+    "sale_title": "عليها خصم",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري القصّة والمقاس، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "محتارة بين مقاسين أو قصّتين؟ اسألينا قبل ما تطلبي.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "حسب السياسة المكتوبة في المتجر، اقريها قبل ما تطلبي.",
+    "related_title": "قصّات تانية ممكن تعجبك",
+    "footer_line": "جينز حريمي بقصّات وغسلات مختلفة، ونساعدك تختاري المقاس قبل ما تطلبي.",
+    "empty_title": "الجينز لسه بيترصّ",
+    "empty_state": "الموديلات هتظهر هنا، ابقي زورينا تاني."
+  }
+}

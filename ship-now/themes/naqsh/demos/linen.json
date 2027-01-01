@@ -1,0 +1,68 @@
+{
+  "theme": "naqsh",
+  "slug": "naqsh-linen",
+  "auto": "2027-01-01",
+  "for": "fashion-clothing",
+  "title": "Naqsh",
+  "picker": { "name": "نقش · لبس كتان", "categories": ["ecommerce", "fashion"] },
+  "palettes": [
+    { "text": "#211E19", "button": "#50543C", "footer": "#15130F", "accent": "#E3D6BD", "surface": "#F0EBE1" },
+    { "name": "Indigo / نيلي", "text": "#171E2B", "button": "#2D4263", "footer": "#101622", "accent": "#DDD8CB", "surface": "#ECEDEF" },
+    { "name": "Clay / طوبي", "text": "#2A1B14", "button": "#8E4A2F", "footer": "#21130D", "accent": "#EBD3BC", "surface": "#F5ECE3" }
+  ],
+  "photos": {
+    "hero": { "pexels": 3754160, "width": 1600, "crop": [0, 0.315, 1, 0.685], "alt": "قميص كتان كريمي ملبوس، والشمس داخلة عليه في أوضة ضلمة", "credit": "Ba Tik" },
+    "care": { "pexels": 22441297, "width": 1400, "crop": [0, 0.08, 1, 0.76], "alt": "قميص كتان بيج على شماعة خشب من قريب ونسيج القماش باين", "credit": "dayong tien" },
+    "cat_long": { "pexels": 17293343, "width": 1200, "alt": "قمصان كتان كم طويل مرصوصة على شماعات خشب", "credit": "Pew Nguyen" },
+    "cat_short": { "pexels": 22441309, "width": 1500, "crop": [0.17, 0, 0.667, 1], "alt": "تلات قمصان كتان مطبّقة فوق بعض، كحلي وبيج وأبيض", "credit": "dayong tien" },
+    "cat_vest": { "pexels": 22441276, "width": 1900, "crop": [0.15, 0.18, 0.7, 0.47], "alt": "سديري كتان أسود بزراير على شماعة خشب من قريب", "credit": "dayong tien" },
+    "p_white": { "pexels": 22441278, "width": 1400, "crop": [0, 0.2, 1, 0.667], "alt": "قميص كتان أبيض كم طويل بفتحة V على شماعة خشب", "credit": "dayong tien" },
+    "p_navy": { "pexels": 22441317, "width": 1400, "crop": [0, 0.155, 1, 0.667], "alt": "قميص كتان كحلي نص كم بياقة مدوّرة على شماعة خشب", "credit": "dayong tien" },
+    "p_beige": { "pexels": 22441291, "width": 1400, "crop": [0, 0.19, 1, 0.667], "alt": "قميص كتان بيج كم طويل بياقة واقفة على شماعة خشب", "credit": "dayong tien" },
+    "p_vest": { "pexels": 22441276, "width": 1400, "crop": [0, 0.155, 1, 0.667], "alt": "سديري كتان أسود من غير كمام على شماعة خشب", "credit": "dayong tien" },
+    "p_short": { "pexels": 22441295, "width": 1400, "crop": [0, 0.17, 1, 0.667], "alt": "قميص كتان أبيض نص كم بتلات زراير على شماعة خشب", "credit": "dayong tien" },
+    "p_grey": { "pexels": 18186107, "width": 1400, "crop": [0, 0.155, 1, 0.667], "alt": "قميص كتان رمادي نص كم بفتحة على الصدر على شماعة خشب", "credit": "dayong tien" }
+  },
+  "categories": [
+    { "slug": "long-sleeve", "name": "كم طويل", "photo": "cat_long" },
+    { "slug": "short-sleeve", "name": "نص كم", "photo": "cat_short" },
+    { "slug": "sleeveless", "name": "من غير كم", "photo": "cat_vest" }
+  ],
+  "products": [
+    { "name": "قميص كتان أبيض بفتحة V", "price": 1150, "sale": null, "category": "long-sleeve", "photo": "p_white", "featured": true, "description": "كم طويل وفتحة V من غير ياقة، وديله مدوّر. اثني الكم لحد الكوع في الحر." },
+    { "name": "قميص كتان كحلي نص كم", "price": 980, "sale": null, "category": "short-sleeve", "photo": "p_navy", "featured": true, "description": "ياقة مدوّرة بزرار واحد عند الرقبة، وديله أطول من ورا. قصة واسعة مريحة." },
+    { "name": "قميص كتان بيج بياقة واقفة", "price": 1250, "sale": null, "category": "long-sleeve", "photo": "p_beige", "featured": true, "description": "لون الكتان الطبيعي وياقة واقفة. من قدام طبقتين: زراير من جوه، وفوقها طرفين سايبين." },
+    { "name": "سديري كتان أسود", "price": 890, "sale": null, "category": "sleeveless", "photo": "p_vest", "featured": true, "description": "من غير كمام، بزراير من قدام وديل أطول من ورا. يتلبس لوحده أو فوق قميص." },
+    { "name": "قميص كتان أبيض بتلات زراير", "price": 950, "sale": 820, "category": "short-sleeve", "photo": "p_short", "featured": false, "description": "نص كم بياقة مدوّرة وتلات زراير عند الرقبة. خفيف وينفع كل يوم." },
+    { "name": "قميص كتان رمادي نص كم", "price": 920, "sale": 790, "category": "short-sleeve", "photo": "p_grey", "featured": false, "description": "نسيج رمادي في أبيض، وفتحة بسيطة على الصدر من غير زراير." }
+  ],
+  "text": {
+    "strip": "محتار في المقاس؟ ابعتلنا طولك ووزنك على واتساب ونرشّحلك",
+    "search_placeholder": "دوّر على قميص",
+    "hero_title": "كتان خفيف لأيام الحر",
+    "hero_lead": "قمصان كتان بألوان هادية وقصّات واسعة، للرجالة والستات.",
+    "hero_button": "شوف القمصان",
+    "cats_title": "كم طويل ولا نص كم؟",
+    "care_title": "يتكوي وهو لسه رطب",
+    "care_lead": "الكتان لما ينشف خالص كرمشته بتثبت. اكويه وفيه رطوبة بسيطة، هيتفرد أسهل.",
+    "care_1_title": "غسيل هادي",
+    "care_1_text": "مية باردة أو دافية ودورة خفيفة، ومن غير مبيّض.",
+    "care_2_title": "نشر على شماعة",
+    "care_2_text": "افرده بإيدك وعلّقه في الضل، هيطلع محتاج مكوى أقل.",
+    "care_3_title": "الكرمشة عادي",
+    "care_3_text": "الكتان بيكرمش مع اللبس، وده شكله الطبيعي مش عيب فيه.",
+    "featured_title": "أساسيات الكتان",
+    "see_all": "كل القمصان",
+    "sale_title": "سعرها نزل",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار القميص والمقاس، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألنا عن المقاس أو اللون أو سُمك القماشة قبل ما تطلب.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "حسب السياسة المكتوبة في المتجر، اقراها قبل ما تطلب.",
+    "related_title": "قمصان تانية ممكن تعجبك",
+    "footer_line": "لبس كتان بألوان هادية، ونساعدك تختار المقاس قبل ما تطلب.",
+    "empty_title": "القمصان لسه بتتكوي",
+    "empty_state": "التشكيلة هتظهر هنا، ابقى زورنا تاني."
+  }
+}
