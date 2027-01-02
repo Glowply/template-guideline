@@ -1,0 +1,67 @@
+{
+  "theme": "nabd",
+  "slug": "nabd-flats",
+  "auto": "2027-01-02",
+  "for": "shoes-bags",
+  "title": "Nabd",
+  "picker": { "name": "نبض · موكاسان وصنادل حريمي", "categories": ["ecommerce", "shoes"] },
+  "palettes": [
+    { "text": "#1C211C", "button": "#23594A", "footer": "#13211B", "accent": "#F1CBA4", "surface": "#F3EFEA" },
+    { "name": "Tan / هافان", "text": "#2A1C13", "button": "#9C4F22", "footer": "#22150D", "accent": "#F3D2B0", "surface": "#F6EFE7" },
+    { "name": "Denim / جينز", "text": "#182231", "button": "#2F5482", "footer": "#131C2A", "accent": "#F0CFA8", "surface": "#ECF0F5" }
+  ],
+  "photos": {
+    "hero": { "pexels": 26965808, "width": 1600, "crop": [0, 0.25, 1, 0.75], "alt": "صندل جلد هافان بتوكة في رجل واحدة قاعدة على أرضية فاتحة", "credit": "José Martin Segura Benites" },
+    "fit_1": { "pexels": 27204300, "width": 1300, "alt": "لوفر بني بنعل أبيض في رجل مرفوعة", "credit": "José Martin Segura Benites" },
+    "fit_2": { "pexels": 27174559, "width": 1900, "crop": [0, 0.1, 0.68, 0.85], "alt": "صندل هافان على الأرض قدام واحدة قاعدة ببنطلون كتان أبيض", "credit": "José Martin Segura Benites" },
+    "cat_closed": { "pexels": 27204305, "width": 1300, "crop": [0, 0.15, 1, 0.85], "alt": "موكاسان جلد هافان مع بنطلون جينز", "credit": "José Martin Segura Benites" },
+    "cat_sandals": { "pexels": 26965815, "width": 1400, "crop": [0, 0.36, 1, 0.64], "alt": "صندل جلد بيج بتوكة حوالين الكعب", "credit": "José Martin Segura Benites" },
+    "cat_slides": { "pexels": 27204297, "width": 1300, "crop": [0, 0.34, 0.99, 0.64], "alt": "شبشب جلد فضي مع بنطلون أسود واسع", "credit": "José Martin Segura Benites" },
+    "p_tan": { "pexels": 26965808, "width": 2200, "crop": [0.36, 0.41, 0.5, 0.5], "alt": "صندل هافان بوش عريض وتوكة على الجنب", "credit": "José Martin Segura Benites" },
+    "p_loafer": { "pexels": 27204299, "width": 1400, "crop": [0, 0.1, 0.9, 0.9], "alt": "لوفر بني بشريط منقوش ونعل أبيض سميك", "credit": "José Martin Segura Benites" },
+    "p_black": { "pexels": 27204309, "width": 1400, "crop": [0, 0.14, 0.86, 0.86], "alt": "موكاسان أسود بنعل عالي مع بنطلون جينز", "credit": "José Martin Segura Benites" },
+    "p_strap": { "pexels": 26965809, "width": 1300, "alt": "صندل أسود بتوكة فضي في رجل مرفوعة", "credit": "José Martin Segura Benites" },
+    "p_white": { "pexels": 26954370, "width": 1300, "alt": "شبشب جلد أبيض بنعل بني على قماش ستان فاتح", "credit": "José Martin Segura Benites" },
+    "p_brown": { "pexels": 27204310, "width": 1400, "crop": [0.14, 0.14, 0.86, 0.86], "alt": "موكاسان بني غامق مع بنطلون جينز", "credit": "José Martin Segura Benites" }
+  },
+  "categories": [
+    { "slug": "moccasins", "name": "موكاسان ولوفر", "photo": "cat_closed" },
+    { "slug": "sandals", "name": "صنادل", "photo": "cat_sandals" },
+    { "slug": "slides", "name": "شباشب", "photo": "cat_slides" }
+  ],
+  "products": [
+    { "name": "صندل بوش عريض، هافان", "price": 980, "sale": null, "category": "sandals", "photo": "p_tan", "featured": true, "description": "وش عريض بيغطي مشط الرجل، وحزام رفيع بتوكة حوالين الكعب. النعل واطي وأبيض من تحت." },
+    { "name": "لوفر بشريط منقوش، بني", "price": 1390, "sale": null, "category": "moccasins", "photo": "p_loafer", "featured": true, "description": "جلد بني بشريط منقوش على الوش، ونعل أبيض سميك بسنون. يمشي مع الجينز والبنطلون القماش." },
+    { "name": "موكاسان بنعل عالي، أسود", "price": 1250, "sale": 1050, "category": "moccasins", "photo": "p_black", "featured": true, "description": "من غير رباط، ونعله عالي من قدام ومن ورا. وخياطة الوش باينة." },
+    { "name": "صندل بتوكة، أسود", "price": 980, "sale": null, "category": "sandals", "photo": "p_strap", "featured": true, "description": "حزامين رفيعين بيقفلوا بتوكة واحدة على الجنب. ينفع مع فستان أو بنطلون قصير." },
+    { "name": "شبشب جلد سادة، أبيض", "price": 720, "sale": 590, "category": "slides", "photo": "p_white", "featured": false, "description": "وش أبيض سادة ونعل بني بكعب صغير. تمسحيه بفوطة ناشفة بعد اللبس." },
+    { "name": "موكاسان كلاسيك، بني غامق", "price": 1190, "sale": 980, "category": "moccasins", "photo": "p_brown", "featured": false, "description": "لونه بني غامق بخياطة بيج على الوش، ونعله أعلى شوية من ورا. للشغل وللمشاوير الطويلة." }
+  ],
+  "text": {
+    "strip": "محتارة بين مقاسين؟ ابعتيلنا طول رجلك على واتساب",
+    "search_placeholder": "دوّري على صندل",
+    "hero_title": "كل مشوار بجزمته",
+    "hero_lead": "موكاسان وصنادل وشباشب جلد، للشغل والجامعة والخروج.",
+    "hero_button": "شوفي الموديلات",
+    "featured_title": "موديلات كل يوم",
+    "see_all": "كل الموديلات",
+    "sale_title": "موديلات سعرها نزل",
+    "fit_title": "مقفول ولا مفتوح؟",
+    "fit_1_title": "مقفول",
+    "fit_1_text": "خدي مقاسك المعتاد. ولو هتلبسيه بشراب، جرّبيه بالشراب نفسه.",
+    "fit_2_title": "مفتوح",
+    "fit_2_text": "صوابعك وكعبك يفضلوا جوه حرف النعل. ولو فيه توكة، اقفليها على الخرم اللي مش بيضغط.",
+    "fit_help": "لسه محتارة؟ قيسي طول رجلك من الكعب لأطول صباع، وابعتيلنا الرقم على واتساب.",
+    "fit_button": "اختاري مقاسك",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختاري الموديل والمقاس، واكتبي عنوانك، وراجعي الطلب قبل ما تأكّديه.",
+    "trust_2_title": "بنرد على واتساب",
+    "trust_2_text": "اسألينا عن المقاس أو اللون أو ارتفاع النعل قبل ما تطلبي.",
+    "trust_3_title": "المقاس مش مظبوط؟",
+    "trust_3_text": "كلمينا ونمشي مع بعض على سياسة الاستبدال والاسترجاع في المتجر.",
+    "related_title": "موديلات قريبة منه",
+    "footer_line": "موكاسان وصنادل وشباشب حريمي، ونساعدك تختاري المقاس قبل ما تطلبي.",
+    "empty_title": "الموديلات لسه في العلب",
+    "empty_state": "أول مجموعة هتظهر هنا، ابقي زورينا تاني."
+  }
+}

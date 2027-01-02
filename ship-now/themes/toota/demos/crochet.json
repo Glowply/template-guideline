@@ -1,0 +1,65 @@
+{
+  "theme": "toota",
+  "slug": "toota-crochet",
+  "auto": "2027-01-02",
+  "for": "gifts-handmade",
+  "title": "Toota",
+  "picker": { "name": "توتة · عرايس كروشيه", "categories": ["ecommerce", "handmade"] },
+  "palettes": [
+    { "text": "#1F2A33", "button": "#B0442A", "footer": "#233748", "accent": "#F8D18F", "surface": "#F6F1E8" },
+    { "name": "Grape / بنفسجي", "text": "#281F36", "button": "#6C479E", "footer": "#33234E", "accent": "#F9D38C", "surface": "#F1ECF8" },
+    { "name": "Green / أخضر", "text": "#1F2A22", "button": "#3A6A44", "footer": "#243B2B", "accent": "#F4C9B4", "surface": "#EEF4EC" }
+  ],
+  "photos": {
+    "hero": { "pexels": 38739415, "width": 1500, "alt": "قطط وكلاب كروشيه بألوان كتير جنب بعض", "credit": "Valentin Ivantsov" },
+    "gift": { "pexels": 38745722, "width": 1600, "alt": "قطط كروشيه مقلّمة حوالين سبت خوص بشريط لبني", "credit": "Valentin Ivantsov" },
+    "cat_cats": { "pexels": 38724017, "width": 1300, "alt": "مجموعة قطط كروشيه قاعدة جنب بعض", "credit": "Valentin Ivantsov" },
+    "cat_dogs": { "pexels": 38664136, "width": 1300, "alt": "مجموعة كلاب كروشيه واقفة جنب بعض", "credit": "Valentin Ivantsov" },
+    "cat_sets": { "pexels": 38642901, "width": 1300, "alt": "قطة كروشيه ببنطلون أحمر وجنبها كلب بيج", "credit": "Valentin Ivantsov" },
+    "p_orange": { "pexels": 38707397, "width": 1300, "crop": [0, 0.21, 1, 0.731], "alt": "قطة كروشيه برتقالي واقفة وفاتحة إيديها", "credit": "Valentin Ivantsov" },
+    "p_purple": { "pexels": 38707394, "width": 1300, "alt": "كلب كروشيه بنفسجي مقلّم بودان بمبي", "credit": "Valentin Ivantsov" },
+    "p_blue": { "pexels": 38724004, "width": 1300, "crop": [0, 0.15, 1, 0.794], "alt": "قطة كروشيه زرقا بجيبة فوشيا", "credit": "Valentin Ivantsov" },
+    "p_grey": { "pexels": 38745721, "width": 1300, "crop": [0, 0.27, 1, 0.667], "alt": "كلب كروشيه رمادي بودان بيضا أطرافها صفرا", "credit": "Valentin Ivantsov" },
+    "p_striped": { "pexels": 38736390, "width": 1700, "crop": [0.14, 0, 0.667, 1], "alt": "قطة كروشيه مقلّمة رمادي وأزرق وبيج بديل مرفوع", "credit": "Valentin Ivantsov" },
+    "p_pair": { "pexels": 38664134, "width": 1300, "crop": [0, 0.3, 1, 0.667], "alt": "قطتين كروشيه ماسكين إيد بعض، واحدة ببنطلون أحمر والتانية أصفر", "credit": "Valentin Ivantsov" }
+  },
+  "categories": [
+    { "slug": "crochet-cats", "name": "قطط", "photo": "cat_cats" },
+    { "slug": "crochet-dogs", "name": "كلاب", "photo": "cat_dogs" },
+    { "slug": "crochet-sets", "name": "أصحاب مع بعض", "photo": "cat_sets" }
+  ],
+  "products": [
+    { "name": "قطة بكرش، برتقالي", "price": 420, "sale": null, "category": "crochet-cats", "photo": "p_orange", "featured": true, "description": "قطة واقفة بكرش مدوّر وإيدين مفتوحة. الوش والشنب متطرزين بالإيد." },
+    { "name": "كلب مقلّم، بنفسجي", "price": 450, "sale": null, "category": "crochet-dogs", "photo": "p_purple", "featured": true, "description": "جسم طويل بأقلام بنفسجي وبمبي ورمادي، وودان كبيرة نازلة على الجنبين." },
+    { "name": "قطة بجيبة فوشيا، أزرق", "price": 460, "sale": null, "category": "crochet-cats", "photo": "p_blue", "featured": true, "description": "قاعدة وشعرها مربوط لفوق، وجيبتها بحرف أخضر. تقعد على الرف أو المكتب." },
+    { "name": "كلب بودان صفرا، رمادي", "price": 380, "sale": 320, "category": "crochet-dogs", "photo": "p_grey", "featured": true, "description": "كلب صغير بودان بيضا أطرافها صفرا ومناخير بمبي. واقف على رجليه الأربعة." },
+    { "name": "قطة مقلّمة بديل مرفوع", "price": 360, "sale": 299, "category": "crochet-cats", "photo": "p_striped", "featured": false, "description": "أقلام رمادي وأزرق وبيج، وديل تخين مرفوع لفوق. عيونها زراير." },
+    { "name": "قطتين أصحاب بشنطهم", "price": 690, "sale": 590, "category": "crochet-sets", "photo": "p_pair", "featured": false, "description": "قطتين رمادي، واحدة ببنطلون أحمر والتانية أصفر، وكل واحدة بشنطة بزرار." }
+  ],
+  "text": {
+    "search_placeholder": "دوّر على عروسة",
+    "hero_title": "عرايس كروشيه",
+    "hero_mark": "شغل إيد",
+    "hero_lead": "قطط وكلاب بألوان كتير، وكل واحدة شكلها غير التانية. اختار اللي تشبه صاحبها.",
+    "hero_button": "شوف العرايس",
+    "trust_1_title": "طلب سهل",
+    "trust_1_text": "اختار العروسة، واكتب عنوانك، وراجع الطلب قبل ما تأكّده.",
+    "trust_2_title": "عايز لون تاني؟",
+    "trust_2_text": "ابعتلنا اللون اللي في بالك على واتساب، ونقولك ينفع ولا لأ.",
+    "trust_3_title": "الاستبدال والاسترجاع",
+    "trust_3_text": "حسب السياسة المكتوبة في المتجر، اقراها قبل ما تطلب.",
+    "featured_title": "مين هيروّح معاك؟",
+    "see_all": "كل العرايس",
+    "gift_title": "هدية كروشيه لمين؟",
+    "gift_1": "لطفل أقل من 3 سنين: اسألنا الأول، لأن فيه عرايس عيونها وزرايرها قطع صغيرة.",
+    "gift_2": "لطفل أكبر: اختار الحيوان اللي بيحبه.",
+    "gift_3": "لحد في الشغل: عروسة صغيرة تقعد جنب الشاشة.",
+    "gift_4": "ومعاها كارت بخط إيدك، فيه اسم للعروسة.",
+    "gift_button": "اختار الهدية",
+    "sale_title": "عرايس سعرها نزل",
+    "related_title": "أصحابها التانيين",
+    "footer_line": "عرايس كروشيه شغل إيد. لو في بالك حيوان أو لون معين، احكيلنا عليه.",
+    "empty_title": "العرايس لسه على الإبرة",
+    "empty_state": "أول مجموعة هتظهر هنا، ابقى زورنا تاني."
+  }
+}
